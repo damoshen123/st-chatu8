@@ -90,6 +90,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-shrink: 0;
     padding: 12px 16px;
     background: linear-gradient(90deg, color-mix(in srgb, var(--st-chatu8-accent-primary) 20%, transparent), transparent);
     border-bottom: 1px solid var(--st-chatu8-border-color);
@@ -141,6 +142,7 @@
 
 .st-chatu8-ai-dialog-body {
     flex-grow: 1;
+    min-height: 0;
     padding: 16px;
     overflow-y: auto;
     display: flex;
@@ -148,7 +150,6 @@
     gap: 16px;
     -webkit-overflow-scrolling: touch;
     overscroll-behavior-y: contain;
-    will-change: scroll-position;
 }
 
 /* 隐藏滚动条增强美观 */
@@ -352,6 +353,7 @@
     border-top: 1px solid var(--st-chatu8-border-color);
     display: flex;
     flex-direction: column;
+    flex-shrink: 0;
     gap: 8px;
     background: var(--st-chatu8-bg-secondary);
 }
@@ -1693,18 +1695,22 @@
     pointer-events: none;
 }
 
-/* 已回答状态 - 其他未选中的按钮变暗 */
+/* 已回答/已忽略的历史卡片不再运行无限指向动画 */
+.st-chatu8-ai-ask-choice.answered .st-chatu8-ai-ask-choice-label i,
+.st-chatu8-ai-ask-choice.dismissed .st-chatu8-ai-ask-choice-label i {
+    animation: none;
+}
+
+/* 已回答状态 - 其他未选中的按钮变暗（仅用 opacity 降透明，避免创建独立灰阶离屏合成层） */
 .st-chatu8-ai-ask-choice.answered .st-chatu8-ai-ask-choice-btn:not(.selected) {
     opacity: 0.4;
     pointer-events: none;
-    filter: grayscale(0.5);
 }
 
 /* 用户手动发送消息后，整个选择区域淡出 */
 .st-chatu8-ai-ask-choice.dismissed {
     opacity: 0.35;
     pointer-events: none;
-    filter: grayscale(0.6);
 }
 
 .st-chatu8-ai-ask-choice.dismissed .st-chatu8-ai-ask-choice-hint {
@@ -1768,6 +1774,7 @@
     color: var(--st-chatu8-text-secondary);
     font-size: 13px;
     text-align: center;
+    cursor: pointer;
     transition: all 0.3s ease;
 }
 
@@ -1848,5 +1855,40 @@
 
     50% {
         transform: scale(1.1);
+    }
+}
+
+/* ==================== 长对话虚拟渲染与移动端性能减负 ==================== */
+
+/* 视口外的历史消息跳过布局与绘制，保留最新 4 条保障流式输出与高度计算稳定 */
+@supports (content-visibility: auto) and (contain-intrinsic-block-size: auto 90px) {
+    #st-chatu8-ai-chat-body > .st-chatu8-ai-msg:not(:nth-last-child(-n+4)) {
+        content-visibility: auto;
+        contain-intrinsic-block-size: auto 90px;
+    }
+}
+
+/* 移动端/触屏设备禁用全屏 backdrop-filter 毛玻璃合成层并限制动态视口宽高 */
+@media (max-width: 768px), (pointer: coarse) {
+    .st-chatu8-ai-dialog {
+        max-width: calc(100vw - 16px);
+        max-height: calc(100vh - 16px);
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        background: color-mix(in srgb, var(--st-chatu8-bg-primary) 97%, transparent);
+    }
+
+    .st-chatu8-ai-settings-panel {
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        background: color-mix(in srgb, var(--st-chatu8-bg-primary) 98%, transparent);
+    }
+}
+
+@supports (max-height: calc(100dvh - 16px)) {
+    @media (max-width: 768px), (pointer: coarse) {
+        .st-chatu8-ai-dialog {
+            max-height: calc(100dvh - 16px);
+        }
     }
 }

@@ -24,237 +24,240 @@ import { extension_settings as extension_settings3 } from "../../../extensions.j
 import { eventSource, substituteParams } from "../../../../script.js";
 import { extension_settings as extension_settings4 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced4 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced5 } from "../../../../script.js";
 import { extension_settings as extension_settings5 } from "../../../extensions.js";
 import { extension_settings as extension_settings6 } from "../../../extensions.js";
 import { extension_settings as extension_settings7 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced5 } from "../../../../script.js";
-import { eventSource as eventSource2 } from "../../../../script.js";
-import { eventSource as eventSource3 } from "../../../../script.js";
 import { extension_settings as extension_settings8 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced6 } from "../../../../script.js";
+import { eventSource as eventSource2 } from "../../../../script.js";
+import { eventSource as eventSource3 } from "../../../../script.js";
 import { extension_settings as extension_settings9 } from "../../../extensions.js";
-import { extension_settings as extension_settings10 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced7 } from "../../../../script.js";
+import { extension_settings as extension_settings10 } from "../../../extensions.js";
+import { extension_settings as extension_settings11 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced8 } from "../../../../script.js";
 import { getContext } from "../../../st-context.js";
 import { saveChatConditional, chat, messageFormatting, eventSource as eventSource4, event_types } from "../../../../script.js";
-import { extension_settings as extension_settings11 } from "../../../extensions.js";
-import { getContext as getContext2 } from "../../../st-context.js";
-import { saveChatConditional as saveChatConditional2, eventSource as eventSource5, saveSettingsDebounced as saveSettingsDebounced8 } from "../../../../script.js";
 import { extension_settings as extension_settings12 } from "../../../extensions.js";
-import { world_names, world_info } from "../../../world-info.js";
+import { getContext as getContext2 } from "../../../st-context.js";
+import { saveChatConditional as saveChatConditional2, eventSource as eventSource5, saveSettingsDebounced as saveSettingsDebounced9 } from "../../../../script.js";
 import { extension_settings as extension_settings13 } from "../../../extensions.js";
-import { getContext as getContext3 } from "../../../st-context.js";
+import { world_names, world_info } from "../../../world-info.js";
 import { extension_settings as extension_settings14 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced9 } from "../../../../script.js";
+import { getContext as getContext3 } from "../../../st-context.js";
 import { extension_settings as extension_settings15 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced10 } from "../../../../script.js";
+import { extension_settings as extension_settings16 } from "../../../extensions.js";
 import { getContext as getContext4 } from "../../../st-context.js";
 import { getContext as getContext5 } from "../../../st-context.js";
-import { extension_settings as extension_settings16 } from "../../../extensions.js";
 import { extension_settings as extension_settings17 } from "../../../extensions.js";
-import { eventSource as eventSource6 } from "../../../../script.js";
 import { extension_settings as extension_settings18 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced10, eventSource as eventSource7 } from "../../../../script.js";
+import { eventSource as eventSource6 } from "../../../../script.js";
 import { extension_settings as extension_settings19 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced11, eventSource as eventSource8 } from "../../../../script.js";
-import { eventSource as eventSource9 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced11, eventSource as eventSource7 } from "../../../../script.js";
 import { extension_settings as extension_settings20 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced12 } from "../../../../script.js";
-import { eventSource as eventSource10 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced12, eventSource as eventSource8 } from "../../../../script.js";
+import { eventSource as eventSource9 } from "../../../../script.js";
 import { extension_settings as extension_settings21 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced13 } from "../../../../script.js";
-import { saveSettingsDebounced as saveSettingsDebounced14 } from "../../../../script.js";
+import { eventSource as eventSource10 } from "../../../../script.js";
 import { extension_settings as extension_settings22 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced15 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced14 } from "../../../../script.js";
 import { extension_settings as extension_settings23 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced15 } from "../../../../script.js";
+import { extension_settings as extension_settings24 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced16, eventSource as eventSource11 } from "../../../../script.js";
 import { getContext as getContext6 } from "../../../st-context.js";
-import { extension_settings as extension_settings24 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced17 } from "../../../../script.js";
 import { extension_settings as extension_settings25 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced17 } from "../../../../script.js";
+import { extension_settings as extension_settings26 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced18, eventSource as eventSource12, event_types as event_types2 } from "../../../../script.js";
 import { eventSource as eventSource13 } from "../../../../script.js";
-import { extension_settings as extension_settings26 } from "../../../extensions.js";
+import { extension_settings as extension_settings27 } from "../../../extensions.js";
 import { getContext as getContext7 } from "../../../st-context.js";
 import { saveSettingsDebounced as saveSettingsDebounced19 } from "../../../../script.js";
 import { eventSource as eventSource14 } from "../../../../script.js";
-import { extension_settings as extension_settings27 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced20 } from "../../../../script.js";
 import { extension_settings as extension_settings28 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced20 } from "../../../../script.js";
+import { extension_settings as extension_settings29 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced21, eventSource as eventSource15 } from "../../../../script.js";
 import { getContext as getContext8 } from "../../../st-context.js";
-import { extension_settings as extension_settings29 } from "../../../extensions.js";
 import { extension_settings as extension_settings30 } from "../../../extensions.js";
+import { extension_settings as extension_settings31 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced22 } from "../../../../script.js";
 import { getContext as getContext9 } from "../../../st-context.js";
-import { extension_settings as extension_settings31 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced23 } from "../../../../script.js";
 import { extension_settings as extension_settings32 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced24 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced23 } from "../../../../script.js";
 import { extension_settings as extension_settings33 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced25 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced24 } from "../../../../script.js";
 import { extension_settings as extension_settings34 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced25 } from "../../../../script.js";
 import { extension_settings as extension_settings35 } from "../../../extensions.js";
 import { extension_settings as extension_settings36 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced26, eventSource as eventSource16, event_types as event_types3, saveChatConditional as saveChatConditional3, chat as chat2, messageFormatting as messageFormatting2 } from "../../../../script.js";
 import { extension_settings as extension_settings37 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced26, eventSource as eventSource16, event_types as event_types3, saveChatConditional as saveChatConditional3, chat as chat2, messageFormatting as messageFormatting2 } from "../../../../script.js";
+import { extension_settings as extension_settings38 } from "../../../extensions.js";
 import { getContext as getContext10 } from "../../../st-context.js";
 import { eventSource as eventSource17 } from "../../../../script.js";
-import { extension_settings as extension_settings38 } from "../../../extensions.js";
+import { extension_settings as extension_settings39 } from "../../../extensions.js";
 import { getContext as getContext11 } from "../../../st-context.js";
 import { eventSource as eventSource18 } from "../../../../script.js";
-import { extension_settings as extension_settings39 } from "../../../extensions.js";
-import { getContext as getContext12 } from "../../../st-context.js";
 import { extension_settings as extension_settings40 } from "../../../extensions.js";
-import { getContext as getContext13 } from "../../../st-context.js";
+import { getContext as getContext12 } from "../../../st-context.js";
 import { extension_settings as extension_settings41 } from "../../../extensions.js";
+import { getContext as getContext13 } from "../../../st-context.js";
 import { extension_settings as extension_settings42 } from "../../../extensions.js";
 import { extension_settings as extension_settings43 } from "../../../extensions.js";
 import { extension_settings as extension_settings44 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced27 } from "../../../../script.js";
 import { extension_settings as extension_settings45 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced27 } from "../../../../script.js";
 import { extension_settings as extension_settings46 } from "../../../extensions.js";
-import { eventSource as eventSource19 } from "../../../../script.js";
 import { extension_settings as extension_settings47 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced28, eventSource as eventSource20 } from "../../../../../script.js";
+import { eventSource as eventSource19 } from "../../../../script.js";
 import { extension_settings as extension_settings48 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced29 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced28, eventSource as eventSource20 } from "../../../../../script.js";
 import { extension_settings as extension_settings49 } from "../../../extensions.js";
-import { saveChatDebounced, saveSettingsDebounced as saveSettingsDebounced30, eventSource as eventSource21 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced29 } from "../../../../script.js";
 import { extension_settings as extension_settings50 } from "../../../extensions.js";
-import { eventSource as eventSource22 } from "../../../../script.js";
+import { saveChatDebounced, saveSettingsDebounced as saveSettingsDebounced30, eventSource as eventSource21 } from "../../../../script.js";
 import { extension_settings as extension_settings51 } from "../../../extensions.js";
-import { eventSource as eventSource23 } from "../../../../script.js";
+import { eventSource as eventSource22 } from "../../../../script.js";
 import { extension_settings as extension_settings52 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced31, eventSource as eventSource24 } from "../../../../script.js";
+import { eventSource as eventSource23 } from "../../../../script.js";
 import { extension_settings as extension_settings53 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced31, eventSource as eventSource24 } from "../../../../script.js";
+import { extension_settings as extension_settings54 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced32, eventSource as eventSource25 } from "../../../../script.js";
 import { eventSource as eventSource26 } from "../../../../script.js";
-import { extension_settings as extension_settings54 } from "../../../extensions.js";
 import { extension_settings as extension_settings55 } from "../../../extensions.js";
+import { extension_settings as extension_settings56 } from "../../../extensions.js";
 import { eventSource as eventSource27, saveChatConditional as saveChatConditional4 } from "../../../../script.js";
 import { getContext as getContext14 } from "../../../st-context.js";
-import { extension_settings as extension_settings56 } from "../../../extensions.js";
+import { extension_settings as extension_settings57 } from "../../../extensions.js";
 import { eventSource as eventSource28 } from "../../../../script.js";
 import { eventSource as eventSource29, event_types as event_types4 } from "../../../../script.js";
-import { extension_settings as extension_settings57 } from "../../../extensions.js";
+import { extension_settings as extension_settings58 } from "../../../extensions.js";
 import { getContext as getContext15 } from "../../../st-context.js";
-import { extension_settings as extension_settings86 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced58 } from "../../../../script.js";
-import { eventSource as eventSource36, event_types as event_types5, saveSettingsDebounced as saveSettingsDebounced59, saveChatConditional as saveChatConditional5, saveMetadata } from "../../../../script.js";
-import { extension_settings as extension_settings87 } from "../../../extensions.js";
-import { getContext as getContext17 } from "../../../st-context.js";
 import { extension_settings as extension_settings88 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced59 } from "../../../../script.js";
+import { eventSource as eventSource36, event_types as event_types5, saveSettingsDebounced as saveSettingsDebounced60, saveChatConditional as saveChatConditional5, saveMetadata } from "../../../../script.js";
+import { extension_settings as extension_settings89 } from "../../../extensions.js";
+import { getContext as getContext17 } from "../../../st-context.js";
+import { extension_settings as extension_settings90 } from "../../../extensions.js";
 import { getContext as getContext18 } from "../../../st-context.js";
 import { eventSource as eventSource37 } from "../../../../script.js";
 import { eventSource as eventSource38 } from "../../../../script.js";
 import { getContext as getContext19 } from "../../../st-context.js";
-import { extension_settings as extension_settings89 } from "../../../extensions.js";
-import { extension_settings as extension_settings92 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced61 } from "../../../../script.js";
-import { world_info as world_info2 } from "../../../world-info.js";
-import { extension_settings as extension_settings93 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced62 } from "../../../../script.js";
+import { extension_settings as extension_settings91 } from "../../../extensions.js";
 import { extension_settings as extension_settings94 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced62 } from "../../../../script.js";
+import { world_info as world_info2 } from "../../../world-info.js";
 import { extension_settings as extension_settings95 } from "../../../extensions.js";
-import { extension_settings as extension_settings98 } from "../../../extensions.js";
-import { extension_settings as extension_settings99 } from "../../../extensions.js";
-import { eventSource as eventSource40, saveSettingsDebounced as saveSettingsDebounced65 } from "../../../../script.js";
-import { eventSource as eventSource41, saveSettingsDebounced as saveSettingsDebounced66 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced63 } from "../../../../script.js";
+import { extension_settings as extension_settings96 } from "../../../extensions.js";
+import { extension_settings as extension_settings97 } from "../../../extensions.js";
 import { extension_settings as extension_settings100 } from "../../../extensions.js";
 import { extension_settings as extension_settings101 } from "../../../extensions.js";
+import { eventSource as eventSource40, saveSettingsDebounced as saveSettingsDebounced66 } from "../../../../script.js";
+import { eventSource as eventSource41, saveSettingsDebounced as saveSettingsDebounced67 } from "../../../../script.js";
 import { extension_settings as extension_settings102 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced67 } from "../../../../script.js";
 import { extension_settings as extension_settings103 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced68 } from "../../../../script.js";
 import { extension_settings as extension_settings104 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced69 } from "../../../../script.js";
-import { eventSource as eventSource42 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced68 } from "../../../../script.js";
 import { extension_settings as extension_settings105 } from "../../../extensions.js";
-import { eventSource as eventSource43 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced69 } from "../../../../script.js";
 import { extension_settings as extension_settings106 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced70 } from "../../../../script.js";
+import { eventSource as eventSource42 } from "../../../../script.js";
 import { extension_settings as extension_settings107 } from "../../../extensions.js";
+import { eventSource as eventSource43 } from "../../../../script.js";
 import { extension_settings as extension_settings108 } from "../../../extensions.js";
-import { getContext as getContext21 } from "../../../st-context.js";
 import { extension_settings as extension_settings109 } from "../../../extensions.js";
 import { extension_settings as extension_settings110 } from "../../../extensions.js";
-import { eventSource as eventSource44, saveSettingsDebounced as saveSettingsDebounced70 } from "../../../../script.js";
-import { extension_settings as extension_settings117, extensionTypes } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced73, eventSource as eventSource48, event_types as event_types8, reloadCurrentChat, saveChatConditional as saveChatConditional6, chat as chat3, messageFormatting as messageFormatting3, saveChat } from "../../../../script.js";
-import { extension_settings as extension_settings58 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced33, eventSource as eventSource30 } from "../../../../script.js";
-import { extension_settings as extension_settings64 } from "../../../extensions.js";
-import { saveChatDebounced as saveChatDebounced2, saveSettingsDebounced as saveSettingsDebounced38, eventSource as eventSource31 } from "../../../../script.js";
+import { getContext as getContext21 } from "../../../st-context.js";
+import { extension_settings as extension_settings111 } from "../../../extensions.js";
+import { extension_settings as extension_settings112 } from "../../../extensions.js";
+import { eventSource as eventSource44, saveSettingsDebounced as saveSettingsDebounced71 } from "../../../../script.js";
+import { extension_settings as extension_settings119, extensionTypes } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced74, eventSource as eventSource48, event_types as event_types8, reloadCurrentChat, saveChatConditional as saveChatConditional6, chat as chat3, messageFormatting as messageFormatting3, saveChat } from "../../../../script.js";
 import { extension_settings as extension_settings59 } from "../../../extensions.js";
-import { extension_settings as extension_settings61 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced35 } from "../../../../script.js";
-import { extension_settings as extension_settings60 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced34 } from "../../../../script.js";
-import { extension_settings as extension_settings63 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced37 } from "../../../../script.js";
-import { extension_settings as extension_settings62 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced36 } from "../../../../script.js";
-import { extension_settings as extension_settings114 } from "../../../extensions.js";
-import { getContext as getContext23 } from "../../../st-context.js";
-import { saveSettingsDebounced as saveSettingsDebounced72 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced33, eventSource as eventSource30 } from "../../../../script.js";
 import { extension_settings as extension_settings65 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced39 } from "../../../../script.js";
+import { saveChatDebounced as saveChatDebounced2, saveSettingsDebounced as saveSettingsDebounced38, eventSource as eventSource31 } from "../../../../script.js";
+import { extension_settings as extension_settings60 } from "../../../extensions.js";
+import { extension_settings as extension_settings62 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced35 } from "../../../../script.js";
+import { extension_settings as extension_settings61 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced34 } from "../../../../script.js";
+import { extension_settings as extension_settings64 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced37 } from "../../../../script.js";
+import { extension_settings as extension_settings63 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced36 } from "../../../../script.js";
+import { extension_settings as extension_settings116 } from "../../../extensions.js";
+import { getContext as getContext23 } from "../../../st-context.js";
+import { saveSettingsDebounced as saveSettingsDebounced73 } from "../../../../script.js";
 import { extension_settings as extension_settings66 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced40 } from "../../../../script.js";
-import { extension_settings as extension_settings68 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced41 } from "../../../../script.js";
-import { eventSource as eventSource32 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced39 } from "../../../../script.js";
 import { extension_settings as extension_settings67 } from "../../../extensions.js";
-import { extension_settings as extension_settings70 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced43 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced40 } from "../../../../script.js";
 import { extension_settings as extension_settings69 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced42 } from "../../../../script.js";
+import { extension_settings as extension_settings68 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced41 } from "../../../../script.js";
 import { extension_settings as extension_settings71 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced43 } from "../../../../script.js";
+import { eventSource as eventSource32 } from "../../../../script.js";
+import { extension_settings as extension_settings70 } from "../../../extensions.js";
+import { extension_settings as extension_settings72 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced44 } from "../../../../script.js";
 import { extension_settings as extension_settings73 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced45 } from "../../../../script.js";
-import { extension_settings as extension_settings72 } from "../../../extensions.js";
-import { extension_settings as extension_settings74 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced46 } from "../../../../script.js";
 import { extension_settings as extension_settings75 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced47 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced46 } from "../../../../script.js";
+import { extension_settings as extension_settings74 } from "../../../extensions.js";
 import { extension_settings as extension_settings76 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced48 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced47 } from "../../../../script.js";
 import { extension_settings as extension_settings77 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced49 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced48 } from "../../../../script.js";
 import { extension_settings as extension_settings78 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced50 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced49 } from "../../../../script.js";
 import { extension_settings as extension_settings79 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced51 } from "../../../../script.js";
-import { saveSettingsDebounced as saveSettingsDebounced52 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced50 } from "../../../../script.js";
 import { extension_settings as extension_settings80 } from "../../../extensions.js";
-import { extension_settings as extension_settings82 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced54, eventSource as eventSource33 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced51 } from "../../../../script.js";
 import { extension_settings as extension_settings81 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced52 } from "../../../../script.js";
 import { saveSettingsDebounced as saveSettingsDebounced53 } from "../../../../script.js";
-import { extension_settings as extension_settings83 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced55, eventSource as eventSource34 } from "../../../../script.js";
+import { extension_settings as extension_settings82 } from "../../../extensions.js";
 import { extension_settings as extension_settings84 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced56, eventSource as eventSource35 } from "../../../../script.js";
-import { getContext as getContext16 } from "../../../st-context.js";
-import { extension_settings as extension_settings91 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced60, eventSource as eventSource39 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced55, eventSource as eventSource33 } from "../../../../script.js";
+import { extension_settings as extension_settings83 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced54 } from "../../../../script.js";
 import { extension_settings as extension_settings85 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced57 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced56, eventSource as eventSource34 } from "../../../../script.js";
+import { extension_settings as extension_settings86 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced57, eventSource as eventSource35 } from "../../../../script.js";
+import { getContext as getContext16 } from "../../../st-context.js";
+import { extension_settings as extension_settings93 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced61, eventSource as eventSource39 } from "../../../../script.js";
+import { extension_settings as extension_settings87 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced58 } from "../../../../script.js";
 import { getContext as getContext20 } from "../../../st-context.js";
-import { extension_settings as extension_settings90 } from "../../../extensions.js";
-import { extension_settings as extension_settings96 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced63 } from "../../../../script.js";
-import { extension_settings as extension_settings97 } from "../../../extensions.js";
+import { extension_settings as extension_settings92 } from "../../../extensions.js";
+import { extension_settings as extension_settings98 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced64 } from "../../../../script.js";
-import { extension_settings as extension_settings111 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced71 } from "../../../../script.js";
-import { extension_settings as extension_settings112 } from "../../../extensions.js";
-import { eventSource as eventSource45, event_types as event_types6 } from "../../../../script.js";
+import { extension_settings as extension_settings99 } from "../../../extensions.js";
+import { saveSettingsDebounced as saveSettingsDebounced65 } from "../../../../script.js";
 import { extension_settings as extension_settings113 } from "../../../extensions.js";
-import { getContext as getContext22 } from "../../../st-context.js";
-import { extension_settings as extension_settings116 } from "../../../extensions.js";
-import { eventSource as eventSource47, event_types as event_types7 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced72 } from "../../../../script.js";
+import { extension_settings as extension_settings114 } from "../../../extensions.js";
+import { eventSource as eventSource45, event_types as event_types6 } from "../../../../script.js";
 import { extension_settings as extension_settings115 } from "../../../extensions.js";
+import { getContext as getContext22 } from "../../../st-context.js";
+import { extension_settings as extension_settings118 } from "../../../extensions.js";
+import { eventSource as eventSource47, event_types as event_types7 } from "../../../../script.js";
+import { extension_settings as extension_settings117 } from "../../../extensions.js";
 import { eventSource as eventSource46 } from "../../../../script.js";
 
 var __defProp = Object.defineProperty;
@@ -2463,6 +2466,13 @@ var init_config = __esm({
       prompt_replace: { "\u9ED8\u8BA4": { "text": "\u89E6\u53D1\u8BCD1=\u524D\u7F6E\u524D|\u63D2\u5165\u8BCD1\n\u89E6\u53D1\u8BCD2=\u524D\u7F6E\u540E|\u63D2\u5165\u8BCD2\n\u89E6\u53D1\u8BCD3=\u66FF\u6362|\u66FF\u6362\u8BCD3\n\u89E6\u53D1\u8BCD4=\u66FF\u6362|\n\u89E6\u53D1\u8BCD5=\u66FF\u6362\u5206\u89D2\u8272|\u66FF\u6362\u8BCD5\n\u89E6\u53D1\u8BCD6=\u540E\u7F6E\u524D|\u63D2\u5165\u8BCD6\n\u89E6\u53D1\u8BCD7=\u540E\u7F6E\u540E|\u63D2\u5165\u8BCD7\n\u89E6\u53D1\u8BCD8=\u6700\u540E\u7F6E|\u63D2\u5165\u8BCD8" } },
       prompt_replace_id: "\u9ED8\u8BA4",
       prompt_replace_id_runninghub: "\u9ED8\u8BA4",
+      promptTriggersEnabled: "false",
+      promptTriggerProfileId: "\u9ED8\u8BA4",
+      promptTriggerProfiles: {
+        "\u9ED8\u8BA4": {
+          triggers: []
+        }
+      },
       vibePresets: { "\u9ED8\u8BA4": { model: "nai-diffusion-4-5-curated", infoExtract: 1, strength: 0.6, imageId: null, vibeDataId: null } },
       vibePresetId: "\u9ED8\u8BA4",
       regex_profiles: { "\u9ED8\u8BA4": { beforeAfterRegex: "", textRegex: "" } },
@@ -9206,10 +9216,10 @@ function isPluginToastDisabled() {
   const settings3 = extension_settings3?.[extensionName];
   return settings3?.disablePluginToast === "true" || settings3?.disablePluginToast === true;
 }
-function getRandomYusheId(modeKey) {
-  const settings3 = extension_settings3[extensionName];
-  if (settings3.randomYushe !== "true") {
-    return settings3[modeKey];
+function getRandomYusheId(modeKey, options = {}) {
+  const settings3 = options?.settings || extension_settings3[extensionName];
+  if (!settings3 || settings3.randomYushe !== "true" && settings3.randomYushe !== true) {
+    return settings3?.[modeKey];
   }
   const yushe = settings3.yushe;
   if (!yushe || typeof yushe !== "object") {
@@ -9220,9 +9230,11 @@ function getRandomYusheId(modeKey) {
     return settings3[modeKey];
   }
   const randomKey = keys[Math.floor(Math.random() * keys.length)];
-  addLog(`[\u968F\u673A\u9884\u8BBE] \u4ECE ${keys.length} \u4E2A\u9884\u8BBE\u4E2D\u968F\u673A\u9009\u4E2D: "${randomKey}" (\u539F\u9884\u8BBE: "${settings3[modeKey]}")`);
-  if (!isPluginToastDisabled()) {
-    toastr.info(`\u968F\u673A\u9009\u4E2D\u9884\u8BBE: "${randomKey}"`, "\u968F\u673A\u63D0\u793A\u8BCD\u9884\u8BBE");
+  if (!options?.silent) {
+    addLog(`[\u968F\u673A\u9884\u8BBE] \u4ECE ${keys.length} \u4E2A\u9884\u8BBE\u4E2D\u968F\u673A\u9009\u4E2D: "${randomKey}" (\u539F\u9884\u8BBE: "${settings3[modeKey]}")`);
+    if (!isPluginToastDisabled() && typeof toastr !== "undefined") {
+      toastr.info(`\u968F\u673A\u9009\u4E2D\u9884\u8BBE: "${randomKey}"`, "\u968F\u673A\u63D0\u793A\u8BCD\u9884\u8BBE");
+    }
   }
   return randomKey;
 }
@@ -9960,6 +9972,23 @@ function stripChineseAnnotations(text) {
   } while (result !== prevResult);
   return result;
 }
+function extractAndStripPromptSize(text) {
+  if (typeof text !== "string") {
+    return { text, width: null, height: null, matched: false };
+  }
+  const sizeRegex = /,?\s*(\d{2,4})x(\d{2,4})(?=[;\s]|$)/i;
+  const match = text.match(sizeRegex);
+  if (!match) {
+    return { text, width: null, height: null, matched: false };
+  }
+  const cleaned = text.replace(sizeRegex, "").replace(/\bsize\s*:\s*;?\s*/gi, "").replace(/^\s*\n+/g, "");
+  return {
+    text: cleaned,
+    width: parseInt(match[1], 10),
+    height: parseInt(match[2], 10),
+    matched: true
+  };
+}
 function blobToDataURL(blob) {
   return new Promise((resolve, reject) => {
     const reader = new FileReader();
@@ -10658,6 +10687,7 @@ var init_genParams = __esm({
       backend: "\u751F\u6210\u540E\u7AEF",
       model: "\u6A21\u578B",
       yushe: "\u63D0\u793A\u8BCD\u9884\u8BBE",
+      promptTriggers: "\u63D0\u793A\u8BCD\u89E6\u53D1\u5668",
       promptReplaceId: "\u63D0\u793A\u8BCD\u66FF\u6362\u89C4\u5219\u9884\u8BBE",
       vibeGroup: "Vibe \u7EC4\uFF08\u6C1B\u56F4\u8F6C\u79FB\uFF09",
       charRefGroup: "\u89D2\u8272\u53C2\u8003\u7EC4",
@@ -12556,6 +12586,1670 @@ var init_ui_common = __esm({
   }
 });
 
+// utils/settings/presetGroupManager.js
+
+function ensureStore(settings3, scope) {
+  if (!settings3.presetGroups || typeof settings3.presetGroups !== "object") {
+    settings3.presetGroups = {};
+  }
+  if (!Array.isArray(settings3.presetGroups[scope])) {
+    settings3.presetGroups[scope] = [];
+  }
+  return settings3.presetGroups[scope];
+}
+function getGroups(settings3, scope) {
+  return ensureStore(settings3, scope);
+}
+function createGroup(settings3, scope, name) {
+  const groups = ensureStore(settings3, scope);
+  const trimmed = String(name || "").trim();
+  if (!trimmed) return null;
+  if (groups.some((g) => g.name === trimmed)) return null;
+  const group = {
+    id: `g_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`,
+    name: trimmed,
+    members: []
+  };
+  groups.push(group);
+  saveSettingsDebounced5();
+  return group;
+}
+function renameGroup(settings3, scope, groupId, newName) {
+  const groups = ensureStore(settings3, scope);
+  const trimmed = String(newName || "").trim();
+  if (!trimmed) return false;
+  const group = groups.find((g) => g.id === groupId);
+  if (!group) return false;
+  if (groups.some((g) => g.id !== groupId && g.name === trimmed)) return false;
+  group.name = trimmed;
+  saveSettingsDebounced5();
+  return true;
+}
+function deleteGroup(settings3, scope, groupId) {
+  const groups = ensureStore(settings3, scope);
+  const index = groups.findIndex((g) => g.id === groupId);
+  if (index === -1) return false;
+  groups.splice(index, 1);
+  saveSettingsDebounced5();
+  return true;
+}
+function moveGroup(settings3, scope, groupId, delta) {
+  const groups = ensureStore(settings3, scope);
+  const from = groups.findIndex((g) => g.id === groupId);
+  if (from === -1) return false;
+  const to = from + delta;
+  if (to < 0 || to >= groups.length) return false;
+  [groups[from], groups[to]] = [groups[to], groups[from]];
+  saveSettingsDebounced5();
+  return true;
+}
+function getGroupsOf(settings3, scope, itemName) {
+  return ensureStore(settings3, scope).filter((g) => g.members.includes(itemName)).map((g) => g.id);
+}
+function toggleMembership(settings3, scope, groupId, itemName, on) {
+  const group = ensureStore(settings3, scope).find((g) => g.id === groupId);
+  if (!group) return;
+  const index = group.members.indexOf(itemName);
+  if (on && index === -1) {
+    group.members.push(itemName);
+  } else if (!on && index !== -1) {
+    group.members.splice(index, 1);
+  } else {
+    return;
+  }
+  saveSettingsDebounced5();
+}
+function filterByGroup(names, settings3, scope, groupId) {
+  if (!groupId) return names;
+  const groups = ensureStore(settings3, scope);
+  if (groupId === UNGROUPED) {
+    const grouped = new Set(groups.flatMap((g) => g.members));
+    return names.filter((name) => !grouped.has(name));
+  }
+  const group = groups.find((g) => g.id === groupId);
+  if (!group) return names;
+  const members = new Set(group.members);
+  return names.filter((name) => members.has(name));
+}
+function renameMember(settings3, scope, oldName, newName) {
+  let changed = false;
+  for (const group of ensureStore(settings3, scope)) {
+    const index = group.members.indexOf(oldName);
+    if (index !== -1) {
+      if (group.members.includes(newName)) {
+        group.members.splice(index, 1);
+      } else {
+        group.members[index] = newName;
+      }
+      changed = true;
+    }
+  }
+  if (changed) saveSettingsDebounced5();
+}
+function removeMember(settings3, scope, itemName) {
+  let changed = false;
+  for (const group of ensureStore(settings3, scope)) {
+    const index = group.members.indexOf(itemName);
+    if (index !== -1) {
+      group.members.splice(index, 1);
+      changed = true;
+    }
+  }
+  if (changed) saveSettingsDebounced5();
+}
+function countMembers(group, allNames) {
+  const existing = new Set(allNames);
+  return group.members.reduce((sum, name) => sum + (existing.has(name) ? 1 : 0), 0);
+}
+function resolveHost(anchor) {
+  return anchor.closest(".st-chatu8-workflow-viz-backdrop") || document.getElementById("st-chatu8-settings") || document.body;
+}
+function positionPanel(panel, trigger) {
+  const rect = trigger.getBoundingClientRect();
+  const gap = 6;
+  panel.style.visibility = "hidden";
+  panel.style.top = "0px";
+  panel.style.left = "0px";
+  const panelRect = panel.getBoundingClientRect();
+  let top = rect.bottom + gap;
+  if (top + panelRect.height > window.innerHeight - 8) {
+    const flipped = rect.top - gap - panelRect.height;
+    top = flipped >= 8 ? flipped : Math.max(8, window.innerHeight - panelRect.height - 8);
+  }
+  let left = rect.left;
+  if (left + panelRect.width > window.innerWidth - 8) {
+    left = Math.max(8, window.innerWidth - panelRect.width - 8);
+  }
+  panel.style.top = `${top}px`;
+  panel.style.left = `${left}px`;
+  panel.style.visibility = "";
+}
+function createFloatingPanel({ trigger, className, onOpen }) {
+  const panel = document.createElement("div");
+  panel.className = className;
+  panel.style.display = "none";
+  panel.addEventListener("click", (e) => e.stopPropagation());
+  let open = false;
+  const reposition = () => {
+    if (open) positionPanel(panel, trigger);
+  };
+  const onDocClick = (e) => {
+    if (!open) return;
+    if (panel.contains(e.target) || trigger.contains(e.target)) return;
+    api.close();
+  };
+  const onKeyDown = (e) => {
+    if (open && e.key === "Escape") {
+      e.stopPropagation();
+      api.close();
+    }
+  };
+  const api = {
+    el: panel,
+    isOpen: () => open,
+    open() {
+      if (open) return;
+      if (!panel.parentNode) resolveHost(trigger).appendChild(panel);
+      if (onOpen) onOpen(panel);
+      panel.style.display = "";
+      open = true;
+      trigger.classList.add("open");
+      positionPanel(panel, trigger);
+      document.addEventListener("click", onDocClick, true);
+      window.addEventListener("resize", reposition);
+      window.addEventListener("scroll", reposition, true);
+      document.addEventListener("keydown", onKeyDown, true);
+    },
+    close() {
+      if (!open) return;
+      open = false;
+      panel.style.display = "none";
+      trigger.classList.remove("open");
+      document.removeEventListener("click", onDocClick, true);
+      window.removeEventListener("resize", reposition);
+      window.removeEventListener("scroll", reposition, true);
+      document.removeEventListener("keydown", onKeyDown, true);
+    },
+    toggle() {
+      open ? api.close() : api.open();
+    },
+    destroy() {
+      api.close();
+      panel.remove();
+    }
+  };
+  return api;
+}
+async function promptInput(message, defaultValue = "") {
+  const promise = stylInput(message, defaultValue);
+  const backdrops = document.querySelectorAll(".st-chatu8-confirm-backdrop");
+  const latest = backdrops[backdrops.length - 1];
+  if (latest) latest.style.zIndex = "100000";
+  return promise;
+}
+function createGroupDropdown(config) {
+  const { container, insertBefore, settings: settings3, scope, getAllNames, onFilterChange } = config;
+  let currentGroupId = null;
+  const trigger = document.createElement("div");
+  trigger.className = "st-chatu8-group-dropdown-trigger";
+  trigger.innerHTML = `
+        <i class="fa-solid fa-tags"></i>
+        <span class="st-chatu8-group-dropdown-label">\u5168\u90E8</span>
+        <span class="st-chatu8-group-dropdown-count">0</span>
+        <i class="fa-solid fa-chevron-down st-chatu8-group-dropdown-arrow"></i>
+    `;
+  if (insertBefore) {
+    container.insertBefore(trigger, insertBefore);
+  } else {
+    container.appendChild(trigger);
+  }
+  const labelEl = trigger.querySelector(".st-chatu8-group-dropdown-label");
+  const countEl = trigger.querySelector(".st-chatu8-group-dropdown-count");
+  const panel = createFloatingPanel({
+    trigger,
+    className: "st-chatu8-group-dropdown-panel",
+    onOpen: () => renderPanel2()
+  });
+  let panelQuery = "";
+  function currentLabel() {
+    if (!currentGroupId) return "\u5168\u90E8";
+    if (currentGroupId === UNGROUPED) return "\u672A\u5206\u7EC4";
+    const group = getGroups(settings3, scope).find((g) => g.id === currentGroupId);
+    return group ? group.name : "\u5168\u90E8";
+  }
+  function refreshTrigger() {
+    const allNames = getAllNames();
+    labelEl.textContent = currentLabel();
+    countEl.textContent = filterByGroup(allNames, settings3, scope, currentGroupId).length;
+    trigger.classList.toggle("active", !!currentGroupId);
+  }
+  function makeRow({ id, name, count, isActive }) {
+    const row = document.createElement("div");
+    row.className = "st-chatu8-group-dropdown-item" + (isActive ? " active" : "");
+    row.innerHTML = `
+            <span class="st-chatu8-group-dropdown-check">${isActive ? '<i class="fa-solid fa-check"></i>' : ""}</span>
+            <span class="st-chatu8-group-dropdown-name"></span>
+            <span class="st-chatu8-group-dropdown-count">${count}</span>
+        `;
+    row.querySelector(".st-chatu8-group-dropdown-name").textContent = name;
+    row.onclick = () => {
+      currentGroupId = id;
+      refreshTrigger();
+      panel.close();
+      if (onFilterChange) onFilterChange(id);
+    };
+    return row;
+  }
+  function renderPanel2() {
+    const allNames = getAllNames();
+    const groups = getGroups(settings3, scope);
+    panel.el.innerHTML = "";
+    if (groups.length > 6) {
+      const searchWrap = document.createElement("div");
+      searchWrap.className = "st-chatu8-group-dropdown-search";
+      const input = document.createElement("input");
+      input.type = "text";
+      input.placeholder = "\u7B5B\u9009\u5206\u7EC4...";
+      input.value = panelQuery;
+      input.oninput = (e) => {
+        panelQuery = e.target.value.toLowerCase();
+        renderPanel2();
+        const next = panel.el.querySelector(".st-chatu8-group-dropdown-search input");
+        if (next) {
+          next.focus();
+          next.setSelectionRange(next.value.length, next.value.length);
+        }
+      };
+      searchWrap.appendChild(input);
+      panel.el.appendChild(searchWrap);
+    } else {
+      panelQuery = "";
+    }
+    const list = document.createElement("div");
+    list.className = "st-chatu8-group-dropdown-list";
+    list.appendChild(makeRow({
+      id: null,
+      name: "\u5168\u90E8",
+      count: allNames.length,
+      isActive: !currentGroupId
+    }));
+    list.appendChild(makeRow({
+      id: UNGROUPED,
+      name: "\u672A\u5206\u7EC4",
+      count: filterByGroup(allNames, settings3, scope, UNGROUPED).length,
+      isActive: currentGroupId === UNGROUPED
+    }));
+    const visible = panelQuery ? groups.filter((g) => g.name.toLowerCase().includes(panelQuery)) : groups;
+    if (visible.length > 0) {
+      const divider = document.createElement("div");
+      divider.className = "st-chatu8-group-dropdown-divider";
+      list.appendChild(divider);
+      for (const group of visible) {
+        list.appendChild(makeRow({
+          id: group.id,
+          name: group.name,
+          count: countMembers(group, allNames),
+          isActive: currentGroupId === group.id
+        }));
+      }
+    } else if (groups.length === 0) {
+      const empty = document.createElement("div");
+      empty.className = "st-chatu8-group-dropdown-empty";
+      empty.textContent = "\u8FD8\u6CA1\u6709\u5206\u7EC4";
+      list.appendChild(empty);
+    }
+    panel.el.appendChild(list);
+  }
+  trigger.onclick = (e) => {
+    e.stopPropagation();
+    panel.toggle();
+  };
+  refreshTrigger();
+  return {
+    refresh: refreshTrigger,
+    destroy: () => {
+      panel.destroy();
+      trigger.remove();
+    },
+    getCurrentGroupId: () => currentGroupId,
+    /**
+     * 分组在别处被改动后调用（典型场景：管理面板删掉了正在筛选的那个分组）。
+     *
+     * 刻意不在这里触发 onFilterChange：调用方通常紧接着就要重渲染，
+     * 由它自己读一次 getCurrentGroupId 再渲染，避免渲染两遍打架。
+     *
+     * @returns {boolean} 筛选是否被重置回「全部」
+     */
+    syncAfterGroupChange() {
+      let reset = false;
+      if (currentGroupId && currentGroupId !== UNGROUPED) {
+        const exists = getGroups(settings3, scope).some((g) => g.id === currentGroupId);
+        if (!exists) {
+          currentGroupId = null;
+          reset = true;
+        }
+      }
+      refreshTrigger();
+      return reset;
+    }
+  };
+}
+function createGroupTagButton(config) {
+  const { settings: settings3, scope, itemName, onChanged } = config;
+  const btn = document.createElement("button");
+  btn.className = "st-chatu8-preset-action-btn";
+  btn.title = "\u52A0\u5165 / \u9000\u51FA\u5206\u7EC4";
+  btn.innerHTML = '<i class="fa-solid fa-tag"></i>';
+  const panel = createFloatingPanel({
+    trigger: btn,
+    className: "st-chatu8-group-tag-panel",
+    onOpen: () => renderPanel2()
+  });
+  function renderPanel2() {
+    const groups = getGroups(settings3, scope);
+    panel.el.innerHTML = "";
+    const header = document.createElement("div");
+    header.className = "st-chatu8-group-tag-header";
+    header.textContent = itemName;
+    panel.el.appendChild(header);
+    const list = document.createElement("div");
+    list.className = "st-chatu8-group-tag-list";
+    if (groups.length === 0) {
+      const empty = document.createElement("div");
+      empty.className = "st-chatu8-group-dropdown-empty";
+      empty.textContent = "\u8FD8\u6CA1\u6709\u5206\u7EC4\uFF0C\u5148\u65B0\u5EFA\u4E00\u4E2A\u5427";
+      list.appendChild(empty);
+    } else {
+      const mine = new Set(getGroupsOf(settings3, scope, itemName));
+      for (const group of groups) {
+        const row = document.createElement("label");
+        row.className = "st-chatu8-group-tag-row";
+        const checkbox = document.createElement("input");
+        checkbox.type = "checkbox";
+        checkbox.checked = mine.has(group.id);
+        checkbox.onchange = () => {
+          toggleMembership(settings3, scope, group.id, itemName, checkbox.checked);
+          if (onChanged) onChanged();
+        };
+        const name = document.createElement("span");
+        name.className = "st-chatu8-group-tag-name";
+        name.textContent = group.name;
+        row.appendChild(checkbox);
+        row.appendChild(name);
+        list.appendChild(row);
+      }
+    }
+    panel.el.appendChild(list);
+    const create = document.createElement("div");
+    create.className = "st-chatu8-group-dropdown-item manage";
+    create.innerHTML = '<i class="fa-solid fa-plus"></i><span>\u65B0\u5EFA\u5206\u7EC4\u2026</span>';
+    create.onclick = async () => {
+      const name = await promptInput("\u8BF7\u8F93\u5165\u65B0\u5206\u7EC4\u540D\u79F0\uFF1A", "");
+      if (name === false) return;
+      const group = createGroup(settings3, scope, name);
+      if (!group) {
+        showToast("\u5206\u7EC4\u540D\u79F0\u4E3A\u7A7A\u6216\u5DF2\u5B58\u5728", "warning");
+        return;
+      }
+      toggleMembership(settings3, scope, group.id, itemName, true);
+      if (panel.isOpen()) {
+        renderPanel2();
+        positionPanel(panel.el, btn);
+      } else {
+        panel.open();
+      }
+      if (onChanged) onChanged();
+    };
+    panel.el.appendChild(create);
+  }
+  btn.onclick = (e) => {
+    e.stopPropagation();
+    panel.toggle();
+  };
+  return btn;
+}
+function createGroupManageButton(config) {
+  const { container, insertBefore, settings: settings3, scope, getAllNames, onChanged } = config;
+  const btn = document.createElement("div");
+  btn.className = "st-chatu8-group-manage-trigger";
+  btn.title = "\u65B0\u5EFA / \u6539\u540D / \u6392\u5E8F\u5206\u7EC4\uFF0C\u6279\u91CF\u5B89\u6392\u6210\u5458";
+  btn.innerHTML = `
+        <i class="fa-solid fa-folder-tree"></i>
+        <span>\u5206\u7EC4</span>
+        <span class="st-chatu8-group-dropdown-count">0</span>
+    `;
+  if (insertBefore) {
+    container.insertBefore(btn, insertBefore);
+  } else {
+    container.appendChild(btn);
+  }
+  const countEl = btn.querySelector(".st-chatu8-group-dropdown-count");
+  function refresh() {
+    countEl.textContent = getGroups(settings3, scope).length;
+  }
+  btn.onclick = async () => {
+    await showGroupManagePanel({ settings: settings3, scope, getAllNames, onChanged });
+    refresh();
+  };
+  refresh();
+  return {
+    refresh,
+    destroy: () => btn.remove()
+  };
+}
+function showGroupManagePanel(config) {
+  const { settings: settings3, scope, getAllNames, onChanged } = config;
+  return new Promise((resolve) => {
+    const parent = document.getElementById("st-chatu8-settings") || document.body;
+    const backdrop = document.createElement("div");
+    backdrop.className = "st-chatu8-confirm-backdrop";
+    backdrop.style.zIndex = "99999";
+    const box = document.createElement("div");
+    box.className = "st-chatu8-confirm-box st-chatu8-group-manage-box";
+    const title = document.createElement("p");
+    title.className = "st-chatu8-confirm-message";
+    title.textContent = "\u5206\u7EC4\u7BA1\u7406";
+    box.appendChild(title);
+    const panes = document.createElement("div");
+    panes.className = "st-chatu8-group-panes";
+    const leftPane = document.createElement("div");
+    leftPane.className = "st-chatu8-group-pane-left";
+    const rightPane = document.createElement("div");
+    rightPane.className = "st-chatu8-group-pane-right";
+    panes.appendChild(leftPane);
+    panes.appendChild(rightPane);
+    box.appendChild(panes);
+    let dirty = false;
+    let selectedGroupId = null;
+    let memberQuery = "";
+    function renderLeft() {
+      const allNames = getAllNames();
+      const groups = getGroups(settings3, scope);
+      leftPane.innerHTML = "";
+      const head = document.createElement("div");
+      head.className = "st-chatu8-group-pane-title";
+      head.textContent = "\u5206\u7EC4";
+      leftPane.appendChild(head);
+      const list = document.createElement("div");
+      list.className = "st-chatu8-group-manage-list";
+      if (groups.length === 0) {
+        const empty = document.createElement("div");
+        empty.className = "st-chatu8-group-dropdown-empty";
+        empty.textContent = "\u8FD8\u6CA1\u6709\u5206\u7EC4\uFF0C\u70B9\u4E0B\u9762\u7684\u300C\u65B0\u5EFA\u5206\u7EC4\u300D\u5F00\u59CB";
+        list.appendChild(empty);
+      }
+      groups.forEach((group, index) => {
+        const row = document.createElement("div");
+        row.className = "st-chatu8-group-manage-row" + (group.id === selectedGroupId ? " active" : "");
+        const name = document.createElement("span");
+        name.className = "st-chatu8-group-manage-name";
+        name.textContent = group.name;
+        row.onclick = () => {
+          if (selectedGroupId === group.id) return;
+          selectedGroupId = group.id;
+          memberQuery = "";
+          renderLeft();
+          renderRight();
+        };
+        const count = document.createElement("span");
+        count.className = "st-chatu8-group-dropdown-count";
+        count.textContent = countMembers(group, allNames);
+        const upBtn = document.createElement("button");
+        upBtn.className = "st-chatu8-group-manage-btn";
+        upBtn.title = "\u4E0A\u79FB";
+        upBtn.disabled = index === 0;
+        upBtn.innerHTML = '<i class="fa-solid fa-chevron-up"></i>';
+        upBtn.onclick = (e) => {
+          e.stopPropagation();
+          if (!moveGroup(settings3, scope, group.id, -1)) return;
+          dirty = true;
+          renderLeft();
+        };
+        const downBtn = document.createElement("button");
+        downBtn.className = "st-chatu8-group-manage-btn";
+        downBtn.title = "\u4E0B\u79FB";
+        downBtn.disabled = index === groups.length - 1;
+        downBtn.innerHTML = '<i class="fa-solid fa-chevron-down"></i>';
+        downBtn.onclick = (e) => {
+          e.stopPropagation();
+          if (!moveGroup(settings3, scope, group.id, 1)) return;
+          dirty = true;
+          renderLeft();
+        };
+        const renameBtn = document.createElement("button");
+        renameBtn.className = "st-chatu8-group-manage-btn";
+        renameBtn.title = "\u91CD\u547D\u540D";
+        renameBtn.innerHTML = '<i class="fa-solid fa-pen-nib"></i>';
+        renameBtn.onclick = async (e) => {
+          e.stopPropagation();
+          const newName = await promptInput(`\u91CD\u547D\u540D\u5206\u7EC4\u300C${group.name}\u300D\uFF1A`, group.name);
+          if (newName === false || newName === group.name) return;
+          if (!renameGroup(settings3, scope, group.id, newName)) {
+            showToast("\u5206\u7EC4\u540D\u79F0\u4E3A\u7A7A\u6216\u5DF2\u5B58\u5728", "warning");
+            return;
+          }
+          dirty = true;
+          renderLeft();
+          if (selectedGroupId === group.id) renderRight();
+        };
+        const deleteBtn = document.createElement("button");
+        deleteBtn.className = "st-chatu8-group-manage-btn danger";
+        deleteBtn.title = "\u5220\u9664\u5206\u7EC4";
+        deleteBtn.innerHTML = '<i class="fa-solid fa-trash"></i>';
+        deleteBtn.onclick = async (e) => {
+          e.stopPropagation();
+          const ok = await stylishConfirm(
+            `\u786E\u5B9A\u5220\u9664\u5206\u7EC4\u300C${group.name}\u300D\u5417\uFF1F
+\u53EA\u5220\u9664\u5206\u7EC4\uFF0C\u91CC\u9762\u7684\u6761\u76EE\u4E0D\u4F1A\u88AB\u5220\u9664\u3002`
+          );
+          if (!ok) return;
+          deleteGroup(settings3, scope, group.id);
+          dirty = true;
+          showToast(`\u5DF2\u5220\u9664\u5206\u7EC4\u300C${group.name}\u300D`, "success");
+          if (selectedGroupId === group.id) selectedGroupId = null;
+          renderLeft();
+          renderRight();
+        };
+        row.appendChild(name);
+        row.appendChild(count);
+        row.appendChild(upBtn);
+        row.appendChild(downBtn);
+        row.appendChild(renameBtn);
+        row.appendChild(deleteBtn);
+        list.appendChild(row);
+      });
+      leftPane.appendChild(list);
+      const createBtn = document.createElement("button");
+      createBtn.className = "st-chatu8-btn st-chatu8-group-create-btn";
+      createBtn.innerHTML = '<i class="fa-solid fa-plus"></i> \u65B0\u5EFA\u5206\u7EC4';
+      createBtn.onclick = async () => {
+        const name = await promptInput("\u8BF7\u8F93\u5165\u65B0\u5206\u7EC4\u540D\u79F0\uFF1A", "");
+        if (name === false) return;
+        const group = createGroup(settings3, scope, name);
+        if (!group) {
+          showToast("\u5206\u7EC4\u540D\u79F0\u4E3A\u7A7A\u6216\u5DF2\u5B58\u5728", "warning");
+          return;
+        }
+        dirty = true;
+        selectedGroupId = group.id;
+        memberQuery = "";
+        renderLeft();
+        renderRight();
+      };
+      leftPane.appendChild(createBtn);
+    }
+    function renderMemberList(listEl, footerEl, group) {
+      const allNames = getAllNames();
+      const mine = new Set(group.members);
+      const visible = memberQuery ? allNames.filter((name) => name.toLowerCase().includes(memberQuery)) : allNames;
+      listEl.innerHTML = "";
+      if (visible.length === 0) {
+        const empty = document.createElement("div");
+        empty.className = "st-chatu8-group-dropdown-empty";
+        empty.textContent = allNames.length === 0 ? "\u8FD8\u6CA1\u6709\u53EF\u7528\u7684\u6761\u76EE" : "\u6CA1\u6709\u5339\u914D\u7684\u6761\u76EE";
+        listEl.appendChild(empty);
+      }
+      for (const name of visible) {
+        const row = document.createElement("label");
+        row.className = "st-chatu8-group-tag-row";
+        const checkbox = document.createElement("input");
+        checkbox.type = "checkbox";
+        checkbox.checked = mine.has(name);
+        checkbox.onchange = () => {
+          toggleMembership(settings3, scope, group.id, name, checkbox.checked);
+          dirty = true;
+          refreshCounts(footerEl, group);
+        };
+        const label = document.createElement("span");
+        label.className = "st-chatu8-group-tag-name";
+        label.textContent = name;
+        row.appendChild(checkbox);
+        row.appendChild(label);
+        listEl.appendChild(row);
+      }
+      refreshCounts(footerEl, group);
+    }
+    function refreshCounts(footerEl, group) {
+      const allNames = getAllNames();
+      const stat = footerEl.querySelector(".st-chatu8-group-member-stat");
+      if (stat) {
+        stat.textContent = `\u5DF2\u9009 ${countMembers(group, allNames)} / ${allNames.length}`;
+      }
+      const activeCount = leftPane.querySelector(
+        ".st-chatu8-group-manage-row.active .st-chatu8-group-dropdown-count"
+      );
+      if (activeCount) {
+        activeCount.textContent = countMembers(group, allNames);
+      }
+    }
+    function renderRight() {
+      rightPane.innerHTML = "";
+      const groups = getGroups(settings3, scope);
+      const group = groups.find((g) => g.id === selectedGroupId);
+      if (!group) {
+        const empty = document.createElement("div");
+        empty.className = "st-chatu8-group-pane-hint";
+        empty.innerHTML = `
+                    <i class="fa-solid fa-hand-point-left"></i>
+                    <span>${groups.length === 0 ? "\u5148\u65B0\u5EFA\u4E00\u4E2A\u5206\u7EC4" : "\u9009\u62E9\u5DE6\u8FB9\u7684\u5206\u7EC4\u6765\u5B89\u6392\u6210\u5458"}</span>
+                `;
+        rightPane.appendChild(empty);
+        return;
+      }
+      const head = document.createElement("div");
+      head.className = "st-chatu8-group-pane-title";
+      head.textContent = `\u300C${group.name}\u300D\u7684\u6210\u5458`;
+      rightPane.appendChild(head);
+      const search = document.createElement("input");
+      search.type = "text";
+      search.className = "st-chatu8-group-dropdown-search";
+      search.placeholder = "\u641C\u7D22\u6761\u76EE...";
+      search.value = memberQuery;
+      rightPane.appendChild(search);
+      const list = document.createElement("div");
+      list.className = "st-chatu8-group-member-list";
+      rightPane.appendChild(list);
+      const footer = document.createElement("div");
+      footer.className = "st-chatu8-group-member-footer";
+      const stat = document.createElement("span");
+      stat.className = "st-chatu8-group-member-stat";
+      footer.appendChild(stat);
+      const selectAll = document.createElement("button");
+      selectAll.className = "st-chatu8-group-member-action";
+      selectAll.textContent = "\u5168\u9009\u53EF\u89C1";
+      selectAll.onclick = () => {
+        const names = visibleNames();
+        for (const name of names) {
+          toggleMembership(settings3, scope, group.id, name, true);
+        }
+        dirty = true;
+        renderMemberList(list, footer, group);
+      };
+      const clearAll2 = document.createElement("button");
+      clearAll2.className = "st-chatu8-group-member-action";
+      clearAll2.textContent = "\u6E05\u7A7A\u53EF\u89C1";
+      clearAll2.onclick = () => {
+        const names = visibleNames();
+        for (const name of names) {
+          toggleMembership(settings3, scope, group.id, name, false);
+        }
+        dirty = true;
+        renderMemberList(list, footer, group);
+      };
+      footer.appendChild(selectAll);
+      footer.appendChild(clearAll2);
+      rightPane.appendChild(footer);
+      function visibleNames() {
+        const allNames = getAllNames();
+        return memberQuery ? allNames.filter((name) => name.toLowerCase().includes(memberQuery)) : allNames;
+      }
+      search.oninput = (e) => {
+        memberQuery = e.target.value.toLowerCase();
+        renderMemberList(list, footer, group);
+      };
+      renderMemberList(list, footer, group);
+    }
+    const buttons = document.createElement("div");
+    buttons.className = "st-chatu8-confirm-buttons";
+    const closeBtn = document.createElement("button");
+    closeBtn.className = "st-chatu8-btn";
+    closeBtn.textContent = "\u5173\u95ED";
+    closeBtn.onclick = () => {
+      parent.removeChild(backdrop);
+      if (dirty && onChanged) onChanged();
+      resolve();
+    };
+    buttons.appendChild(closeBtn);
+    box.appendChild(buttons);
+    backdrop.appendChild(box);
+    parent.appendChild(backdrop);
+    const initial = getGroups(settings3, scope);
+    if (initial.length > 0) selectedGroupId = initial[0].id;
+    renderLeft();
+    renderRight();
+    closeBtn.focus();
+  });
+}
+var UNGROUPED;
+var init_presetGroupManager = __esm({
+  "utils/settings/presetGroupManager.js"() {
+    init_ui_common();
+    UNGROUPED = "__ungrouped__";
+  }
+});
+
+// utils/promptTrigger.js
+
+function generateTriggerId() {
+  return `trg_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 7)}`;
+}
+function createEmptyCondition(markerName = "\u69FD\u4F4D1", scope = "all") {
+  return {
+    type: "contains",
+    scope: VALID_CONDITION_SCOPES.has(scope) ? scope : "all",
+    pattern: "",
+    removeOnMatch: false,
+    replaceValue: "",
+    markerName: typeof markerName === "string" ? markerName : "\u69FD\u4F4D1"
+  };
+}
+function createEmptyMarkerAction(markerName = "", defaultPresetId = "\u9ED8\u8BA4") {
+  return {
+    markerName,
+    insertPosition: "replace",
+    sourceType: "custom",
+    customText: "",
+    presetId: defaultPresetId,
+    groupId: "",
+    groupName: "",
+    targetField: "fixedPrompt"
+  };
+}
+function createEmptyAction(defaultPresetId = "\u9ED8\u8BA4", mode = "override") {
+  const safeMode = VALID_ACTION_MODES.has(mode) ? mode : "override";
+  return {
+    mode: safeMode,
+    sourceType: "preset",
+    presetId: defaultPresetId,
+    customText: "",
+    customFixedPrompt: "",
+    customFixedPromptEnd: "",
+    customNegativePrompt: "",
+    groupId: "",
+    groupName: "",
+    targetField: "all"
+  };
+}
+function createEmptyTrigger(index = 1, defaultPresetId = "\u9ED8\u8BA4") {
+  return {
+    id: generateTriggerId(),
+    name: `\u89E6\u53D1\u5668 ${index}`,
+    enabled: true,
+    logic: "and",
+    conditions: [createEmptyCondition()],
+    actions: [createEmptyAction(defaultPresetId, "none")],
+    markerActions: []
+  };
+}
+function normalizeTriggerCondition(raw) {
+  const type = VALID_CONDITION_TYPES.has(raw?.type) ? raw.type : "contains";
+  const scope = VALID_CONDITION_SCOPES.has(raw?.scope) ? raw.scope : "all";
+  const pattern = typeof raw?.pattern === "string" ? raw.pattern : "";
+  const removeOnMatch = Boolean(raw?.removeOnMatch) && (type === "contains" || type === "regex");
+  const replaceValue = typeof raw?.replaceValue === "string" ? raw.replaceValue : "";
+  const markerName = type === "contains" && typeof raw?.markerName === "string" ? raw.markerName : "";
+  return { type, scope, pattern, removeOnMatch, replaceValue, markerName };
+}
+function normalizeMarkerAction(raw) {
+  const markerName = typeof raw?.markerName === "string" ? raw.markerName : "";
+  const insertPosition = VALID_MARKER_POSITIONS.has(raw?.insertPosition) ? raw.insertPosition : "replace";
+  const sourceType = VALID_SOURCE_TYPES.has(raw?.sourceType) ? raw.sourceType : "custom";
+  const customText = typeof raw?.customText === "string" ? raw.customText : "";
+  const presetId = typeof raw?.presetId === "string" && raw.presetId ? raw.presetId : "\u9ED8\u8BA4";
+  const groupId = typeof raw?.groupId === "string" ? raw.groupId : "";
+  const groupName = typeof raw?.groupName === "string" ? raw.groupName : "";
+  const targetField = VALID_MARKER_PRESET_FIELDS.has(raw?.targetField) ? raw.targetField : "fixedPrompt";
+  return {
+    markerName,
+    insertPosition,
+    sourceType,
+    customText,
+    presetId,
+    groupId,
+    groupName,
+    targetField
+  };
+}
+function normalizeTriggerAction(raw) {
+  const mode = VALID_ACTION_MODES.has(raw?.mode) ? raw.mode : "override";
+  const sourceType = VALID_SOURCE_TYPES.has(raw?.sourceType) ? raw.sourceType : "preset";
+  const presetId = typeof raw?.presetId === "string" && raw.presetId ? raw.presetId : "\u9ED8\u8BA4";
+  const customText = typeof raw?.customText === "string" ? raw.customText : "";
+  const customFixedPrompt = typeof raw?.customFixedPrompt === "string" ? raw.customFixedPrompt : "";
+  const customFixedPromptEnd = typeof raw?.customFixedPromptEnd === "string" ? raw.customFixedPromptEnd : "";
+  const customNegativePrompt = typeof raw?.customNegativePrompt === "string" ? raw.customNegativePrompt : "";
+  const groupId = typeof raw?.groupId === "string" ? raw.groupId : "";
+  const groupName = typeof raw?.groupName === "string" ? raw.groupName : "";
+  const targetField = VALID_TARGET_FIELDS.has(raw?.targetField) ? raw.targetField : "all";
+  return {
+    mode,
+    sourceType,
+    presetId,
+    customText,
+    customFixedPrompt,
+    customFixedPromptEnd,
+    customNegativePrompt,
+    groupId,
+    groupName,
+    targetField
+  };
+}
+function normalizeTrigger(raw, index = 0) {
+  const id = typeof raw?.id === "string" && raw.id.trim() ? raw.id.trim() : generateTriggerId();
+  const name = typeof raw?.name === "string" && raw.name.trim() ? raw.name.trim() : `\u89E6\u53D1\u5668 ${index + 1}`;
+  const enabled = raw?.enabled !== false;
+  const logic = VALID_LOGICS.has(raw?.logic) ? raw.logic : "and";
+  const rawConditions = Array.isArray(raw?.conditions) && raw.conditions.length > 0 ? raw.conditions : [createEmptyCondition()];
+  const rawMarkerActions = Array.isArray(raw?.markerActions) ? raw.markerActions : [];
+  const hasCustomActionsArray = Array.isArray(raw?.actions);
+  const rawActions = hasCustomActionsArray ? raw.actions : rawMarkerActions.length > 0 ? [] : [createEmptyAction()];
+  return {
+    id,
+    name,
+    enabled,
+    logic,
+    conditions: rawConditions.map(normalizeTriggerCondition),
+    actions: rawActions.map(normalizeTriggerAction),
+    markerActions: rawMarkerActions.map(normalizeMarkerAction)
+  };
+}
+function getTriggerMarkerNames(trigger) {
+  const conditions = Array.isArray(trigger?.conditions) ? trigger.conditions : [];
+  const seen = /* @__PURE__ */ new Set();
+  const names = [];
+  for (const cond of conditions) {
+    if (cond?.type !== "contains") continue;
+    const name = typeof cond.markerName === "string" ? cond.markerName.trim() : "";
+    if (name && !seen.has(name)) {
+      seen.add(name);
+      names.push(name);
+    }
+  }
+  return names;
+}
+function getNextDefaultSlotName(conditions = [], excludeCond = null) {
+  const usedNames = /* @__PURE__ */ new Set();
+  if (Array.isArray(conditions)) {
+    for (const cond of conditions) {
+      if (!cond || cond === excludeCond || cond.type !== "contains") continue;
+      const name = typeof cond.markerName === "string" ? cond.markerName.trim() : "";
+      if (name) {
+        usedNames.add(name);
+      }
+    }
+  }
+  let idx = 1;
+  while (usedNames.has(`\u69FD\u4F4D${idx}`)) {
+    idx++;
+  }
+  return `\u69FD\u4F4D${idx}`;
+}
+function ensurePromptTriggerSettings(settings3 = extension_settings5[extensionName]) {
+  if (!settings3 || typeof settings3 !== "object") return null;
+  if (settings3.promptTriggersEnabled !== "true" && settings3.promptTriggersEnabled !== true) {
+    settings3.promptTriggersEnabled = "false";
+  } else {
+    settings3.promptTriggersEnabled = "true";
+  }
+  if (!settings3.promptTriggerProfiles || typeof settings3.promptTriggerProfiles !== "object" || Array.isArray(settings3.promptTriggerProfiles)) {
+    settings3.promptTriggerProfiles = {
+      "\u9ED8\u8BA4": { triggers: [] }
+    };
+  }
+  if (Object.keys(settings3.promptTriggerProfiles).length === 0) {
+    settings3.promptTriggerProfiles["\u9ED8\u8BA4"] = { triggers: [] };
+  }
+  for (const profileName of Object.keys(settings3.promptTriggerProfiles)) {
+    const profile = settings3.promptTriggerProfiles[profileName];
+    if (!profile || typeof profile !== "object") {
+      settings3.promptTriggerProfiles[profileName] = { triggers: [] };
+      continue;
+    }
+    const rawTriggers = Array.isArray(profile.triggers) ? profile.triggers : [];
+    profile.triggers = rawTriggers.map((t, idx) => normalizeTrigger(t, idx));
+  }
+  if (!settings3.promptTriggerProfileId || !settings3.promptTriggerProfiles[settings3.promptTriggerProfileId]) {
+    settings3.promptTriggerProfileId = settings3.promptTriggerProfiles["\u9ED8\u8BA4"] ? "\u9ED8\u8BA4" : Object.keys(settings3.promptTriggerProfiles)[0];
+  }
+  return settings3;
+}
+function isPromptTriggersEnabled(settings3 = extension_settings5[extensionName]) {
+  return settings3?.promptTriggersEnabled === true || settings3?.promptTriggersEnabled === "true";
+}
+function findYusheGroup(settings3, groupId, groupName = "") {
+  const groups = getGroups(settings3, "yushe");
+  if (groupId) {
+    const byId = groups.find((g) => g.id === groupId);
+    if (byId) return byId;
+  }
+  if (groupName) {
+    const byName = groups.find((g) => g.name === groupName);
+    if (byName) return byName;
+  }
+  return null;
+}
+function resolveActionCandidates(settings3, action) {
+  const yushe = settings3?.yushe && typeof settings3.yushe === "object" ? settings3.yushe : {};
+  const allNames = Object.keys(yushe);
+  if (action.sourceType === "custom") {
+    return {
+      candidates: [CUSTOM_PRESET_SENTINEL],
+      sourceLabel: "\u81EA\u5B9A\u4E49\u5B57\u7B26\u4E32",
+      groupMissing: false
+    };
+  }
+  if (action.sourceType === "random_all") {
+    return {
+      candidates: allNames,
+      sourceLabel: "\u5168\u90E8\u9884\u8BBE",
+      groupMissing: false
+    };
+  }
+  if (action.sourceType === "random_ungrouped") {
+    return {
+      candidates: filterByGroup(allNames, settings3, "yushe", UNGROUPED),
+      sourceLabel: "\u672A\u5206\u7EC4\u9884\u8BBE",
+      groupMissing: false
+    };
+  }
+  if (action.sourceType === "random_group") {
+    const group = findYusheGroup(settings3, action.groupId, action.groupName);
+    if (!group) {
+      return {
+        candidates: [],
+        sourceLabel: action.groupName || action.groupId || "\u672A\u77E5\u5206\u7EC4",
+        groupMissing: true
+      };
+    }
+    const members = filterByGroup(allNames, settings3, "yushe", group.id);
+    return {
+      candidates: members,
+      sourceLabel: group.name,
+      groupMissing: false
+    };
+  }
+  const exists = Boolean(action.presetId && Object.prototype.hasOwnProperty.call(yushe, action.presetId));
+  return {
+    candidates: exists ? [action.presetId] : [],
+    sourceLabel: action.presetId || "\u672A\u9009\u62E9\u9884\u8BBE",
+    groupMissing: false
+  };
+}
+function formatTriggerSummary(trigger, settings3 = extension_settings5[extensionName]) {
+  const normalized = normalizeTrigger(trigger);
+  const joinWord = normalized.logic === "or" ? " \u6216 " : " \u4E14 ";
+  const condTexts = normalized.conditions.map((cond) => {
+    if (cond.type === "always") {
+      return "\u59CB\u7EC8\u6EE1\u8DB3";
+    }
+    const label = CONDITION_LABEL_MAP[cond.type] || "\u5B58\u5728";
+    const pat = cond.pattern ? `\u300C${cond.pattern}\u300D` : "\uFF08\u672A\u586B\u5B57\u7B26\uFF09";
+    let rmTag = "";
+    if (cond.removeOnMatch) {
+      if (cond.type === "regex" && cond.replaceValue !== "") {
+        const shortRep = cond.replaceValue.length > 20 ? `${cond.replaceValue.slice(0, 20)}...` : cond.replaceValue;
+        rmTag = `[\u66FF\u6362\u4E3A\u300C${shortRep}\u300D]`;
+      } else {
+        rmTag = "[\u5254\u9664]";
+      }
+    }
+    const markerTag = cond.type === "contains" && cond.markerName?.trim() ? `[\u4F4D\u7F6E:${cond.markerName.trim()}]` : "";
+    const scopeLabel = CONDITION_SCOPE_LABEL_MAP[cond.scope] || "\u5168\u90E8\u63D0\u793A\u8BCD";
+    return `${scopeLabel} \u91CC ${label} ${pat}${markerTag}${rmTag}`;
+  });
+  const formatSourceDesc = (act, fieldLabel, isMarkerAction = false) => {
+    if (act.sourceType === "custom") {
+      if (!isMarkerAction && act.targetField === "all") {
+        const filledParts = [];
+        if (act.customFixedPrompt?.trim()) filledParts.push("\u6B63");
+        if (act.customFixedPromptEnd?.trim()) filledParts.push("\u540E\u7F6E");
+        if (act.customNegativePrompt?.trim()) filledParts.push("\u8D1F");
+        return filledParts.length > 0 ? `\u81EA\u5B9A\u4E49\u5B57\u7B26\u4E32(${filledParts.join("/")})` : "\u81EA\u5B9A\u4E49\u5B57\u7B26\u4E32(\u672A\u586B\u5199)";
+      }
+      const snippet = (act.customText || "").trim();
+      const shortText = snippet.length > 26 ? `${snippet.slice(0, 26)}...` : snippet;
+      return shortText ? `\u81EA\u5B9A\u4E49\u5B57\u7B26\u4E32\u300C${shortText}\u300D` : "\u81EA\u5B9A\u4E49\u5B57\u7B26\u4E32(\u672A\u586B\u5199)";
+    }
+    if (act.sourceType === "random_all") {
+      return isMarkerAction ? `\u968F\u673A(\u5168\u90E8\u9884\u8BBE)\u7684${fieldLabel}` : "\u968F\u673A(\u5168\u90E8\u9884\u8BBE)";
+    }
+    if (act.sourceType === "random_ungrouped") {
+      return isMarkerAction ? `\u968F\u673A(\u672A\u5206\u7EC4)\u7684${fieldLabel}` : "\u968F\u673A(\u672A\u5206\u7EC4)";
+    }
+    if (act.sourceType === "random_group") {
+      const grp = settings3 ? findYusheGroup(settings3, act.groupId, act.groupName) : null;
+      const grpName = grp ? grp.name : act.groupName || "\u672A\u9009\u5206\u7EC4";
+      return isMarkerAction ? `\u968F\u673A(\u5206\u7EC4:${grpName})\u7684${fieldLabel}` : `\u968F\u673A(\u5206\u7EC4:${grpName})`;
+    }
+    return isMarkerAction ? `\u9884\u8BBE\u300C${act.presetId || "\u672A\u9009"}\u300D\u7684${fieldLabel}` : `\u9884\u8BBE\u300C${act.presetId || "\u672A\u9009"}\u300D`;
+  };
+  const actionTexts = normalized.actions.map((act) => {
+    if (act.mode === "none") {
+      return "\u7A7A\u52A8\u4F5C\uFF08\u4E0D\u4FEE\u6539\u9884\u8BBE\uFF09";
+    }
+    const modeLabel = ACTION_MODE_LABEL_MAP[act.mode] || "\u8986\u76D6";
+    const fieldLabel = TARGET_FIELD_LABEL_MAP[act.targetField] || "\u5168\u90E8";
+    if (act.mode === "clear") {
+      return `${modeLabel}\u3010${fieldLabel}\u3011`;
+    }
+    const sourceDesc = formatSourceDesc(act, fieldLabel, false);
+    return `${modeLabel} ${sourceDesc} \u7684 ${fieldLabel}`;
+  });
+  const markerActionTexts = normalized.markerActions.map((mAct) => {
+    const mName = mAct.markerName?.trim() || "\u672A\u9009\u4F4D\u7F6E";
+    const posLabel = MARKER_POS_LABEL_MAP[mAct.insertPosition] || "\u66FF\u6362\u8BE5\u6807\u8BB0";
+    const fieldLabel = MARKER_FIELD_LABEL_MAP[mAct.targetField] || "\u56FA\u5B9A\u6B63\u9762\u63D0\u793A\u8BCD";
+    const sourceDesc = formatSourceDesc(mAct, fieldLabel, true);
+    return `\u4F4D\u7F6E\u300C${mName}\u300D(${posLabel}) \u586B\u5165 ${sourceDesc}`;
+  });
+  const conditionText = condTexts.join(joinWord);
+  const combinedActions = [...actionTexts, ...markerActionTexts];
+  const actionText = combinedActions.length > 0 ? combinedActions.join("\uFF1B") : "\u7A7A\u52A8\u4F5C\uFF08\u4E0D\u4FEE\u6539\u9884\u8BBE\uFF09";
+  return {
+    conditionText,
+    actionText,
+    fullText: `\u5F53 ${conditionText} \u2192 ${actionText}`
+  };
+}
+function escapeRegExp(str) {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+function parseRegexPatternInput(rawPattern) {
+  const trimmed = rawPattern.trim();
+  const literalMatch = trimmed.match(/^\/([\s\S]+)\/([a-zA-Z]*)$/);
+  if (literalMatch) {
+    return {
+      source: literalMatch[1],
+      flags: literalMatch[2] || ""
+    };
+  }
+  return {
+    source: rawPattern,
+    flags: ""
+  };
+}
+function compileConditionRegex(condition) {
+  if (!condition?.pattern) return null;
+  try {
+    if (condition.type === "regex" || condition.type === "not_regex") {
+      const { source, flags } = parseRegexPatternInput(condition.pattern);
+      return new RegExp(source, flags);
+    }
+    return new RegExp(escapeRegExp(condition.pattern), "gi");
+  } catch (error) {
+    addLog(`[\u63D0\u793A\u8BCD\u89E6\u53D1\u5668] \u6B63\u5219\u8BED\u6CD5\u65E0\u6548 "${condition.pattern}": ${error.message}`);
+    return null;
+  }
+}
+function stripMatchesCleanly(text, regex, options = {}) {
+  if (!text || !regex) return { text, removedCount: 0 };
+  const preserveLeading = Boolean(options?.preserveLeadingWhitespace);
+  const leadingWs = preserveLeading ? text.match(/^\s*/)?.[0] || "" : "";
+  const workingBody = preserveLeading ? text.slice(leadingWs.length) : text;
+  if (!workingBody) return { text, removedCount: 0 };
+  const scanRegex = new RegExp(regex.source, regex.flags);
+  const matches = [];
+  if (scanRegex.global || scanRegex.sticky) {
+    let m;
+    while ((m = scanRegex.exec(workingBody)) !== null) {
+      if (m[0].length === 0) {
+        scanRegex.lastIndex += 1;
+        continue;
+      }
+      matches.push({ start: m.index, end: m.index + m[0].length, raw: m[0] });
+    }
+  } else {
+    const m = scanRegex.exec(workingBody);
+    if (m && m[0].length > 0) {
+      matches.push({ start: m.index, end: m.index + m[0].length, raw: m[0] });
+    }
+  }
+  if (matches.length === 0) {
+    return { text, removedCount: 0 };
+  }
+  let result = workingBody;
+  for (let i = matches.length - 1; i >= 0; i--) {
+    const { start, end, raw } = matches[i];
+    let cutStart = start;
+    let cutEnd = end;
+    const before = result.slice(0, cutStart);
+    const after = result.slice(cutEnd);
+    const trimmedRaw = raw.trimEnd();
+    if (trimmedRaw.endsWith(";") || trimmedRaw.endsWith(",") || trimmedRaw.endsWith("\uFF0C")) {
+      const wsAfter = after.match(/^[ \t]*/);
+      if (wsAfter) cutEnd += wsAfter[0].length;
+    } else {
+      const afterSepMatch = after.match(/^([ \t]*)([,;，])([ \t]*)/);
+      const beforeCommaMatch = before.match(/([ \t]*[,，][ \t]*)$/);
+      const beforeBoundaryIsLineOrSemi = cutStart === 0 || /(?:^|[;:\r\n])[ \t]*$/.test(before);
+      const afterSemiRemainder = afterSepMatch && afterSepMatch[2] === ";" ? after.slice(afterSepMatch[0].length) : "";
+      const isBlockEndAfterSemi = /(?:^|[\r\n])[ \t]*(?:Scene Composition:|Character\s+\d+\s+(?:Prompt|UC):)/i.test(afterSemiRemainder) || /(?:^|[:])[ \t]*$/.test(before) && !afterSemiRemainder.trim();
+      if (afterSepMatch && (afterSepMatch[2] === "," || afterSepMatch[2] === "\uFF0C")) {
+        cutEnd += afterSepMatch[0].length;
+      } else if (afterSepMatch && afterSepMatch[2] === ";" && beforeBoundaryIsLineOrSemi && !isBlockEndAfterSemi) {
+        cutEnd += afterSepMatch[0].length;
+      } else if (beforeCommaMatch) {
+        cutStart -= beforeCommaMatch[1].length;
+      }
+    }
+    result = result.slice(0, cutStart) + result.slice(cutEnd);
+  }
+  result = result.replace(/[ \t]{2,}/g, " ").replace(/^[ \t]*[,，;]+[ \t]*/, "").replace(/[ \t]*[,，][ \t]*$/, "").trim();
+  return {
+    text: preserveLeading && result ? `${leadingWs}${result}` : result,
+    removedCount: matches.length
+  };
+}
+function appendPromptSegment(baseText, extraText) {
+  const a = (baseText || "").trim();
+  const b = (extraText || "").trim();
+  if (!a) return b;
+  if (!b) return a;
+  if (a.endsWith(",") || a.endsWith("\uFF0C")) return `${a} ${b}`;
+  return `${a}, ${b}`;
+}
+function applyPresetFieldsToSlots(sourceObj, sourceTag, targetFields, actionMode, slots, slotSources) {
+  for (const field of targetFields) {
+    const incoming = sourceObj?.[field] || "";
+    if (actionMode === "append") {
+      slots[field] = appendPromptSegment(slots[field], incoming);
+      slotSources[field] = slotSources[field] ? slotSources[field] === sourceTag ? sourceTag : `${slotSources[field]}+${sourceTag}` : sourceTag;
+    } else {
+      slots[field] = incoming;
+      slotSources[field] = sourceTag;
+    }
+  }
+}
+function pickPresetForAction(settings3, yushe, action, triggerName, ctx) {
+  const { previewStable, pickedRandomPresets } = ctx;
+  const { candidates, sourceLabel, groupMissing } = resolveActionCandidates(settings3, action);
+  if (candidates.length === 0) {
+    const reason = groupMissing ? `\u5206\u7EC4 "${sourceLabel}" \u4E0D\u5B58\u5728` : `\u6765\u6E90 "${sourceLabel}" \u65E0\u53EF\u7528\u9884\u8BBE`;
+    addLog(`[\u63D0\u793A\u8BCD\u89E6\u53D1\u5668] \u89E6\u53D1\u5668 "${triggerName}" \u52A8\u4F5C\u8DF3\u8FC7\uFF1A${reason}`);
+    return null;
+  }
+  let chosenPresetName = candidates[0];
+  const isRandomAction = action.sourceType !== "preset";
+  if (isRandomAction) {
+    if (!previewStable) {
+      chosenPresetName = candidates[Math.floor(Math.random() * candidates.length)];
+    }
+    ctx.isRandomHit = true;
+    pickedRandomPresets.push({
+      triggerName,
+      sourceLabel,
+      presetName: chosenPresetName,
+      targetField: action.targetField
+    });
+  }
+  const chosenPreset = yushe[chosenPresetName];
+  if (!chosenPreset) {
+    addLog(`[\u63D0\u793A\u8BCD\u89E6\u53D1\u5668] \u89E6\u53D1\u5668 "${triggerName}" \u9009\u4E2D\u7684\u9884\u8BBE "${chosenPresetName}" \u4E0D\u5B58\u5728\uFF0C\u8DF3\u8FC7\u3002`);
+    return null;
+  }
+  return {
+    presetName: chosenPresetName,
+    presetObj: chosenPreset,
+    isRandom: isRandomAction,
+    sourceLabel
+  };
+}
+function applyMarkerInsertion(text, markerPattern, insertPosition, insertContent, options = {}) {
+  if (!text || !markerPattern) return { text, changed: false };
+  const regex = new RegExp(escapeRegExp(markerPattern), "gi");
+  const content = typeof insertContent === "string" ? insertContent : "";
+  if (insertPosition === "replace") {
+    if (content.trim() === "") {
+      const stripped = stripMatchesCleanly(text, regex, options);
+      return { text: stripped.text, changed: stripped.removedCount > 0 };
+    }
+    let changed2 = false;
+    const nextText2 = text.replace(regex, () => {
+      changed2 = true;
+      return content;
+    });
+    return { text: nextText2, changed: changed2 };
+  }
+  if (content.trim() === "") {
+    return { text, changed: false };
+  }
+  let changed = false;
+  const nextText = text.replace(regex, (matched, ...args) => {
+    const offset = args[args.length - 2];
+    const wholeStr = args[args.length - 1];
+    changed = true;
+    if (insertPosition === "before") {
+      const trimmedContent = content.trimEnd();
+      return trimmedContent.endsWith(",") || trimmedContent.endsWith("\uFF0C") || trimmedContent.endsWith(";") ? `${content} ${matched}` : `${content}, ${matched}`;
+    }
+    const trimmedMatch = matched.trimEnd();
+    if (trimmedMatch.endsWith(",") || trimmedMatch.endsWith("\uFF0C") || trimmedMatch.endsWith(";")) {
+      const afterSlice = wholeStr.slice(offset + matched.length);
+      const afterTrimmed = afterSlice.trimStart();
+      const contentTrimmedEnd = content.trimEnd();
+      const contentEndsWithSep = contentTrimmedEnd.endsWith(",") || contentTrimmedEnd.endsWith("\uFF0C") || contentTrimmedEnd.endsWith(";");
+      const needTrailingComma = Boolean(afterTrimmed) && !/^[,，;]/.test(afterTrimmed) && !contentEndsWithSep;
+      const trailingSep = needTrailingComma ? /^\s/.test(afterSlice) ? "," : ", " : "";
+      return `${matched} ${content}${trailingSep}`;
+    }
+    return `${matched}, ${content}`;
+  });
+  return { text: nextText, changed };
+}
+function extractMarkerPresetContent(presetObj, targetField) {
+  if (!presetObj) return "";
+  if (targetField === "both_positive") {
+    return [presetObj.fixedPrompt, presetObj.fixedPrompt_end].map((s) => (s || "").trim()).filter(Boolean).join(", ");
+  }
+  return presetObj[targetField] || "";
+}
+function extractPromptScopeSpans(text, scope = "all") {
+  if (typeof text !== "string" || !text) return [];
+  if (!scope || scope === "all") {
+    return [{ start: 0, end: text.length }];
+  }
+  if (scope !== "scene" && scope !== "character" && scope !== "character_uc") {
+    return [{ start: 0, end: text.length }];
+  }
+  const headerRegex = /(Scene Composition:|Character\s+\d+\s+Prompt:|Character\s+\d+\s+UC:)/gi;
+  const headers = [];
+  let hMatch;
+  while ((hMatch = headerRegex.exec(text)) !== null) {
+    const label = hMatch[1].toLowerCase();
+    let blockScope = "scene";
+    if (label.endsWith("prompt:")) {
+      blockScope = "character";
+    } else if (label.endsWith("uc:")) {
+      blockScope = "character_uc";
+    }
+    headers.push({
+      blockScope,
+      contentStart: hMatch.index + hMatch[0].length,
+      headerStart: hMatch.index
+    });
+  }
+  const spans = [];
+  for (let i = 0; i < headers.length; i++) {
+    const cur = headers[i];
+    if (cur.blockScope !== scope) continue;
+    const nextBoundary = i + 1 < headers.length ? headers[i + 1].headerStart : text.length;
+    const segment = text.slice(cur.contentStart, nextBoundary);
+    const lastSemiIdx = segment.lastIndexOf(";");
+    if (lastSemiIdx < 0) continue;
+    let contentEndOffset = lastSemiIdx;
+    if (scope === "character") {
+      const beforeSemi = segment.slice(0, lastSemiIdx);
+      const centersMatch = beforeSemi.match(/\s*\|\s*centers\s*:\s*[^;]*$/i);
+      if (centersMatch) {
+        contentEndOffset = centersMatch.index;
+      } else {
+        contentEndOffset = beforeSemi.replace(/[ \t]+$/, "").length;
+      }
+    }
+    spans.push({
+      start: cur.contentStart,
+      end: cur.contentStart + contentEndOffset
+    });
+  }
+  return spans;
+}
+function transformPromptInScope(text, scope, transformer, options = {}) {
+  if (!scope || scope === "all") {
+    return transformer(text);
+  }
+  const spans = extractPromptScopeSpans(text, scope);
+  if (spans.length === 0) {
+    return { text, changed: false, count: 0 };
+  }
+  if (options?.onlyFirst) {
+    for (let i = 0; i < spans.length; i++) {
+      const { start, end } = spans[i];
+      const slice = text.slice(start, end);
+      const res = transformer(slice);
+      if (res && res.changed) {
+        return {
+          text: text.slice(0, start) + res.text + text.slice(end),
+          changed: true,
+          count: typeof res.count === "number" ? res.count : 1
+        };
+      }
+    }
+    return { text, changed: false, count: 0 };
+  }
+  let nextText = text;
+  let changed = false;
+  let totalCount = 0;
+  for (let i = spans.length - 1; i >= 0; i--) {
+    const { start, end } = spans[i];
+    const slice = nextText.slice(start, end);
+    const res = transformer(slice);
+    if (res && res.changed) {
+      nextText = nextText.slice(0, start) + res.text + nextText.slice(end);
+      changed = true;
+      totalCount += typeof res.count === "number" ? res.count : 1;
+    }
+  }
+  return { text: nextText, changed, count: totalCount };
+}
+function evaluateCondition2(condition, rawPrompt) {
+  if (condition.type === "always") {
+    return { matched: true, regex: null };
+  }
+  const pattern = condition.pattern || "";
+  if (!pattern) {
+    return { matched: false, regex: null };
+  }
+  const scope = VALID_CONDITION_SCOPES.has(condition.scope) ? condition.scope : "all";
+  let targetText = rawPrompt;
+  if (scope !== "all") {
+    const spans = extractPromptScopeSpans(rawPrompt, scope);
+    if (spans.length === 0) {
+      return { matched: false, regex: null };
+    }
+    targetText = spans.map((s) => rawPrompt.slice(s.start, s.end)).join("\n");
+  }
+  if (condition.type === "contains") {
+    const matched = targetText.toLowerCase().includes(pattern.toLowerCase());
+    return { matched, regex: matched && condition.removeOnMatch ? compileConditionRegex(condition) : null };
+  }
+  if (condition.type === "not_contains") {
+    return { matched: !targetText.toLowerCase().includes(pattern.toLowerCase()), regex: null };
+  }
+  const regex = compileConditionRegex(condition);
+  if (!regex) {
+    return { matched: false, regex: null };
+  }
+  regex.lastIndex = 0;
+  const isHit = regex.test(targetText);
+  regex.lastIndex = 0;
+  if (condition.type === "regex") {
+    return { matched: isHit, regex: isHit && condition.removeOnMatch ? regex : null };
+  }
+  if (condition.type === "not_regex") {
+    return { matched: !isHit, regex: null };
+  }
+  return { matched: false, regex: null };
+}
+function resolvePromptTriggers(rawPrompt, basePresetId, options = {}) {
+  const settings3 = options.settings || extension_settings5[extensionName];
+  const previewStable = Boolean(options.previewStable);
+  const notifyToast = Boolean(options.notifyToast);
+  const safePrompt = typeof rawPrompt === "string" ? rawPrompt : "";
+  ensurePromptTriggerSettings(settings3);
+  const yushe = settings3?.yushe && typeof settings3.yushe === "object" ? settings3.yushe : {};
+  const basePreset = basePresetId && yushe[basePresetId] ? yushe[basePresetId] : null;
+  const slots = {
+    fixedPrompt: basePreset?.fixedPrompt || "",
+    fixedPrompt_end: basePreset?.fixedPrompt_end || "",
+    negativePrompt: basePreset?.negativePrompt || ""
+  };
+  const slotSources = {
+    fixedPrompt: basePreset ? basePresetId : "",
+    fixedPrompt_end: basePreset ? basePresetId : "",
+    negativePrompt: basePreset ? basePresetId : ""
+  };
+  const resultBase = {
+    cleanedPrompt: safePrompt,
+    fixedPrompt: slots.fixedPrompt,
+    fixedPrompt_end: slots.fixedPrompt_end,
+    negativePrompt: slots.negativePrompt,
+    basePresetId: basePresetId || "",
+    basePresetFound: Boolean(basePreset),
+    effectivePresetLabel: basePresetId || "",
+    isRandomHit: Boolean(options.baseIsRandom),
+    matchedTriggers: [],
+    pickedRandomPresets: [],
+    removedPatterns: [],
+    markerFills: [],
+    triggerSummaryText: ""
+  };
+  if (!isPromptTriggersEnabled(settings3)) {
+    return resultBase;
+  }
+  const activeProfileId = settings3.promptTriggerProfileId;
+  const activeProfile = settings3.promptTriggerProfiles?.[activeProfileId];
+  const triggers = Array.isArray(activeProfile?.triggers) ? activeProfile.triggers : [];
+  if (triggers.length === 0) {
+    return resultBase;
+  }
+  let workingPrompt = safePrompt;
+  const execCtx = {
+    previewStable,
+    pickedRandomPresets: [],
+    isRandomHit: Boolean(options.baseIsRandom)
+  };
+  const matchedTriggers = [];
+  const { pickedRandomPresets } = execCtx;
+  const removedPatterns = [];
+  const markerFills = [];
+  let hasSlotActionApplied = false;
+  for (const trigger of triggers) {
+    if (!trigger || trigger.enabled === false) continue;
+    const conditions = Array.isArray(trigger.conditions) ? trigger.conditions : [];
+    if (conditions.length === 0) continue;
+    const evalResults = conditions.map((cond) => ({
+      condition: cond,
+      ...evaluateCondition2(cond, workingPrompt)
+    }));
+    const isOr = trigger.logic === "or";
+    const triggerMatched = isOr ? evalResults.some((item) => item.matched) : evalResults.every((item) => item.matched);
+    if (!triggerMatched) continue;
+    const actionLogs = [];
+    const markerCondMap = /* @__PURE__ */ new Map();
+    for (const item of evalResults) {
+      if (item.matched && item.condition.type === "contains") {
+        const mName = typeof item.condition.markerName === "string" ? item.condition.markerName.trim() : "";
+        if (mName && !markerCondMap.has(mName)) {
+          markerCondMap.set(mName, item.condition);
+        }
+      }
+    }
+    const consumedByReplaceConds = /* @__PURE__ */ new Set();
+    const markerActions = Array.isArray(trigger.markerActions) ? trigger.markerActions : [];
+    for (const mAct of markerActions) {
+      const targetName = typeof mAct?.markerName === "string" ? mAct.markerName.trim() : "";
+      if (!targetName) continue;
+      const markerCond = markerCondMap.get(targetName);
+      if (!markerCond || !markerCond.pattern) {
+        addLog(`[\u63D0\u793A\u8BCD\u89E6\u53D1\u5668] \u89E6\u53D1\u5668 "${trigger.name}" \u4F4D\u7F6E\u586B\u5165\u8DF3\u8FC7\uFF1A\u672A\u547D\u4E2D\u4F4D\u7F6E\u6807\u8BB0 "${targetName}"`);
+        continue;
+      }
+      let insertContent = "";
+      let contentDesc = "";
+      if (mAct.sourceType === "custom") {
+        insertContent = mAct.customText || "";
+        contentDesc = "\u81EA\u5B9A\u4E49\u5B57\u7B26\u4E32";
+      } else {
+        const picked = pickPresetForAction(settings3, yushe, mAct, trigger.name, execCtx);
+        if (!picked) continue;
+        insertContent = extractMarkerPresetContent(picked.presetObj, mAct.targetField);
+        const fieldLabel = MARKER_FIELD_LABEL_MAP[mAct.targetField] || mAct.targetField;
+        contentDesc = `\u300C${picked.presetName}\u300D\u7684${fieldLabel}${picked.isRandom ? `[\u968F\u673A\u81EA:${picked.sourceLabel}]` : ""}`;
+      }
+      const insertPos = VALID_MARKER_POSITIONS.has(mAct.insertPosition) ? mAct.insertPosition : "replace";
+      const preserveLeading = Boolean(markerCond.scope && markerCond.scope !== "all");
+      const applied = transformPromptInScope(
+        workingPrompt,
+        markerCond.scope,
+        (slice) => applyMarkerInsertion(slice, markerCond.pattern, insertPos, insertContent, { preserveLeadingWhitespace: preserveLeading })
+      );
+      if (applied.changed) {
+        workingPrompt = applied.text;
+        if (insertPos === "replace") {
+          consumedByReplaceConds.add(markerCond);
+        }
+        const posLabel = MARKER_POS_LABEL_MAP[insertPos] || insertPos;
+        markerFills.push({
+          triggerName: trigger.name,
+          markerName: targetName,
+          insertPosition: posLabel,
+          contentDesc
+        });
+        actionLogs.push(`\u4F4D\u7F6E\u300C${targetName}\u300D(${posLabel})\u586B\u5165${contentDesc}`);
+      }
+    }
+    for (const item of evalResults) {
+      if (consumedByReplaceConds.has(item.condition)) continue;
+      if (item.matched && item.condition.removeOnMatch && item.regex) {
+        const onlyFirst = !(item.regex.global || item.regex.sticky);
+        if (item.condition.type === "regex" && item.condition.replaceValue !== "") {
+          const applied = transformPromptInScope(workingPrompt, item.condition.scope, (slice) => {
+            const replaceRegex = new RegExp(item.regex.source, item.regex.flags);
+            const replaced = slice.replace(replaceRegex, item.condition.replaceValue);
+            return { text: replaced, changed: replaced !== slice };
+          }, { onlyFirst });
+          if (applied.changed) {
+            workingPrompt = applied.text;
+            removedPatterns.push(`${item.condition.pattern} => ${item.condition.replaceValue}`);
+          }
+        } else {
+          const preserveLeading = Boolean(item.condition.scope && item.condition.scope !== "all");
+          const applied = transformPromptInScope(workingPrompt, item.condition.scope, (slice) => {
+            const stripped = stripMatchesCleanly(slice, item.regex, { preserveLeadingWhitespace: preserveLeading });
+            return { text: stripped.text, changed: stripped.removedCount > 0, count: stripped.removedCount };
+          }, { onlyFirst });
+          if (applied.changed) {
+            workingPrompt = applied.text;
+            removedPatterns.push(item.condition.pattern);
+          }
+        }
+      }
+    }
+    const actions = Array.isArray(trigger.actions) ? trigger.actions : [];
+    for (const action of actions) {
+      if (action.mode === "none") {
+        actionLogs.push("\u7A7A\u52A8\u4F5C\uFF08\u4E0D\u4FEE\u6539\u9884\u8BBE\uFF09");
+        continue;
+      }
+      const targetFields = action.targetField === "all" ? ["fixedPrompt", "fixedPrompt_end", "negativePrompt"] : [action.targetField];
+      if (action.mode === "clear") {
+        for (const field of targetFields) {
+          slots[field] = "";
+          slotSources[field] = "";
+        }
+        hasSlotActionApplied = true;
+        actionLogs.push(`\u6E05\u7A7A(${TARGET_FIELD_LABEL_MAP[action.targetField] || action.targetField})`);
+        continue;
+      }
+      const modeLabel = ACTION_MODE_LABEL_MAP[action.mode] || "\u8986\u76D6";
+      const fieldLabel = TARGET_FIELD_LABEL_MAP[action.targetField] || action.targetField;
+      if (action.sourceType === "custom") {
+        const customPresetObj = action.targetField === "all" ? {
+          fixedPrompt: action.customFixedPrompt || "",
+          fixedPrompt_end: action.customFixedPromptEnd || "",
+          negativePrompt: action.customNegativePrompt || ""
+        } : {
+          [action.targetField]: action.customText || ""
+        };
+        applyPresetFieldsToSlots(customPresetObj, "\u81EA\u5B9A\u4E49", targetFields, action.mode, slots, slotSources);
+        hasSlotActionApplied = true;
+        actionLogs.push(`${modeLabel} \u81EA\u5B9A\u4E49\u5B57\u7B26\u4E32\u7684${fieldLabel}`);
+        continue;
+      }
+      const picked = pickPresetForAction(settings3, yushe, action, trigger.name, execCtx);
+      if (!picked) continue;
+      applyPresetFieldsToSlots(picked.presetObj, picked.presetName, targetFields, action.mode, slots, slotSources);
+      hasSlotActionApplied = true;
+      actionLogs.push(`${modeLabel}\u300C${picked.presetName}\u300D\u7684${fieldLabel}${picked.isRandom ? `[\u968F\u673A\u81EA:${picked.sourceLabel}]` : ""}`);
+    }
+    matchedTriggers.push({
+      id: trigger.id,
+      name: trigger.name,
+      actions: actionLogs
+    });
+    addLog(`[\u63D0\u793A\u8BCD\u89E6\u53D1\u5668] \u547D\u4E2D "${trigger.name}" -> ${actionLogs.join("\uFF1B") || "\u7A7A\u52A8\u4F5C\uFF08\u4E0D\u4FEE\u6539\u9884\u8BBE\uFF09"}`);
+  }
+  const isRandomHit = execCtx.isRandomHit;
+  if (removedPatterns.length > 0) {
+    addLog(`[\u63D0\u793A\u8BCD\u89E6\u53D1\u5668] \u5DF2\u4ECE\u63D0\u793A\u8BCD\u5254\u9664/\u66FF\u6362\u89E6\u53D1\u5B57\u7B26: ${removedPatterns.join(", ")}`);
+  }
+  if (notifyToast && pickedRandomPresets.length > 0 && !isPluginToastDisabled() && typeof toastr !== "undefined") {
+    const uniqPicked = Array.from(new Set(pickedRandomPresets.map((p) => `\u300C${p.presetName}\u300D`)));
+    toastr.info(`\u89E6\u53D1\u5668\u968F\u673A\u9009\u4E2D\u9884\u8BBE: ${uniqPicked.join("\u3001")}`, "\u63D0\u793A\u8BCD\u89E6\u53D1\u5668");
+  }
+  const uniqueSources = Array.from(new Set(Object.values(slotSources).filter(Boolean)));
+  let effectivePresetLabel = basePresetId || "";
+  if (hasSlotActionApplied) {
+    effectivePresetLabel = uniqueSources.length > 0 ? uniqueSources.join(" + ") : "\u5DF2\u6E05\u7A7A";
+  }
+  const triggerSummaryText = matchedTriggers.length > 0 ? `${activeProfileId}: ${matchedTriggers.map((t) => t.name).join(" -> ")}` : "";
+  return {
+    cleanedPrompt: workingPrompt,
+    fixedPrompt: slots.fixedPrompt,
+    fixedPrompt_end: slots.fixedPrompt_end,
+    negativePrompt: slots.negativePrompt,
+    basePresetId: basePresetId || "",
+    basePresetFound: Boolean(basePreset) || hasSlotActionApplied,
+    effectivePresetLabel,
+    isRandomHit,
+    matchedTriggers,
+    pickedRandomPresets,
+    removedPatterns,
+    markerFills,
+    triggerSummaryText
+  };
+}
+var TRIGGER_LOGIC_OPTIONS, TRIGGER_CONDITION_SCOPES, TRIGGER_CONDITION_TYPES, TRIGGER_ACTION_MODES, CUSTOM_PRESET_SENTINEL, TRIGGER_SOURCE_TYPES, TRIGGER_TARGET_FIELDS, MARKER_INSERT_POSITIONS, MARKER_PRESET_FIELDS, VALID_LOGICS, VALID_CONDITION_SCOPES, VALID_CONDITION_TYPES, VALID_ACTION_MODES, VALID_SOURCE_TYPES, VALID_TARGET_FIELDS, VALID_MARKER_POSITIONS, VALID_MARKER_PRESET_FIELDS, CONDITION_SCOPE_LABEL_MAP, CONDITION_LABEL_MAP, ACTION_MODE_LABEL_MAP, TARGET_FIELD_LABEL_MAP, MARKER_POS_LABEL_MAP, MARKER_FIELD_LABEL_MAP;
+var init_promptTrigger = __esm({
+  "utils/promptTrigger.js"() {
+    init_config();
+    init_utils();
+    init_presetGroupManager();
+    TRIGGER_LOGIC_OPTIONS = [
+      { value: "and", label: "\u4E14\uFF08\u6EE1\u8DB3\u5168\u90E8\u6761\u4EF6\uFF09" },
+      { value: "or", label: "\u6216\uFF08\u6EE1\u8DB3\u4EFB\u4E00\u6761\u4EF6\uFF09" }
+    ];
+    TRIGGER_CONDITION_SCOPES = [
+      { value: "all", label: "\u5168\u90E8\u63D0\u793A\u8BCD" },
+      { value: "scene", label: "Scene Composition" },
+      { value: "character", label: "Character" },
+      { value: "character_uc", label: "Character UC" }
+    ];
+    TRIGGER_CONDITION_TYPES = [
+      { value: "contains", label: "\u5B58\u5728" },
+      { value: "not_contains", label: "\u4E0D\u5B58\u5728" },
+      { value: "regex", label: "\u6B63\u5219\u5339\u914D" },
+      { value: "not_regex", label: "\u6B63\u5219\u4E0D\u5339\u914D" },
+      { value: "always", label: "\u59CB\u7EC8\u6EE1\u8DB3\uFF08\u6BCF\u6B21\u751F\u56FE\uFF09" }
+    ];
+    TRIGGER_ACTION_MODES = [
+      { value: "override", label: "\u8986\u76D6" },
+      { value: "append", label: "\u8FFD\u52A0" },
+      { value: "clear", label: "\u6E05\u7A7A" },
+      { value: "none", label: "\u7A7A\u52A8\u4F5C\uFF08\u4E0D\u4FEE\u6539\u9884\u8BBE\uFF09" }
+    ];
+    CUSTOM_PRESET_SENTINEL = "__custom__";
+    TRIGGER_SOURCE_TYPES = [
+      { value: "preset", label: "\u6307\u5B9A\u9884\u8BBE" },
+      { value: "custom", label: "\u81EA\u5B9A\u4E49\u5B57\u7B26\u4E32" },
+      { value: "random_group", label: "\u968F\u673A \xB7 \u6307\u5B9A\u5206\u7EC4" },
+      { value: "random_ungrouped", label: "\u968F\u673A \xB7 \u672A\u5206\u7EC4" },
+      { value: "random_all", label: "\u968F\u673A \xB7 \u5168\u90E8\u9884\u8BBE" }
+    ];
+    TRIGGER_TARGET_FIELDS = [
+      { value: "all", label: "\u5168\u90E8" },
+      { value: "fixedPrompt", label: "\u56FA\u5B9A\u6B63\u9762\u63D0\u793A\u8BCD" },
+      { value: "fixedPrompt_end", label: "\u540E\u7F6E\u56FA\u5B9A\u6B63\u9762\u63D0\u793A\u8BCD" },
+      { value: "negativePrompt", label: "\u56FA\u5B9A\u8D1F\u9762\u63D0\u793A\u8BCD" }
+    ];
+    MARKER_INSERT_POSITIONS = [
+      { value: "replace", label: "\u66FF\u6362\u8BE5\u6807\u8BB0" },
+      { value: "after", label: "\u63D2\u5728\u6807\u8BB0\u540E" },
+      { value: "before", label: "\u63D2\u5728\u6807\u8BB0\u524D" }
+    ];
+    MARKER_PRESET_FIELDS = [
+      { value: "fixedPrompt", label: "\u56FA\u5B9A\u6B63\u9762\u63D0\u793A\u8BCD" },
+      { value: "fixedPrompt_end", label: "\u540E\u7F6E\u56FA\u5B9A\u6B63\u9762\u63D0\u793A\u8BCD" },
+      { value: "negativePrompt", label: "\u56FA\u5B9A\u8D1F\u9762\u63D0\u793A\u8BCD" },
+      { value: "both_positive", label: "\u56FA\u5B9A\u6B63\u9762+\u540E\u7F6E\u5408\u5E76" }
+    ];
+    VALID_LOGICS = new Set(TRIGGER_LOGIC_OPTIONS.map((item) => item.value));
+    VALID_CONDITION_SCOPES = new Set(TRIGGER_CONDITION_SCOPES.map((item) => item.value));
+    VALID_CONDITION_TYPES = new Set(TRIGGER_CONDITION_TYPES.map((item) => item.value));
+    VALID_ACTION_MODES = new Set(TRIGGER_ACTION_MODES.map((item) => item.value));
+    VALID_SOURCE_TYPES = new Set(TRIGGER_SOURCE_TYPES.map((item) => item.value));
+    VALID_TARGET_FIELDS = new Set(TRIGGER_TARGET_FIELDS.map((item) => item.value));
+    VALID_MARKER_POSITIONS = new Set(MARKER_INSERT_POSITIONS.map((item) => item.value));
+    VALID_MARKER_PRESET_FIELDS = new Set(MARKER_PRESET_FIELDS.map((item) => item.value));
+    CONDITION_SCOPE_LABEL_MAP = Object.fromEntries(TRIGGER_CONDITION_SCOPES.map((item) => [item.value, item.label]));
+    CONDITION_LABEL_MAP = Object.fromEntries(TRIGGER_CONDITION_TYPES.map((item) => [item.value, item.label]));
+    ACTION_MODE_LABEL_MAP = Object.fromEntries(TRIGGER_ACTION_MODES.map((item) => [item.value, item.label]));
+    TARGET_FIELD_LABEL_MAP = Object.fromEntries(TRIGGER_TARGET_FIELDS.map((item) => [item.value, item.label]));
+    MARKER_POS_LABEL_MAP = Object.fromEntries(MARKER_INSERT_POSITIONS.map((item) => [item.value, item.label]));
+    MARKER_FIELD_LABEL_MAP = Object.fromEntries(MARKER_PRESET_FIELDS.map((item) => [item.value, item.label]));
+  }
+});
+
 // utils/settings/buttonstyle.js
 function injectButtonStyleToDocument(targetDoc) {
   if (!targetDoc || !currentButtonStyleCSS) return;
@@ -13920,7 +15614,7 @@ function applyImageFrameStyle(styleName, isDark = true) {
     styleEl.id = styleId;
     document.head.appendChild(styleEl);
   }
-  const settings3 = extension_settings5[extensionName];
+  const settings3 = extension_settings6[extensionName];
   const alignment = settings3?.imageAlignment || "center";
   const imageSizeScale = settings3?.imageSizeScale || "100";
   let css = "";
@@ -14567,28 +16261,28 @@ function theme_change() {
   currentPreviewTheme = JSON.parse(JSON.stringify(settings.themes[newThemeId]));
   applyTheme(currentPreviewTheme);
   populateThemeColorPickers(newThemeId);
-  saveSettingsDebounced5();
+  saveSettingsDebounced6();
 }
 function btn_style_change() {
   const select = document.getElementById("theme_generate_btn_style");
   const newStyle = select.value;
   settings.generate_btn_style = newStyle;
   applyGenerateButtonStyle(newStyle, isThemeDark(currentPreviewTheme));
-  saveSettingsDebounced5();
+  saveSettingsDebounced6();
 }
 function frame_style_change() {
   const select = document.getElementById("theme_image_frame_style");
   const newStyle = select.value;
   settings.image_frame_style = newStyle;
   applyImageFrameStyle(newStyle, isThemeDark(currentPreviewTheme));
-  saveSettingsDebounced5();
+  saveSettingsDebounced6();
 }
 function collapse_style_change() {
   const select = document.getElementById("theme_collapse_style");
   const newStyle = select.value;
   settings.collapse_style = newStyle;
   applyCollapseStyle(newStyle, isThemeDark(currentPreviewTheme));
-  saveSettingsDebounced5();
+  saveSettingsDebounced6();
 }
 function theme_save() {
   const currentThemeId = settings.theme_id;
@@ -14597,7 +16291,7 @@ function theme_save() {
       if (name && name.trim() !== "") {
         settings.themes[name] = JSON.parse(JSON.stringify(currentPreviewTheme));
         settings.theme_id = name;
-        saveSettingsDebounced5();
+        saveSettingsDebounced6();
         loadThemeSettings();
         applyTheme(currentPreviewTheme);
       }
@@ -14606,7 +16300,7 @@ function theme_save() {
     stylishConfirm(`\u786E\u5B9A\u8981\u8986\u76D6\u5F53\u524D\u4E3B\u9898 "${currentThemeId}" \u5417\uFF1F`).then((confirmed) => {
       if (confirmed) {
         settings.themes[currentThemeId] = JSON.parse(JSON.stringify(currentPreviewTheme));
-        saveSettingsDebounced5();
+        saveSettingsDebounced6();
         alert(`\u4E3B\u9898 "${currentThemeId}" \u5DF2\u4FDD\u5B58\u3002`);
       }
     });
@@ -14623,7 +16317,7 @@ function theme_delete() {
     if (confirmed) {
       delete settings.themes[themeIdToDelete];
       settings.theme_id = "\u9ED8\u8BA4-\u767D\u5929";
-      saveSettingsDebounced5();
+      saveSettingsDebounced6();
       applyTheme(settings.themes[settings.theme_id]);
       loadThemeSettings();
     }
@@ -14649,7 +16343,7 @@ function theme_import() {
             settings.themes[key] = importedData[key];
           }
         }
-        saveSettingsDebounced5();
+        saveSettingsDebounced6();
         loadThemeSettings();
         alert(`\u6210\u529F\u5BFC\u5165 ${Object.keys(importedData).length} \u4E2A\u4E3B\u9898\uFF0C\u5176\u4E2D ${newThemesCount} \u4E2A\u662F\u5168\u65B0\u7684\u3002`);
       } catch (err) {
@@ -14687,10 +16381,10 @@ function toggleTheme() {
   settings.theme_id = newThemeId;
   applyTheme(settings.themes[newThemeId]);
   loadThemeSettings();
-  saveSettingsDebounced5();
+  saveSettingsDebounced6();
 }
 function initThemeSettings(settingsModal) {
-  settings = extension_settings7[extensionName];
+  settings = extension_settings8[extensionName];
   for (const themeId in defaultThemes) {
     if (!settings.themes.hasOwnProperty(themeId)) {
       settings.themes[themeId] = JSON.parse(JSON.stringify(defaultThemes[themeId]));
@@ -15235,7 +16929,7 @@ var init_fabBubble = __esm({
 function ensureFabCenterInViewport() {
   const fab = document.getElementById("st-chatu8-fab");
   if (!fab) return;
-  const settings3 = extension_settings8[extensionName];
+  const settings3 = extension_settings9[extensionName];
   if (!settings3 || String(settings3.enable_chatu8_fab) !== "true") return;
   const rect = fab.getBoundingClientRect();
   if (rect.width === 0 || rect.height === 0) return;
@@ -15260,7 +16954,7 @@ function ensureFabCenterInViewport() {
   if (target) {
     target.top = fab.style.top;
     target.left = fab.style.left;
-    saveSettingsDebounced6();
+    saveSettingsDebounced7();
   }
 }
 function initFab() {
@@ -15436,7 +17130,7 @@ function initFab() {
         videoController.onDragEnd();
       }
       updateBubbleDirection();
-      const settings3 = extension_settings8[extensionName];
+      const settings3 = extension_settings9[extensionName];
       if (settings3) {
         if (!settings3.chatu8_fab_position) {
           settings3.chatu8_fab_position = { desktop: {}, mobile: {} };
@@ -15446,7 +17140,7 @@ function initFab() {
         if (target) {
           target.top = `${finalTop}px`;
           target.left = `${finalLeft}px`;
-          saveSettingsDebounced6();
+          saveSettingsDebounced7();
         }
       }
     } else {
@@ -15570,7 +17264,7 @@ function initFab() {
   let resizeTimeout = null;
   let lastIsMobile = window.innerWidth <= 768;
   window.addEventListener("resize", () => {
-    if (String(extension_settings8[extensionName].enable_chatu8_fab) === "true") {
+    if (String(extension_settings9[extensionName].enable_chatu8_fab) === "true") {
       const rect = fab.getBoundingClientRect();
       const screenWidth = window.innerWidth;
       const screenHeight = window.innerHeight;
@@ -15595,7 +17289,7 @@ function initFab() {
           applyFabSettings();
           const settingsPanel = document.getElementById("st-chatu8-settings-panel");
           if (settingsPanel && settingsPanel.classList.contains("active")) {
-            const settings3 = extension_settings8[extensionName];
+            const settings3 = extension_settings9[extensionName];
             if (typeof settings3.chatu8_fab_size === "object") {
               const newSize = currentIsMobile ? settings3.chatu8_fab_size.mobile ?? 40 : settings3.chatu8_fab_size.desktop ?? 50;
               const sizeSlider = document.getElementById("chatu8_fab_size");
@@ -15629,7 +17323,7 @@ function isFabVideoModeEnabled() {
   if (fab && fab.classList.contains("st-chatu8-fab-video-mode")) {
     return true;
   }
-  const settings3 = extension_settings8[extensionName];
+  const settings3 = extension_settings9[extensionName];
   return settings3?.enable_chatu8_fab_video === true || settings3?.enable_chatu8_fab_video === "true";
 }
 function startFabLoading() {
@@ -16084,7 +17778,7 @@ var init_wordReplacementCore = __esm({
 // utils/wordReplacementService.js
 
 function getCurrentReplacementRules(type) {
-  const settings3 = extension_settings9[extensionName];
+  const settings3 = extension_settings10[extensionName];
   const profiles = settings3?.word_replacement_profiles;
   const currentProfileName = settings3?.current_word_replacement_profile;
   const profile = currentProfileName ? profiles?.[currentProfileName] : null;
@@ -16116,7 +17810,7 @@ var init_wordReplacementService = __esm({
 
 
 function ensureProfiles() {
-  const settings3 = extension_settings10[extensionName];
+  const settings3 = extension_settings11[extensionName];
   if (!settings3.word_replacement_profiles) {
     settings3.word_replacement_profiles = {
       "\u9ED8\u8BA4": {
@@ -16131,7 +17825,7 @@ function ensureProfiles() {
 }
 function loadWRProfiles() {
   ensureProfiles();
-  const settings3 = extension_settings10[extensionName];
+  const settings3 = extension_settings11[extensionName];
   const profiles = settings3.word_replacement_profiles;
   const currentName = settings3.current_word_replacement_profile;
   wrProfileSelect.empty();
@@ -16146,14 +17840,14 @@ function loadWRProfiles() {
 function onWRProfileSelectChange() {
   const profileName = $(this).val();
   if (!profileName) return;
-  const settings3 = extension_settings10[extensionName];
+  const settings3 = extension_settings11[extensionName];
   const profiles = settings3.word_replacement_profiles;
   const profile = profiles[profileName];
   if (profile) {
     wrTextEditor.val(profile.textReplacement || "");
     wrAiEditor.val(profile.aiReplacement || "");
     settings3.current_word_replacement_profile = profileName;
-    saveSettingsDebounced7();
+    saveSettingsDebounced8();
   }
 }
 function onWRSaveProfile() {
@@ -16162,19 +17856,19 @@ function onWRSaveProfile() {
     toastr.warning("\u6CA1\u6709\u9009\u4E2D\u7684\u914D\u7F6E\u3002");
     return;
   }
-  const settings3 = extension_settings10[extensionName];
+  const settings3 = extension_settings11[extensionName];
   const profiles = settings3.word_replacement_profiles;
   profiles[profileName] = {
     textReplacement: wrTextEditor.val(),
     aiReplacement: wrAiEditor.val()
   };
-  saveSettingsDebounced7();
+  saveSettingsDebounced8();
   toastr.success(`\u8BCD\u6C47\u66FF\u6362\u914D\u7F6E "${profileName}" \u5DF2\u4FDD\u5B58\u3002`);
 }
 function onWRNewProfile() {
   stylInput("\u8BF7\u8F93\u5165\u65B0\u7684\u8BCD\u6C47\u66FF\u6362\u914D\u7F6E\u540D\u79F0").then((newName) => {
     if (!newName || newName.trim() === "") return;
-    const settings3 = extension_settings10[extensionName];
+    const settings3 = extension_settings11[extensionName];
     const profiles = settings3.word_replacement_profiles;
     if (profiles[newName]) {
       toastr.error(`\u914D\u7F6E "${newName}" \u5DF2\u5B58\u5728\u3002`);
@@ -16185,7 +17879,7 @@ function onWRNewProfile() {
       aiReplacement: ""
     };
     settings3.current_word_replacement_profile = newName;
-    saveSettingsDebounced7();
+    saveSettingsDebounced8();
     loadWRProfiles();
     toastr.success(`\u7A7A\u914D\u7F6E "${newName}" \u5DF2\u521B\u5EFA\u5E76\u9009\u4E2D\u3002`);
   });
@@ -16202,7 +17896,7 @@ function onWRRenameProfile() {
   }
   stylInput("\u8BF7\u8F93\u5165\u65B0\u7684\u914D\u7F6E\u540D\u79F0", currentName).then((newName) => {
     if (newName && newName.trim() !== "" && newName !== currentName) {
-      const settings3 = extension_settings10[extensionName];
+      const settings3 = extension_settings11[extensionName];
       const profiles = settings3.word_replacement_profiles;
       if (profiles[newName]) {
         toastr.error(`\u914D\u7F6E "${newName}" \u5DF2\u5B58\u5728\uFF0C\u8BF7\u6362\u4E00\u4E2A\u540D\u79F0\u3002`);
@@ -16211,7 +17905,7 @@ function onWRRenameProfile() {
       profiles[newName] = profiles[currentName];
       delete profiles[currentName];
       settings3.current_word_replacement_profile = newName;
-      saveSettingsDebounced7();
+      saveSettingsDebounced8();
       loadWRProfiles();
       toastr.success(`\u914D\u7F6E\u5DF2\u91CD\u547D\u540D\u4E3A "${newName}"`);
     }
@@ -16223,7 +17917,7 @@ function onWRDeleteProfile() {
     toastr.warning("\u6CA1\u6709\u9009\u4E2D\u7684\u914D\u7F6E\u3002");
     return;
   }
-  const settings3 = extension_settings10[extensionName];
+  const settings3 = extension_settings11[extensionName];
   if (Object.keys(settings3.word_replacement_profiles).length <= 1) {
     toastr.error("\u4E0D\u80FD\u5220\u9664\u6700\u540E\u4E00\u4E2A\u914D\u7F6E\u3002");
     return;
@@ -16231,7 +17925,7 @@ function onWRDeleteProfile() {
   if (confirm(`\u4F60\u786E\u5B9A\u8981\u5220\u9664\u8BCD\u6C47\u66FF\u6362\u914D\u7F6E "${profileName}" \u5417\uFF1F`)) {
     delete settings3.word_replacement_profiles[profileName];
     settings3.current_word_replacement_profile = Object.keys(settings3.word_replacement_profiles)[0];
-    saveSettingsDebounced7();
+    saveSettingsDebounced8();
     loadWRProfiles();
     toastr.success(`\u914D\u7F6E "${profileName}" \u5DF2\u5220\u9664\u3002`);
   }
@@ -16242,7 +17936,7 @@ function onWRExportProfile() {
     toastr.warning("\u6CA1\u6709\u9009\u4E2D\u7684\u914D\u7F6E\u53EF\u5BFC\u51FA\u3002");
     return;
   }
-  const settings3 = extension_settings10[extensionName];
+  const settings3 = extension_settings11[extensionName];
   const profile = settings3.word_replacement_profiles[profileName];
   const exportData = { [profileName]: profile };
   const blob = new Blob([JSON.stringify(exportData, null, 4)], { type: "application/json" });
@@ -16267,7 +17961,7 @@ function onWRImportProfile() {
       reader.onload = (e) => {
         try {
           const importedProfiles = JSON.parse(e.target.result);
-          const settings3 = extension_settings10[extensionName];
+          const settings3 = extension_settings11[extensionName];
           let importedCount = 0;
           for (const name in importedProfiles) {
             if (Object.prototype.hasOwnProperty.call(importedProfiles, name)) {
@@ -16281,7 +17975,7 @@ function onWRImportProfile() {
               }
             }
           }
-          saveSettingsDebounced7();
+          saveSettingsDebounced8();
           loadWRProfiles();
           toastr.success(`\u6210\u529F\u5BFC\u5165 ${importedCount} \u4E2A\u8BCD\u6C47\u66FF\u6362\u914D\u7F6E\u3002`);
         } catch (error) {
@@ -16383,7 +18077,7 @@ function removeThinkingTextOnly(text) {
   return result;
 }
 function getImageTags() {
-  const settings3 = extension_settings11[extensionName];
+  const settings3 = extension_settings12[extensionName];
   const startTag = settings3?.startTag || "image###";
   const endTag = settings3?.endTag || "###";
   return { startTag, endTag };
@@ -16833,7 +18527,7 @@ function parseImagesFromPrompt(text) {
         regexText = directRegexMatch[1].trim();
       }
     }
-    const tagthinkEchoEnabled = String(extension_settings11[extensionName]?.tagthinkEcho) === "true";
+    const tagthinkEchoEnabled = String(extension_settings12[extensionName]?.tagthinkEcho) === "true";
     const { startTag, endTag } = getImageTags();
     let tag;
     if (!tagthinkEchoEnabled) {
@@ -16933,7 +18627,7 @@ async function insertImagesIntoElement(rootElement, images) {
     \u6E05\u7406\u5BB9\u5668\u6570: existingContainers.length + existingSpans.length + existingCollapseWrappers.length
   });
   console.log("[insertImagesIntoElement] Cleaned up existing image elements and container markers");
-  const insertOriginalTextEnabled = String(extension_settings11[extensionName]?.insertOriginalText) === "true";
+  const insertOriginalTextEnabled = String(extension_settings12[extensionName]?.insertOriginalText) === "true";
   if (insertOriginalTextEnabled) {
     const mesText = findMesTextFromElement(rootElement);
     if (mesText) {
@@ -17359,9 +19053,9 @@ async function saveImageGroup(images, logicalText, el) {
   console.log("\u662F mes_text:", el?.classList?.contains("mes_text"));
   console.log("data-mesid:", el?.getAttribute?.("data-mesid"));
   console.groupEnd();
-  const insertOriginalTextEnabled = String(extension_settings11[extensionName]?.insertOriginalText) === "true";
+  const insertOriginalTextEnabled = String(extension_settings12[extensionName]?.insertOriginalText) === "true";
   debugLog("imageInserter.saveImageGroup", "\u68C0\u67E5\u50A8\u5B58\u6A21\u5F0F", {
-    insertOriginalText\u8BBE\u7F6E: extension_settings11[extensionName]?.insertOriginalText,
+    insertOriginalText\u8BBE\u7F6E: extension_settings12[extensionName]?.insertOriginalText,
     \u662F\u5426\u542F\u7528: insertOriginalTextEnabled
   });
   if (insertOriginalTextEnabled) {
@@ -18494,10 +20188,10 @@ async function deleteTagForElement(el, tag) {
       }
       if (context.chat[id].mes) {
         const { startTag, endTag } = getImageTags();
-        const escapedStart = escapeRegExp(startTag);
-        const escapedEnd = escapeRegExp(endTag);
-        const tagPattern = new RegExp(`\\n*<image>${escapedStart}${escapeRegExp(tagToDelete)}${escapedEnd}<\\/image>`, "g");
-        const tagPattern2 = new RegExp(`\\n*${escapedStart}${escapeRegExp(tagToDelete)}${escapedEnd}`, "g");
+        const escapedStart = escapeRegExp2(startTag);
+        const escapedEnd = escapeRegExp2(endTag);
+        const tagPattern = new RegExp(`\\n*<image>${escapedStart}${escapeRegExp2(tagToDelete)}${escapedEnd}<\\/image>`, "g");
+        const tagPattern2 = new RegExp(`\\n*${escapedStart}${escapeRegExp2(tagToDelete)}${escapedEnd}`, "g");
         const originalMes = context.chat[id].mes;
         let newMes = originalMes.replace(tagPattern, "");
         newMes = newMes.replace(tagPattern2, "");
@@ -18571,7 +20265,7 @@ async function deleteTagForElement(el, tag) {
   }
   return { success: false, message: "\u672A\u627E\u5230\u8BE5 Tag" };
 }
-function escapeRegExp(string) {
+function escapeRegExp2(string) {
   return string.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
 var IMAGES_OPEN_RE, IMAGES_CLOSE_RE, IMAGE_CLOSE_RE, REGEX_MARKER_RE, REGEX_MARKER_GLOBAL_RE, IMAGE_PROMPT_MARKER_RE, PROMPT_CLOSE_RE;
@@ -18889,10 +20583,10 @@ async function getWorldEntries(world_name) {
         const entries = prepareWorldEntries(char_WorldInfo.entries);
         const keys = new Map(Object.values(entries).filter((entry) => entry?.uid != null).map((entry) => [String(entry.uid), getWorldEntrySelectionKey(entry)]));
         worldEntrySelectionKeys.set(world_name, keys);
-        const settings3 = extension_settings12[extensionName] || {};
+        const settings3 = extension_settings13[extensionName] || {};
         let changed = migrateWorldEntryConfig(settings3.worldBookConfig, world_name, keys);
         changed = migrateWorldEntryConfig(settings3.knowledgeBaseConfig, world_name, keys) || changed;
-        if (changed) saveSettingsDebounced8();
+        if (changed) saveSettingsDebounced9();
         return entries;
       }
     } catch (e) {
@@ -18997,7 +20691,7 @@ async function processWorldBooksWithTriggerStructured(contextElements) {
   try {
     clearWorldVars();
     const triggerText = contextElements.join("\n");
-    const settings3 = extension_settings13[extensionName];
+    const settings3 = extension_settings14[extensionName];
     const worldBookConfig = settings3?.worldBookConfig || {};
     const savedWorldBookSelections = worldBookConfig.worldBookSelections || {};
     const worldEntrySettings = worldBookConfig.worldEntrySelections || {};
@@ -19236,7 +20930,7 @@ function getCategoryLabel(categoryKey) {
   return found ? found.label : "\u5176\u4ED6\u8D44\u4EA7";
 }
 function getVideoAssets() {
-  const settings3 = extension_settings14[extensionName];
+  const settings3 = extension_settings15[extensionName];
   if (!settings3) return [];
   if (!Array.isArray(settings3.video_assets)) {
     settings3.video_assets = [];
@@ -19254,7 +20948,7 @@ function getVideoAssets() {
     }
   }
   if (needsSave) {
-    saveSettingsDebounced9();
+    saveSettingsDebounced10();
   }
   return settings3.video_assets;
 }
@@ -19284,10 +20978,10 @@ function getVideoAssetStats() {
   return stats;
 }
 function saveVideoAssets(assets) {
-  const settings3 = extension_settings14[extensionName];
+  const settings3 = extension_settings15[extensionName];
   if (settings3) {
     settings3.video_assets = assets;
-    saveSettingsDebounced9();
+    saveSettingsDebounced10();
   }
 }
 function addVideoAsset(assetData) {
@@ -19793,7 +21487,7 @@ function replacePlaceholder(obj, placeholder, value, replacedSet) {
   return obj;
 }
 async function replaceAllPlaceholders(messages, contextData) {
-  const settings3 = extension_settings15[extensionName] || {};
+  const settings3 = extension_settings16[extensionName] || {};
   const channel = settings3.videoChannel || "comfyui";
   const defaultDuration = channel === "runninghub" ? settings3.runninghub_val_duration ?? "4" : settings3.comfyui_val_duration ?? "4";
   const {
@@ -20070,10 +21764,10 @@ var init_linuxTerminalImageData = __esm({
 // utils/settings/toolCallService.js
 
 function getGlobalToolCallConfig() {
-  return extension_settings16?.[extensionName]?.tool_call_config || defaultToolCallConfig;
+  return extension_settings17?.[extensionName]?.tool_call_config || defaultToolCallConfig;
 }
 function getGlobalTailMessagesConfig() {
-  return extension_settings16?.[extensionName]?.tail_messages_config || defaultTailMessagesConfig;
+  return extension_settings17?.[extensionName]?.tail_messages_config || defaultTailMessagesConfig;
 }
 function parseBoolean(value, defaultValue = false) {
   if (value === true || value === "true" || value === 1 || value === "1") return true;
@@ -21547,20 +23241,20 @@ function getRoleLabel(role) {
   return roleMap[role] || role;
 }
 function getCurrentLLMProfile() {
-  const profiles = extension_settings17[extensionName].llm_profiles || {};
-  const currentProfileName = extension_settings17[extensionName].current_llm_profile;
+  const profiles = extension_settings18[extensionName].llm_profiles || {};
+  const currentProfileName = extension_settings18[extensionName].current_llm_profile;
   return profiles[currentProfileName] || profiles[Object.keys(profiles)[0]] || {};
 }
 function getCurrentTestContext() {
-  const contexts = extension_settings17[extensionName].test_context_profiles || {};
-  const currentContextName = extension_settings17[extensionName].current_test_context_profile;
+  const contexts = extension_settings18[extensionName].test_context_profiles || {};
+  const currentContextName = extension_settings18[extensionName].current_test_context_profile;
   return contexts[currentContextName] || contexts[Object.keys(contexts)[0]] || {};
 }
 function getMergeOptionsForRequestType(requestType) {
-  const configs = extension_settings17[extensionName].llm_request_type_configs || {};
+  const configs = extension_settings18[extensionName].llm_request_type_configs || {};
   const typeConfig = configs[requestType] || { api_profile: "\u9ED8\u8BA4" };
   const apiProfileName = typeConfig.api_profile || "\u9ED8\u8BA4";
-  const llmProfiles = extension_settings17[extensionName].llm_profiles || {};
+  const llmProfiles = extension_settings18[extensionName].llm_profiles || {};
   const apiProfile = llmProfiles[apiProfileName] || llmProfiles[Object.keys(llmProfiles)[0]] || {};
   return {
     mergeSystemUser: apiProfile.merge_system_user ?? false
@@ -21632,10 +23326,10 @@ function parseCustomBody(text) {
   }
 }
 function getEffectiveConfigForRequestType(requestType) {
-  const configs = extension_settings17[extensionName].llm_request_type_configs || {};
+  const configs = extension_settings18[extensionName].llm_request_type_configs || {};
   const typeConfig = configs[requestType] || { api_profile: "\u9ED8\u8BA4", context_profile: "\u9ED8\u8BA4" };
-  const llmProfiles = extension_settings17[extensionName].llm_profiles || {};
-  const contextProfiles = extension_settings17[extensionName].test_context_profiles || {};
+  const llmProfiles = extension_settings18[extensionName].llm_profiles || {};
+  const contextProfiles = extension_settings18[extensionName].test_context_profiles || {};
   const apiProfileName = typeConfig.api_profile || "\u9ED8\u8BA4";
   const apiProfile = llmProfiles[apiProfileName] || llmProfiles[Object.keys(llmProfiles)[0]] || {};
   const contextProfileName = typeConfig.context_profile || "\u9ED8\u8BA4";
@@ -21672,10 +23366,10 @@ function getEffectiveConfigForRequestType(requestType) {
   };
 }
 function buildPromptForRequestType(requestType, triggerText = "") {
-  const configs = extension_settings17[extensionName].llm_request_type_configs || {};
+  const configs = extension_settings18[extensionName].llm_request_type_configs || {};
   const typeConfig = configs[requestType] || { context_profile: "\u9ED8\u8BA4" };
   const contextProfileName = typeConfig.context_profile || "\u9ED8\u8BA4";
-  const contextProfiles = extension_settings17[extensionName].test_context_profiles || {};
+  const contextProfiles = extension_settings18[extensionName].test_context_profiles || {};
   const contextProfile = contextProfiles[contextProfileName] || contextProfiles[Object.keys(contextProfiles)[0]] || {};
   const messages = [];
   if (contextProfile.entries && Array.isArray(contextProfile.entries)) {
@@ -21720,7 +23414,7 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
   const { prompt: prompt2, id } = data;
   if (!id || !prompt2) return;
   const typeName = REQUEST_TYPE_NAMES[requestType] || requestType;
-  const maxRetries = extension_settings17[extensionName].llm_retry_count ?? 0;
+  const maxRetries = extension_settings18[extensionName].llm_retry_count ?? 0;
   let attempt = 0;
   let lastError = null;
   let taskId = null;
@@ -21770,7 +23464,7 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
     const config = getEffectiveConfigForRequestType(requestType);
     const { api_url, api_key, model, temperature, top_p, max_tokens, stream, bypass_proxy, send_images } = config;
     try {
-      const _typeCfg = (extension_settings17[extensionName].llm_request_type_configs || {})[requestType] || {};
+      const _typeCfg = (extension_settings18[extensionName].llm_request_type_configs || {})[requestType] || {};
       const _apiProfileName = _typeCfg.api_profile || "\u9ED8\u8BA4";
       const _imgCount = countImageParts(prompt2);
       console.warn(
@@ -22123,7 +23817,7 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
     console.warn("[DEBUG-SVC] \u26A0 id \u6216 prompt \u4E3A\u7A7A\uFF0C\u76F4\u63A5\u8FD4\u56DE");
     return;
   }
-  const maxRetries = extension_settings17[extensionName].llm_retry_count ?? 0;
+  const maxRetries = extension_settings18[extensionName].llm_retry_count ?? 0;
   let attempt = 0;
   let lastError = null;
   let taskId = null;
@@ -22176,7 +23870,7 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
     const { temperature, top_p, max_tokens, stream, bypass_proxy } = profileData;
     const send_images = profileData.send_images ?? false;
     try {
-      const _profileName = extension_settings17[extensionName].current_llm_profile || "\u9ED8\u8BA4";
+      const _profileName = extension_settings18[extensionName].current_llm_profile || "\u9ED8\u8BA4";
       const _imgCount = countImageParts(prompt2);
       console.warn(
         `[\u53D1\u9001\u56FE\u7247\u8BCA\u65AD/\u9ED8\u8BA4\u8BF7\u6C42] profile="${_profileName}" | send_images=${send_images} | prompt \u4E2D\u56FE\u7247\u6570=${_imgCount} | \u5C06${send_images ? "\u4FDD\u7559" : "\u5265\u79BB"}\u56FE\u7247`
@@ -22643,8 +24337,8 @@ function saveEntryFromModal() {
   }
   const contextName = testContextSelect.val();
   if (contextName) {
-    extension_settings18[extensionName].test_context_profiles[contextName] = collectTestContextDataFromUI();
-    saveSettingsDebounced10();
+    extension_settings19[extensionName].test_context_profiles[contextName] = collectTestContextDataFromUI();
+    saveSettingsDebounced11();
   }
   toastr.success("\u6761\u76EE\u5DF2\u66F4\u65B0\u5E76\u4FDD\u5B58");
   closeEntryEditModal();
@@ -23215,8 +24909,8 @@ function bindEntryEvents() {
   });
 }
 function loadLLMProfiles() {
-  const profiles = extension_settings18[extensionName].llm_profiles || {};
-  const currentProfileName = extension_settings18[extensionName].current_llm_profile;
+  const profiles = extension_settings19[extensionName].llm_profiles || {};
+  const currentProfileName = extension_settings19[extensionName].current_llm_profile;
   profileSelect.empty();
   Object.keys(profiles).forEach((name) => {
     const option = new Option(name, name, name === currentProfileName, name === currentProfileName);
@@ -23227,8 +24921,8 @@ function loadLLMProfiles() {
   }
 }
 function loadTestContextProfiles() {
-  const profiles = extension_settings18[extensionName].test_context_profiles || {};
-  const currentProfileName = extension_settings18[extensionName].current_test_context_profile;
+  const profiles = extension_settings19[extensionName].test_context_profiles || {};
+  const currentProfileName = extension_settings19[extensionName].current_test_context_profile;
   testContextSelect.empty();
   Object.keys(profiles).forEach((name) => {
     const option = new Option(name, name, name === currentProfileName, name === currentProfileName);
@@ -23268,7 +24962,7 @@ function updateVertexCredentialsUI() {
 function onProfileSelectChange() {
   const profileName = $(this).val();
   if (!profileName) return;
-  const profiles = extension_settings18[extensionName].llm_profiles;
+  const profiles = extension_settings19[extensionName].llm_profiles;
   const profile = profiles[profileName];
   if (profile) {
     const channel = profile.channel_type || "openai";
@@ -23339,8 +25033,8 @@ function onProfileSelectChange() {
     if (customBodyParamsTextarea && customBodyParamsTextarea.length > 0) {
       customBodyParamsTextarea.val(profile.custom_body_params || "");
     }
-    extension_settings18[extensionName].current_llm_profile = profileName;
-    saveSettingsDebounced10();
+    extension_settings19[extensionName].current_llm_profile = profileName;
+    saveSettingsDebounced11();
   }
 }
 function updateModelParamControlsState() {
@@ -23375,18 +25069,18 @@ function updateModelParamControlsState() {
 function onTestContextSelectChange() {
   const contextName = $(this).val();
   if (!contextName) return;
-  const contexts = extension_settings18[extensionName].test_context_profiles;
+  const contexts = extension_settings19[extensionName].test_context_profiles;
   let context = contexts[contextName];
   if (context) {
     const migratedContext = migrateOldContextData(context);
     if (migratedContext !== context) {
       contexts[contextName] = migratedContext;
-      saveSettingsDebounced10();
+      saveSettingsDebounced11();
       context = migratedContext;
     }
     renderPresetEntries(context.entries || []);
-    extension_settings18[extensionName].current_test_context_profile = contextName;
-    saveSettingsDebounced10();
+    extension_settings19[extensionName].current_test_context_profile = contextName;
+    saveSettingsDebounced11();
   }
 }
 function updateToolCallUIVisibility() {
@@ -23627,8 +25321,8 @@ function collectGlobalTailMessagesConfigFromUI() {
   };
 }
 function loadGlobalToolAndTailSettingsToUI() {
-  const globalTool = extension_settings18[extensionName]?.tool_call_config || defaultToolCallConfig;
-  const globalTail = extension_settings18[extensionName]?.tail_messages_config || defaultTailMessagesConfig;
+  const globalTool = extension_settings19[extensionName]?.tool_call_config || defaultToolCallConfig;
+  const globalTail = extension_settings19[extensionName]?.tail_messages_config || defaultTailMessagesConfig;
   if (customToolEnabledCheckbox && customToolEnabledCheckbox.length > 0) {
     customToolEnabledCheckbox.prop("checked", parseBoolean(globalTool.enabled, true));
   }
@@ -23654,8 +25348,8 @@ function onSaveProfileClick() {
     toastr.warning("\u6CA1\u6709\u9009\u4E2D\u7684\u914D\u7F6E\u3002");
     return;
   }
-  extension_settings18[extensionName].llm_profiles[profileName] = collectProfileDataFromUI();
-  saveSettingsDebounced10();
+  extension_settings19[extensionName].llm_profiles[profileName] = collectProfileDataFromUI();
+  saveSettingsDebounced11();
   toastr.success(`\u914D\u7F6E "${profileName}" \u5DF2\u4FDD\u5B58\u3002`);
 }
 function onSaveTestContextClick() {
@@ -23664,8 +25358,8 @@ function onSaveTestContextClick() {
     toastr.warning("\u6CA1\u6709\u9009\u4E2D\u7684\u6D4B\u8BD5\u4E0A\u4E0B\u6587\u914D\u7F6E\u3002");
     return;
   }
-  extension_settings18[extensionName].test_context_profiles[contextName] = collectTestContextDataFromUI();
-  saveSettingsDebounced10();
+  extension_settings19[extensionName].test_context_profiles[contextName] = collectTestContextDataFromUI();
+  saveSettingsDebounced11();
   toastr.success(`\u6D4B\u8BD5\u4E0A\u4E0B\u6587 "${contextName}" \u5DF2\u4FDD\u5B58\u3002`);
 }
 function onSaveAsTestContextClick() {
@@ -23679,14 +25373,14 @@ function onSaveAsTestContextClick() {
     toastr.warning("\u6D4B\u8BD5\u4E0A\u4E0B\u6587\u540D\u79F0\u4E0D\u80FD\u4E3A\u7A7A\u3002");
     return;
   }
-  const contexts = extension_settings18[extensionName].test_context_profiles;
+  const contexts = extension_settings19[extensionName].test_context_profiles;
   if (contexts[newName]) {
     toastr.error(`\u6D4B\u8BD5\u4E0A\u4E0B\u6587 "${newName}" \u5DF2\u5B58\u5728\u3002\u8BF7\u4F7F\u7528\u5176\u4ED6\u540D\u79F0\u6216\u5148\u5220\u9664\u3002`);
     return;
   }
   contexts[newName] = collectTestContextDataFromUI();
-  extension_settings18[extensionName].current_test_context_profile = newName;
-  saveSettingsDebounced10();
+  extension_settings19[extensionName].current_test_context_profile = newName;
+  saveSettingsDebounced11();
   loadTestContextProfiles();
   populateRequestTypeSelects();
   toastr.success(`\u6D4B\u8BD5\u4E0A\u4E0B\u6587\u5DF2\u53E6\u5B58\u4E3A "${newName}"\u3002`);
@@ -23697,7 +25391,7 @@ function onNewProfileClick() {
     toastr.warning("\u914D\u7F6E\u540D\u79F0\u4E0D\u80FD\u4E3A\u7A7A\u3002");
     return;
   }
-  const profiles = extension_settings18[extensionName].llm_profiles;
+  const profiles = extension_settings19[extensionName].llm_profiles;
   if (profiles[newName]) {
     toastr.error(`\u914D\u7F6E "${newName}" \u5DF2\u5B58\u5728\u3002`);
     return;
@@ -23725,8 +25419,8 @@ function onNewProfileClick() {
     vertex_location: "us-central1",
     vertex_model: "gemini-2.5-flash"
   };
-  extension_settings18[extensionName].current_llm_profile = newName;
-  saveSettingsDebounced10();
+  extension_settings19[extensionName].current_llm_profile = newName;
+  saveSettingsDebounced11();
   loadLLMProfiles();
   populateRequestTypeSelects();
   toastr.success(`\u914D\u7F6E "${newName}" \u5DF2\u521B\u5EFA\u5E76\u9009\u4E2D\u3002`);
@@ -23737,7 +25431,7 @@ function onNewTestContextClick() {
     toastr.warning("\u6D4B\u8BD5\u4E0A\u4E0B\u6587\u540D\u79F0\u4E0D\u80FD\u4E3A\u7A7A\u3002");
     return;
   }
-  const contexts = extension_settings18[extensionName].test_context_profiles;
+  const contexts = extension_settings19[extensionName].test_context_profiles;
   if (contexts[newName]) {
     toastr.error(`\u6D4B\u8BD5\u4E0A\u4E0B\u6587 "${newName}" \u5DF2\u5B58\u5728\u3002`);
     return;
@@ -23747,8 +25441,8 @@ function onNewTestContextClick() {
       { user: "", assistant: "" }
     ]
   };
-  extension_settings18[extensionName].current_test_context_profile = newName;
-  saveSettingsDebounced10();
+  extension_settings19[extensionName].current_test_context_profile = newName;
+  saveSettingsDebounced11();
   loadTestContextProfiles();
   populateRequestTypeSelects();
   toastr.success(`\u6D4B\u8BD5\u4E0A\u4E0B\u6587 "${newName}" \u5DF2\u521B\u5EFA\u5E76\u9009\u4E2D\u3002`);
@@ -23759,14 +25453,14 @@ function onDeleteProfileClick() {
     toastr.warning("\u6CA1\u6709\u9009\u4E2D\u7684\u914D\u7F6E\u3002");
     return;
   }
-  if (Object.keys(extension_settings18[extensionName].llm_profiles).length <= 1) {
+  if (Object.keys(extension_settings19[extensionName].llm_profiles).length <= 1) {
     toastr.error("\u4E0D\u80FD\u5220\u9664\u6700\u540E\u4E00\u4E2A\u914D\u7F6E\u3002");
     return;
   }
   if (confirm(`\u4F60\u786E\u5B9A\u8981\u5220\u9664\u914D\u7F6E "${profileName}" \u5417\uFF1F`)) {
-    delete extension_settings18[extensionName].llm_profiles[profileName];
-    extension_settings18[extensionName].current_llm_profile = Object.keys(extension_settings18[extensionName].llm_profiles)[0];
-    saveSettingsDebounced10();
+    delete extension_settings19[extensionName].llm_profiles[profileName];
+    extension_settings19[extensionName].current_llm_profile = Object.keys(extension_settings19[extensionName].llm_profiles)[0];
+    saveSettingsDebounced11();
     loadLLMProfiles();
     populateRequestTypeSelects();
     toastr.success(`\u914D\u7F6E "${profileName}" \u5DF2\u5220\u9664\u3002`);
@@ -23786,21 +25480,21 @@ function onRenameLLMProfileClick() {
   if (newName === oldName) {
     return;
   }
-  const profiles = extension_settings18[extensionName].llm_profiles;
+  const profiles = extension_settings19[extensionName].llm_profiles;
   if (profiles[newName]) {
     toastr.error(`LLM \u914D\u7F6E "${newName}" \u5DF2\u5B58\u5728\u3002`);
     return;
   }
   profiles[newName] = profiles[oldName];
   delete profiles[oldName];
-  extension_settings18[extensionName].current_llm_profile = newName;
-  const requestTypeConfigs = extension_settings18[extensionName].llm_request_type_configs || {};
+  extension_settings19[extensionName].current_llm_profile = newName;
+  const requestTypeConfigs = extension_settings19[extensionName].llm_request_type_configs || {};
   for (const requestType in requestTypeConfigs) {
     if (requestTypeConfigs[requestType].api_profile === oldName) {
       requestTypeConfigs[requestType].api_profile = newName;
     }
   }
-  saveSettingsDebounced10();
+  saveSettingsDebounced11();
   loadLLMProfiles();
   populateRequestTypeSelects();
   toastr.success(`LLM \u914D\u7F6E\u5DF2\u4ECE "${oldName}" \u91CD\u547D\u540D\u4E3A "${newName}"\u3002`);
@@ -23811,14 +25505,14 @@ function onDeleteTestContextClick() {
     toastr.warning("\u6CA1\u6709\u9009\u4E2D\u7684\u6D4B\u8BD5\u4E0A\u4E0B\u6587\u914D\u7F6E\u3002");
     return;
   }
-  if (Object.keys(extension_settings18[extensionName].test_context_profiles).length <= 1) {
+  if (Object.keys(extension_settings19[extensionName].test_context_profiles).length <= 1) {
     toastr.error("\u4E0D\u80FD\u5220\u9664\u6700\u540E\u4E00\u4E2A\u6D4B\u8BD5\u4E0A\u4E0B\u6587\u914D\u7F6E\u3002");
     return;
   }
   if (confirm(`\u4F60\u786E\u5B9A\u8981\u5220\u9664\u6D4B\u8BD5\u4E0A\u4E0B\u6587 "${contextName}" \u5417\uFF1F`)) {
-    delete extension_settings18[extensionName].test_context_profiles[contextName];
-    extension_settings18[extensionName].current_test_context_profile = Object.keys(extension_settings18[extensionName].test_context_profiles)[0];
-    saveSettingsDebounced10();
+    delete extension_settings19[extensionName].test_context_profiles[contextName];
+    extension_settings19[extensionName].current_test_context_profile = Object.keys(extension_settings19[extensionName].test_context_profiles)[0];
+    saveSettingsDebounced11();
     loadTestContextProfiles();
     populateRequestTypeSelects();
     toastr.success(`\u6D4B\u8BD5\u4E0A\u4E0B\u6587 "${contextName}" \u5DF2\u5220\u9664\u3002`);
@@ -23838,27 +25532,27 @@ function onRenameTestContextClick() {
   if (newName === oldName) {
     return;
   }
-  const contexts = extension_settings18[extensionName].test_context_profiles;
+  const contexts = extension_settings19[extensionName].test_context_profiles;
   if (contexts[newName]) {
     toastr.error(`\u6D4B\u8BD5\u4E0A\u4E0B\u6587 "${newName}" \u5DF2\u5B58\u5728\u3002`);
     return;
   }
   contexts[newName] = contexts[oldName];
   delete contexts[oldName];
-  extension_settings18[extensionName].current_test_context_profile = newName;
-  const requestTypeConfigs = extension_settings18[extensionName].llm_request_type_configs || {};
+  extension_settings19[extensionName].current_test_context_profile = newName;
+  const requestTypeConfigs = extension_settings19[extensionName].llm_request_type_configs || {};
   for (const requestType in requestTypeConfigs) {
     if (requestTypeConfigs[requestType].context_profile === oldName) {
       requestTypeConfigs[requestType].context_profile = newName;
     }
   }
-  saveSettingsDebounced10();
+  saveSettingsDebounced11();
   loadTestContextProfiles();
   populateRequestTypeSelects();
   toastr.success(`\u6D4B\u8BD5\u4E0A\u4E0B\u6587\u5DF2\u4ECE "${oldName}" \u91CD\u547D\u540D\u4E3A "${newName}"\u3002`);
 }
 function onExportAllTestContextClick() {
-  const contexts = extension_settings18[extensionName].test_context_profiles || {};
+  const contexts = extension_settings19[extensionName].test_context_profiles || {};
   const contextCount = Object.keys(contexts).length;
   if (contextCount === 0) {
     toastr.warning("\u6CA1\u6709\u6D4B\u8BD5\u4E0A\u4E0B\u6587\u53EF\u5BFC\u51FA\u3002");
@@ -23881,7 +25575,7 @@ function onExportProfileClick() {
     toastr.warning("\u6CA1\u6709\u9009\u4E2D\u7684\u914D\u7F6E\u53EF\u5BFC\u51FA\u3002");
     return;
   }
-  const profile = extension_settings18[extensionName].llm_profiles[profileName];
+  const profile = extension_settings19[extensionName].llm_profiles[profileName];
   const exportData = { [profileName]: profile };
   const blob = new Blob([JSON.stringify(exportData, null, 4)], { type: "application/json" });
   const url = URL.createObjectURL(blob);
@@ -23899,7 +25593,7 @@ function onExportTestContextClick() {
     toastr.warning("\u6CA1\u6709\u9009\u4E2D\u7684\u6D4B\u8BD5\u4E0A\u4E0B\u6587\u53EF\u5BFC\u51FA\u3002");
     return;
   }
-  const context = extension_settings18[extensionName].test_context_profiles[contextName];
+  const context = extension_settings19[extensionName].test_context_profiles[contextName];
   const exportData = { [contextName]: context };
   const blob = new Blob([JSON.stringify(exportData, null, 4)], { type: "application/json" });
   const url = URL.createObjectURL(blob);
@@ -23925,14 +25619,14 @@ function onImportProfileClick() {
           let importedCount = 0;
           for (const name in importedProfiles) {
             if (Object.prototype.hasOwnProperty.call(importedProfiles, name)) {
-              extension_settings18[extensionName].llm_profiles[name] = {
-                ...extension_settings18[extensionName].llm_profiles[name] || {},
+              extension_settings19[extensionName].llm_profiles[name] = {
+                ...extension_settings19[extensionName].llm_profiles[name] || {},
                 ...importedProfiles[name]
               };
               importedCount++;
             }
           }
-          saveSettingsDebounced10();
+          saveSettingsDebounced11();
           loadLLMProfiles();
           populateRequestTypeSelects();
           toastr.success(`\u6210\u529F\u5BFC\u5165 ${importedCount} \u4E2A\u914D\u7F6E\u3002`);
@@ -23998,7 +25692,7 @@ function onImportTestContextClick() {
             importedData.forEach((item) => {
               const profileName = item.name || `\u5BFC\u5165\u914D\u7F6E_${importedCount + 1}`;
               const convertedData = convertWorldBooksToEntries(item.worldBooks);
-              extension_settings18[extensionName].test_context_profiles[profileName] = convertedData;
+              extension_settings19[extensionName].test_context_profiles[profileName] = convertedData;
               importedCount++;
               totalEntries += item.worldBooks.length;
             });
@@ -24006,14 +25700,14 @@ function onImportTestContextClick() {
           } else if (format === "worldBooks") {
             const profileName = importedData.name || file.name.replace(".json", "");
             const convertedData = convertWorldBooksToEntries(importedData.worldBooks);
-            extension_settings18[extensionName].test_context_profiles[profileName] = convertedData;
+            extension_settings19[extensionName].test_context_profiles[profileName] = convertedData;
             importedCount = 1;
             toastr.success(`\u6210\u529F\u5BFC\u5165\u914D\u7F6E "${profileName}"\uFF0C\u5171 ${importedData.worldBooks.length} \u4E2A\u6761\u76EE\u3002`);
           } else {
             for (const name in importedData) {
               if (Object.prototype.hasOwnProperty.call(importedData, name)) {
-                extension_settings18[extensionName].test_context_profiles[name] = {
-                  ...extension_settings18[extensionName].test_context_profiles[name] || {},
+                extension_settings19[extensionName].test_context_profiles[name] = {
+                  ...extension_settings19[extensionName].test_context_profiles[name] || {},
                   ...importedData[name]
                 };
                 importedCount++;
@@ -24021,7 +25715,7 @@ function onImportTestContextClick() {
             }
             toastr.success(`\u6210\u529F\u5BFC\u5165 ${importedCount} \u4E2A\u6D4B\u8BD5\u4E0A\u4E0B\u6587\u3002`);
           }
-          saveSettingsDebounced10();
+          saveSettingsDebounced11();
           loadTestContextProfiles();
           populateRequestTypeSelects();
         } catch (error) {
@@ -24320,8 +26014,8 @@ function onGetPromptRequest(data) {
   eventSource7.emit(eventNames.LLM_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
 }
 function loadRequestTypeProfiles(isInit = false) {
-  const profiles = extension_settings18[extensionName].llm_request_type_profiles || {};
-  const currentProfileName = extension_settings18[extensionName].current_llm_request_type_profile;
+  const profiles = extension_settings19[extensionName].llm_request_type_profiles || {};
+  const currentProfileName = extension_settings19[extensionName].current_llm_request_type_profile;
   requestTypeProfileSelect.empty();
   Object.keys(profiles).forEach((name) => {
     const option = new Option(name, name, name === currentProfileName, name === currentProfileName);
@@ -24334,13 +26028,13 @@ function loadRequestTypeProfiles(isInit = false) {
 function onRequestTypeProfileSelectChange() {
   const profileName = $(this).val();
   if (!profileName) return;
-  extension_settings18[extensionName].current_llm_request_type_profile = profileName;
-  saveSettingsDebounced10();
-  const profiles = extension_settings18[extensionName].llm_request_type_profiles || {};
+  extension_settings19[extensionName].current_llm_request_type_profile = profileName;
+  saveSettingsDebounced11();
+  const profiles = extension_settings19[extensionName].llm_request_type_profiles || {};
   const profileData = profiles[profileName];
   if (profileData) {
-    extension_settings18[extensionName].llm_request_type_configs = JSON.parse(JSON.stringify(profileData));
-    saveSettingsDebounced10();
+    extension_settings19[extensionName].llm_request_type_configs = JSON.parse(JSON.stringify(profileData));
+    saveSettingsDebounced11();
     populateRequestTypeSelects();
   }
 }
@@ -24406,17 +26100,17 @@ function onNewRequestTypeProfileClick() {
     toastr.warning("\u540D\u79F0\u4E0D\u80FD\u4E3A\u7A7A\u3002");
     return;
   }
-  if (!extension_settings18[extensionName].llm_request_type_profiles) {
-    extension_settings18[extensionName].llm_request_type_profiles = {};
+  if (!extension_settings19[extensionName].llm_request_type_profiles) {
+    extension_settings19[extensionName].llm_request_type_profiles = {};
   }
-  const profiles = extension_settings18[extensionName].llm_request_type_profiles;
+  const profiles = extension_settings19[extensionName].llm_request_type_profiles;
   if (profiles[newName]) {
     toastr.error(`\u6863\u6848 "${newName}" \u5DF2\u5B58\u5728\u3002`);
     return;
   }
   profiles[newName] = collectRequestTypeConfigFromUI();
-  extension_settings18[extensionName].current_llm_request_type_profile = newName;
-  saveSettingsDebounced10();
+  extension_settings19[extensionName].current_llm_request_type_profile = newName;
+  saveSettingsDebounced11();
   loadRequestTypeProfiles();
   toastr.success(`\u6863\u6848 "${newName}" \u5DF2\u521B\u5EFA\u5E76\u9009\u4E2D\u3002`);
 }
@@ -24426,11 +26120,11 @@ function onSaveRequestTypeProfileClick() {
     toastr.warning("\u6CA1\u6709\u9009\u4E2D\u7684\u6863\u6848\u3002");
     return;
   }
-  if (!extension_settings18[extensionName].llm_request_type_profiles) {
-    extension_settings18[extensionName].llm_request_type_profiles = {};
+  if (!extension_settings19[extensionName].llm_request_type_profiles) {
+    extension_settings19[extensionName].llm_request_type_profiles = {};
   }
-  extension_settings18[extensionName].llm_request_type_profiles[profileName] = collectRequestTypeConfigFromUI();
-  saveSettingsDebounced10();
+  extension_settings19[extensionName].llm_request_type_profiles[profileName] = collectRequestTypeConfigFromUI();
+  saveSettingsDebounced11();
   toastr.success(`\u6863\u6848 "${profileName}" \u5DF2\u66F4\u65B0\u4FDD\u5B58\u3002`);
 }
 function onLoadRequestTypeProfileClick() {
@@ -24439,14 +26133,14 @@ function onLoadRequestTypeProfileClick() {
     toastr.warning("\u6CA1\u6709\u9009\u4E2D\u7684\u6863\u6848\u3002");
     return;
   }
-  const profiles = extension_settings18[extensionName].llm_request_type_profiles || {};
+  const profiles = extension_settings19[extensionName].llm_request_type_profiles || {};
   const profileData = profiles[profileName];
   if (!profileData) {
     toastr.error(`\u672A\u627E\u5230\u6863\u6848 "${profileName}" \u7684\u6570\u636E\u3002`);
     return;
   }
-  extension_settings18[extensionName].llm_request_type_configs = JSON.parse(JSON.stringify(profileData));
-  saveSettingsDebounced10();
+  extension_settings19[extensionName].llm_request_type_configs = JSON.parse(JSON.stringify(profileData));
+  saveSettingsDebounced11();
   populateRequestTypeSelects();
   toastr.success(`\u5DF2\u8BFB\u53D6\u6863\u6848 "${profileName}" \u7684\u914D\u7F6E\u3002`);
 }
@@ -24462,15 +26156,15 @@ function onRenameRequestTypeProfileClick() {
     return;
   }
   if (newName === oldName) return;
-  const profiles = extension_settings18[extensionName].llm_request_type_profiles;
+  const profiles = extension_settings19[extensionName].llm_request_type_profiles;
   if (profiles[newName]) {
     toastr.error(`\u6863\u6848 "${newName}" \u5DF2\u5B58\u5728\u3002`);
     return;
   }
   profiles[newName] = profiles[oldName];
   delete profiles[oldName];
-  extension_settings18[extensionName].current_llm_request_type_profile = newName;
-  saveSettingsDebounced10();
+  extension_settings19[extensionName].current_llm_request_type_profile = newName;
+  saveSettingsDebounced11();
   loadRequestTypeProfiles();
   toastr.success(`\u6863\u6848\u5DF2\u4ECE "${oldName}" \u91CD\u547D\u540D\u4E3A "${newName}"\u3002`);
 }
@@ -24480,14 +26174,14 @@ function onDeleteRequestTypeProfileClick() {
     toastr.warning("\u6CA1\u6709\u9009\u4E2D\u7684\u6863\u6848\u3002");
     return;
   }
-  if (Object.keys(extension_settings18[extensionName].llm_request_type_profiles).length <= 1) {
+  if (Object.keys(extension_settings19[extensionName].llm_request_type_profiles).length <= 1) {
     toastr.error("\u4E0D\u80FD\u5220\u9664\u6700\u540E\u4E00\u4E2A\u6863\u6848\u3002");
     return;
   }
   if (confirm(`\u4F60\u786E\u5B9A\u8981\u5220\u9664\u6863\u6848 "${profileName}" \u5417\uFF1F`)) {
-    delete extension_settings18[extensionName].llm_request_type_profiles[profileName];
-    extension_settings18[extensionName].current_llm_request_type_profile = Object.keys(extension_settings18[extensionName].llm_request_type_profiles)[0];
-    saveSettingsDebounced10();
+    delete extension_settings19[extensionName].llm_request_type_profiles[profileName];
+    extension_settings19[extensionName].current_llm_request_type_profile = Object.keys(extension_settings19[extensionName].llm_request_type_profiles)[0];
+    saveSettingsDebounced11();
     loadRequestTypeProfiles();
     toastr.success(`\u6863\u6848 "${profileName}" \u5DF2\u5220\u9664\u3002`);
   }
@@ -24498,7 +26192,7 @@ function onExportRequestTypeProfileClick() {
     toastr.warning("\u6CA1\u6709\u9009\u4E2D\u7684\u6863\u6848\u53EF\u5BFC\u51FA\u3002");
     return;
   }
-  const profiles = extension_settings18[extensionName].llm_request_type_profiles || {};
+  const profiles = extension_settings19[extensionName].llm_request_type_profiles || {};
   let profileData = profiles[profileName];
   if (!profileData) {
     profileData = collectRequestTypeConfigFromUI();
@@ -24511,7 +26205,7 @@ function onExportRequestTypeProfileClick() {
       }
     });
   }
-  const allContextProfiles = extension_settings18[extensionName].test_context_profiles || {};
+  const allContextProfiles = extension_settings19[extensionName].test_context_profiles || {};
   const contextPresets = {};
   contextProfileNames.forEach((name) => {
     if (allContextProfiles[name]) {
@@ -24547,13 +26241,13 @@ function onExportRequestTypeProfileClick() {
   toastr.success(`\u5DF2\u5BFC\u51FA\u6863\u6848 "${profileName}"\uFF08\u5305\u542B ${presetCount} \u4E2A\u4E0A\u4E0B\u6587\u9884\u8BBE\uFF09\u3002`);
 }
 function onExportAllRequestTypeProfilesClick() {
-  const profiles = extension_settings18[extensionName].llm_request_type_profiles || {};
+  const profiles = extension_settings19[extensionName].llm_request_type_profiles || {};
   const profileNames = Object.keys(profiles);
   if (profileNames.length === 0) {
     toastr.warning("\u6CA1\u6709\u53EF\u5BFC\u51FA\u7684\u8BF7\u6C42\u7C7B\u578B\u6863\u6848\u3002");
     return;
   }
-  const currentProfileName = requestTypeProfileSelect.val() || extension_settings18[extensionName].current_llm_request_type_profile;
+  const currentProfileName = requestTypeProfileSelect.val() || extension_settings19[extensionName].current_llm_request_type_profile;
   const allProfilesData = JSON.parse(JSON.stringify(profiles));
   if (currentProfileName && allProfilesData[currentProfileName]) {
     allProfilesData[currentProfileName] = collectRequestTypeConfigFromUI();
@@ -24575,7 +26269,7 @@ function onExportAllRequestTypeProfilesClick() {
     }
     exportProfilesData[name] = normalizedProfileConfig;
   }
-  const allContextProfiles = extension_settings18[extensionName].test_context_profiles || {};
+  const allContextProfiles = extension_settings19[extensionName].test_context_profiles || {};
   const contextPresets = {};
   contextProfileNames.forEach((cpName) => {
     if (allContextProfiles[cpName]) {
@@ -24618,17 +26312,17 @@ function onImportRequestTypeProfileClick() {
         }
         const contextPresets = importedData.context_presets || importedData.test_context_profiles || importedData.context_profiles || {};
         let importedContextCount = 0;
-        if (!extension_settings18[extensionName].test_context_profiles) {
-          extension_settings18[extensionName].test_context_profiles = {};
+        if (!extension_settings19[extensionName].test_context_profiles) {
+          extension_settings19[extensionName].test_context_profiles = {};
         }
         for (const cpName in contextPresets) {
           if (Object.prototype.hasOwnProperty.call(contextPresets, cpName)) {
-            extension_settings18[extensionName].test_context_profiles[cpName] = contextPresets[cpName];
+            extension_settings19[extensionName].test_context_profiles[cpName] = contextPresets[cpName];
             importedContextCount++;
           }
         }
-        if (!extension_settings18[extensionName].llm_request_type_profiles) {
-          extension_settings18[extensionName].llm_request_type_profiles = {};
+        if (!extension_settings19[extensionName].llm_request_type_profiles) {
+          extension_settings19[extensionName].llm_request_type_profiles = {};
         }
         if (importedData.request_type_profiles && typeof importedData.request_type_profiles === "object") {
           let importedProfileCount = 0;
@@ -24642,7 +26336,7 @@ function onImportRequestTypeProfileClick() {
                 api_profile: val && val.api_profile ? val.api_profile : "\u9ED8\u8BA4"
               };
             }
-            extension_settings18[extensionName].llm_request_type_profiles[pName] = profileConfig2;
+            extension_settings19[extensionName].llm_request_type_profiles[pName] = profileConfig2;
             importedProfileCount++;
             lastProfileName = pName;
           }
@@ -24650,12 +26344,12 @@ function onImportRequestTypeProfileClick() {
             toastr.error("\u5BFC\u5165\u5931\u8D25\uFF0C\u6587\u4EF6\u4E2D\u672A\u5305\u542B\u6709\u6548\u7684\u8BF7\u6C42\u7C7B\u578B\u6863\u6848\u3002");
             return;
           }
-          const targetProfileName = importedData.current_profile && extension_settings18[extensionName].llm_request_type_profiles[importedData.current_profile] ? importedData.current_profile : lastProfileName;
+          const targetProfileName = importedData.current_profile && extension_settings19[extensionName].llm_request_type_profiles[importedData.current_profile] ? importedData.current_profile : lastProfileName;
           if (targetProfileName) {
-            extension_settings18[extensionName].current_llm_request_type_profile = targetProfileName;
-            extension_settings18[extensionName].llm_request_type_configs = JSON.parse(JSON.stringify(extension_settings18[extensionName].llm_request_type_profiles[targetProfileName]));
+            extension_settings19[extensionName].current_llm_request_type_profile = targetProfileName;
+            extension_settings19[extensionName].llm_request_type_configs = JSON.parse(JSON.stringify(extension_settings19[extensionName].llm_request_type_profiles[targetProfileName]));
           }
-          saveSettingsDebounced10();
+          saveSettingsDebounced11();
           loadTestContextProfiles();
           loadRequestTypeProfiles();
           populateRequestTypeSelects();
@@ -24681,13 +26375,13 @@ function onImportRequestTypeProfileClick() {
         }
         const defaultName = file.name.replace(/\.json$/i, "").replace(/^st_chatu8_request_type_profile_/i, "");
         const profileName = importedData.name && typeof importedData.name === "string" && importedData.name.trim() ? importedData.name.trim() : defaultName;
-        if (!extension_settings18[extensionName].llm_request_type_profiles) {
-          extension_settings18[extensionName].llm_request_type_profiles = {};
+        if (!extension_settings19[extensionName].llm_request_type_profiles) {
+          extension_settings19[extensionName].llm_request_type_profiles = {};
         }
-        extension_settings18[extensionName].llm_request_type_profiles[profileName] = profileConfig;
-        extension_settings18[extensionName].current_llm_request_type_profile = profileName;
-        extension_settings18[extensionName].llm_request_type_configs = JSON.parse(JSON.stringify(profileConfig));
-        saveSettingsDebounced10();
+        extension_settings19[extensionName].llm_request_type_profiles[profileName] = profileConfig;
+        extension_settings19[extensionName].current_llm_request_type_profile = profileName;
+        extension_settings19[extensionName].llm_request_type_configs = JSON.parse(JSON.stringify(profileConfig));
+        saveSettingsDebounced11();
         loadTestContextProfiles();
         loadRequestTypeProfiles();
         populateRequestTypeSelects();
@@ -24702,9 +26396,9 @@ function onImportRequestTypeProfileClick() {
   input.click();
 }
 function populateRequestTypeSelects() {
-  const llmProfiles = extension_settings18[extensionName].llm_profiles || {};
-  const contextProfiles = extension_settings18[extensionName].test_context_profiles || {};
-  const configs = extension_settings18[extensionName].llm_request_type_configs || {};
+  const llmProfiles = extension_settings19[extensionName].llm_profiles || {};
+  const contextProfiles = extension_settings19[extensionName].test_context_profiles || {};
+  const configs = extension_settings19[extensionName].llm_request_type_configs || {};
   const llmProfileNames = Object.keys(llmProfiles);
   const contextProfileNames = Object.keys(contextProfiles);
   const apiSelects = [imageGenApiSelect, charDesignApiSelect, charDisplayApiSelect, charModifyApiSelect, translationApiSelect, tagModifyApiSelect, aiAssistantApiSelect, personaGenApiSelect, userPersonaGenApiSelect, summaryApiSelect, visualMatPrepApiSelect, videoGenApiSelect, videoAssetGenApiSelect];
@@ -24864,17 +26558,17 @@ function bindRequestTypeSelectEvents() {
   }
 }
 function saveRequestTypeSelection(requestType, field, value) {
-  if (!extension_settings18[extensionName].llm_request_type_configs) {
-    extension_settings18[extensionName].llm_request_type_configs = {};
+  if (!extension_settings19[extensionName].llm_request_type_configs) {
+    extension_settings19[extensionName].llm_request_type_configs = {};
   }
-  if (!extension_settings18[extensionName].llm_request_type_configs[requestType]) {
-    extension_settings18[extensionName].llm_request_type_configs[requestType] = {
+  if (!extension_settings19[extensionName].llm_request_type_configs[requestType]) {
+    extension_settings19[extensionName].llm_request_type_configs[requestType] = {
       api_profile: "\u9ED8\u8BA4",
       context_profile: "\u9ED8\u8BA4"
     };
   }
-  extension_settings18[extensionName].llm_request_type_configs[requestType][field] = value;
-  saveSettingsDebounced10();
+  extension_settings19[extensionName].llm_request_type_configs[requestType][field] = value;
+  saveSettingsDebounced11();
   const typeNames = {
     "image_gen": "\u6B63\u6587\u56FE\u7247\u751F\u6210",
     "char_design": "\u89D2\u8272/\u670D\u88C5\u8BBE\u8BA1",
@@ -25264,11 +26958,11 @@ function bindUIEvents() {
   function triggerProfileAutoSave(immediate = false) {
     if (profileAutoSaveTimer) clearTimeout(profileAutoSaveTimer);
     const executeSave2 = () => {
-      const profileName = profileSelect?.val() || extension_settings18[extensionName]?.current_llm_profile || "\u9ED8\u8BA4";
-      if (profileName && extension_settings18[extensionName]?.llm_profiles) {
+      const profileName = profileSelect?.val() || extension_settings19[extensionName]?.current_llm_profile || "\u9ED8\u8BA4";
+      if (profileName && extension_settings19[extensionName]?.llm_profiles) {
         const collected = collectProfileDataFromUI();
-        extension_settings18[extensionName].llm_profiles[profileName] = collected;
-        saveSettingsDebounced10();
+        extension_settings19[extensionName].llm_profiles[profileName] = collected;
+        saveSettingsDebounced11();
         console.log(`st-chatu8: LLM\u914D\u7F6E "${profileName}" \u5DF2\u81EA\u52A8\u4FDD\u5B58`);
       }
     };
@@ -25282,12 +26976,12 @@ function bindUIEvents() {
   function triggerGlobalToolConfigAutoSave(immediate = false) {
     if (toolConfigAutoSaveTimer) clearTimeout(toolConfigAutoSaveTimer);
     const executeSave2 = () => {
-      if (!extension_settings18[extensionName]) return;
+      if (!extension_settings19[extensionName]) return;
       const toolCfg = collectGlobalToolCallConfigFromUI();
       const tailCfg = collectGlobalTailMessagesConfigFromUI();
-      extension_settings18[extensionName].tool_call_config = toolCfg;
-      extension_settings18[extensionName].tail_messages_config = tailCfg;
-      saveSettingsDebounced10();
+      extension_settings19[extensionName].tool_call_config = toolCfg;
+      extension_settings19[extensionName].tail_messages_config = tailCfg;
+      saveSettingsDebounced11();
       console.log(`st-chatu8: \u5168\u5C40 Tool/Tail \u63D2\u4EF6\u914D\u7F6E\u5DF2\u4FDD\u5B58 (ToolCall: ${toolCfg.enabled}, TailMsg: ${tailCfg.enabled})`);
     };
     if (immediate === true) {
@@ -25438,25 +27132,25 @@ function bindUIEvents() {
     const val = Math.min(5, Math.max(0, parseInt(historyDepthSlider.val(), 10) || 0));
     historyDepthSlider.val(val);
     historyDepthValue.val(val);
-    extension_settings18[extensionName].llm_history_depth = val;
-    saveSettingsDebounced10();
+    extension_settings19[extensionName].llm_history_depth = val;
+    saveSettingsDebounced11();
   });
   historyDepthValue.on("input", () => {
     const val = Math.min(5, Math.max(0, parseInt(historyDepthValue.val(), 10) || 0));
     historyDepthSlider.val(val);
     historyDepthValue.val(val);
-    extension_settings18[extensionName].llm_history_depth = val;
-    saveSettingsDebounced10();
+    extension_settings19[extensionName].llm_history_depth = val;
+    saveSettingsDebounced11();
   });
   retryCountSlider.on("input", () => {
     retryCountValue.val(retryCountSlider.val());
-    extension_settings18[extensionName].llm_retry_count = parseInt(retryCountSlider.val(), 10);
-    saveSettingsDebounced10();
+    extension_settings19[extensionName].llm_retry_count = parseInt(retryCountSlider.val(), 10);
+    saveSettingsDebounced11();
   });
   retryCountValue.on("input", () => {
     retryCountSlider.val(retryCountValue.val());
-    extension_settings18[extensionName].llm_retry_count = parseInt(retryCountValue.val(), 10);
-    saveSettingsDebounced10();
+    extension_settings19[extensionName].llm_retry_count = parseInt(retryCountValue.val(), 10);
+    saveSettingsDebounced11();
   });
   populateRequestTypeSelects();
   bindRequestTypeSelectEvents();
@@ -25470,12 +27164,12 @@ function bindUIEvents() {
     }
   });
   $("#ch-tagthink_echo").on("change", function() {
-    extension_settings18[extensionName].tagthinkEcho = $(this).prop("checked") ? "true" : "false";
-    saveSettingsDebounced10();
+    extension_settings19[extensionName].tagthinkEcho = $(this).prop("checked") ? "true" : "false";
+    saveSettingsDebounced11();
   });
   $("#ch-history_keep_image_tag").on("change", function() {
-    extension_settings18[extensionName].historyKeepImageTag = $(this).prop("checked");
-    saveSettingsDebounced10();
+    extension_settings19[extensionName].historyKeepImageTag = $(this).prop("checked");
+    saveSettingsDebounced11();
   });
 }
 function registerEventListeners() {
@@ -25509,16 +27203,16 @@ function loadInitialData() {
   loadTestContextProfiles();
   loadRequestTypeProfiles(true);
   loadGlobalToolAndTailSettingsToUI();
-  const rawHistoryDepth = extension_settings18[extensionName].llm_history_depth ?? 0;
+  const rawHistoryDepth = extension_settings19[extensionName].llm_history_depth ?? 0;
   const historyDepth = Math.min(5, Math.max(0, parseInt(rawHistoryDepth, 10) || 0));
-  extension_settings18[extensionName].llm_history_depth = historyDepth;
+  extension_settings19[extensionName].llm_history_depth = historyDepth;
   historyDepthSlider.val(historyDepth);
   historyDepthValue.val(historyDepth);
-  const tagthinkEcho = String(extension_settings18[extensionName].tagthinkEcho) === "true";
+  const tagthinkEcho = String(extension_settings19[extensionName].tagthinkEcho) === "true";
   $("#ch-tagthink_echo").prop("checked", tagthinkEcho);
-  const historyKeepImageTag = extension_settings18[extensionName].historyKeepImageTag === true;
+  const historyKeepImageTag = extension_settings19[extensionName].historyKeepImageTag === true;
   $("#ch-history_keep_image_tag").prop("checked", historyKeepImageTag);
-  const retryCount = extension_settings18[extensionName].llm_retry_count ?? 0;
+  const retryCount = extension_settings19[extensionName].llm_retry_count ?? 0;
   retryCountSlider.val(retryCount);
   retryCountValue.val(retryCount);
 }
@@ -26469,7 +28163,7 @@ function replacePlaceholder2(obj, placeholder, value, replacedSet) {
   return obj;
 }
 function getCurrentOutfitPreset() {
-  const settings3 = extension_settings20[extensionName];
+  const settings3 = extension_settings21[extensionName];
   const presetId = settings3.outfitPresetId;
   if (!presetId || !settings3.outfitPresets[presetId]) {
     return null;
@@ -26498,7 +28192,7 @@ function buildOutfitText(preset) {
   return text;
 }
 function getImageTags2() {
-  const settings3 = extension_settings20[extensionName];
+  const settings3 = extension_settings21[extensionName];
   const startTag = settings3?.startTag || "image###";
   const endTag = settings3?.endTag || "###";
   return { startTag, endTag };
@@ -26830,7 +28524,7 @@ async function handleOutfitImagePromptGenerate(userRequirement, userImages = [])
   console.log("[outfitImagePromptGen] Starting outfit image prompt generation...");
   toastr.info("\u6B63\u5728\u751F\u6210\u670D\u88C5\u56FE\u7247\u63D0\u793A\u8BCD...");
   try {
-    const settings3 = extension_settings20[extensionName];
+    const settings3 = extension_settings21[extensionName];
     const currentPreset = getCurrentOutfitPreset();
     if (!currentPreset) {
       toastr.error("\u8BF7\u5148\u9009\u62E9\u4E00\u4E2A\u670D\u88C5\u9884\u8BBE");
@@ -26889,7 +28583,7 @@ async function handleOutfitImagePromptGenerate(userRequirement, userImages = [])
     const preset = settings3.outfitPresets[currentPreset.id];
     if (preset) {
       preset.photoPrompt = result.prompt;
-      saveSettingsDebounced12();
+      saveSettingsDebounced13();
       const photoPromptElement = document.getElementById("outfit_photo_prompt");
       if (photoPromptElement) {
         photoPromptElement.value = result.prompt;
@@ -27090,7 +28784,7 @@ function extractOutfitTags(message) {
   return result;
 }
 function getCurrentOutfitPreset2() {
-  const settings3 = extension_settings21[extensionName];
+  const settings3 = extension_settings22[extensionName];
   const presetId = settings3.outfitPresetId;
   if (!presetId || !settings3.outfitPresets[presetId]) {
     return null;
@@ -27122,7 +28816,7 @@ async function handleOutfitPromptModify(userRequirement, userImages = []) {
   console.log("[outfitPromptModify] Starting outfit prompt modify request...");
   toastr.info("\u6B63\u5728\u5904\u7406\u670D\u88C5\u63D0\u793A\u8BCD\u4FEE\u6539\u8BF7\u6C42...");
   try {
-    const settings3 = extension_settings21[extensionName];
+    const settings3 = extension_settings22[extensionName];
     const currentPreset = getCurrentOutfitPreset2();
     if (!currentPreset) {
       toastr.error("\u8BF7\u5148\u9009\u62E9\u4E00\u4E2A\u670D\u88C5\u9884\u8BBE");
@@ -27181,7 +28875,7 @@ async function handleOutfitPromptModify(userRequirement, userImages = []) {
   }
 }
 async function updateOutfitPresetFromLLM(presetId, newData) {
-  const settings3 = extension_settings21[extensionName];
+  const settings3 = extension_settings22[extensionName];
   const preset = settings3.outfitPresets[presetId];
   if (!preset) {
     toastr.error("\u627E\u4E0D\u5230\u6307\u5B9A\u7684\u670D\u88C5\u9884\u8BBE");
@@ -27228,7 +28922,7 @@ async function updateOutfitPresetFromLLM(presetId, newData) {
       preset[field] = newData[field];
     }
   }
-  saveSettingsDebounced13();
+  saveSettingsDebounced14();
   const outfitTab = $("#st-chatu8-tab-character");
   if (outfitTab.length) {
     loadOutfitPreset();
@@ -27360,738 +29054,6 @@ var init_bulkSelectControls = __esm({
   }
 });
 
-// utils/settings/presetGroupManager.js
-
-function ensureStore(settings3, scope) {
-  if (!settings3.presetGroups || typeof settings3.presetGroups !== "object") {
-    settings3.presetGroups = {};
-  }
-  if (!Array.isArray(settings3.presetGroups[scope])) {
-    settings3.presetGroups[scope] = [];
-  }
-  return settings3.presetGroups[scope];
-}
-function getGroups(settings3, scope) {
-  return ensureStore(settings3, scope);
-}
-function createGroup(settings3, scope, name) {
-  const groups = ensureStore(settings3, scope);
-  const trimmed = String(name || "").trim();
-  if (!trimmed) return null;
-  if (groups.some((g) => g.name === trimmed)) return null;
-  const group = {
-    id: `g_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`,
-    name: trimmed,
-    members: []
-  };
-  groups.push(group);
-  saveSettingsDebounced14();
-  return group;
-}
-function renameGroup(settings3, scope, groupId, newName) {
-  const groups = ensureStore(settings3, scope);
-  const trimmed = String(newName || "").trim();
-  if (!trimmed) return false;
-  const group = groups.find((g) => g.id === groupId);
-  if (!group) return false;
-  if (groups.some((g) => g.id !== groupId && g.name === trimmed)) return false;
-  group.name = trimmed;
-  saveSettingsDebounced14();
-  return true;
-}
-function deleteGroup(settings3, scope, groupId) {
-  const groups = ensureStore(settings3, scope);
-  const index = groups.findIndex((g) => g.id === groupId);
-  if (index === -1) return false;
-  groups.splice(index, 1);
-  saveSettingsDebounced14();
-  return true;
-}
-function moveGroup(settings3, scope, groupId, delta) {
-  const groups = ensureStore(settings3, scope);
-  const from = groups.findIndex((g) => g.id === groupId);
-  if (from === -1) return false;
-  const to = from + delta;
-  if (to < 0 || to >= groups.length) return false;
-  [groups[from], groups[to]] = [groups[to], groups[from]];
-  saveSettingsDebounced14();
-  return true;
-}
-function getGroupsOf(settings3, scope, itemName) {
-  return ensureStore(settings3, scope).filter((g) => g.members.includes(itemName)).map((g) => g.id);
-}
-function toggleMembership(settings3, scope, groupId, itemName, on) {
-  const group = ensureStore(settings3, scope).find((g) => g.id === groupId);
-  if (!group) return;
-  const index = group.members.indexOf(itemName);
-  if (on && index === -1) {
-    group.members.push(itemName);
-  } else if (!on && index !== -1) {
-    group.members.splice(index, 1);
-  } else {
-    return;
-  }
-  saveSettingsDebounced14();
-}
-function filterByGroup(names, settings3, scope, groupId) {
-  if (!groupId) return names;
-  const groups = ensureStore(settings3, scope);
-  if (groupId === UNGROUPED) {
-    const grouped = new Set(groups.flatMap((g) => g.members));
-    return names.filter((name) => !grouped.has(name));
-  }
-  const group = groups.find((g) => g.id === groupId);
-  if (!group) return names;
-  const members = new Set(group.members);
-  return names.filter((name) => members.has(name));
-}
-function renameMember(settings3, scope, oldName, newName) {
-  let changed = false;
-  for (const group of ensureStore(settings3, scope)) {
-    const index = group.members.indexOf(oldName);
-    if (index !== -1) {
-      if (group.members.includes(newName)) {
-        group.members.splice(index, 1);
-      } else {
-        group.members[index] = newName;
-      }
-      changed = true;
-    }
-  }
-  if (changed) saveSettingsDebounced14();
-}
-function removeMember(settings3, scope, itemName) {
-  let changed = false;
-  for (const group of ensureStore(settings3, scope)) {
-    const index = group.members.indexOf(itemName);
-    if (index !== -1) {
-      group.members.splice(index, 1);
-      changed = true;
-    }
-  }
-  if (changed) saveSettingsDebounced14();
-}
-function countMembers(group, allNames) {
-  const existing = new Set(allNames);
-  return group.members.reduce((sum, name) => sum + (existing.has(name) ? 1 : 0), 0);
-}
-function resolveHost(anchor) {
-  return anchor.closest(".st-chatu8-workflow-viz-backdrop") || document.getElementById("st-chatu8-settings") || document.body;
-}
-function positionPanel(panel, trigger) {
-  const rect = trigger.getBoundingClientRect();
-  const gap = 6;
-  panel.style.visibility = "hidden";
-  panel.style.top = "0px";
-  panel.style.left = "0px";
-  const panelRect = panel.getBoundingClientRect();
-  let top = rect.bottom + gap;
-  if (top + panelRect.height > window.innerHeight - 8) {
-    const flipped = rect.top - gap - panelRect.height;
-    top = flipped >= 8 ? flipped : Math.max(8, window.innerHeight - panelRect.height - 8);
-  }
-  let left = rect.left;
-  if (left + panelRect.width > window.innerWidth - 8) {
-    left = Math.max(8, window.innerWidth - panelRect.width - 8);
-  }
-  panel.style.top = `${top}px`;
-  panel.style.left = `${left}px`;
-  panel.style.visibility = "";
-}
-function createFloatingPanel({ trigger, className, onOpen }) {
-  const panel = document.createElement("div");
-  panel.className = className;
-  panel.style.display = "none";
-  panel.addEventListener("click", (e) => e.stopPropagation());
-  let open = false;
-  const reposition = () => {
-    if (open) positionPanel(panel, trigger);
-  };
-  const onDocClick = (e) => {
-    if (!open) return;
-    if (panel.contains(e.target) || trigger.contains(e.target)) return;
-    api.close();
-  };
-  const onKeyDown = (e) => {
-    if (open && e.key === "Escape") {
-      e.stopPropagation();
-      api.close();
-    }
-  };
-  const api = {
-    el: panel,
-    isOpen: () => open,
-    open() {
-      if (open) return;
-      if (!panel.parentNode) resolveHost(trigger).appendChild(panel);
-      if (onOpen) onOpen(panel);
-      panel.style.display = "";
-      open = true;
-      trigger.classList.add("open");
-      positionPanel(panel, trigger);
-      document.addEventListener("click", onDocClick, true);
-      window.addEventListener("resize", reposition);
-      window.addEventListener("scroll", reposition, true);
-      document.addEventListener("keydown", onKeyDown, true);
-    },
-    close() {
-      if (!open) return;
-      open = false;
-      panel.style.display = "none";
-      trigger.classList.remove("open");
-      document.removeEventListener("click", onDocClick, true);
-      window.removeEventListener("resize", reposition);
-      window.removeEventListener("scroll", reposition, true);
-      document.removeEventListener("keydown", onKeyDown, true);
-    },
-    toggle() {
-      open ? api.close() : api.open();
-    },
-    destroy() {
-      api.close();
-      panel.remove();
-    }
-  };
-  return api;
-}
-async function promptInput(message, defaultValue = "") {
-  const promise = stylInput(message, defaultValue);
-  const backdrops = document.querySelectorAll(".st-chatu8-confirm-backdrop");
-  const latest = backdrops[backdrops.length - 1];
-  if (latest) latest.style.zIndex = "100000";
-  return promise;
-}
-function createGroupDropdown(config) {
-  const { container, insertBefore, settings: settings3, scope, getAllNames, onFilterChange } = config;
-  let currentGroupId = null;
-  const trigger = document.createElement("div");
-  trigger.className = "st-chatu8-group-dropdown-trigger";
-  trigger.innerHTML = `
-        <i class="fa-solid fa-tags"></i>
-        <span class="st-chatu8-group-dropdown-label">\u5168\u90E8</span>
-        <span class="st-chatu8-group-dropdown-count">0</span>
-        <i class="fa-solid fa-chevron-down st-chatu8-group-dropdown-arrow"></i>
-    `;
-  if (insertBefore) {
-    container.insertBefore(trigger, insertBefore);
-  } else {
-    container.appendChild(trigger);
-  }
-  const labelEl = trigger.querySelector(".st-chatu8-group-dropdown-label");
-  const countEl = trigger.querySelector(".st-chatu8-group-dropdown-count");
-  const panel = createFloatingPanel({
-    trigger,
-    className: "st-chatu8-group-dropdown-panel",
-    onOpen: () => renderPanel2()
-  });
-  let panelQuery = "";
-  function currentLabel() {
-    if (!currentGroupId) return "\u5168\u90E8";
-    if (currentGroupId === UNGROUPED) return "\u672A\u5206\u7EC4";
-    const group = getGroups(settings3, scope).find((g) => g.id === currentGroupId);
-    return group ? group.name : "\u5168\u90E8";
-  }
-  function refreshTrigger() {
-    const allNames = getAllNames();
-    labelEl.textContent = currentLabel();
-    countEl.textContent = filterByGroup(allNames, settings3, scope, currentGroupId).length;
-    trigger.classList.toggle("active", !!currentGroupId);
-  }
-  function makeRow({ id, name, count, isActive }) {
-    const row = document.createElement("div");
-    row.className = "st-chatu8-group-dropdown-item" + (isActive ? " active" : "");
-    row.innerHTML = `
-            <span class="st-chatu8-group-dropdown-check">${isActive ? '<i class="fa-solid fa-check"></i>' : ""}</span>
-            <span class="st-chatu8-group-dropdown-name"></span>
-            <span class="st-chatu8-group-dropdown-count">${count}</span>
-        `;
-    row.querySelector(".st-chatu8-group-dropdown-name").textContent = name;
-    row.onclick = () => {
-      currentGroupId = id;
-      refreshTrigger();
-      panel.close();
-      if (onFilterChange) onFilterChange(id);
-    };
-    return row;
-  }
-  function renderPanel2() {
-    const allNames = getAllNames();
-    const groups = getGroups(settings3, scope);
-    panel.el.innerHTML = "";
-    if (groups.length > 6) {
-      const searchWrap = document.createElement("div");
-      searchWrap.className = "st-chatu8-group-dropdown-search";
-      const input = document.createElement("input");
-      input.type = "text";
-      input.placeholder = "\u7B5B\u9009\u5206\u7EC4...";
-      input.value = panelQuery;
-      input.oninput = (e) => {
-        panelQuery = e.target.value.toLowerCase();
-        renderPanel2();
-        const next = panel.el.querySelector(".st-chatu8-group-dropdown-search input");
-        if (next) {
-          next.focus();
-          next.setSelectionRange(next.value.length, next.value.length);
-        }
-      };
-      searchWrap.appendChild(input);
-      panel.el.appendChild(searchWrap);
-    } else {
-      panelQuery = "";
-    }
-    const list = document.createElement("div");
-    list.className = "st-chatu8-group-dropdown-list";
-    list.appendChild(makeRow({
-      id: null,
-      name: "\u5168\u90E8",
-      count: allNames.length,
-      isActive: !currentGroupId
-    }));
-    list.appendChild(makeRow({
-      id: UNGROUPED,
-      name: "\u672A\u5206\u7EC4",
-      count: filterByGroup(allNames, settings3, scope, UNGROUPED).length,
-      isActive: currentGroupId === UNGROUPED
-    }));
-    const visible = panelQuery ? groups.filter((g) => g.name.toLowerCase().includes(panelQuery)) : groups;
-    if (visible.length > 0) {
-      const divider = document.createElement("div");
-      divider.className = "st-chatu8-group-dropdown-divider";
-      list.appendChild(divider);
-      for (const group of visible) {
-        list.appendChild(makeRow({
-          id: group.id,
-          name: group.name,
-          count: countMembers(group, allNames),
-          isActive: currentGroupId === group.id
-        }));
-      }
-    } else if (groups.length === 0) {
-      const empty = document.createElement("div");
-      empty.className = "st-chatu8-group-dropdown-empty";
-      empty.textContent = "\u8FD8\u6CA1\u6709\u5206\u7EC4";
-      list.appendChild(empty);
-    }
-    panel.el.appendChild(list);
-  }
-  trigger.onclick = (e) => {
-    e.stopPropagation();
-    panel.toggle();
-  };
-  refreshTrigger();
-  return {
-    refresh: refreshTrigger,
-    destroy: () => {
-      panel.destroy();
-      trigger.remove();
-    },
-    getCurrentGroupId: () => currentGroupId,
-    /**
-     * 分组在别处被改动后调用（典型场景：管理面板删掉了正在筛选的那个分组）。
-     *
-     * 刻意不在这里触发 onFilterChange：调用方通常紧接着就要重渲染，
-     * 由它自己读一次 getCurrentGroupId 再渲染，避免渲染两遍打架。
-     *
-     * @returns {boolean} 筛选是否被重置回「全部」
-     */
-    syncAfterGroupChange() {
-      let reset = false;
-      if (currentGroupId && currentGroupId !== UNGROUPED) {
-        const exists = getGroups(settings3, scope).some((g) => g.id === currentGroupId);
-        if (!exists) {
-          currentGroupId = null;
-          reset = true;
-        }
-      }
-      refreshTrigger();
-      return reset;
-    }
-  };
-}
-function createGroupTagButton(config) {
-  const { settings: settings3, scope, itemName, onChanged } = config;
-  const btn = document.createElement("button");
-  btn.className = "st-chatu8-preset-action-btn";
-  btn.title = "\u52A0\u5165 / \u9000\u51FA\u5206\u7EC4";
-  btn.innerHTML = '<i class="fa-solid fa-tag"></i>';
-  const panel = createFloatingPanel({
-    trigger: btn,
-    className: "st-chatu8-group-tag-panel",
-    onOpen: () => renderPanel2()
-  });
-  function renderPanel2() {
-    const groups = getGroups(settings3, scope);
-    panel.el.innerHTML = "";
-    const header = document.createElement("div");
-    header.className = "st-chatu8-group-tag-header";
-    header.textContent = itemName;
-    panel.el.appendChild(header);
-    const list = document.createElement("div");
-    list.className = "st-chatu8-group-tag-list";
-    if (groups.length === 0) {
-      const empty = document.createElement("div");
-      empty.className = "st-chatu8-group-dropdown-empty";
-      empty.textContent = "\u8FD8\u6CA1\u6709\u5206\u7EC4\uFF0C\u5148\u65B0\u5EFA\u4E00\u4E2A\u5427";
-      list.appendChild(empty);
-    } else {
-      const mine = new Set(getGroupsOf(settings3, scope, itemName));
-      for (const group of groups) {
-        const row = document.createElement("label");
-        row.className = "st-chatu8-group-tag-row";
-        const checkbox = document.createElement("input");
-        checkbox.type = "checkbox";
-        checkbox.checked = mine.has(group.id);
-        checkbox.onchange = () => {
-          toggleMembership(settings3, scope, group.id, itemName, checkbox.checked);
-          if (onChanged) onChanged();
-        };
-        const name = document.createElement("span");
-        name.className = "st-chatu8-group-tag-name";
-        name.textContent = group.name;
-        row.appendChild(checkbox);
-        row.appendChild(name);
-        list.appendChild(row);
-      }
-    }
-    panel.el.appendChild(list);
-    const create = document.createElement("div");
-    create.className = "st-chatu8-group-dropdown-item manage";
-    create.innerHTML = '<i class="fa-solid fa-plus"></i><span>\u65B0\u5EFA\u5206\u7EC4\u2026</span>';
-    create.onclick = async () => {
-      const name = await promptInput("\u8BF7\u8F93\u5165\u65B0\u5206\u7EC4\u540D\u79F0\uFF1A", "");
-      if (name === false) return;
-      const group = createGroup(settings3, scope, name);
-      if (!group) {
-        showToast("\u5206\u7EC4\u540D\u79F0\u4E3A\u7A7A\u6216\u5DF2\u5B58\u5728", "warning");
-        return;
-      }
-      toggleMembership(settings3, scope, group.id, itemName, true);
-      if (panel.isOpen()) {
-        renderPanel2();
-        positionPanel(panel.el, btn);
-      } else {
-        panel.open();
-      }
-      if (onChanged) onChanged();
-    };
-    panel.el.appendChild(create);
-  }
-  btn.onclick = (e) => {
-    e.stopPropagation();
-    panel.toggle();
-  };
-  return btn;
-}
-function createGroupManageButton(config) {
-  const { container, insertBefore, settings: settings3, scope, getAllNames, onChanged } = config;
-  const btn = document.createElement("div");
-  btn.className = "st-chatu8-group-manage-trigger";
-  btn.title = "\u65B0\u5EFA / \u6539\u540D / \u6392\u5E8F\u5206\u7EC4\uFF0C\u6279\u91CF\u5B89\u6392\u6210\u5458";
-  btn.innerHTML = `
-        <i class="fa-solid fa-folder-tree"></i>
-        <span>\u5206\u7EC4</span>
-        <span class="st-chatu8-group-dropdown-count">0</span>
-    `;
-  if (insertBefore) {
-    container.insertBefore(btn, insertBefore);
-  } else {
-    container.appendChild(btn);
-  }
-  const countEl = btn.querySelector(".st-chatu8-group-dropdown-count");
-  function refresh() {
-    countEl.textContent = getGroups(settings3, scope).length;
-  }
-  btn.onclick = async () => {
-    await showGroupManagePanel({ settings: settings3, scope, getAllNames, onChanged });
-    refresh();
-  };
-  refresh();
-  return {
-    refresh,
-    destroy: () => btn.remove()
-  };
-}
-function showGroupManagePanel(config) {
-  const { settings: settings3, scope, getAllNames, onChanged } = config;
-  return new Promise((resolve) => {
-    const parent = document.getElementById("st-chatu8-settings") || document.body;
-    const backdrop = document.createElement("div");
-    backdrop.className = "st-chatu8-confirm-backdrop";
-    backdrop.style.zIndex = "99999";
-    const box = document.createElement("div");
-    box.className = "st-chatu8-confirm-box st-chatu8-group-manage-box";
-    const title = document.createElement("p");
-    title.className = "st-chatu8-confirm-message";
-    title.textContent = "\u5206\u7EC4\u7BA1\u7406";
-    box.appendChild(title);
-    const panes = document.createElement("div");
-    panes.className = "st-chatu8-group-panes";
-    const leftPane = document.createElement("div");
-    leftPane.className = "st-chatu8-group-pane-left";
-    const rightPane = document.createElement("div");
-    rightPane.className = "st-chatu8-group-pane-right";
-    panes.appendChild(leftPane);
-    panes.appendChild(rightPane);
-    box.appendChild(panes);
-    let dirty = false;
-    let selectedGroupId = null;
-    let memberQuery = "";
-    function renderLeft() {
-      const allNames = getAllNames();
-      const groups = getGroups(settings3, scope);
-      leftPane.innerHTML = "";
-      const head = document.createElement("div");
-      head.className = "st-chatu8-group-pane-title";
-      head.textContent = "\u5206\u7EC4";
-      leftPane.appendChild(head);
-      const list = document.createElement("div");
-      list.className = "st-chatu8-group-manage-list";
-      if (groups.length === 0) {
-        const empty = document.createElement("div");
-        empty.className = "st-chatu8-group-dropdown-empty";
-        empty.textContent = "\u8FD8\u6CA1\u6709\u5206\u7EC4\uFF0C\u70B9\u4E0B\u9762\u7684\u300C\u65B0\u5EFA\u5206\u7EC4\u300D\u5F00\u59CB";
-        list.appendChild(empty);
-      }
-      groups.forEach((group, index) => {
-        const row = document.createElement("div");
-        row.className = "st-chatu8-group-manage-row" + (group.id === selectedGroupId ? " active" : "");
-        const name = document.createElement("span");
-        name.className = "st-chatu8-group-manage-name";
-        name.textContent = group.name;
-        row.onclick = () => {
-          if (selectedGroupId === group.id) return;
-          selectedGroupId = group.id;
-          memberQuery = "";
-          renderLeft();
-          renderRight();
-        };
-        const count = document.createElement("span");
-        count.className = "st-chatu8-group-dropdown-count";
-        count.textContent = countMembers(group, allNames);
-        const upBtn = document.createElement("button");
-        upBtn.className = "st-chatu8-group-manage-btn";
-        upBtn.title = "\u4E0A\u79FB";
-        upBtn.disabled = index === 0;
-        upBtn.innerHTML = '<i class="fa-solid fa-chevron-up"></i>';
-        upBtn.onclick = (e) => {
-          e.stopPropagation();
-          if (!moveGroup(settings3, scope, group.id, -1)) return;
-          dirty = true;
-          renderLeft();
-        };
-        const downBtn = document.createElement("button");
-        downBtn.className = "st-chatu8-group-manage-btn";
-        downBtn.title = "\u4E0B\u79FB";
-        downBtn.disabled = index === groups.length - 1;
-        downBtn.innerHTML = '<i class="fa-solid fa-chevron-down"></i>';
-        downBtn.onclick = (e) => {
-          e.stopPropagation();
-          if (!moveGroup(settings3, scope, group.id, 1)) return;
-          dirty = true;
-          renderLeft();
-        };
-        const renameBtn = document.createElement("button");
-        renameBtn.className = "st-chatu8-group-manage-btn";
-        renameBtn.title = "\u91CD\u547D\u540D";
-        renameBtn.innerHTML = '<i class="fa-solid fa-pen-nib"></i>';
-        renameBtn.onclick = async (e) => {
-          e.stopPropagation();
-          const newName = await promptInput(`\u91CD\u547D\u540D\u5206\u7EC4\u300C${group.name}\u300D\uFF1A`, group.name);
-          if (newName === false || newName === group.name) return;
-          if (!renameGroup(settings3, scope, group.id, newName)) {
-            showToast("\u5206\u7EC4\u540D\u79F0\u4E3A\u7A7A\u6216\u5DF2\u5B58\u5728", "warning");
-            return;
-          }
-          dirty = true;
-          renderLeft();
-          if (selectedGroupId === group.id) renderRight();
-        };
-        const deleteBtn = document.createElement("button");
-        deleteBtn.className = "st-chatu8-group-manage-btn danger";
-        deleteBtn.title = "\u5220\u9664\u5206\u7EC4";
-        deleteBtn.innerHTML = '<i class="fa-solid fa-trash"></i>';
-        deleteBtn.onclick = async (e) => {
-          e.stopPropagation();
-          const ok = await stylishConfirm(
-            `\u786E\u5B9A\u5220\u9664\u5206\u7EC4\u300C${group.name}\u300D\u5417\uFF1F
-\u53EA\u5220\u9664\u5206\u7EC4\uFF0C\u91CC\u9762\u7684\u6761\u76EE\u4E0D\u4F1A\u88AB\u5220\u9664\u3002`
-          );
-          if (!ok) return;
-          deleteGroup(settings3, scope, group.id);
-          dirty = true;
-          showToast(`\u5DF2\u5220\u9664\u5206\u7EC4\u300C${group.name}\u300D`, "success");
-          if (selectedGroupId === group.id) selectedGroupId = null;
-          renderLeft();
-          renderRight();
-        };
-        row.appendChild(name);
-        row.appendChild(count);
-        row.appendChild(upBtn);
-        row.appendChild(downBtn);
-        row.appendChild(renameBtn);
-        row.appendChild(deleteBtn);
-        list.appendChild(row);
-      });
-      leftPane.appendChild(list);
-      const createBtn = document.createElement("button");
-      createBtn.className = "st-chatu8-btn st-chatu8-group-create-btn";
-      createBtn.innerHTML = '<i class="fa-solid fa-plus"></i> \u65B0\u5EFA\u5206\u7EC4';
-      createBtn.onclick = async () => {
-        const name = await promptInput("\u8BF7\u8F93\u5165\u65B0\u5206\u7EC4\u540D\u79F0\uFF1A", "");
-        if (name === false) return;
-        const group = createGroup(settings3, scope, name);
-        if (!group) {
-          showToast("\u5206\u7EC4\u540D\u79F0\u4E3A\u7A7A\u6216\u5DF2\u5B58\u5728", "warning");
-          return;
-        }
-        dirty = true;
-        selectedGroupId = group.id;
-        memberQuery = "";
-        renderLeft();
-        renderRight();
-      };
-      leftPane.appendChild(createBtn);
-    }
-    function renderMemberList(listEl, footerEl, group) {
-      const allNames = getAllNames();
-      const mine = new Set(group.members);
-      const visible = memberQuery ? allNames.filter((name) => name.toLowerCase().includes(memberQuery)) : allNames;
-      listEl.innerHTML = "";
-      if (visible.length === 0) {
-        const empty = document.createElement("div");
-        empty.className = "st-chatu8-group-dropdown-empty";
-        empty.textContent = allNames.length === 0 ? "\u8FD8\u6CA1\u6709\u53EF\u7528\u7684\u6761\u76EE" : "\u6CA1\u6709\u5339\u914D\u7684\u6761\u76EE";
-        listEl.appendChild(empty);
-      }
-      for (const name of visible) {
-        const row = document.createElement("label");
-        row.className = "st-chatu8-group-tag-row";
-        const checkbox = document.createElement("input");
-        checkbox.type = "checkbox";
-        checkbox.checked = mine.has(name);
-        checkbox.onchange = () => {
-          toggleMembership(settings3, scope, group.id, name, checkbox.checked);
-          dirty = true;
-          refreshCounts(footerEl, group);
-        };
-        const label = document.createElement("span");
-        label.className = "st-chatu8-group-tag-name";
-        label.textContent = name;
-        row.appendChild(checkbox);
-        row.appendChild(label);
-        listEl.appendChild(row);
-      }
-      refreshCounts(footerEl, group);
-    }
-    function refreshCounts(footerEl, group) {
-      const allNames = getAllNames();
-      const stat = footerEl.querySelector(".st-chatu8-group-member-stat");
-      if (stat) {
-        stat.textContent = `\u5DF2\u9009 ${countMembers(group, allNames)} / ${allNames.length}`;
-      }
-      const activeCount = leftPane.querySelector(
-        ".st-chatu8-group-manage-row.active .st-chatu8-group-dropdown-count"
-      );
-      if (activeCount) {
-        activeCount.textContent = countMembers(group, allNames);
-      }
-    }
-    function renderRight() {
-      rightPane.innerHTML = "";
-      const groups = getGroups(settings3, scope);
-      const group = groups.find((g) => g.id === selectedGroupId);
-      if (!group) {
-        const empty = document.createElement("div");
-        empty.className = "st-chatu8-group-pane-hint";
-        empty.innerHTML = `
-                    <i class="fa-solid fa-hand-point-left"></i>
-                    <span>${groups.length === 0 ? "\u5148\u65B0\u5EFA\u4E00\u4E2A\u5206\u7EC4" : "\u9009\u62E9\u5DE6\u8FB9\u7684\u5206\u7EC4\u6765\u5B89\u6392\u6210\u5458"}</span>
-                `;
-        rightPane.appendChild(empty);
-        return;
-      }
-      const head = document.createElement("div");
-      head.className = "st-chatu8-group-pane-title";
-      head.textContent = `\u300C${group.name}\u300D\u7684\u6210\u5458`;
-      rightPane.appendChild(head);
-      const search = document.createElement("input");
-      search.type = "text";
-      search.className = "st-chatu8-group-dropdown-search";
-      search.placeholder = "\u641C\u7D22\u6761\u76EE...";
-      search.value = memberQuery;
-      rightPane.appendChild(search);
-      const list = document.createElement("div");
-      list.className = "st-chatu8-group-member-list";
-      rightPane.appendChild(list);
-      const footer = document.createElement("div");
-      footer.className = "st-chatu8-group-member-footer";
-      const stat = document.createElement("span");
-      stat.className = "st-chatu8-group-member-stat";
-      footer.appendChild(stat);
-      const selectAll = document.createElement("button");
-      selectAll.className = "st-chatu8-group-member-action";
-      selectAll.textContent = "\u5168\u9009\u53EF\u89C1";
-      selectAll.onclick = () => {
-        const names = visibleNames();
-        for (const name of names) {
-          toggleMembership(settings3, scope, group.id, name, true);
-        }
-        dirty = true;
-        renderMemberList(list, footer, group);
-      };
-      const clearAll2 = document.createElement("button");
-      clearAll2.className = "st-chatu8-group-member-action";
-      clearAll2.textContent = "\u6E05\u7A7A\u53EF\u89C1";
-      clearAll2.onclick = () => {
-        const names = visibleNames();
-        for (const name of names) {
-          toggleMembership(settings3, scope, group.id, name, false);
-        }
-        dirty = true;
-        renderMemberList(list, footer, group);
-      };
-      footer.appendChild(selectAll);
-      footer.appendChild(clearAll2);
-      rightPane.appendChild(footer);
-      function visibleNames() {
-        const allNames = getAllNames();
-        return memberQuery ? allNames.filter((name) => name.toLowerCase().includes(memberQuery)) : allNames;
-      }
-      search.oninput = (e) => {
-        memberQuery = e.target.value.toLowerCase();
-        renderMemberList(list, footer, group);
-      };
-      renderMemberList(list, footer, group);
-    }
-    const buttons = document.createElement("div");
-    buttons.className = "st-chatu8-confirm-buttons";
-    const closeBtn = document.createElement("button");
-    closeBtn.className = "st-chatu8-btn";
-    closeBtn.textContent = "\u5173\u95ED";
-    closeBtn.onclick = () => {
-      parent.removeChild(backdrop);
-      if (dirty && onChanged) onChanged();
-      resolve();
-    };
-    buttons.appendChild(closeBtn);
-    box.appendChild(buttons);
-    backdrop.appendChild(box);
-    parent.appendChild(backdrop);
-    const initial = getGroups(settings3, scope);
-    if (initial.length > 0) selectedGroupId = initial[0].id;
-    renderLeft();
-    renderRight();
-    closeBtn.focus();
-  });
-}
-var UNGROUPED;
-var init_presetGroupManager = __esm({
-  "utils/settings/presetGroupManager.js"() {
-    init_ui_common();
-    UNGROUPED = "__ungrouped__";
-  }
-});
-
 // utils/settings/presetSearchMatcher.js
 function flattenFieldValue(value) {
   if (typeof value === "string") return value;
@@ -28169,7 +29131,7 @@ var init_presetSearchMatcher = __esm({
 
 
 async function showCharacterVisualSelector(onSelect) {
-  const settings3 = extension_settings22[extensionName];
+  const settings3 = extension_settings23[extensionName];
   await showGenericVisualSelector({
     type: "character",
     title: "\u9009\u62E9\u89D2\u8272\u9884\u8BBE",
@@ -28188,7 +29150,7 @@ async function showCharacterVisualSelector(onSelect) {
   });
 }
 async function showOutfitVisualSelector(onSelect) {
-  const settings3 = extension_settings22[extensionName];
+  const settings3 = extension_settings23[extensionName];
   await showGenericVisualSelector({
     type: "outfit",
     title: "\u9009\u62E9\u670D\u88C5\u9884\u8BBE",
@@ -28996,7 +29958,7 @@ var init_novelaiTokenCalculator = __esm({
 
 
 function setupOutfitControls(container) {
-  const settings3 = extension_settings23[extensionName];
+  const settings3 = extension_settings24[extensionName];
   loadOutfitPresetList();
   container.find("#outfit_preset_id").on("change", loadOutfitPreset);
   container.find("#outfit_new").on("click", createNewOutfitPreset);
@@ -29019,7 +29981,7 @@ function setupOutfitControls(container) {
   });
   container.find("#outfit_photo_upload_input").on("change", handleOutfitPhotoUpload);
   container.find("#outfit_send_photo").on("change", function() {
-    const settings4 = extension_settings23[extensionName];
+    const settings4 = extension_settings24[extensionName];
     const presetId = settings4.outfitPresetId;
     if (presetId && settings4.outfitPresets[presetId]) {
       settings4.outfitPresets[presetId].sendPhoto = this.checked;
@@ -29031,7 +29993,7 @@ function setupOutfitControls(container) {
   loadOutfitPreset();
 }
 function loadOutfitPresetList() {
-  const settings3 = extension_settings23[extensionName];
+  const settings3 = extension_settings24[extensionName];
   const select = document.getElementById("outfit_preset_id");
   if (!select) return;
   select.innerHTML = "";
@@ -29044,7 +30006,7 @@ function loadOutfitPresetList() {
   select.value = settings3.outfitPresetId;
 }
 function loadOutfitPreset() {
-  const settings3 = extension_settings23[extensionName];
+  const settings3 = extension_settings24[extensionName];
   const select = document.getElementById("outfit_preset_id");
   if (!select) return;
   const newPresetId = select.value;
@@ -29078,7 +30040,7 @@ function loadOutfitPreset() {
   saveSettingsDebounced16();
 }
 function loadOutfitPresetData(presetId) {
-  const settings3 = extension_settings23[extensionName];
+  const settings3 = extension_settings24[extensionName];
   const preset = settings3.outfitPresets[presetId];
   if (!preset) return;
   const fields = ["nameCN", "nameEN", "upperBody", "upperBodyBack", "fullBody", "fullBodyBack"];
@@ -29098,7 +30060,7 @@ function loadOutfitPresetData(presetId) {
   debouncedUpdateOutfitTokenCounts();
 }
 function updateOutfitPreset() {
-  const settings3 = extension_settings23[extensionName];
+  const settings3 = extension_settings24[extensionName];
   const presetId = settings3.outfitPresetId;
   if (!presetId || !settings3.outfitPresets[presetId]) {
     toastr.warning('\u6CA1\u6709\u6D3B\u52A8\u7684\u670D\u88C5\u9884\u8BBE\u53EF\u4FDD\u5B58\u3002\u8BF7\u5148"\u53E6\u5B58\u4E3A"\u4E00\u4E2A\u65B0\u9884\u8BBE\u3002');
@@ -29113,7 +30075,7 @@ function saveOutfitPresetAs() {
   const defaultName = cardPrefix || "";
   stylInput("\u8BF7\u8F93\u5165\u65B0\u670D\u88C5\u9884\u8BBE\u7684\u540D\u79F0", defaultName).then((result) => {
     if (result && result.trim() !== "") {
-      const settings3 = extension_settings23[extensionName];
+      const settings3 = extension_settings24[extensionName];
       saveCurrentOutfitData(result);
       settings3.outfitPresetId = result;
       loadOutfitPresetList();
@@ -29127,7 +30089,7 @@ function createNewOutfitPreset() {
   const defaultName = cardPrefix || "";
   stylInput("\u8BF7\u8F93\u5165\u65B0\u670D\u88C5\u9884\u8BBE\u7684\u540D\u79F0", defaultName).then((result) => {
     if (result && result.trim() !== "") {
-      const settings3 = extension_settings23[extensionName];
+      const settings3 = extension_settings24[extensionName];
       if (settings3.outfitPresets[result]) {
         alert(`\u670D\u88C5\u9884\u8BBE "${result}" \u5DF2\u5B58\u5728\uFF0C\u8BF7\u4F7F\u7528\u5176\u4ED6\u540D\u79F0\u3002`);
         return;
@@ -29154,7 +30116,7 @@ function createNewOutfitPreset() {
   });
 }
 function renameOutfitPreset() {
-  const settings3 = extension_settings23[extensionName];
+  const settings3 = extension_settings24[extensionName];
   const currentName = settings3.outfitPresetId;
   if (!currentName || !settings3.outfitPresets[currentName]) {
     alert("\u6CA1\u6709\u6D3B\u52A8\u7684\u670D\u88C5\u9884\u8BBE\u53EF\u91CD\u547D\u540D\u3002");
@@ -29187,7 +30149,7 @@ function renameOutfitPreset() {
   });
 }
 function saveCurrentOutfitData(presetId) {
-  const settings3 = extension_settings23[extensionName];
+  const settings3 = extension_settings24[extensionName];
   const preset = {};
   const fields = ["nameCN", "nameEN", "upperBody", "upperBodyBack", "fullBody", "fullBodyBack"];
   fields.forEach((field) => {
@@ -29210,7 +30172,7 @@ function saveCurrentOutfitData(presetId) {
   saveSettingsDebounced16();
 }
 function deleteOutfitPreset() {
-  const settings3 = extension_settings23[extensionName];
+  const settings3 = extension_settings24[extensionName];
   const presetId = document.getElementById("outfit_preset_id")?.value;
   if (presetId === "\u9ED8\u8BA4\u670D\u88C5") {
     alert("\u9ED8\u8BA4\u9884\u8BBE\u4E0D\u80FD\u5220\u9664");
@@ -29227,7 +30189,7 @@ function deleteOutfitPreset() {
   });
 }
 async function exportOutfitPreset() {
-  const settings3 = extension_settings23[extensionName];
+  const settings3 = extension_settings24[extensionName];
   const presetId = settings3.outfitPresetId;
   const preset = settings3.outfitPresets[presetId];
   if (!preset) {
@@ -29268,7 +30230,7 @@ async function exportOutfitPreset() {
   URL.revokeObjectURL(url);
 }
 async function exportAllOutfitPresets() {
-  const settings3 = extension_settings23[extensionName];
+  const settings3 = extension_settings24[extensionName];
   if (!settings3.outfitPresets || Object.keys(settings3.outfitPresets).length === 0) {
     alert("\u6CA1\u6709\u670D\u88C5\u9884\u8BBE\u53EF\u5BFC\u51FA\u3002");
     return;
@@ -29339,7 +30301,7 @@ async function exportAllOutfitPresets() {
   URL.revokeObjectURL(url);
 }
 function importOutfitPreset() {
-  const settings3 = extension_settings23[extensionName];
+  const settings3 = extension_settings24[extensionName];
   const input = document.createElement("input");
   input.type = "file";
   input.accept = ".json";
@@ -29429,7 +30391,7 @@ function bindOutfitFieldListeners() {
     const element = document.getElementById(`outfit_${field}`);
     if (element) {
       $(element).on("input", function() {
-        const settings3 = extension_settings23[extensionName];
+        const settings3 = extension_settings24[extensionName];
         const presetName = settings3.outfitPresetId;
         const warning = $(this).closest(".st-chatu8-field-col").find(".st-chatu8-unsaved-warning");
         $(warning).hide();
@@ -29598,7 +30560,7 @@ async function loadOutfitPhoto(preset) {
   }
 }
 async function handleOutfitPhotoGenerate() {
-  const settings3 = extension_settings23[extensionName];
+  const settings3 = extension_settings24[extensionName];
   const presetId = settings3.outfitPresetId;
   const preset = settings3.outfitPresets[presetId];
   if (!preset) {
@@ -29666,7 +30628,7 @@ function handleOutfitPhotoGeneratePrompt() {
 async function handleOutfitPhotoUpload(event) {
   const input = event.target;
   if (!input.files || !input.files[0]) return;
-  const settings3 = extension_settings23[extensionName];
+  const settings3 = extension_settings24[extensionName];
   const presetId = settings3.outfitPresetId;
   const preset = settings3.outfitPresets[presetId];
   if (!preset) {
@@ -29907,7 +30869,7 @@ async function translateOutfitPhotoPrompt() {
   }
 }
 async function showOutfitImageViewer(imageIds, initialIndex) {
-  const settings3 = extension_settings23[extensionName];
+  const settings3 = extension_settings24[extensionName];
   const presetId = settings3.outfitPresetId;
   const preset = settings3.outfitPresets[presetId];
   if (!imageIds || imageIds.length === 0) {
@@ -30302,7 +31264,7 @@ function applyInjectionTemplate(templateStr, dataMap) {
   return resultLines.join("\n");
 }
 function ensureInjectionTemplatesInit() {
-  const settings3 = extension_settings24[extensionName];
+  const settings3 = extension_settings25[extensionName];
   if (!settings3) return;
   let modified = false;
   if (!settings3.injectionTemplates || typeof settings3.injectionTemplates !== "object") {
@@ -30336,7 +31298,7 @@ function ensureInjectionTemplatesInit() {
 }
 function getActiveInjectionTemplates() {
   ensureInjectionTemplatesInit();
-  const settings3 = extension_settings24[extensionName];
+  const settings3 = extension_settings25[extensionName];
   const defaults = SYSTEM_INJECTION_TEMPLATES["\u9ED8\u8BA4\u65B9\u6848"];
   const currentId = settings3?.injectionTemplates?.currentPresetId || "\u9ED8\u8BA4\u65B9\u6848";
   const preset = settings3?.injectionTemplates?.presets?.[currentId] || {};
@@ -30367,7 +31329,7 @@ function readTemplatesFromUI(container) {
 }
 function updateInjectionTemplateUI(container) {
   ensureInjectionTemplatesInit();
-  const settings3 = extension_settings24[extensionName];
+  const settings3 = extension_settings25[extensionName];
   if (!settings3?.injectionTemplates) return;
   const presets = settings3.injectionTemplates.presets;
   const currentId = settings3.injectionTemplates.currentPresetId || "\u9ED8\u8BA4\u65B9\u6848";
@@ -30414,7 +31376,7 @@ function renderInjectionTemplateLivePreview(container) {
 }
 function exportCurrentInjectionTemplate(container) {
   ensureInjectionTemplatesInit();
-  const injTpl = extension_settings24[extensionName]?.injectionTemplates;
+  const injTpl = extension_settings25[extensionName]?.injectionTemplates;
   const currentId = injTpl?.currentPresetId || "\u9ED8\u8BA4\u65B9\u6848";
   const currentData = readTemplatesFromUI(container);
   const exportData = {
@@ -30438,7 +31400,7 @@ function exportCurrentInjectionTemplate(container) {
 }
 function exportAllInjectionTemplates(container) {
   ensureInjectionTemplatesInit();
-  const injTpl = extension_settings24[extensionName]?.injectionTemplates;
+  const injTpl = extension_settings25[extensionName]?.injectionTemplates;
   if (!injTpl?.presets || Object.keys(injTpl.presets).length === 0) {
     toastr.warning("\u6CA1\u6709\u53EF\u5BFC\u51FA\u7684\u6CE8\u5165\u6A21\u677F\u65B9\u6848");
     return;
@@ -30502,7 +31464,7 @@ function importInjectionTemplatePreset(container) {
           presetsToImport = parsed;
         }
         ensureInjectionTemplatesInit();
-        const injTpl = extension_settings24[extensionName].injectionTemplates;
+        const injTpl = extension_settings25[extensionName].injectionTemplates;
         let importedCount = 0;
         let lastImportedId = null;
         for (const [rawName, rawPreset] of Object.entries(presetsToImport)) {
@@ -30588,13 +31550,13 @@ function setupInjectionTemplateControls(container) {
   });
   container.find("#injection_template_preset_id").off("change.injTpl").on("change.injTpl", function() {
     ensureInjectionTemplatesInit();
-    extension_settings24[extensionName].injectionTemplates.currentPresetId = $(this).val();
+    extension_settings25[extensionName].injectionTemplates.currentPresetId = $(this).val();
     saveSettingsDebounced17();
     updateInjectionTemplateUI(container);
   });
   container.find("#injection_template_update").off("click.injTpl").on("click.injTpl", function() {
     ensureInjectionTemplatesInit();
-    const injTpl = extension_settings24[extensionName].injectionTemplates;
+    const injTpl = extension_settings25[extensionName].injectionTemplates;
     const currentId = injTpl.currentPresetId || "\u9ED8\u8BA4\u65B9\u6848";
     injTpl.presets[currentId] = readTemplatesFromUI(container);
     saveSettingsDebounced17();
@@ -30604,7 +31566,7 @@ function setupInjectionTemplateControls(container) {
     stylInput("\u8BF7\u8F93\u5165\u65B0\u7684\u63D0\u793A\u8BCD\u6CE8\u5165\u6A21\u677F\u65B9\u6848\u540D\u79F0").then((newName) => {
       if (!newName || !newName.trim()) return;
       ensureInjectionTemplatesInit();
-      const injTpl = extension_settings24[extensionName].injectionTemplates;
+      const injTpl = extension_settings25[extensionName].injectionTemplates;
       const id = newName.trim();
       if (injTpl.presets[id]) {
         toastr.error(`\u65B9\u6848\u300C${id}\u300D\u5DF2\u5B58\u5728`);
@@ -30621,7 +31583,7 @@ function setupInjectionTemplateControls(container) {
     stylInput("\u8BF7\u8F93\u5165\u53E6\u5B58\u4E3A\u7684\u65B0\u65B9\u6848\u540D\u79F0").then((newName) => {
       if (!newName || !newName.trim()) return;
       ensureInjectionTemplatesInit();
-      const injTpl = extension_settings24[extensionName].injectionTemplates;
+      const injTpl = extension_settings25[extensionName].injectionTemplates;
       const id = newName.trim();
       if (injTpl.presets[id]) {
         toastr.error(`\u65B9\u6848\u300C${id}\u300D\u5DF2\u5B58\u5728`);
@@ -30636,7 +31598,7 @@ function setupInjectionTemplateControls(container) {
   });
   container.find("#injection_template_rename").off("click.injTpl").on("click.injTpl", function() {
     ensureInjectionTemplatesInit();
-    const injTpl = extension_settings24[extensionName].injectionTemplates;
+    const injTpl = extension_settings25[extensionName].injectionTemplates;
     const oldId = injTpl.currentPresetId || "\u9ED8\u8BA4\u65B9\u6848";
     if (SYSTEM_PRESET_IDS.includes(oldId)) {
       toastr.warning(`\u7CFB\u7EDF\u9884\u7F6E\u65B9\u6848\u300C${oldId}\u300D\u4E0D\u53EF\u91CD\u547D\u540D`);
@@ -30669,7 +31631,7 @@ function setupInjectionTemplateControls(container) {
   });
   container.find("#injection_template_reset").off("click.injTpl").on("click.injTpl", function() {
     ensureInjectionTemplatesInit();
-    const injTpl = extension_settings24[extensionName].injectionTemplates;
+    const injTpl = extension_settings25[extensionName].injectionTemplates;
     const currentId = injTpl.currentPresetId || "\u9ED8\u8BA4\u65B9\u6848";
     stylishConfirm(`\u662F\u5426\u786E\u5B9A\u628A\u65B9\u6848\u300C${currentId}\u300D\u6062\u590D\u4E3A\u9ED8\u8BA4\u5185\u5BB9`).then((confirmed) => {
       if (!confirmed) return;
@@ -30682,7 +31644,7 @@ function setupInjectionTemplateControls(container) {
   });
   container.find("#injection_template_delete").off("click.injTpl").on("click.injTpl", function() {
     ensureInjectionTemplatesInit();
-    const injTpl = extension_settings24[extensionName].injectionTemplates;
+    const injTpl = extension_settings25[extensionName].injectionTemplates;
     const currentId = injTpl.currentPresetId || "\u9ED8\u8BA4\u65B9\u6848";
     if (SYSTEM_PRESET_IDS.includes(currentId)) {
       toastr.warning(`\u7CFB\u7EDF\u9884\u7F6E\u65B9\u6848\u300C${currentId}\u300D\u4E0D\u53EF\u5220\u9664`);
@@ -30941,7 +31903,7 @@ function getTriggeredCharacterName(character, triggerText) {
   return null;
 }
 function inspectCharacterListTrigger(triggerText) {
-  const settings3 = extension_settings25[extensionName] || {};
+  const settings3 = extension_settings26[extensionName] || {};
   const enablePresetId = settings3.characterEnablePresetId || "";
   const enablePreset = settings3.characterEnablePresets?.[enablePresetId];
   if (!enablePreset || !Array.isArray(enablePreset.characters)) {
@@ -30979,7 +31941,7 @@ function inspectCharacterListTrigger(triggerText) {
   };
 }
 function generateCharacterListText(triggerText = null) {
-  const settings3 = extension_settings25[extensionName];
+  const settings3 = extension_settings26[extensionName];
   const enablePresetId = settings3.characterEnablePresetId;
   const enablePreset = settings3.characterEnablePresets?.[enablePresetId];
   if (!enablePreset || !Array.isArray(enablePreset.characters) || enablePreset.characters.length === 0) {
@@ -31030,7 +31992,7 @@ function generateCharacterListText(triggerText = null) {
   return characterList.length > 0 ? characterList.join("\n\n") : "\uFF08\u6682\u65E0\u88AB\u89E6\u53D1\u7684\u89D2\u8272\uFF09";
 }
 function generateOutfitEnableListText() {
-  const settings3 = extension_settings25[extensionName];
+  const settings3 = extension_settings26[extensionName];
   const enablePresetId = settings3.outfitEnablePresetId;
   const enablePreset = settings3.outfitEnablePresets?.[enablePresetId];
   if (!enablePreset || !Array.isArray(enablePreset.outfits) || enablePreset.outfits.length === 0) {
@@ -31052,7 +32014,7 @@ function generateOutfitEnableListText() {
   return outfitList.join("\n\n");
 }
 function generateCommonCharacterListText() {
-  const settings3 = extension_settings25[extensionName];
+  const settings3 = extension_settings26[extensionName];
   const enablePresetId = settings3.characterCommonPresetId;
   const enablePreset = settings3.characterCommonPresets?.[enablePresetId];
   if (!enablePreset || !Array.isArray(enablePreset.characters) || enablePreset.characters.length === 0) {
@@ -31076,7 +32038,7 @@ function generateCommonCharacterListText() {
 }
 async function getEnabledCharacterImages(triggerText = null) {
   const { getConfigImage: getConfigImage2 } = await Promise.resolve().then(() => (init_configDatabase(), configDatabase_exports));
-  const settings3 = extension_settings25[extensionName];
+  const settings3 = extension_settings26[extensionName];
   const enablePresetId = settings3.characterEnablePresetId;
   const enablePreset = settings3.characterEnablePresets?.[enablePresetId];
   if (!enablePreset || !Array.isArray(enablePreset.characters) || enablePreset.characters.length === 0) {
@@ -31155,7 +32117,7 @@ async function getEnabledCharacterImages(triggerText = null) {
 }
 async function getEnabledOutfitImages() {
   const { getConfigImage: getConfigImage2 } = await Promise.resolve().then(() => (init_configDatabase(), configDatabase_exports));
-  const settings3 = extension_settings25[extensionName];
+  const settings3 = extension_settings26[extensionName];
   const enablePresetId = settings3.outfitEnablePresetId;
   const enablePreset = settings3.outfitEnablePresets?.[enablePresetId];
   if (!enablePreset || !Array.isArray(enablePreset.outfits) || enablePreset.outfits.length === 0) {
@@ -31192,7 +32154,7 @@ async function getEnabledOutfitImages() {
 }
 async function getCommonCharacterImages() {
   const { getConfigImage: getConfigImage2 } = await Promise.resolve().then(() => (init_configDatabase(), configDatabase_exports));
-  const settings3 = extension_settings25[extensionName];
+  const settings3 = extension_settings26[extensionName];
   const enablePresetId = settings3.characterCommonPresetId;
   const enablePreset = settings3.characterCommonPresets?.[enablePresetId];
   if (!enablePreset || !Array.isArray(enablePreset.characters) || enablePreset.characters.length === 0) {
@@ -31230,7 +32192,7 @@ async function getCommonCharacterImages() {
 }
 function setupWorldBookEventListener() {
   eventSource12.on(event_types2.WORLDINFO_ENTRIES_LOADED, (data) => {
-    const settings3 = extension_settings25[extensionName];
+    const settings3 = extension_settings26[extensionName];
     const characterListText = generateCharacterListText();
     const outfitEnableListText = generateOutfitEnableListText();
     const commonCharacterListText = generateCommonCharacterListText();
@@ -31519,7 +32481,7 @@ function extractCharacterAndOutfitTags(message) {
   };
 }
 function getCurrentCharacterPreset() {
-  const settings3 = extension_settings26[extensionName];
+  const settings3 = extension_settings27[extensionName];
   const presetId = settings3.characterPresetId;
   if (!presetId || !settings3.characterPresets[presetId]) {
     return null;
@@ -31566,7 +32528,7 @@ async function handleCharacterPromptModify(userRequirement, userImages = []) {
   toastr.info("[characterPromptModify] \u6B63\u5728\u5904\u7406\u89D2\u8272\u63D0\u793A\u8BCD\u4FEE\u6539\u8BF7\u6C42...");
   try {
     const context = getContext7();
-    const settings3 = extension_settings26[extensionName];
+    const settings3 = extension_settings27[extensionName];
     const currentPreset = getCurrentCharacterPreset();
     if (!currentPreset) {
       toastr.error("\u8BF7\u5148\u9009\u62E9\u4E00\u4E2A\u89D2\u8272\u9884\u8BBE");
@@ -31663,7 +32625,7 @@ async function handleCharacterPromptModify(userRequirement, userImages = []) {
   }
 }
 async function updateCharacterPresetFromLLM(presetId, newData) {
-  const settings3 = extension_settings26[extensionName];
+  const settings3 = extension_settings27[extensionName];
   const preset = settings3.characterPresets[presetId];
   if (!preset) {
     toastr.error("\u627E\u4E0D\u5230\u6307\u5B9A\u7684\u89D2\u8272\u9884\u8BBE");
@@ -31714,7 +32676,7 @@ async function updateCharacterPresetFromLLM(presetId, newData) {
   console.log(`[characterPromptModify] \u5DF2\u66F4\u65B0\u89D2\u8272\u9884\u8BBE "${presetId}"`);
 }
 async function updateOutfitPresetsFromLLM(outfitsData) {
-  const settings3 = extension_settings26[extensionName];
+  const settings3 = extension_settings27[extensionName];
   const stContext = getContext7();
   const cardPrefix = stContext?.name2 ? `[${stContext.name2}]` : "";
   const outfitFieldLabels = {
@@ -31830,7 +32792,7 @@ var init_characterPromptModify = __esm({
 
 
 function getImageTags3() {
-  const settings3 = extension_settings27[extensionName];
+  const settings3 = extension_settings28[extensionName];
   const startTag = settings3?.startTag || "image###";
   const endTag = settings3?.endTag || "###";
   return { startTag, endTag };
@@ -31872,7 +32834,7 @@ function LLM_CHAR_DISPLAY(prompt2, options = {}) {
   });
 }
 function getCurrentCharacterPreset2() {
-  const settings3 = extension_settings27[extensionName];
+  const settings3 = extension_settings28[extensionName];
   const presetId = settings3.characterPresetId;
   if (!presetId || !settings3.characterPresets[presetId]) {
     return null;
@@ -31915,7 +32877,7 @@ function buildCharacterText2(preset) {
   return text;
 }
 function buildOutfitsText(preset) {
-  const settings3 = extension_settings27[extensionName];
+  const settings3 = extension_settings28[extensionName];
   const outfitNames = preset.data.outfits || [];
   if (outfitNames.length === 0) {
     return "<\u670D\u88C5\u5217\u8868>\n(\u65E0\u670D\u88C5)\n</\u670D\u88C5\u5217\u8868>";
@@ -32283,7 +33245,7 @@ async function handleImagePromptGenerate(userRequirement, userImages = []) {
   console.log("[imagePromptGen] Starting image prompt generation...");
   toastr.info("\u6B63\u5728\u751F\u6210\u56FE\u7247\u63D0\u793A\u8BCD...");
   try {
-    const settings3 = extension_settings27[extensionName];
+    const settings3 = extension_settings28[extensionName];
     const currentPreset = getCurrentCharacterPreset2();
     if (!currentPreset) {
       toastr.error("\u8BF7\u5148\u9009\u62E9\u4E00\u4E2A\u89D2\u8272\u9884\u8BBE");
@@ -32379,7 +33341,7 @@ var init_imagePromptGen = __esm({
 
 
 function setupCharacterControls(container) {
-  const settings3 = extension_settings28[extensionName];
+  const settings3 = extension_settings29[extensionName];
   loadCharacterPresetList();
   container.find("#character_preset_id").on("change", loadCharacterPreset);
   container.find("#character_new").on("click", createNewCharacterPreset);
@@ -32425,7 +33387,7 @@ function setupCharacterControls(container) {
     }
   });
   container.find("#char_photo_description").on("input", function() {
-    const settings4 = extension_settings28[extensionName];
+    const settings4 = extension_settings29[extensionName];
     const preset = settings4.characterPresets?.[settings4.characterPresetId];
     if (!preset) return;
     normalizeCharacterPreset(preset);
@@ -32436,7 +33398,7 @@ function setupCharacterControls(container) {
     }
   });
   container.find("#char_audio_description").on("input", function() {
-    const settings4 = extension_settings28[extensionName];
+    const settings4 = extension_settings29[extensionName];
     const preset = settings4.characterPresets?.[settings4.characterPresetId];
     if (!preset) return;
     normalizeCharacterPreset(preset);
@@ -32449,14 +33411,14 @@ function setupCharacterControls(container) {
   container.find("#char_audio_upload").on("click", () => document.getElementById("char_audio_upload_input")?.click());
   container.find("#char_audio_upload_input").on("change", handleCharacterAudioUpload);
   container.find("#char_send_audio").on("change", function() {
-    const preset = extension_settings28[extensionName].characterPresets?.[extension_settings28[extensionName].characterPresetId];
+    const preset = extension_settings29[extensionName].characterPresets?.[extension_settings29[extensionName].characterPresetId];
     if (preset) {
       preset.sendAudio = this.checked;
       saveSettingsDebounced21();
     }
   });
   container.find("#char_send_photo").on("change", function() {
-    const settings4 = extension_settings28[extensionName];
+    const settings4 = extension_settings29[extensionName];
     const presetId = settings4.characterPresetId;
     if (presetId && settings4.characterPresets[presetId]) {
       settings4.characterPresets[presetId].sendPhoto = this.checked;
@@ -32468,7 +33430,7 @@ function setupCharacterControls(container) {
   loadCharacterPreset();
 }
 function loadCharacterPresetList() {
-  const settings3 = extension_settings28[extensionName];
+  const settings3 = extension_settings29[extensionName];
   const select = document.getElementById("character_preset_id");
   if (!select) return;
   select.innerHTML = "";
@@ -32484,7 +33446,7 @@ function loadCharacterPresetList() {
   select.value = settings3.characterPresetId;
 }
 function loadCharacterPreset() {
-  const settings3 = extension_settings28[extensionName];
+  const settings3 = extension_settings29[extensionName];
   const select = document.getElementById("character_preset_id");
   if (!select) return;
   const newPresetId = select.value;
@@ -32517,7 +33479,7 @@ function loadCharacterPreset() {
   saveSettingsDebounced21();
 }
 function loadCharacterPresetData(presetId) {
-  const settings3 = extension_settings28[extensionName];
+  const settings3 = extension_settings29[extensionName];
   const preset = settings3.characterPresets[presetId];
   if (!preset) return;
   CHARACTER_FIELDS.forEach((field) => {
@@ -32542,7 +33504,7 @@ function loadCharacterPresetData(presetId) {
   debouncedUpdateTokenCounts();
 }
 function updateCharacterPreset() {
-  const settings3 = extension_settings28[extensionName];
+  const settings3 = extension_settings29[extensionName];
   const presetId = settings3.characterPresetId;
   if (!presetId || !settings3.characterPresets[presetId]) {
     toastr.warning('\u6CA1\u6709\u6D3B\u52A8\u7684\u89D2\u8272\u9884\u8BBE\u53EF\u4FDD\u5B58\u3002\u8BF7\u5148"\u53E6\u5B58\u4E3A"\u4E00\u4E2A\u65B0\u9884\u8BBE\u3002');
@@ -32564,7 +33526,7 @@ function saveCharacterPresetAs() {
   const defaultName = cardPrefix || "";
   stylInput("\u8BF7\u8F93\u5165\u65B0\u89D2\u8272\u9884\u8BBE\u7684\u540D\u79F0", defaultName).then((result) => {
     if (result && result.trim() !== "") {
-      const settings3 = extension_settings28[extensionName];
+      const settings3 = extension_settings29[extensionName];
       saveCurrentCharacterData(result);
       settings3.characterPresetId = result;
       loadCharacterPresetList();
@@ -32578,7 +33540,7 @@ function createNewCharacterPreset() {
   const defaultName = cardPrefix || "";
   stylInput("\u8BF7\u8F93\u5165\u65B0\u89D2\u8272\u9884\u8BBE\u7684\u540D\u79F0", defaultName).then((result) => {
     if (result && result.trim() !== "") {
-      const settings3 = extension_settings28[extensionName];
+      const settings3 = extension_settings29[extensionName];
       if (settings3.characterPresets[result]) {
         alert(`\u89D2\u8272\u9884\u8BBE "${result}" \u5DF2\u5B58\u5728\uFF0C\u8BF7\u4F7F\u7528\u5176\u4ED6\u540D\u79F0\u3002`);
         return;
@@ -32609,7 +33571,7 @@ function createNewCharacterPreset() {
   });
 }
 function renameCharacterPreset() {
-  const settings3 = extension_settings28[extensionName];
+  const settings3 = extension_settings29[extensionName];
   const currentName = settings3.characterPresetId;
   if (!currentName || !settings3.characterPresets[currentName]) {
     alert("\u6CA1\u6709\u6D3B\u52A8\u7684\u89D2\u8272\u9884\u8BBE\u53EF\u91CD\u547D\u540D\u3002");
@@ -32657,7 +33619,7 @@ function renameCharacterPreset() {
   });
 }
 function saveCurrentCharacterData(presetId) {
-  const settings3 = extension_settings28[extensionName];
+  const settings3 = extension_settings29[extensionName];
   const preset = {};
   CHARACTER_FIELDS.forEach((field) => {
     const element = document.getElementById(`char_${field}`);
@@ -32704,7 +33666,7 @@ function saveCurrentCharacterData(presetId) {
   saveSettingsDebounced21();
 }
 function deleteCharacterPreset() {
-  const settings3 = extension_settings28[extensionName];
+  const settings3 = extension_settings29[extensionName];
   const presetId = document.getElementById("character_preset_id")?.value;
   if (presetId === "\u9ED8\u8BA4\u89D2\u8272") {
     alert("\u9ED8\u8BA4\u9884\u8BBE\u4E0D\u80FD\u5220\u9664");
@@ -32737,7 +33699,7 @@ ${preview}
   }
 }
 async function exportCharacterPreset() {
-  const settings3 = extension_settings28[extensionName];
+  const settings3 = extension_settings29[extensionName];
   const presetId = settings3.characterPresetId;
   const preset = settings3.characterPresets[presetId];
   if (!preset) {
@@ -32819,7 +33781,7 @@ async function exportCharacterPreset() {
   URL.revokeObjectURL(url);
 }
 async function exportAllCharacterPresets() {
-  const settings3 = extension_settings28[extensionName];
+  const settings3 = extension_settings29[extensionName];
   if (!settings3.characterPresets || Object.keys(settings3.characterPresets).length === 0) {
     alert("\u6CA1\u6709\u89D2\u8272\u9884\u8BBE\u53EF\u5BFC\u51FA\u3002");
     return;
@@ -32909,7 +33871,7 @@ async function exportAllCharacterPresets() {
   URL.revokeObjectURL(url);
 }
 function importCharacterPreset() {
-  const settings3 = extension_settings28[extensionName];
+  const settings3 = extension_settings29[extensionName];
   const input = document.createElement("input");
   input.type = "file";
   input.accept = ".json";
@@ -33113,7 +34075,7 @@ function bindCharacterFieldListeners() {
     const element = document.getElementById(`char_${field}`);
     if (element) {
       $(element).on("input", function() {
-        const settings3 = extension_settings28[extensionName];
+        const settings3 = extension_settings29[extensionName];
         const presetName = settings3.characterPresetId;
         const warning = $(this).closest(".st-chatu8-field-col").find(".st-chatu8-unsaved-warning");
         $(warning).hide();
@@ -33128,7 +34090,7 @@ function bindCharacterFieldListeners() {
   });
 }
 function loadCharacterOutfitSelector() {
-  const settings3 = extension_settings28[extensionName];
+  const settings3 = extension_settings29[extensionName];
   const select = document.getElementById("char_outfit_selector");
   if (!select) return;
   select.innerHTML = '<option value="">-- \u9009\u62E9\u670D\u88C5 --</option>';
@@ -33158,7 +34120,7 @@ function addOutfitFromSelector() {
   textarea.value = lines.join("\n");
 }
 function checkCharacterOutfitList() {
-  const settings3 = extension_settings28[extensionName];
+  const settings3 = extension_settings29[extensionName];
   const textarea = document.getElementById("char_outfit_list");
   const resultDiv = document.getElementById("char_outfit_check_result");
   const contentDiv = document.getElementById("char_outfit_check_content");
@@ -33416,7 +34378,7 @@ async function loadCharacterAudio(preset) {
   }
 }
 async function handlePhotoGenerate() {
-  const settings3 = extension_settings28[extensionName];
+  const settings3 = extension_settings29[extensionName];
   const presetId = settings3.characterPresetId;
   const preset = settings3.characterPresets[presetId];
   if (!preset) {
@@ -33495,7 +34457,7 @@ function handlePhotoGeneratePrompt() {
 async function handleCharacterPhotoUpload(event) {
   const input = event.target;
   if (!input.files || !input.files[0]) return;
-  const settings3 = extension_settings28[extensionName];
+  const settings3 = extension_settings29[extensionName];
   const presetId = settings3.characterPresetId;
   const preset = settings3.characterPresets[presetId];
   if (!preset) {
@@ -33559,7 +34521,7 @@ async function handleCharacterAudioUpload(event) {
     toastr.warning("\u8BF7\u9009\u62E9\u97F3\u9891\u6587\u4EF6");
     return;
   }
-  const settings3 = extension_settings28[extensionName];
+  const settings3 = extension_settings29[extensionName];
   const preset = settings3.characterPresets?.[settings3.characterPresetId];
   if (!preset) return toastr.warning("\u8BF7\u5148\u9009\u62E9\u4E00\u4E2A\u89D2\u8272\u9884\u8BBE");
   try {
@@ -33725,7 +34687,7 @@ function handlePhotoModifyCharacterPrompt() {
   });
 }
 function handleCharacterData() {
-  const settings3 = extension_settings28[extensionName];
+  const settings3 = extension_settings29[extensionName];
   const presetId = settings3.characterPresetId;
   const preset = settings3.characterPresets[presetId];
   if (!preset) {
@@ -33832,7 +34794,7 @@ function createDataSection(labelText, textareaId, value, placeholder, rows) {
   return section;
 }
 async function showImageViewer(imageIds, initialIndex) {
-  const settings3 = extension_settings28[extensionName];
+  const settings3 = extension_settings29[extensionName];
   const presetId = settings3.characterPresetId;
   const preset = settings3.characterPresets[presetId];
   if (!imageIds || imageIds.length === 0) {
@@ -34400,7 +35362,7 @@ function inspectCharacterPromptTrigger(input) {
     }
   }
   const normalizedName = normalizeName(extractedName);
-  const defaultCharacterSettings2 = extension_settings29[extensionName] || {};
+  const defaultCharacterSettings2 = extension_settings30[extensionName] || {};
   const characterPresets = defaultCharacterSettings2.characterPresets || {};
   const characterEnablePresetId = defaultCharacterSettings2.characterEnablePresetId;
   const characterCommonPresetId = defaultCharacterSettings2.characterCommonPresetId;
@@ -34498,7 +35460,7 @@ function processCharacterPrompt(prompt2) {
     return processMultiCharacterPrompt(prompt2);
   }
   console.log("[CharacterPrompt] \u4F7F\u7528\u975E\u5206\u89D2\u8272\u6A21\u5F0F");
-  const defaultCharacterSettings2 = extension_settings29[extensionName];
+  const defaultCharacterSettings2 = extension_settings30[extensionName];
   console.log("[CharacterPrompt] Processing prompt:", prompt2);
   const characterPresets = defaultCharacterSettings2.characterPresets || {};
   const outfitPresets = defaultCharacterSettings2.outfitPresets || {};
@@ -34749,7 +35711,7 @@ function processMultiCharacterPrompt(prompt2) {
   try {
     const prompt_data = parsePromptStringWithCoordinates(prompt2);
     console.log("[CharacterPrompt] \u89E3\u6790\u540E\u7684 prompt_data:", prompt_data);
-    const defaultCharacterSettings2 = extension_settings29[extensionName];
+    const defaultCharacterSettings2 = extension_settings30[extensionName];
     const characterPresets = defaultCharacterSettings2.characterPresets || {};
     const outfitPresets = defaultCharacterSettings2.outfitPresets || {};
     const characterEnablePresetId = defaultCharacterSettings2.characterEnablePresetId;
@@ -35049,7 +36011,7 @@ function setupCharacterEnableControls(container) {
   loadCharacterSelector();
 }
 function loadCharacterEnablePresetList() {
-  const settings3 = extension_settings30[extensionName];
+  const settings3 = extension_settings31[extensionName];
   const select = document.getElementById("character_enable_preset_id");
   if (!select) return;
   select.innerHTML = "";
@@ -35062,7 +36024,7 @@ function loadCharacterEnablePresetList() {
   select.value = settings3.characterEnablePresetId;
 }
 function loadCharacterEnablePreset() {
-  const settings3 = extension_settings30[extensionName];
+  const settings3 = extension_settings31[extensionName];
   const select = document.getElementById("character_enable_preset_id");
   if (!select) return;
   const presetId = select.value;
@@ -35084,7 +36046,7 @@ function loadCharacterEnablePreset() {
   saveSettingsDebounced22();
 }
 function updateCharacterEnablePreset() {
-  const settings3 = extension_settings30[extensionName];
+  const settings3 = extension_settings31[extensionName];
   const presetId = settings3.characterEnablePresetId;
   if (!presetId || !settings3.characterEnablePresets[presetId]) {
     toastr.warning('\u6CA1\u6709\u6D3B\u52A8\u7684\u89D2\u8272\u542F\u7528\u9884\u8BBE\u53EF\u4FDD\u5B58\u3002\u8BF7\u5148"\u53E6\u5B58\u4E3A"\u4E00\u4E2A\u65B0\u9884\u8BBE\u3002');
@@ -35096,7 +36058,7 @@ function updateCharacterEnablePreset() {
 function saveCharacterEnablePresetAs() {
   stylInput("\u8BF7\u8F93\u5165\u65B0\u89D2\u8272\u542F\u7528\u9884\u8BBE\u7684\u540D\u79F0").then((result) => {
     if (result && result.trim() !== "") {
-      const settings3 = extension_settings30[extensionName];
+      const settings3 = extension_settings31[extensionName];
       saveCurrentCharacterEnableData(result);
       settings3.characterEnablePresetId = result;
       loadCharacterEnablePresetList();
@@ -35107,7 +36069,7 @@ function saveCharacterEnablePresetAs() {
 function createNewCharacterEnablePreset() {
   stylInput("\u8BF7\u8F93\u5165\u65B0\u89D2\u8272\u542F\u7528\u9884\u8BBE\u7684\u540D\u79F0").then((result) => {
     if (result && result.trim() !== "") {
-      const settings3 = extension_settings30[extensionName];
+      const settings3 = extension_settings31[extensionName];
       if (settings3.characterEnablePresets[result]) {
         alert(`\u89D2\u8272\u542F\u7528\u9884\u8BBE "${result}" \u5DF2\u5B58\u5728\uFF0C\u8BF7\u4F7F\u7528\u5176\u4ED6\u540D\u79F0\u3002`);
         return;
@@ -35126,7 +36088,7 @@ function createNewCharacterEnablePreset() {
   });
 }
 function renameCharacterEnablePreset() {
-  const settings3 = extension_settings30[extensionName];
+  const settings3 = extension_settings31[extensionName];
   const currentName = settings3.characterEnablePresetId;
   if (!currentName || !settings3.characterEnablePresets[currentName]) {
     alert("\u6CA1\u6709\u6D3B\u52A8\u7684\u89D2\u8272\u542F\u7528\u9884\u8BBE\u53EF\u91CD\u547D\u540D\u3002");
@@ -35159,7 +36121,7 @@ function renameCharacterEnablePreset() {
   });
 }
 function saveCurrentCharacterEnableData(presetId) {
-  const settings3 = extension_settings30[extensionName];
+  const settings3 = extension_settings31[extensionName];
   const textarea = document.getElementById("character_enable_list");
   if (!textarea) return;
   const characterNames = textarea.value.split("\n").map((line) => line.trim()).filter((line) => line.length > 0);
@@ -35204,7 +36166,7 @@ function escapeTestHtml(value) {
   return String(value ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 }
 function testCharacterTrigger() {
-  const settings3 = extension_settings30[extensionName];
+  const settings3 = extension_settings31[extensionName];
   const input = document.getElementById("character_enable_test_input");
   const resultDiv = document.getElementById("character_enable_test_result");
   const contentDiv = document.getElementById("character_enable_test_content");
@@ -35312,7 +36274,7 @@ function testCharacterTrigger() {
   $(resultDiv).show();
 }
 function testCharacterListTrigger() {
-  const settings3 = extension_settings30[extensionName];
+  const settings3 = extension_settings31[extensionName];
   const input = document.getElementById("character_list_test_input");
   const resultDiv = document.getElementById("character_list_test_result");
   const contentDiv = document.getElementById("character_list_test_content");
@@ -35393,7 +36355,7 @@ function testCharacterListTrigger() {
   $(resultDiv).show();
 }
 function deleteCharacterEnablePreset() {
-  const settings3 = extension_settings30[extensionName];
+  const settings3 = extension_settings31[extensionName];
   const presetId = document.getElementById("character_enable_preset_id")?.value;
   if (presetId === "\u9ED8\u8BA4\u542F\u7528\u5217\u8868") {
     alert("\u9ED8\u8BA4\u9884\u8BBE\u4E0D\u80FD\u5220\u9664");
@@ -35541,7 +36503,7 @@ function remapImportedCharacterMedia(enablePresets, characters, outfits, imageId
   }
 }
 async function exportCharacterEnablePreset() {
-  const settings3 = extension_settings30[extensionName];
+  const settings3 = extension_settings31[extensionName];
   const presetId = settings3.characterEnablePresetId;
   const preset = settings3.characterEnablePresets[presetId];
   if (!preset) {
@@ -35595,7 +36557,7 @@ async function exportCharacterEnablePreset() {
   URL.revokeObjectURL(url);
 }
 async function exportAllCharacterEnablePresets() {
-  const settings3 = extension_settings30[extensionName];
+  const settings3 = extension_settings31[extensionName];
   if (!settings3.characterEnablePresets || Object.keys(settings3.characterEnablePresets).length === 0) {
     alert("\u6CA1\u6709\u89D2\u8272\u542F\u7528\u9884\u8BBE\u53EF\u5BFC\u51FA\u3002");
     return;
@@ -35663,7 +36625,7 @@ async function exportAllCharacterEnablePresets() {
   URL.revokeObjectURL(url);
 }
 function importCharacterEnablePreset() {
-  const settings3 = extension_settings30[extensionName];
+  const settings3 = extension_settings31[extensionName];
   const input = document.createElement("input");
   input.type = "file";
   input.accept = ".json";
@@ -35801,7 +36763,7 @@ function importCharacterEnablePreset() {
   input.click();
 }
 function loadCharacterSelector() {
-  const settings3 = extension_settings30[extensionName];
+  const settings3 = extension_settings31[extensionName];
   const select = document.getElementById("character_enable_selector");
   if (!select) return;
   select.innerHTML = '<option value="">-- \u9009\u62E9\u89D2\u8272 --</option>';
@@ -35831,7 +36793,7 @@ function addCharacterFromSelector() {
   textarea.value = lines.join("\n");
 }
 function checkCharacterList() {
-  const settings3 = extension_settings30[extensionName];
+  const settings3 = extension_settings31[extensionName];
   const textarea = document.getElementById("character_enable_list");
   const resultDiv = document.getElementById("character_enable_check_result");
   const contentDiv = document.getElementById("character_enable_check_content");
@@ -35917,7 +36879,7 @@ function setupOutfitEnableControls(container) {
   loadOutfitEnableSelector();
 }
 function loadOutfitEnablePresetList() {
-  const settings3 = extension_settings31[extensionName];
+  const settings3 = extension_settings32[extensionName];
   const select = document.getElementById("outfit_enable_preset_id");
   if (!select) return;
   select.innerHTML = "";
@@ -35930,7 +36892,7 @@ function loadOutfitEnablePresetList() {
   select.value = settings3.outfitEnablePresetId;
 }
 function loadOutfitEnablePreset() {
-  const settings3 = extension_settings31[extensionName];
+  const settings3 = extension_settings32[extensionName];
   const select = document.getElementById("outfit_enable_preset_id");
   if (!select) return;
   const presetId = select.value;
@@ -35943,7 +36905,7 @@ function loadOutfitEnablePreset() {
   saveSettingsDebounced23();
 }
 function updateOutfitEnablePreset() {
-  const settings3 = extension_settings31[extensionName];
+  const settings3 = extension_settings32[extensionName];
   const presetId = settings3.outfitEnablePresetId;
   if (!presetId || !settings3.outfitEnablePresets[presetId]) {
     toastr.warning('\u6CA1\u6709\u6D3B\u52A8\u7684\u901A\u7528\u670D\u88C5\u5217\u8868\u9884\u8BBE\u53EF\u4FDD\u5B58\u3002\u8BF7\u5148"\u53E6\u5B58\u4E3A"\u4E00\u4E2A\u65B0\u9884\u8BBE\u3002');
@@ -35955,7 +36917,7 @@ function updateOutfitEnablePreset() {
 function saveOutfitEnablePresetAs() {
   stylInput("\u8BF7\u8F93\u5165\u65B0\u901A\u7528\u670D\u88C5\u5217\u8868\u9884\u8BBE\u7684\u540D\u79F0").then((result) => {
     if (result && result.trim() !== "") {
-      const settings3 = extension_settings31[extensionName];
+      const settings3 = extension_settings32[extensionName];
       saveCurrentOutfitEnableData(result);
       settings3.outfitEnablePresetId = result;
       loadOutfitEnablePresetList();
@@ -35966,7 +36928,7 @@ function saveOutfitEnablePresetAs() {
 function createNewOutfitEnablePreset() {
   stylInput("\u8BF7\u8F93\u5165\u65B0\u901A\u7528\u670D\u88C5\u5217\u8868\u9884\u8BBE\u7684\u540D\u79F0").then((result) => {
     if (result && result.trim() !== "") {
-      const settings3 = extension_settings31[extensionName];
+      const settings3 = extension_settings32[extensionName];
       if (settings3.outfitEnablePresets[result]) {
         alert(`\u901A\u7528\u670D\u88C5\u5217\u8868\u9884\u8BBE "${result}" \u5DF2\u5B58\u5728\uFF0C\u8BF7\u4F7F\u7528\u5176\u4ED6\u540D\u79F0\u3002`);
         return;
@@ -35983,7 +36945,7 @@ function createNewOutfitEnablePreset() {
   });
 }
 function renameOutfitEnablePreset() {
-  const settings3 = extension_settings31[extensionName];
+  const settings3 = extension_settings32[extensionName];
   const currentName = settings3.outfitEnablePresetId;
   if (!currentName || !settings3.outfitEnablePresets[currentName]) {
     alert("\u6CA1\u6709\u6D3B\u52A8\u7684\u901A\u7528\u670D\u88C5\u5217\u8868\u9884\u8BBE\u53EF\u91CD\u547D\u540D\u3002");
@@ -36016,7 +36978,7 @@ function renameOutfitEnablePreset() {
   });
 }
 function saveCurrentOutfitEnableData(presetId) {
-  const settings3 = extension_settings31[extensionName];
+  const settings3 = extension_settings32[extensionName];
   const textarea = document.getElementById("outfit_enable_list");
   if (!textarea) return;
   const outfits = textarea.value.split("\n").map((line) => line.trim()).filter((line) => line.length > 0);
@@ -36026,7 +36988,7 @@ function saveCurrentOutfitEnableData(presetId) {
   saveSettingsDebounced23();
 }
 function deleteOutfitEnablePreset() {
-  const settings3 = extension_settings31[extensionName];
+  const settings3 = extension_settings32[extensionName];
   const presetId = document.getElementById("outfit_enable_preset_id")?.value;
   if (presetId === "\u9ED8\u8BA4\u670D\u88C5\u5217\u8868") {
     alert("\u9ED8\u8BA4\u9884\u8BBE\u4E0D\u80FD\u5220\u9664");
@@ -36043,7 +37005,7 @@ function deleteOutfitEnablePreset() {
   });
 }
 async function exportOutfitEnablePreset() {
-  const settings3 = extension_settings31[extensionName];
+  const settings3 = extension_settings32[extensionName];
   const presetId = settings3.outfitEnablePresetId;
   const preset = settings3.outfitEnablePresets[presetId];
   if (!preset) {
@@ -36082,7 +37044,7 @@ async function exportOutfitEnablePreset() {
   URL.revokeObjectURL(url);
 }
 async function exportAllOutfitEnablePresets() {
-  const settings3 = extension_settings31[extensionName];
+  const settings3 = extension_settings32[extensionName];
   if (!settings3.outfitEnablePresets || Object.keys(settings3.outfitEnablePresets).length === 0) {
     alert("\u6CA1\u6709\u901A\u7528\u670D\u88C5\u5217\u8868\u9884\u8BBE\u53EF\u5BFC\u51FA\u3002");
     return;
@@ -36125,7 +37087,7 @@ async function exportAllOutfitEnablePresets() {
   URL.revokeObjectURL(url);
 }
 function importOutfitEnablePreset() {
-  const settings3 = extension_settings31[extensionName];
+  const settings3 = extension_settings32[extensionName];
   const input = document.createElement("input");
   input.type = "file";
   input.accept = ".json";
@@ -36202,7 +37164,7 @@ function importOutfitEnablePreset() {
   input.click();
 }
 function loadOutfitEnableSelector() {
-  const settings3 = extension_settings31[extensionName];
+  const settings3 = extension_settings32[extensionName];
   const select = document.getElementById("outfit_enable_selector");
   if (!select) return;
   select.innerHTML = '<option value="">-- \u9009\u62E9\u670D\u88C5 --</option>';
@@ -36232,7 +37194,7 @@ function addOutfitFromEnableSelector() {
   textarea.value = lines.join("\n");
 }
 function checkOutfitEnableList() {
-  const settings3 = extension_settings31[extensionName];
+  const settings3 = extension_settings32[extensionName];
   const textarea = document.getElementById("outfit_enable_list");
   const resultDiv = document.getElementById("outfit_enable_check_result");
   const contentDiv = document.getElementById("outfit_enable_check_content");
@@ -36310,7 +37272,7 @@ function setupCharacterCommonControls(container) {
   loadCharacterCommonSelector();
 }
 function loadCharacterCommonPresetList() {
-  const settings3 = extension_settings32[extensionName];
+  const settings3 = extension_settings33[extensionName];
   const select = document.getElementById("character_common_preset_id");
   if (!select) return;
   select.innerHTML = "";
@@ -36323,7 +37285,7 @@ function loadCharacterCommonPresetList() {
   select.value = settings3.characterCommonPresetId;
 }
 function loadCharacterCommonPreset() {
-  const settings3 = extension_settings32[extensionName];
+  const settings3 = extension_settings33[extensionName];
   const select = document.getElementById("character_common_preset_id");
   if (!select) return;
   const presetId = select.value;
@@ -36336,7 +37298,7 @@ function loadCharacterCommonPreset() {
   saveSettingsDebounced24();
 }
 function updateCharacterCommonPreset() {
-  const settings3 = extension_settings32[extensionName];
+  const settings3 = extension_settings33[extensionName];
   const presetId = settings3.characterCommonPresetId;
   if (!presetId || !settings3.characterCommonPresets[presetId]) {
     toastr.warning('\u6CA1\u6709\u6D3B\u52A8\u7684\u901A\u7528\u89D2\u8272\u5217\u8868\u9884\u8BBE\u53EF\u4FDD\u5B58\u3002\u8BF7\u5148"\u53E6\u5B58\u4E3A"\u4E00\u4E2A\u65B0\u9884\u8BBE\u3002');
@@ -36348,7 +37310,7 @@ function updateCharacterCommonPreset() {
 function saveCharacterCommonPresetAs() {
   stylInput("\u8BF7\u8F93\u5165\u65B0\u901A\u7528\u89D2\u8272\u5217\u8868\u9884\u8BBE\u7684\u540D\u79F0").then((result) => {
     if (result && result.trim() !== "") {
-      const settings3 = extension_settings32[extensionName];
+      const settings3 = extension_settings33[extensionName];
       saveCurrentCharacterCommonData(result);
       settings3.characterCommonPresetId = result;
       loadCharacterCommonPresetList();
@@ -36359,7 +37321,7 @@ function saveCharacterCommonPresetAs() {
 function createNewCharacterCommonPreset() {
   stylInput("\u8BF7\u8F93\u5165\u65B0\u901A\u7528\u89D2\u8272\u5217\u8868\u9884\u8BBE\u7684\u540D\u79F0").then((result) => {
     if (result && result.trim() !== "") {
-      const settings3 = extension_settings32[extensionName];
+      const settings3 = extension_settings33[extensionName];
       if (settings3.characterCommonPresets[result]) {
         alert(`\u901A\u7528\u89D2\u8272\u5217\u8868\u9884\u8BBE "${result}" \u5DF2\u5B58\u5728\uFF0C\u8BF7\u4F7F\u7528\u5176\u4ED6\u540D\u79F0\u3002`);
         return;
@@ -36376,7 +37338,7 @@ function createNewCharacterCommonPreset() {
   });
 }
 function renameCharacterCommonPreset() {
-  const settings3 = extension_settings32[extensionName];
+  const settings3 = extension_settings33[extensionName];
   const currentName = settings3.characterCommonPresetId;
   if (!currentName || !settings3.characterCommonPresets[currentName]) {
     alert("\u6CA1\u6709\u6D3B\u52A8\u7684\u901A\u7528\u89D2\u8272\u5217\u8868\u9884\u8BBE\u53EF\u91CD\u547D\u540D\u3002");
@@ -36409,7 +37371,7 @@ function renameCharacterCommonPreset() {
   });
 }
 function saveCurrentCharacterCommonData(presetId) {
-  const settings3 = extension_settings32[extensionName];
+  const settings3 = extension_settings33[extensionName];
   const textarea = document.getElementById("character_common_list");
   if (!textarea) return;
   const characters = textarea.value.split("\n").map((line) => line.trim()).filter((line) => line.length > 0);
@@ -36419,7 +37381,7 @@ function saveCurrentCharacterCommonData(presetId) {
   saveSettingsDebounced24();
 }
 function deleteCharacterCommonPreset() {
-  const settings3 = extension_settings32[extensionName];
+  const settings3 = extension_settings33[extensionName];
   const presetId = document.getElementById("character_common_preset_id")?.value;
   if (presetId === "\u9ED8\u8BA4\u901A\u7528\u89D2\u8272\u5217\u8868") {
     alert("\u9ED8\u8BA4\u9884\u8BBE\u4E0D\u80FD\u5220\u9664");
@@ -36436,7 +37398,7 @@ function deleteCharacterCommonPreset() {
   });
 }
 async function exportCharacterCommonPreset() {
-  const settings3 = extension_settings32[extensionName];
+  const settings3 = extension_settings33[extensionName];
   const presetId = settings3.characterCommonPresetId;
   const preset = settings3.characterCommonPresets[presetId];
   if (!preset) {
@@ -36487,7 +37449,7 @@ async function exportCharacterCommonPreset() {
   URL.revokeObjectURL(url);
 }
 async function exportAllCharacterCommonPresets() {
-  const settings3 = extension_settings32[extensionName];
+  const settings3 = extension_settings33[extensionName];
   if (!settings3.characterCommonPresets || Object.keys(settings3.characterCommonPresets).length === 0) {
     alert("\u6CA1\u6709\u901A\u7528\u89D2\u8272\u5217\u8868\u9884\u8BBE\u53EF\u5BFC\u51FA\u3002");
     return;
@@ -36553,7 +37515,7 @@ async function exportAllCharacterCommonPresets() {
   URL.revokeObjectURL(url);
 }
 function importCharacterCommonPreset() {
-  const settings3 = extension_settings32[extensionName];
+  const settings3 = extension_settings33[extensionName];
   const input = document.createElement("input");
   input.type = "file";
   input.accept = ".json";
@@ -36667,7 +37629,7 @@ function importCharacterCommonPreset() {
   input.click();
 }
 function loadCharacterCommonSelector() {
-  const settings3 = extension_settings32[extensionName];
+  const settings3 = extension_settings33[extensionName];
   const select = document.getElementById("character_common_selector");
   if (!select) return;
   select.innerHTML = '<option value="">-- \u9009\u62E9\u89D2\u8272 --</option>';
@@ -36697,7 +37659,7 @@ function addCharacterFromCommonSelector() {
   textarea.value = lines.join("\n");
 }
 function checkCharacterCommonList() {
-  const settings3 = extension_settings32[extensionName];
+  const settings3 = extension_settings33[extensionName];
   const textarea = document.getElementById("character_common_list");
   const resultDiv = document.getElementById("character_common_check_result");
   const contentDiv = document.getElementById("character_common_check_content");
@@ -36771,7 +37733,7 @@ function setupBananaCharacterControls(container) {
   loadBananaCharacterPreset();
 }
 function loadBananaCharacterPresetList() {
-  const settings3 = extension_settings33[extensionName];
+  const settings3 = extension_settings34[extensionName];
   const select = document.getElementById("banana_char_preset_id");
   if (!select) return;
   select.innerHTML = "";
@@ -36784,7 +37746,7 @@ function loadBananaCharacterPresetList() {
   select.value = settings3.bananaCharacterPresetId;
 }
 async function loadBananaCharacterPreset() {
-  const settings3 = extension_settings33[extensionName];
+  const settings3 = extension_settings34[extensionName];
   const select = document.getElementById("banana_char_preset_id");
   if (!select) return;
   const presetId = select.value;
@@ -36826,7 +37788,7 @@ async function loadBananaCharacterPreset() {
   saveSettingsDebounced25();
 }
 function updateBananaCharacterPreset() {
-  const settings3 = extension_settings33[extensionName];
+  const settings3 = extension_settings34[extensionName];
   const presetId = settings3.bananaCharacterPresetId;
   if (!presetId || !settings3.bananaCharacterPresets[presetId]) {
     alert('\u6CA1\u6709\u6D3B\u52A8\u7684 Banana \u89D2\u8272\u9884\u8BBE\u53EF\u4FDD\u5B58\u3002\u8BF7\u5148"\u53E6\u5B58\u4E3A"\u4E00\u4E2A\u65B0\u9884\u8BBE\u3002');
@@ -36842,7 +37804,7 @@ function updateBananaCharacterPreset() {
 function saveBananaCharacterPresetAs() {
   stylInput("\u8BF7\u8F93\u5165\u65B0 Banana \u89D2\u8272\u9884\u8BBE\u7684\u540D\u79F0").then((result) => {
     if (result && result.trim() !== "") {
-      const settings3 = extension_settings33[extensionName];
+      const settings3 = extension_settings34[extensionName];
       saveCurrentBananaCharacterData(result);
       settings3.bananaCharacterPresetId = result;
       loadBananaCharacterPresetList();
@@ -36853,7 +37815,7 @@ function saveBananaCharacterPresetAs() {
 function createNewBananaCharacterPreset() {
   stylInput("\u8BF7\u8F93\u5165\u65B0 Banana \u89D2\u8272\u9884\u8BBE\u7684\u540D\u79F0").then((result) => {
     if (result && result.trim() !== "") {
-      const settings3 = extension_settings33[extensionName];
+      const settings3 = extension_settings34[extensionName];
       if (settings3.bananaCharacterPresets[result]) {
         alert(`Banana \u89D2\u8272\u9884\u8BBE "${result}" \u5DF2\u5B58\u5728\uFF0C\u8BF7\u4F7F\u7528\u5176\u4ED6\u540D\u79F0\u3002`);
         return;
@@ -36874,7 +37836,7 @@ function createNewBananaCharacterPreset() {
   });
 }
 function renameBananaCharacterPreset() {
-  const settings3 = extension_settings33[extensionName];
+  const settings3 = extension_settings34[extensionName];
   const currentName = settings3.bananaCharacterPresetId;
   if (!currentName || !settings3.bananaCharacterPresets[currentName]) {
     alert("\u6CA1\u6709\u6D3B\u52A8\u7684 Banana \u89D2\u8272\u9884\u8BBE\u53EF\u91CD\u547D\u540D\u3002");
@@ -36907,7 +37869,7 @@ function renameBananaCharacterPreset() {
   });
 }
 async function saveCurrentBananaCharacterData(presetId) {
-  const settings3 = extension_settings33[extensionName];
+  const settings3 = extension_settings34[extensionName];
   const existingPreset = settings3.bananaCharacterPresets[presetId];
   const userImgSrc = document.getElementById("banana_char_user_image").src;
   const modelImgSrc = document.getElementById("banana_char_model_image").src;
@@ -36946,7 +37908,7 @@ async function saveCurrentBananaCharacterData(presetId) {
   saveSettingsDebounced25();
 }
 async function deleteBananaCharacterPreset() {
-  const settings3 = extension_settings33[extensionName];
+  const settings3 = extension_settings34[extensionName];
   const presetId = document.getElementById("banana_char_preset_id")?.value;
   if (Object.keys(settings3.bananaCharacterPresets).length <= 1) {
     alert("\u4E0D\u80FD\u5220\u9664\u6700\u540E\u4E00\u4E2A\u9884\u8BBE\u3002");
@@ -37044,7 +38006,7 @@ async function handleAutocomplete(inputEl, resultsEl) {
     return;
   }
   try {
-    const settings3 = extension_settings34[extensionName];
+    const settings3 = extension_settings35[extensionName];
     const startsWith = String(settings3.vocabulary_search_startswith) === "true";
     const limit = parseInt(settings3.vocabulary_search_limit, 10);
     const sortBy = settings3.vocabulary_search_sort;
@@ -37210,7 +38172,7 @@ function matchesSearch(presetName, presetData, keyword, hasNames) {
   return false;
 }
 function filterSelectOptions(select, config, keyword) {
-  const settings3 = extension_settings35[extensionName];
+  const settings3 = extension_settings36[extensionName];
   const presets = settings3[config.dataSource] || {};
   const currentValue = select.value;
   select.innerHTML = "";
@@ -37419,7 +38381,7 @@ function refreshCharacterSettings(container) {
   console.log("[Character] Character settings refreshed");
 }
 function ensureCharacterSettings() {
-  const settings3 = extension_settings36[extensionName];
+  const settings3 = extension_settings37[extensionName];
   if (!settings3.characterPresets) {
     settings3.characterPresets = JSON.parse(JSON.stringify(defaultCharacterSettings.characterPresets));
   }
@@ -37530,7 +38492,7 @@ var init_character = __esm({
 
 function initializeNewlineFixer() {
   eventSource16.on(event_types3.MESSAGE_RECEIVED, async function(id) {
-    if (String(extension_settings37[extensionName].newlineFixEnabled) !== "true") {
+    if (String(extension_settings38[extensionName].newlineFixEnabled) !== "true") {
       return;
     }
     if (!chat2[id] || typeof chat2[id].mes !== "string") {
@@ -37539,11 +38501,11 @@ function initializeNewlineFixer() {
     const originalMessage = chat2[id].mes;
     let newMessage = originalMessage.replaceAll("\n###", "###");
     newMessage = newMessage.replace(/<image>\n*###\n*/g, "<image>image###");
-    const settings3 = extension_settings37[extensionName];
+    const settings3 = extension_settings38[extensionName];
     const startTag = settings3?.startTag || "image###";
     const endTag = settings3?.endTag || "###";
-    const escapeRegExp2 = (string) => string.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-    const tagBlockRegex = new RegExp(`${escapeRegExp2(startTag)}([\\s\\S]*?)${escapeRegExp2(endTag)}`, "g");
+    const escapeRegExp3 = (string) => string.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const tagBlockRegex = new RegExp(`${escapeRegExp3(startTag)}([\\s\\S]*?)${escapeRegExp3(endTag)}`, "g");
     newMessage = newMessage.replace(tagBlockRegex, (match, innerContent) => {
       const sanitizedContent = innerContent.replace(/，/g, ",").replace(/；/g, ";").replace(/：/g, ":");
       return `${startTag}${sanitizedContent}${endTag}`;
@@ -37758,7 +38720,7 @@ async function handleExtractedData(extracted, metadata = {}) {
   if (!confirmed) {
     return;
   }
-  const settings3 = extension_settings37[extensionName];
+  const settings3 = extension_settings38[extensionName];
   const createdCharacters = [];
   const createdOutfits = [];
   const stContext = getContext10();
@@ -38257,13 +39219,13 @@ async function handleCharacterDesignRequest(el) {
       toastr.info("\u5DF2\u53D6\u6D88\u89D2\u8272\u751F\u6210");
       return;
     }
-    let userDemand = popupResult.text || extension_settings38[extensionName]?.defaultCharDemand || "";
+    let userDemand = popupResult.text || extension_settings39[extensionName]?.defaultCharDemand || "";
     const userUploadedImages = popupResult.images || [];
     console.log("[characterGen] User demand:", userDemand);
     console.log("[characterGen] User uploaded images count:", userUploadedImages.length);
     toastr.info("[characterGen] \u6B63\u5728\u5904\u7406\u89D2\u8272/\u670D\u88C5\u8BBE\u8BA1\u8BF7\u6C42...");
     const context = getContext11();
-    const historyDepth = (extension_settings38[extensionName]?.llm_history_depth ?? 2) + 1;
+    const historyDepth = (extension_settings39[extensionName]?.llm_history_depth ?? 2) + 1;
     const contextElements = await getElContext(el, historyDepth);
     if (!contextElements || contextElements.length === 0) {
       toastr.warning("\u672A\u80FD\u83B7\u53D6\u4E0A\u4E0B\u6587\u5185\u5BB9");
@@ -38346,16 +39308,16 @@ async function handleCharacterDesignRequest(el) {
 `;
     }
     updateCombinedPrompt(prompt2, diagnosticText);
-    const isRegexTestMode = extension_settings38[extensionName]?.regexTestMode ?? false;
+    const isRegexTestMode = extension_settings39[extensionName]?.regexTestMode ?? false;
     if (isRegexTestMode) {
       toastr.info("\u{1F9EA} \u6B63\u5219\u6D4B\u8BD5\u6A21\u5F0F\u5DF2\u542F\u7528\uFF1A\u5DF2\u505C\u6B62\u89D2\u8272\u8BBE\u8BA1 LLM \u8BF7\u6C42\uFF0C\u4EC5\u5C55\u793A\u6700\u7EC8 Prompt");
       console.log("[characterGen] \u6B63\u5219\u6D4B\u8BD5\u6A21\u5F0F - LLM \u8BF7\u6C42\u5DF2\u8DF3\u8FC7");
-      extension_settings38[extensionName].regexTestMode = false;
+      extension_settings39[extensionName].regexTestMode = false;
       $("#ch-regex-test-mode").prop("checked", false);
       console.log("[characterGen] \u6B63\u5219\u6D4B\u8BD5\u6A21\u5F0F\u5DF2\u81EA\u52A8\u5173\u95ED\uFF08\u4E00\u6B21\u6027\u89E6\u53D1\uFF09");
       return;
     }
-    const maxRetries = extension_settings38[extensionName]?.llm_retry_count ?? 0;
+    const maxRetries = extension_settings39[extensionName]?.llm_retry_count ?? 0;
     let attempt = 0;
     let extracted = { characters: [], outfits: [] };
     while (attempt <= maxRetries) {
@@ -39464,7 +40426,7 @@ function parseVideosFromPrompt(text) {
     \u6587\u672C\u957F\u5EA6: text.length
   });
   debugContent("parseVideosFromPrompt", "LLM \u539F\u59CB\u8F93\u51FA (\u5904\u7406\u601D\u8003\u540E)", text, 500);
-  const settings3 = extension_settings39[extensionName];
+  const settings3 = extension_settings40[extensionName];
   const startTag = settings3?.startTag || "image###";
   const endTag = settings3?.endTag || "###";
   if (/<video\b/i.test(text)) {
@@ -40180,8 +41142,8 @@ async function handleImageToVideoGen(targetEl, imgElement, button, dialogContext
     if (!el && button) {
       el = button.closest(".mes_text") || button.closest(".mes");
     }
-    const historyDepth = parseInt(extension_settings40[extensionName]?.historyDepth || "3", 10);
-    const keepImageTagInHistory = extension_settings40[extensionName]?.historyKeepImageTag === true;
+    const historyDepth = parseInt(extension_settings41[extensionName]?.historyDepth || "3", 10);
+    const keepImageTagInHistory = extension_settings41[extensionName]?.historyKeepImageTag === true;
     const contextElements = await getElContext(el, historyDepth, { keepImageTagInHistory }) || [];
     const nowtxt = contextElements.length > 0 ? contextElements[contextElements.length - 1] : "";
     const contextWithoutBody = contextElements.slice(0, -1);
@@ -40219,8 +41181,8 @@ async function handleImageToVideoGen(targetEl, imgElement, button, dialogContext
     const outfitEnableListText = generateOutfitEnableListText();
     const commonCharacterListText = generateCommonCharacterListText();
     promt = mergeAdjacentMessages(promt, getMergeOptionsForRequestType("video_gen"));
-    const videoChannel = extension_settings40[extensionName]?.videoChannel || "comfyui";
-    const duration = videoChannel === "runninghub" ? extension_settings40[extensionName]?.runninghub_val_duration ?? "4" : extension_settings40[extensionName]?.comfyui_val_duration ?? "4";
+    const videoChannel = extension_settings41[extensionName]?.videoChannel || "comfyui";
+    const duration = videoChannel === "runninghub" ? extension_settings41[extensionName]?.runninghub_val_duration ?? "4" : extension_settings41[extensionName]?.comfyui_val_duration ?? "4";
     const contextData = {
       context: contextWithoutBody.join("\n"),
       body: nowtxt,
@@ -40260,7 +41222,7 @@ async function handleImageToVideoGen(targetEl, imgElement, button, dialogContext
       debugLog("handleImageToVideoGen", `\u5DF2\u9644\u52A0 ${imagesToAttach.length} \u5F20\u56FE\u7247\u9644\u4EF6`);
     }
     updateCombinedPrompt(promt, "[\u56FE\u751F\u89C6\u9891] ");
-    const maxRetries = extension_settings40[extensionName]?.llm_retry_count ?? 0;
+    const maxRetries = extension_settings41[extensionName]?.llm_retry_count ?? 0;
     let attempt = 0;
     let videoContent = "";
     while (attempt <= maxRetries) {
@@ -40352,16 +41314,16 @@ async function processImageLikeRequest(el, gestureId, requestType, title, llmFun
     placeholder: "\u4F8B\u5982\uFF1A\u91CD\u70B9\u63CF\u7ED8\u573A\u666F\u6C1B\u56F4\uFF0C\u5149\u7EBF\u67D4\u548C..."
   };
   if (requestType === "visual_mat_prep") {
-    isDemandEnabled = extension_settings40[extensionName]?.visualPrepDemandEnabled ?? false;
-    defaultDemand = extension_settings40[extensionName]?.defaultVisualPrepDemand || "";
+    isDemandEnabled = extension_settings41[extensionName]?.visualPrepDemandEnabled ?? false;
+    defaultDemand = extension_settings41[extensionName]?.defaultVisualPrepDemand || "";
     popupOptions = {
       title: "\u{1F3AC} \u8F93\u5165\u89C6\u6750\u51C6\u5907\u9700\u6C42",
       hint: "\u8BF7\u63CF\u8FF0\u60A8\u5E0C\u671B\u51C6\u5907\u7684\u89C6\u6750/\u89C6\u9891\u955C\u5934\u7684\u5177\u4F53\u9700\u6C42\uFF08\u53EF\u9009\uFF09",
       placeholder: "\u4F8B\u5982\uFF1A\u6307\u5B9A\u955C\u5934\u8FD0\u955C\u3001\u666F\u522B\u6784\u56FE\u3001\u52A8\u6001\u6C1B\u56F4..."
     };
   } else {
-    isDemandEnabled = extension_settings40[extensionName]?.imageGenDemandEnabled ?? false;
-    defaultDemand = extension_settings40[extensionName]?.defaultImageDemand || "";
+    isDemandEnabled = extension_settings41[extensionName]?.imageGenDemandEnabled ?? false;
+    defaultDemand = extension_settings41[extensionName]?.defaultImageDemand || "";
   }
   const isAutoTrigger = options?.source === "auto" || options?.isAuto === true || options?.skipDemandPopup === true;
   if (isAutoTrigger) {
@@ -40397,8 +41359,8 @@ async function processImageLikeRequest(el, gestureId, requestType, title, llmFun
   }
   toastr.info(`\u6B63\u5728\u5904\u7406${title}\u8BF7\u6C42...`);
   let context = getContext12();
-  const historyDepth = (extension_settings40[extensionName]?.llm_history_depth ?? 2) + 1;
-  const keepImageTagInHistory = extension_settings40[extensionName]?.historyKeepImageTag === true;
+  const historyDepth = (extension_settings41[extensionName]?.llm_history_depth ?? 2) + 1;
+  const keepImageTagInHistory = extension_settings41[extensionName]?.historyKeepImageTag === true;
   debugLog(requestType, "\u83B7\u53D6\u4E0A\u4E0B\u6587", {
     \u5386\u53F2\u5C42\u6570: historyDepth,
     \u5386\u53F2\u4FDD\u7559image\u6807\u7B7E: keepImageTagInHistory
@@ -40476,8 +41438,8 @@ async function processImageLikeRequest(el, gestureId, requestType, title, llmFun
   ];
   debugLog(requestType, "\u5408\u5E76\u76F8\u90BB\u6D88\u606F");
   promt = mergeAdjacentMessages(promt, getMergeOptionsForRequestType(requestType));
-  const videoChannel = extension_settings40[extensionName]?.videoChannel || "comfyui";
-  const duration = videoChannel === "runninghub" ? extension_settings40[extensionName]?.runninghub_val_duration ?? "4" : extension_settings40[extensionName]?.comfyui_val_duration ?? "4";
+  const videoChannel = extension_settings41[extensionName]?.videoChannel || "comfyui";
+  const duration = videoChannel === "runninghub" ? extension_settings41[extensionName]?.runninghub_val_duration ?? "4" : extension_settings41[extensionName]?.comfyui_val_duration ?? "4";
   const contextData = {
     context: contextWithoutBody.join("\n"),
     body: nowtxt,
@@ -40602,11 +41564,11 @@ async function processImageLikeRequest(el, gestureId, requestType, title, llmFun
 `;
   }
   updateCombinedPrompt(promt, diagnosticText);
-  const isRegexTestMode = extension_settings40[extensionName]?.regexTestMode ?? false;
+  const isRegexTestMode = extension_settings41[extensionName]?.regexTestMode ?? false;
   if (isRegexTestMode) {
     debugBranch(requestType, "\u6B63\u5219\u6D4B\u8BD5\u6A21\u5F0F - \u505C\u6B62LLM\u8BF7\u6C42", true);
     toastr.info("\u{1F9EA} \u6B63\u5219\u6D4B\u8BD5\u6A21\u5F0F\u5DF2\u542F\u7528\uFF1A\u5DF2\u505C\u6B62 LLM \u8BF7\u6C42\uFF0C\u4EC5\u5C55\u793A\u6700\u7EC8 Prompt");
-    extension_settings40[extensionName].regexTestMode = false;
+    extension_settings41[extensionName].regexTestMode = false;
     $("#ch-regex-test-mode").prop("checked", false);
     console.log("[promptReq] \u6B63\u5219\u6D4B\u8BD5\u6A21\u5F0F\u5DF2\u81EA\u52A8\u5173\u95ED\uFF08\u4E00\u6B21\u6027\u89E6\u53D1\uFF09");
     mainTimer.end("\u6B63\u5219\u6D4B\u8BD5\u6A21\u5F0F - \u672A\u53D1\u8D77LLM\u8BF7\u6C42");
@@ -40617,7 +41579,7 @@ async function processImageLikeRequest(el, gestureId, requestType, title, llmFun
     \u6D88\u606F\u6570\u91CF: promt?.length || 0,
     \u8D85\u65F6\u8BBE\u7F6E: "300000ms"
   });
-  const maxRetries = extension_settings40[extensionName]?.llm_retry_count ?? 0;
+  const maxRetries = extension_settings41[extensionName]?.llm_retry_count ?? 0;
   let attempt = 0;
   let images = [];
   let next_promt = "";
@@ -40696,7 +41658,7 @@ async function processImageLikeRequest(el, gestureId, requestType, title, llmFun
     const insertTimer = debugTimer("insertImagesIntoElement", "\u63D2\u5165\u56FE\u7247\u6807\u7B7E");
     await insertImagesIntoElement(el, images);
     insertTimer.end("\u63D2\u5165\u5B8C\u6210");
-    const autoClickEnabled = String(extension_settings40[extensionName]?.zidongdianji) === "true";
+    const autoClickEnabled = String(extension_settings41[extensionName]?.zidongdianji) === "true";
     if (autoClickEnabled) {
       const { taskQueue: taskQueue2, TaskType: TaskType2, TaskStatus: TaskStatus2 } = await Promise.resolve().then(() => (init_taskQueue(), taskQueue_exports));
       const { eventSource: eventSource49 } = await import("../../../../script.js");
@@ -40711,7 +41673,7 @@ async function processImageLikeRequest(el, gestureId, requestType, title, llmFun
         if (data.taskId === autoClickTaskId) {
           taskQueue2.completeTask(autoClickTaskId, data.success !== false);
           eventSource49.removeListener("st_chatu8_auto_click_complete", completeHandler);
-          if (String(extension_settings40[extensionName]?.zidongdianji2) !== "true") {
+          if (String(extension_settings41[extensionName]?.zidongdianji2) !== "true") {
             deactivateAutoClickWindow2();
           }
         }
@@ -41038,7 +42000,7 @@ function stripNonPromptXmlTags(text) {
 function parseImageTagFromResponse(text) {
   if (!text || typeof text !== "string") return null;
   let normalizedText = text.replace(/\r\n/g, "\n").replace(/\r/g, "\n");
-  const settings3 = extension_settings41[extensionName];
+  const settings3 = extension_settings42[extensionName];
   const startTag = settings3?.startTag || "image###";
   const endTag = settings3?.endTag || "###";
   const escapedStart = startTag.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -41242,7 +42204,7 @@ async function handleTagModifyRequest(el, currentTag, inputEl, originalTag = nul
     const diagnosticText = `[Tag\u4FEE\u6539] \u7528\u6237\u9700\u6C42: ${userDemand}${userUploadedImages.length > 0 ? `
 \u5DF2\u9644\u52A0 ${userUploadedImages.length} \u5F20\u53C2\u8003\u56FE\u7247` : ""}`;
     updateCombinedPrompt(prompt2, diagnosticText);
-    const maxRetries = extension_settings41[extensionName]?.llm_retry_count ?? 0;
+    const maxRetries = extension_settings42[extensionName]?.llm_retry_count ?? 0;
     let attempt = 0;
     let newTag = null;
     while (attempt <= maxRetries) {
@@ -41328,11 +42290,11 @@ async function handleAutocomplete2(inputEl, resultsEl) {
     return;
   }
   try {
-    if (!extension_settings42 || !extension_settings42[extensionName]) {
+    if (!extension_settings43 || !extension_settings43[extensionName]) {
       console.warn("extension_settings not available.");
       return;
     }
-    const settings3 = extension_settings42[extensionName];
+    const settings3 = extension_settings43[extensionName];
     const startsWith = String(settings3.vocabulary_search_startswith) === "true";
     const limit = parseInt(settings3.vocabulary_search_limit, 10);
     const sortBy = settings3.vocabulary_search_sort;
@@ -41412,10 +42374,10 @@ async function showComfyUIInpaintDialog(img, button) {
   editorContainer.id = "inpaint-editor-container";
   editorContainer.className = "st-chatu8-inpaint-editor-container";
   dialog.appendChild(editorContainer);
-  const savedPositive = extension_settings43[extensionName]?.inpaint_positive_prompt || "";
-  const savedNegative = extension_settings43[extensionName]?.inpaint_negative_prompt || "";
-  const savedDenoise = extension_settings43[extensionName]?.inpaint_denoise || "0.75";
-  const savedFeatherRadius = extension_settings43[extensionName]?.inpaint_feather_radius || 0;
+  const savedPositive = extension_settings44[extensionName]?.inpaint_positive_prompt || "";
+  const savedNegative = extension_settings44[extensionName]?.inpaint_negative_prompt || "";
+  const savedDenoise = extension_settings44[extensionName]?.inpaint_denoise || "0.75";
+  const savedFeatherRadius = extension_settings44[extensionName]?.inpaint_feather_radius || 0;
   const toolbar = doc.createElement("div");
   toolbar.className = "st-chatu8-inpaint-toolbar";
   toolbar.innerHTML = `
@@ -41598,7 +42560,7 @@ async function showComfyUIInpaintDialog(img, button) {
       const originalBlob = await editor.getOriginalBlob();
       const maskBlob = await editor.getMaskBlob();
       addLog("[Inpaint] \u51C6\u5907\u4E0A\u4F20\u56FE\u7247\u548C\u906E\u7F69\u5230ComfyUI...");
-      const comfyuiUrl = extension_settings43[extensionName]?.comfyuiUrl?.trim();
+      const comfyuiUrl = extension_settings44[extensionName]?.comfyuiUrl?.trim();
       if (!comfyuiUrl) {
         throw new Error("\u8BF7\u5148\u5728\u8BBE\u7F6E\u4E2D\u914D\u7F6EComfyUI\u5730\u5740");
       }
@@ -41610,10 +42572,10 @@ async function showComfyUIInpaintDialog(img, button) {
       window.comfyuiInpaintPositivePrompt = positivePrompt;
       window.comfyuiInpaintNegativePrompt = negativePrompt;
       window.comfyuiInpaintDenoise = denoise;
-      if (extension_settings43[extensionName]) {
-        extension_settings43[extensionName].inpaint_positive_prompt = positivePrompt;
-        extension_settings43[extensionName].inpaint_negative_prompt = negativePrompt;
-        extension_settings43[extensionName].inpaint_denoise = denoise.toString();
+      if (extension_settings44[extensionName]) {
+        extension_settings44[extensionName].inpaint_positive_prompt = positivePrompt;
+        extension_settings44[extensionName].inpaint_negative_prompt = negativePrompt;
+        extension_settings44[extensionName].inpaint_denoise = denoise.toString();
       }
       const currentChange = button.dataset.change || "";
       if (!currentChange.includes("{ComfyUI\u5C40\u90E8\u91CD\u7ED8}")) {
@@ -41696,8 +42658,8 @@ async function showComfyUIInpaintDialog(img, button) {
     const radius = parseInt(e.target.value);
     editor.setFeatherRadius(radius);
     featherValue.textContent = radius;
-    if (extension_settings43[extensionName]) {
-      extension_settings43[extensionName].inpaint_feather_radius = radius;
+    if (extension_settings44[extensionName]) {
+      extension_settings44[extensionName].inpaint_feather_radius = radius;
     }
   };
   const denoiseInput = dialog.querySelector("#inpaint-denoise");
@@ -41770,7 +42732,7 @@ async function showComfyUIInpaintDialog(img, button) {
       const originalBlob = await editor.getOriginalBlob();
       const maskBlob = await editor.getMaskBlob();
       addLog("[Inpaint] \u51C6\u5907\u4E0A\u4F20\u56FE\u7247\u548C\u906E\u7F69\u5230ComfyUI...");
-      const comfyuiUrl = extension_settings43[extensionName]?.comfyuiUrl?.trim();
+      const comfyuiUrl = extension_settings44[extensionName]?.comfyuiUrl?.trim();
       if (!comfyuiUrl) {
         throw new Error("\u8BF7\u5148\u5728\u8BBE\u7F6E\u4E2D\u914D\u7F6EComfyUI\u5730\u5740");
       }
@@ -41782,10 +42744,10 @@ async function showComfyUIInpaintDialog(img, button) {
       window.comfyuiInpaintPositivePrompt = positivePrompt;
       window.comfyuiInpaintNegativePrompt = negativePrompt;
       window.comfyuiInpaintDenoise = denoise;
-      if (extension_settings43[extensionName]) {
-        extension_settings43[extensionName].inpaint_positive_prompt = positivePrompt;
-        extension_settings43[extensionName].inpaint_negative_prompt = negativePrompt;
-        extension_settings43[extensionName].inpaint_denoise = denoise.toString();
+      if (extension_settings44[extensionName]) {
+        extension_settings44[extensionName].inpaint_positive_prompt = positivePrompt;
+        extension_settings44[extensionName].inpaint_negative_prompt = negativePrompt;
+        extension_settings44[extensionName].inpaint_denoise = denoise.toString();
       }
       const currentChange = button.dataset.change || "";
       if (!currentChange.includes("{ComfyUI\u5C40\u90E8\u91CD\u7ED8}")) {
@@ -41831,7 +42793,7 @@ var init_comfyuiInpaint = __esm({
       constructor(containerEl, imageUrl) {
         this.container = containerEl;
         this.imageUrl = imageUrl;
-        this.brushSize = extension_settings43[extensionName]?.inpaint_brush_size || 30;
+        this.brushSize = extension_settings44[extensionName]?.inpaint_brush_size || 30;
         this.featherRadius = 10;
         this.mode = "draw";
         this.isDrawing = false;
@@ -43114,7 +44076,7 @@ async function openPositionEditorDialog({ input, button, doc = document, onApply
   let canvasWidth2 = 832;
   let canvasHeight2 = 1216;
   const sizeMatch = currentText.match(/\b(\d{3,4})\s*[xX*×]\s*(\d{3,4})\b/);
-  const settings3 = extension_settings44?.[extensionName] || {};
+  const settings3 = extension_settings45?.[extensionName] || {};
   const aiAutoRes = settings3.aiAutonomousResolution !== false;
   if (sizeMatch && aiAutoRes) {
     canvasWidth2 = parseInt(sizeMatch[1], 10);
@@ -43670,7 +44632,7 @@ function showImageSizePopup(button, inputEl, onConfirm) {
   return new Promise((resolve) => {
     const doc = window.top.document;
     const isMobile3 = isMobileDeviceDialog();
-    const settings3 = extension_settings45[extensionName];
+    const settings3 = extension_settings46[extensionName];
     const mode = settings3.mode || "comfyui";
     const { widthKey, heightKey, modeName } = getImageSizeConfigKeys(mode);
     let currentWidth, currentHeight;
@@ -45461,7 +46423,7 @@ ${p1}`;
     debouncedUpdateDialogTokens();
   });
   async function updateDialogTokens() {
-    if (extension_settings45[extensionName].mode !== "novelai") {
+    if (extension_settings46[extensionName].mode !== "novelai") {
       tokenDisplayContainer.style.display = "none";
       return;
     }
@@ -45469,6 +46431,9 @@ ${p1}`;
     let processedValue = processCharacterPrompt(input.value);
     processedValue = stripChineseAnnotations(processedValue).replace(/，/g, ",");
     processedValue = processedValue.replace(/\|centers\s*:[^;]+?(?=\s*;|\s*$)/gi, "").replace(/\|[^\s,;]+/g, "");
+    const presetId = extension_settings46[extensionName].yusheid_novelai || "\u9ED8\u8BA4";
+    const triggerRes = resolvePromptTriggers(processedValue, presetId, { previewStable: true });
+    processedValue = triggerRes.cleanedPrompt;
     let positiveText = "";
     let negativeText = "";
     let charTokens = 0;
@@ -45493,12 +46458,10 @@ ${p1}`;
     } else {
       positiveText = processedValue;
     }
-    const presetId = extension_settings45[extensionName].yusheid_novelai || "\u9ED8\u8BA4";
-    const preset = extension_settings45[extensionName].yushe && extension_settings45[extensionName].yushe[presetId] || {};
-    const fixedPositive = preset.fixedPrompt || "";
-    const fixedPositiveEnd = preset.fixedPrompt_end || "";
-    const fixedNegative = preset.negativePrompt || "";
-    const presetsText = getNovelAIQualityPresetsText(extension_settings45[extensionName]);
+    const fixedPositive = triggerRes.fixedPrompt || "";
+    const fixedPositiveEnd = triggerRes.fixedPrompt_end || "";
+    const fixedNegative = triggerRes.negativePrompt || "";
+    const presetsText = getNovelAIQualityPresetsText(extension_settings46[extensionName]);
     const pos2 = await calculateNovelAITokens(positiveText) + charTokens;
     const combinedPositive = [fixedPositive, positiveText, fixedPositiveEnd, presetsText.aqt].filter((p) => p && p.trim()).join(", ");
     const deduplicatedPositive = deduplicateTags(combinedPositive);
@@ -45509,8 +46472,9 @@ ${p1}`;
     const deduplicatedNegative = deduplicateTags(combinedNegative);
     const baseNegativeTokens = await calculateNovelAITokens(deduplicatedNegative);
     const totalNegative = baseNegativeTokens + charNegTokens;
-    const maxTokens = getNovelAIMaxTokens(extension_settings45[extensionName]);
-    positiveTokensSpan.textContent = `\u6B63\u9762: \u5F53\u524D ${pos2} + \u53BB\u91CD\u5408\u5E76\u9884\u8BBE = \u771F\u5B9E\u603B\u8BA1 ${totalPositive} / ${maxTokens}`;
+    const maxTokens = getNovelAIMaxTokens(extension_settings46[extensionName]);
+    const triggerTag = triggerRes.matchedTriggers.length > 0 ? ` [\u89E6\u53D1\u5668:${triggerRes.effectivePresetLabel}${triggerRes.isRandomHit ? "~\u968F\u673A" : ""}]` : "";
+    positiveTokensSpan.textContent = `\u6B63\u9762: \u5F53\u524D ${pos2} + \u53BB\u91CD\u5408\u5E76\u9884\u8BBE = \u771F\u5B9E\u603B\u8BA1 ${totalPositive} / ${maxTokens}${triggerTag}`;
     negativeTokensSpan.textContent = `\u8D1F\u9762: \u5F53\u524D ${neg2} + \u53BB\u91CD\u5408\u5E76\u9884\u8BBE = \u771F\u5B9E\u603B\u8BA1 ${totalNegative} / ${maxTokens}`;
     positiveTokensSpan.style.color = totalPositive > maxTokens ? "#ff6b6b" : "inherit";
     negativeTokensSpan.style.color = totalNegative > maxTokens ? "#ff6b6b" : "inherit";
@@ -45649,6 +46613,7 @@ var init_dialogs = __esm({
     init_database();
     init_promptReq();
     init_positionEditor();
+    init_promptTrigger();
     _triggerGeneration2 = null;
   }
 });
@@ -45671,11 +46636,11 @@ function createDefaultStats() {
   };
 }
 function getStats() {
-  if (!extension_settings46[extensionName]) return createDefaultStats();
-  if (!extension_settings46[extensionName].imageGenStats) {
-    extension_settings46[extensionName].imageGenStats = createDefaultStats();
+  if (!extension_settings47[extensionName]) return createDefaultStats();
+  if (!extension_settings47[extensionName].imageGenStats) {
+    extension_settings47[extensionName].imageGenStats = createDefaultStats();
   }
-  const stats = extension_settings46[extensionName].imageGenStats;
+  const stats = extension_settings47[extensionName].imageGenStats;
   if (!stats.backends) stats.backends = {};
   if (!stats.total) stats.total = { success: 0, fail: 0 };
   if (!stats.daily) stats.daily = {};
@@ -45717,7 +46682,7 @@ function getImageGenStats() {
   return getStats();
 }
 function resetImageGenStats() {
-  extension_settings46[extensionName].imageGenStats = createDefaultStats();
+  extension_settings47[extensionName].imageGenStats = createDefaultStats();
   saveSettingsDebounced();
 }
 function initImageGenStatsListener() {
@@ -46121,12 +47086,12 @@ var init_runninghubScheduler = __esm({
 
 
 function getGlobalConcurrencyLimit() {
-  const settings3 = extension_settings47[extensionName] || {};
+  const settings3 = extension_settings48[extensionName] || {};
   const val = parseInt(settings3.runninghub_global_concurrency_limit, 10);
   return isNaN(val) || val <= 0 ? 0 : val;
 }
 function setGlobalConcurrencyLimit(limit) {
-  const settings3 = extension_settings47[extensionName];
+  const settings3 = extension_settings48[extensionName];
   if (!settings3) return;
   const num = parseInt(limit, 10);
   if (isNaN(num) || num <= 0) {
@@ -46139,12 +47104,12 @@ function setGlobalConcurrencyLimit(limit) {
 }
 function isKeyPaused(apiKey) {
   if (!apiKey) return false;
-  const settings3 = extension_settings47[extensionName] || {};
+  const settings3 = extension_settings48[extensionName] || {};
   return !!settings3.runninghub_key_paused?.[apiKey];
 }
 function setKeyPaused(apiKey, paused) {
   if (!apiKey) return;
-  const settings3 = extension_settings47[extensionName];
+  const settings3 = extension_settings48[extensionName];
   if (!settings3) return;
   if (!settings3.runninghub_key_paused) {
     settings3.runninghub_key_paused = {};
@@ -46167,7 +47132,7 @@ function recordKeyConsumption(apiKey, coins) {
   if (!apiKey) return;
   const numCoins = parseFloat(coins);
   if (isNaN(numCoins) || numCoins <= 0) return;
-  const settings3 = extension_settings47[extensionName];
+  const settings3 = extension_settings48[extensionName];
   if (!settings3) return;
   if (!settings3.runninghub_key_consumption) {
     settings3.runninghub_key_consumption = {};
@@ -46189,7 +47154,7 @@ function recordKeyConsumption(apiKey, coins) {
 function getKeyConsumptionStats(apiKey) {
   const defaultStats = { today: 0, sevenDays: 0, thirtyDays: 0, total: 0 };
   if (!apiKey) return defaultStats;
-  const settings3 = extension_settings47[extensionName] || {};
+  const settings3 = extension_settings48[extensionName] || {};
   const records = settings3.runninghub_key_consumption?.[apiKey];
   if (!records || typeof records !== "object") {
     return defaultStats;
@@ -46243,14 +47208,14 @@ function resetAllKeyActiveCounts() {
 }
 function getKeyLocalLimit(apiKey) {
   if (!apiKey) return 0;
-  const settings3 = extension_settings47[extensionName] || {};
+  const settings3 = extension_settings48[extensionName] || {};
   const val = settings3.runninghub_key_local_limits?.[apiKey];
   const num = parseInt(val, 10);
   return isNaN(num) || num <= 0 ? 0 : num;
 }
 function setKeyLocalLimit(apiKey, limit) {
   if (!apiKey) return;
-  const settings3 = extension_settings47[extensionName];
+  const settings3 = extension_settings48[extensionName];
   if (!settings3) return;
   if (!settings3.runninghub_key_local_limits) {
     settings3.runninghub_key_local_limits = {};
@@ -46275,7 +47240,7 @@ function parseRunningHubApiKeys(apiKeySetting) {
   return Array.from(new Set(list));
 }
 function getAllRunningHubApiKeys() {
-  const settings3 = extension_settings47[extensionName] || {};
+  const settings3 = extension_settings48[extensionName] || {};
   const rawKey = settings3.runninghub_apiKey || document.getElementById("runninghub_apiKey")?.value;
   return parseRunningHubApiKeys(rawKey);
 }
@@ -46783,7 +47748,7 @@ function showPlaceholderMenu(buttonElement, inputElement, inputName, recommended
   setTimeout(() => document.addEventListener("click", closeHandler), 0);
 }
 function worker_change() {
-  const settings3 = extension_settings48[extensionName];
+  const settings3 = extension_settings49[extensionName];
   const worker = document.getElementById("worker");
   const selectElement = document.getElementById("workerid");
   settings3["workerid"] = selectElement.value;
@@ -46793,7 +47758,7 @@ function worker_change() {
   $(worker).trigger("input");
 }
 function worker_new() {
-  const settings3 = extension_settings48[extensionName];
+  const settings3 = extension_settings49[extensionName];
   stylInput("\u8BF7\u8F93\u5165\u65B0\u5DE5\u4F5C\u6D41\u9884\u8BBE\u7684\u540D\u79F0").then((newName) => {
     if (newName && newName.trim() !== "") {
       if (settings3.workers.hasOwnProperty(newName)) {
@@ -46822,7 +47787,7 @@ function worker_new() {
   });
 }
 function worker_rename() {
-  const settings3 = extension_settings48[extensionName];
+  const settings3 = extension_settings49[extensionName];
   const currentName = settings3.workerid;
   if (["\u9ED8\u8BA4", "\u9ED8\u8BA4\u4EBA\u7269\u4E00\u81F4", "\u9762\u90E8\u7EC6\u5316", "\u65B0\u7248\u9ED8\u8BA4", "\u9ED8\u8BA4-\u72EC\u7ACBVAE", "\u65B0weilin-vae"].includes(currentName) || !settings3.workers[currentName]) {
     alert("\u9ED8\u8BA4\u9884\u8BBE\u6216\u4E0D\u5B58\u5728\u7684\u9884\u8BBE\u4E0D\u80FD\u91CD\u547D\u540D\u3002");
@@ -46853,7 +47818,7 @@ function worker_rename() {
   });
 }
 function worker_save() {
-  const settings3 = extension_settings48[extensionName];
+  const settings3 = extension_settings49[extensionName];
   stylInput("\u8BF7\u8F93\u5165\u914D\u7F6E\u540D\u79F0").then((result) => {
     if (result) {
       const worker = document.getElementById("worker");
@@ -46872,7 +47837,7 @@ function worker_save() {
   });
 }
 function worker_delete() {
-  const settings3 = extension_settings48[extensionName];
+  const settings3 = extension_settings49[extensionName];
   stylishConfirm("\u662F\u5426\u786E\u5B9A\u5220\u9664").then((result) => {
     if (result) {
       const worker = document.getElementById("worker");
@@ -46893,7 +47858,7 @@ function worker_delete() {
   });
 }
 function worker_update() {
-  const settings3 = extension_settings48[extensionName];
+  const settings3 = extension_settings49[extensionName];
   const presetName = settings3.workerid;
   if (!presetName || !settings3.workers[presetName]) {
     alert("\u6CA1\u6709\u6D3B\u52A8\u7684\u5DE5\u4F5C\u6D41\u53EF\u4FDD\u5B58\u3002\u8BF7\u5148\u201C\u53E6\u5B58\u4E3A\u201D\u4E00\u4E2A\u65B0\u5DE5\u4F5C\u6D41\u3002");
@@ -46915,7 +47880,7 @@ function worker_update() {
   });
 }
 function worker_export_current() {
-  const settings3 = extension_settings48[extensionName];
+  const settings3 = extension_settings49[extensionName];
   const selectedId = settings3.workerid;
   if (!selectedId || !settings3.workers[selectedId]) {
     alert("\u6CA1\u6709\u9009\u4E2D\u7684\u5DE5\u4F5C\u6D41\u53EF\u5BFC\u51FA\u3002");
@@ -46934,7 +47899,7 @@ function worker_export_current() {
   URL.revokeObjectURL(url);
 }
 function worker_export_all() {
-  const settings3 = extension_settings48[extensionName];
+  const settings3 = extension_settings49[extensionName];
   if (!settings3.workers || Object.keys(settings3.workers).length === 0) {
     alert("\u6CA1\u6709\u5DE5\u4F5C\u6D41\u53EF\u5BFC\u51FA\u3002");
     return;
@@ -46983,7 +47948,7 @@ function isRawComfyUIWorkflow(data) {
   return hasClassType;
 }
 async function worker_import() {
-  const settings3 = extension_settings48[extensionName];
+  const settings3 = extension_settings49[extensionName];
   const input = document.createElement("input");
   input.type = "file";
   input.accept = ".json";
@@ -47313,7 +48278,7 @@ function createInputControlByValue(inputName, currentValue, onChange) {
   }
 }
 async function visualizeWorkflow() {
-  const settings3 = extension_settings48[extensionName];
+  const settings3 = extension_settings49[extensionName];
   const workerEl = document.getElementById("worker");
   if (!workerEl || !workerEl.value.trim()) {
     alert("\u6CA1\u6709\u5DE5\u4F5C\u6D41\u53EF\u4EE5\u53EF\u89C6\u5316\u3002\u8BF7\u5148\u8F93\u5165\u6216\u9009\u62E9\u4E00\u4E2A\u5DE5\u4F5C\u6D41\u3002");
@@ -47731,7 +48696,7 @@ ${inputDetails || "  \u65E0"}`;
   };
 }
 function editWorker_change() {
-  const settings3 = extension_settings48[extensionName];
+  const settings3 = extension_settings49[extensionName];
   const editWorker = document.getElementById("editWorker");
   const selectElement = document.getElementById("editWorkerid");
   settings3["editWorkerid"] = selectElement.value;
@@ -47741,7 +48706,7 @@ function editWorker_change() {
   $(editWorker).trigger("input");
 }
 function editWorker_new() {
-  const settings3 = extension_settings48[extensionName];
+  const settings3 = extension_settings49[extensionName];
   stylInput("\u8BF7\u8F93\u5165\u65B0\u4FEE\u56FE\u5DE5\u4F5C\u6D41\u9884\u8BBE\u7684\u540D\u79F0").then((newName) => {
     if (newName && newName.trim() !== "") {
       if (settings3.workers.hasOwnProperty(newName)) {
@@ -47770,7 +48735,7 @@ function editWorker_new() {
   });
 }
 function editWorker_rename() {
-  const settings3 = extension_settings48[extensionName];
+  const settings3 = extension_settings49[extensionName];
   const currentName = settings3.editWorkerid;
   if (["\u9ED8\u8BA4", "\u9ED8\u8BA4\u4EBA\u7269\u4E00\u81F4", "\u9762\u90E8\u7EC6\u5316", "\u65B0\u7248\u9ED8\u8BA4", "\u9ED8\u8BA4-\u72EC\u7ACBVAE", "\u65B0weilin-vae"].includes(currentName) || !settings3.workers[currentName]) {
     alert("\u9ED8\u8BA4\u9884\u8BBE\u6216\u4E0D\u5B58\u5728\u7684\u9884\u8BBE\u4E0D\u80FD\u91CD\u547D\u540D\u3002");
@@ -47801,7 +48766,7 @@ function editWorker_rename() {
   });
 }
 function editWorker_save() {
-  const settings3 = extension_settings48[extensionName];
+  const settings3 = extension_settings49[extensionName];
   stylInput("\u8BF7\u8F93\u5165\u914D\u7F6E\u540D\u79F0").then((result) => {
     if (result) {
       const editWorker = document.getElementById("editWorker");
@@ -47826,7 +48791,7 @@ function editWorker_save() {
   });
 }
 function editWorker_delete() {
-  const settings3 = extension_settings48[extensionName];
+  const settings3 = extension_settings49[extensionName];
   stylishConfirm("\u662F\u5426\u786E\u5B9A\u5220\u9664").then((result) => {
     if (result) {
       const editWorker = document.getElementById("editWorker");
@@ -47870,7 +48835,7 @@ function editWorker_delete() {
   });
 }
 function editWorker_update() {
-  const settings3 = extension_settings48[extensionName];
+  const settings3 = extension_settings49[extensionName];
   const presetName = settings3.editWorkerid;
   if (!presetName || !settings3.workers[presetName]) {
     alert('\u6CA1\u6709\u6D3B\u52A8\u7684\u5DE5\u4F5C\u6D41\u53EF\u4FDD\u5B58\u3002\u8BF7\u5148"\u53E6\u5B58\u4E3A"\u4E00\u4E2A\u65B0\u5DE5\u4F5C\u6D41\u3002');
@@ -47899,7 +48864,7 @@ function editWorker_update() {
   });
 }
 function editWorker_export_current() {
-  const settings3 = extension_settings48[extensionName];
+  const settings3 = extension_settings49[extensionName];
   const selectedId = settings3.editWorkerid;
   if (!selectedId || !settings3.workers[selectedId]) {
     alert("\u6CA1\u6709\u9009\u4E2D\u7684\u5DE5\u4F5C\u6D41\u53EF\u5BFC\u51FA\u3002");
@@ -47921,7 +48886,7 @@ function editWorker_export_all() {
   worker_export_all();
 }
 async function editWorker_import() {
-  const settings3 = extension_settings48[extensionName];
+  const settings3 = extension_settings49[extensionName];
   const input = document.createElement("input");
   input.type = "file";
   input.accept = ".json";
@@ -48036,7 +49001,7 @@ function initWorkerControls(settingsModal) {
     }
   });
   settingsModal.find("#visualize_edit_workflow").on("click", () => {
-    const settings3 = extension_settings48[extensionName];
+    const settings3 = extension_settings49[extensionName];
     const originalWorker = settings3.worker;
     const originalWorkerId = settings3.workerid;
     settings3.worker = settings3.editWorker;
@@ -48253,14 +49218,14 @@ async function generateComfyUIImage({ prompt: link, width: Xwidth, height: Xheig
     prompt: link
   });
   const abortController = new AbortController();
-  const configuredUrl = (extension_settings49[extensionName]?.comfyuiUrl || "http://localhost:8188").trim();
+  const configuredUrl = (extension_settings50[extensionName]?.comfyuiUrl || "http://localhost:8188").trim();
   activeComfyuiTasks.set(taskId, {
     abortController,
     url: configuredUrl,
     promptId: null,
     startTime: Date.now()
   });
-  const maxConcurrency = Math.max(1, Math.min(10, parseInt(extension_settings49[extensionName]?.comfyui_max_concurrency, 10) || 10));
+  const maxConcurrency = Math.max(1, Math.min(10, parseInt(extension_settings50[extensionName]?.comfyui_max_concurrency, 10) || 10));
   comfyuiConcurrencyLock.setMaxConcurrency(maxConcurrency);
   let lockAcquired = false;
   await acquireComfyUILock(taskId, abortController.signal);
@@ -48279,43 +49244,40 @@ async function generateComfyUIImage({ prompt: link, width: Xwidth, height: Xheig
   } else {
     change_ = link;
   }
-  const sizeRegex = /,?\s*(\d{2,4})x(\d{2,4})(?=[;\s]|$)/i;
-  if (typeof link === "string") {
-    const match = link.match(sizeRegex);
-    if (match) {
-      if (String(extension_settings49[extensionName].aiAutonomousResolution) !== "false") {
-        Xwidth = parseInt(match[1], 10);
-        Xheight = parseInt(match[2], 10);
-      }
-    }
-    link = link.replace(sizeRegex, "");
+  const _comfyLinkSize = extractAndStripPromptSize(link);
+  if (_comfyLinkSize.matched && String(extension_settings50[extensionName].aiAutonomousResolution) !== "false") {
+    Xwidth = _comfyLinkSize.width;
+    Xheight = _comfyLinkSize.height;
   }
-  if (typeof change === "string") {
-    const match = change.match(sizeRegex);
-    if (match) {
-      if (String(extension_settings49[extensionName].aiAutonomousResolution) !== "false") {
-        Xwidth = parseInt(match[1], 10);
-        Xheight = parseInt(match[2], 10);
-      }
-    }
-    change = change.replace(sizeRegex, "");
+  link = _comfyLinkSize.text;
+  const _comfyChangeSize = extractAndStripPromptSize(change);
+  if (_comfyChangeSize.matched && String(extension_settings50[extensionName].aiAutonomousResolution) !== "false") {
+    Xwidth = _comfyChangeSize.width;
+    Xheight = _comfyChangeSize.height;
   }
+  change = _comfyChangeSize.text;
   link = processCharacterPrompt(link);
   link = await stripChineseAnnotations(link);
   change = processCharacterPrompt(change);
   change = await stripChineseAnnotations(change);
-  addLog(`\u5F00\u59CB ComfyUI \u751F\u56FE\u6D41\u7A0B\u3002\u5BA2\u6237\u7AEF\u4E3A${extension_settings49[extensionName].client}`);
-  addLog(`\u8BF7\u6C42\u5DE5\u4F5C\u6D41id - ${extension_settings49[extensionName].workerid}`);
+  addLog(`\u5F00\u59CB ComfyUI \u751F\u56FE\u6D41\u7A0B\u3002\u5BA2\u6237\u7AEF\u4E3A${extension_settings50[extensionName].client}`);
+  addLog(`\u8BF7\u6C42\u5DE5\u4F5C\u6D41id - ${extension_settings50[extensionName].workerid}`);
   addLog(`\u8BF7\u6C42\u5C3A\u5BF8: \u5BBD\u5EA6 - ${Xwidth || "\u9ED8\u8BA4"}, \u9AD8\u5EA6 - ${Xheight || "\u9ED8\u8BA4"}`);
-  if (extension_settings49[extensionName].MODEL_NAME.trim() === "\u8FDE\u63A5\u540E\u9009\u62E9") {
+  if (extension_settings50[extensionName].MODEL_NAME.trim() === "\u8FDE\u63A5\u540E\u9009\u62E9") {
     addLog("\u8BF7\u586B\u5199ComfyUI\u6A21\u578B\u3002");
     toastr.error("\u8BF7\u586B\u5199ComfyUI\u6A21\u578B\u3002");
     taskQueue.completeTask(taskId, false);
     activeComfyuiTasks.delete(taskId);
     return;
   }
-  const url = extension_settings49[extensionName].comfyuiUrl.trim();
-  const promptForGeneration = change && change.trim() !== "" ? change : link;
+  const url = extension_settings50[extensionName].comfyuiUrl.trim();
+  let promptForGeneration = change && change.trim() !== "" ? change : link;
+  const _comfyui_base_yushe_id = getRandomYusheId("yusheid_comfyui");
+  const _comfyui_trigger_res = resolvePromptTriggers(promptForGeneration, _comfyui_base_yushe_id, {
+    notifyToast: true,
+    baseIsRandom: isSettingTrue(extension_settings50[extensionName].randomYushe)
+  });
+  promptForGeneration = _comfyui_trigger_res.cleanedPrompt;
   addLog(`\u7528\u4E8E\u751F\u6210\u7684Tag: ${promptForGeneration}`);
   let Divide_roles = false;
   if (promptForGeneration.includes("Scene Composition")) {
@@ -48348,19 +49310,23 @@ async function generateComfyUIImage({ prompt: link, width: Xwidth, height: Xheig
       }
     }
   }
-  const _comfyui_yushe_id = getRandomYusheId("yusheid_comfyui");
-  if (!extension_settings49[extensionName].yushe || !extension_settings49[extensionName].yushe[_comfyui_yushe_id]) {
+  if (!_comfyui_trigger_res.basePresetFound) {
     toastr.error("\u672A\u80FD\u627E\u5230\u6240\u9009\u7684\u56FA\u5B9A\u63D0\u793A\u8BCD\u9884\u8BBE\u3002\u8BF7\u524D\u5F80\u63D2\u4EF6\u8BBE\u7F6E\u4E2D\u65B0\u5EFA\u6216\u9009\u62E9\u4E00\u4E2A\u56FA\u5B9A\u63D0\u793A\u8BCD\u3002", "ComfyUI \u751F\u56FE\u9519\u8BEF");
     taskQueue.completeTask(taskId, false);
     activeComfyuiTasks.delete(taskId);
     throw new Error("\u56FA\u5B9A\u63D0\u793A\u8BCD\u9884\u8BBE\u672A\u914D\u7F6E");
   }
-  const _comfyui_preset = extension_settings49[extensionName].yushe[_comfyui_yushe_id];
+  const _comfyui_yushe_id = _comfyui_trigger_res.effectivePresetLabel;
+  const _comfyui_preset = {
+    fixedPrompt: _comfyui_trigger_res.fixedPrompt,
+    fixedPrompt_end: _comfyui_trigger_res.fixedPrompt_end,
+    negativePrompt: _comfyui_trigger_res.negativePrompt
+  };
   let prompt2 = await zhengmian(
     _comfyui_preset.fixedPrompt,
     modifiedPrompt,
     _comfyui_preset.fixedPrompt_end,
-    extension_settings49[extensionName].AQT_comfyui,
+    extension_settings50[extensionName].AQT_comfyui,
     insertions
   );
   prompt2 = replaceLoraTags(prompt2);
@@ -48371,7 +49337,7 @@ async function generateComfyUIImage({ prompt: link, width: Xwidth, height: Xheig
         return `<lora:${filename}:${paramStr}>`;
       }
       const params = paramStr.split(":");
-      if (isSettingTrue(extension_settings49[extensionName].weilin_lora_fix)) {
+      if (isSettingTrue(extension_settings50[extensionName].weilin_lora_fix)) {
         const p1 = params[0] || "1";
         const p2 = params[1] || "1";
         const p3 = params[2] || "1";
@@ -48384,7 +49350,7 @@ async function generateComfyUIImage({ prompt: link, width: Xwidth, height: Xheig
       }
     });
   }
-  if (extension_settings49[extensionName].worker.includes("WeiLin") && !extension_settings49[extensionName].worker.includes("WeiLinPromptUI")) {
+  if (extension_settings50[extensionName].worker.includes("WeiLin") && !extension_settings50[extensionName].worker.includes("WeiLinPromptUI")) {
     prompt2 = replaceLoraTags(prompt2, true);
     prompt2 = prompt2.replace(/<lora:([^:>]+)(\.safetensors)?:([^>]+)>/g, (match, filename, ext, weight) => {
       if (!prompt2.includes(".safetensors")) {
@@ -48393,14 +49359,14 @@ async function generateComfyUIImage({ prompt: link, width: Xwidth, height: Xheig
       return match;
     });
   }
-  if (extension_settings49[extensionName].worker.includes("WeiLinPromptUI")) {
+  if (extension_settings50[extensionName].worker.includes("WeiLinPromptUI")) {
     prompt2 = replaceLoraTags(prompt2, true);
     prompt2 = prompt2.replaceAll("<lora:", "<wlr:");
     prompt2 = prompt2.replaceAll(".safetensors", "");
   }
   console.log("prompt", prompt2);
   addLog(`\u6B63\u9762\u63D0\u793A\u8BCD: ${prompt2} `);
-  let negative_prompt = await fumian(_comfyui_preset.negativePrompt, extension_settings49[extensionName].UCP_comfyui);
+  let negative_prompt = await fumian(_comfyui_preset.negativePrompt, extension_settings50[extensionName].UCP_comfyui);
   if (!Divide_roles && window.collectedCharacterNegatives) {
     const characterNegatives = window.collectedCharacterNegatives.trim();
     if (characterNegatives) {
@@ -48415,7 +49381,7 @@ async function generateComfyUIImage({ prompt: link, width: Xwidth, height: Xheig
     addLog(`[\u667A\u7ED8\u59EC] \u6DFB\u52A0\u989D\u5916\u8D1F\u9762\u63D0\u793A\u8BCD: ${trimmedExtra} `);
     console.log("[ComfyUI] \u5408\u5E76\u667A\u7ED8\u59EC\u989D\u5916\u8D1F\u9762\u63D0\u793A\u8BCD:", trimmedExtra);
   }
-  if (extension_settings49[extensionName].worker.includes("WeiLinPromptUI")) {
+  if (extension_settings50[extensionName].worker.includes("WeiLinPromptUI")) {
     negative_prompt = replaceLoraTags(negative_prompt, true);
     negative_prompt = negative_prompt.replaceAll("<lora:", "<wlr:");
   } else {
@@ -48424,30 +49390,30 @@ async function generateComfyUIImage({ prompt: link, width: Xwidth, height: Xheig
   addLog(`\u8D1F\u9762\u63D0\u793A\u8BCD: ${negative_prompt} `);
   prompt2 = prompt2.replaceAll("\n", ",").replace(/,{2,}/g, ",");
   negative_prompt = negative_prompt.replaceAll("\n", ",").replace(/,{2,}/g, ",");
-  const normalizedModelName = normalizeBackslashPath(extension_settings49[extensionName].MODEL_NAME);
+  const normalizedModelName = normalizeBackslashPath(extension_settings50[extensionName].MODEL_NAME);
   let payload = {
     "prompt": prompt2,
     "negative_prompt": negative_prompt,
-    "steps": extension_settings49[extensionName].comfyui_steps,
-    "sampler_name": extension_settings49[extensionName].comfyuisamplerName,
-    "width": Xwidth ? Xwidth : extension_settings49[extensionName].comfyui_width,
-    "height": Xheight ? Xheight : extension_settings49[extensionName].comfyui_height,
-    "cfg_scale": extension_settings49[extensionName].cfg_comfyui,
-    "seed": extension_settings49[extensionName].comfyui_seed === 0 || extension_settings49[extensionName].comfyui_seed === "0" || extension_settings49[extensionName].comfyui_seed === "" || extension_settings49[extensionName].comfyui_seed === -1 || extension_settings49[extensionName].comfyui_seed === "-1" ? generateRandomSeed() : extension_settings49[extensionName].comfyui_seed,
+    "steps": extension_settings50[extensionName].comfyui_steps,
+    "sampler_name": extension_settings50[extensionName].comfyuisamplerName,
+    "width": Xwidth ? Xwidth : extension_settings50[extensionName].comfyui_width,
+    "height": Xheight ? Xheight : extension_settings50[extensionName].comfyui_height,
+    "cfg_scale": extension_settings50[extensionName].cfg_comfyui,
+    "seed": extension_settings50[extensionName].comfyui_seed === 0 || extension_settings50[extensionName].comfyui_seed === "0" || extension_settings50[extensionName].comfyui_seed === "" || extension_settings50[extensionName].comfyui_seed === -1 || extension_settings50[extensionName].comfyui_seed === "-1" ? generateRandomSeed() : extension_settings50[extensionName].comfyui_seed,
     "MODEL_NAME": normalizedModelName,
-    "c_quanzhong": extension_settings49[extensionName].c_quanzhong,
-    "c_idquanzhong": extension_settings49[extensionName].c_idquanzhong,
-    "c_xijie": extension_settings49[extensionName].c_xijie,
-    "c_fenwei": extension_settings49[extensionName].c_fenwei,
+    "c_quanzhong": extension_settings50[extensionName].c_quanzhong,
+    "c_idquanzhong": extension_settings50[extensionName].c_idquanzhong,
+    "c_xijie": extension_settings50[extensionName].c_xijie,
+    "c_fenwei": extension_settings50[extensionName].c_fenwei,
     "comfyuicankaotupian": window.comfyuicankaotupian,
-    "ipa": extension_settings49[extensionName].ipa,
-    "scheduler": normalizeSettingString(extension_settings49[extensionName].comfyui_scheduler),
-    "vae": normalizeSettingString(extension_settings49[extensionName].comfyui_vae),
-    "clip": normalizeSettingString(extension_settings49[extensionName].comfyuiCLIPName),
+    "ipa": extension_settings50[extensionName].ipa,
+    "scheduler": normalizeSettingString(extension_settings50[extensionName].comfyui_scheduler),
+    "vae": normalizeSettingString(extension_settings50[extensionName].comfyui_vae),
+    "clip": normalizeSettingString(extension_settings50[extensionName].comfyuiCLIPName),
     // 局部重绘参数（如果有）
     "inpaint_image": window.comfyuiInpaintImage || null,
     "inpaint_mask": window.comfyuiInpaintMask || null,
-    "inpaint_denoise": extension_settings49[extensionName].inpaint_denoise || "0.75",
+    "inpaint_denoise": extension_settings50[extensionName].inpaint_denoise || "0.75",
     "inpaint_positive": window.comfyuiInpaintPositivePrompt || "",
     "inpaint_negative": window.comfyuiInpaintNegativePrompt || ""
   };
@@ -48472,8 +49438,9 @@ Scheduler: ${payload.scheduler}
   const _comfy_gen_params = buildGenParams("ComfyUI", {
     model: payload.MODEL_NAME,
     yushe: _comfyui_yushe_id,
-    yusheRandom: isSettingTrue(extension_settings49[extensionName].randomYushe),
-    promptReplaceId: extension_settings49[extensionName].prompt_replace_id,
+    yusheRandom: _comfyui_trigger_res.isRandomHit,
+    promptTriggers: _comfyui_trigger_res.triggerSummaryText,
+    promptReplaceId: extension_settings50[extensionName].prompt_replace_id,
     resolvedPrompt: payload.prompt,
     negativePrompt: payload.negative_prompt,
     width: payload.width,
@@ -48485,9 +49452,9 @@ Scheduler: ${payload.scheduler}
     cfgScale: payload.cfg_scale
   });
   const clientId = "533ef3a3-39c0-4e39-9ced-37d290f371f8";
-  let workflowToUse = extension_settings49[extensionName].worker;
+  let workflowToUse = extension_settings50[extensionName].worker;
   if (change.includes("{ComfyUI\u5C40\u90E8\u91CD\u7ED8}") || change.includes("{\u5C40\u90E8\u91CD\u7ED8}")) {
-    workflowToUse = extension_settings49[extensionName].editWorker;
+    workflowToUse = extension_settings50[extensionName].editWorker;
   }
   try {
     const workflowObj = JSON.parse(workflowToUse);
@@ -48514,7 +49481,7 @@ Scheduler: ${payload.scheduler}
       throw new Error("\u4EFB\u52A1\u5DF2\u53D6\u6D88");
     }
     let imageUrl;
-    if (extension_settings49[extensionName].client === "jiuguan") {
+    if (extension_settings50[extensionName].client === "jiuguan") {
       const response = await fetch("/api/sd/comfy/generate", {
         method: "POST",
         body: JSON.stringify({
@@ -48569,7 +49536,7 @@ Scheduler: ${payload.scheduler}
       }
       addLog(`ComfyUI \u666E\u901A\u751F\u56FE\u5B8C\u6210\uFF0C\u8017\u65F6 ${duration} \u79D2`);
       console.log("format", format, "isVideo", isVideo);
-      if (String(extension_settings49[extensionName].convertToJpegStorage) === "true" && !isVideo) {
+      if (String(extension_settings50[extensionName].convertToJpegStorage) === "true" && !isVideo) {
         imageUrl = await convertImageToJpeg(imageUrl);
       }
       let finalFormat = format;
@@ -48599,7 +49566,7 @@ Scheduler: ${payload.scheduler}
       detectMultiGpu(url);
       let ii = 0;
       let mediaInfo = null;
-      const timeoutMs = (parseInt(extension_settings49[extensionName]?.comfyui_timeout, 10) || 1800) * 1e3;
+      const timeoutMs = (parseInt(extension_settings50[extensionName]?.comfyui_timeout, 10) || 1800) * 1e3;
       while (true) {
         try {
           if (!taskQueue.isTaskInQueue(taskId) || abortController.signal.aborted) {
@@ -48738,7 +49705,7 @@ Scheduler: ${payload.scheduler}
               reader.onerror = reject;
               reader.readAsDataURL(blob);
             });
-            if (String(extension_settings49[extensionName].convertToJpegStorage) === "true") {
+            if (String(extension_settings50[extensionName].convertToJpegStorage) === "true") {
               if (!imageInfo.isVideo) {
                 imageUrl = await convertImageToJpeg(imageUrl);
               }
@@ -48804,7 +49771,7 @@ async function comfyuigenerate(requestData) {
   }
   try {
     const { image: imageUrl, change: returnedChange, isVideo, format, genParams } = await generateComfyUIImage({ prompt: prompt2, width, height, change, extraNegativePrompt });
-    if (extension_settings49[extensionName].cache != "0") {
+    if (extension_settings50[extensionName].cache != "0") {
       await setItemImg(prompt2, imageUrl, {
         change: returnedChange,
         isVideo,
@@ -48853,7 +49820,7 @@ function initializeComfyuiListener() {
   addLog("comfyui \u751F\u56FE\u4E8B\u4EF6\u76D1\u542C\u5668\u5DF2\u521D\u59CB\u5316\uFF08\u542B\u65E7\u7248\u517C\u5BB9\uFF09\u3002");
 }
 async function replaceWithcomfyui() {
-  if (isPluginEnabled() && extension_settings49[extensionName].mode == "comfyui") {
+  if (isPluginEnabled() && extension_settings50[extensionName].mode == "comfyui") {
     if (!window.initializeComfyuiListener) {
       window.initializeComfyuiListener = true;
       initializeComfyuiListener();
@@ -48874,6 +49841,7 @@ var init_comfyui = __esm({
     init_config();
     init_database();
     init_genParams();
+    init_promptTrigger();
     init_iframe2();
     init_taskQueue();
     init_characterprompt();
@@ -48883,7 +49851,7 @@ var init_comfyui = __esm({
     init_comfyuiAdapter();
     activeComfyuiTasks = /* @__PURE__ */ new Map();
     handleComfyuiCancel = async ({ taskId } = {}) => {
-      const url = (extension_settings49[extensionName]?.comfyuiUrl || "http://localhost:8188").trim();
+      const url = (extension_settings50[extensionName]?.comfyuiUrl || "http://localhost:8188").trim();
       if (taskId) {
         const ctx = activeComfyuiTasks.get(taskId);
         if (ctx) {
@@ -49148,13 +50116,13 @@ async function generateBananaImage({ prompt: prompt2, width, height, change, ret
   currentAbortController = new AbortController();
   taskQueue.updateStatus(taskId, TaskStatus.RUNNING);
   const startTime = Date.now();
-  const isGrok = String(extension_settings50[extensionName]?.banana?.useGrokFormat) === "true";
+  const isGrok = String(extension_settings51[extensionName]?.banana?.useGrokFormat) === "true";
   if (!isPluginToastDisabled()) {
     toastr.info(isGrok ? "\u{1F3A8} \u5DF2\u53D1\u8D77 Grok \u751F\u56FE\u8BF7\u6C42..." : "\u{1F34C} \u5DF2\u53D1\u8D77 Banana \u751F\u56FE\u8BF7\u6C42...");
   }
   if (change && change.includes("{\u89C6\u9891}")) {
     addLog(`[Banana] \u89C6\u9891\u6A21\u5F0F\uFF1A\u8DF3\u8FC7\u56FE\u7247\u63D0\u793A\u8BCD\u5904\u7406\uFF0C\u76F4\u63A5\u6784\u5EFA\u89C6\u9891\u8BF7\u6C42`);
-    const bananaSettings2 = extension_settings50[extensionName].banana;
+    const bananaSettings2 = extension_settings51[extensionName].banana;
     const { videoModel: videoModel2, model: model2, apiUrl: apiUrl2, apiKey: apiKey2, conversationPresets: conversationPresets2, videoPresetId: videoPresetId2, aspectRatio: aspectRatio2 } = bananaSettings2;
     const useModel = videoModel2 || model2;
     addLog(`[Banana] \u89C6\u9891\u6A21\u5F0F\u4F7F\u7528\u6A21\u578B: ${useModel}`);
@@ -49210,7 +50178,7 @@ async function generateBananaImage({ prompt: prompt2, width, height, change, ret
     const path2 = "/v1/chat/completions";
     let baseUrl2 = apiUrl2.replace(/\/$/, "");
     let directUrl2 = baseUrl2 + "/chat/completions";
-    const client2 = extension_settings50[extensionName].client;
+    const client2 = extension_settings51[extensionName].client;
     let requestUrl2, requestHeaders2, requestBody2;
     if (client2 === "jiuguan") {
       let proxyBaseUrl = baseUrl2;
@@ -49294,7 +50262,7 @@ async function generateBananaImage({ prompt: prompt2, width, height, change, ret
   if (typeof prompt2 === "string") {
     const match = prompt2.match(sizeRegex);
     if (match) {
-      if (String(extension_settings50[extensionName].aiAutonomousResolution) !== "false") {
+      if (String(extension_settings51[extensionName].aiAutonomousResolution) !== "false") {
         width = parseInt(match[1], 10);
         height = parseInt(match[2], 10);
       }
@@ -49304,7 +50272,7 @@ async function generateBananaImage({ prompt: prompt2, width, height, change, ret
   if (typeof change === "string") {
     const match = change.match(sizeRegex);
     if (match) {
-      if (String(extension_settings50[extensionName].aiAutonomousResolution) !== "false") {
+      if (String(extension_settings51[extensionName].aiAutonomousResolution) !== "false") {
         width = parseInt(match[1], 10);
         height = parseInt(match[2], 10);
       }
@@ -49315,7 +50283,7 @@ async function generateBananaImage({ prompt: prompt2, width, height, change, ret
   prompt2 = await stripChineseAnnotations(prompt2);
   change = processCharacterPrompt(change);
   change = await stripChineseAnnotations(change);
-  addLog(`\u5F00\u59CB Banana\u751F\u56FE\u6D41\u7A0B\u3002\u5BA2\u6237\u7AEF\u4E3A${extension_settings50[extensionName].client}`);
+  addLog(`\u5F00\u59CB Banana\u751F\u56FE\u6D41\u7A0B\u3002\u5BA2\u6237\u7AEF\u4E3A${extension_settings51[extensionName].client}`);
   addLog(`\u8BF7\u6C42\u5C3A\u5BF8: \u5BBD\u5EA6 - ${width || "\u9ED8\u8BA4"}, \u9AD8\u5EA6 - ${height || "\u9ED8\u8BA4"}`);
   prompt2 = change && change.trim() !== "" ? change : prompt2;
   addLog(`\u7528\u4E8E\u751F\u6210\u7684Tag: ${prompt2}`);
@@ -49350,7 +50318,7 @@ async function generateBananaImage({ prompt: prompt2, width, height, change, ret
       }
     }
   }
-  const bananaSettings = extension_settings50[extensionName].banana;
+  const bananaSettings = extension_settings51[extensionName].banana;
   const { model, editModel, videoModel, apiUrl, apiKey, conversationPresets, conversationPresetId, editPresetId, videoPresetId, aspectRatio } = bananaSettings;
   const imageSize = (bananaSettings.imageSize || "").trim() || "1024x1024";
   const useGrokFormat = String(bananaSettings.useGrokFormat) === "true";
@@ -49393,7 +50361,7 @@ async function generateBananaImage({ prompt: prompt2, width, height, change, ret
       addLog(`[Banana] Grok prompt (\u6587\u751F\u56FE): ${grokFinalPrompt}`);
     }
     _banana_gen_params = _bananaSnapshot(activePresetId, grokFinalPrompt);
-    const bananaCharacterPresets = extension_settings50[extensionName].bananaCharacterPresets || {};
+    const bananaCharacterPresets = extension_settings51[extensionName].bananaCharacterPresets || {};
     const refImages = await collectBananaReferenceImages({
       retouchImage: isEditMode ? retouchImage : null,
       finalPrompt: grokFinalPrompt,
@@ -49505,7 +50473,7 @@ async function generateBananaImage({ prompt: prompt2, width, height, change, ret
         imageUrl && imageUrl.startsWith("data:video/") || typeof rawB642 === "string" && (rawB642.startsWith("data:video/") || rawB642.startsWith("AAAA")) || rawUrl && /\.(mp4|webm|mkv|mov)(\?.*)?$/i.test(rawUrl)
       );
       const format = isVideo ? imageUrl.includes("webm") || rawUrl.includes("webm") ? "video/webm" : "video/mp4" : "image/png";
-      if (!isVideo && String(extension_settings50[extensionName].convertToJpegStorage) === "true") {
+      if (!isVideo && String(extension_settings51[extensionName].convertToJpegStorage) === "true") {
         imageUrl = await convertImageToJpeg(imageUrl);
       }
       const duration = ((Date.now() - startTime) / 1e3).toFixed(1);
@@ -49612,7 +50580,7 @@ async function generateBananaImage({ prompt: prompt2, width, height, change, ret
       history.push({ role: "assistant", content: turnModelContent });
     }
     if (!change.includes("{\u4FEE\u56FE}") && !change.includes("{\u89C6\u9891}")) {
-      const bananaCharacterPresets = extension_settings50[extensionName].bananaCharacterPresets || {};
+      const bananaCharacterPresets = extension_settings51[extensionName].bananaCharacterPresets || {};
       for (const presetName in bananaCharacterPresets) {
         const charPreset = bananaCharacterPresets[presetName];
         const triggers = (charPreset.triggers || "").split("|").filter((t) => t.trim() !== "");
@@ -49687,7 +50655,7 @@ async function generateBananaImage({ prompt: prompt2, width, height, change, ret
   }
   let baseUrl = apiUrl.replace(/\/$/, "");
   let directUrl = baseUrl + "/chat/completions";
-  const client = extension_settings50[extensionName].client;
+  const client = extension_settings51[extensionName].client;
   let requestUrl, requestHeaders, requestBody;
   if (client === "jiuguan") {
     let proxyBaseUrl = baseUrl;
@@ -49817,7 +50785,7 @@ async function generateBananaImage({ prompt: prompt2, width, height, change, ret
               const isMdVideo = Boolean(
                 base64Data && base64Data.startsWith("data:video/") || typeof mdImageData2 === "string" && /\.(mp4|webm|mkv|mov)(\?.*)?$/i.test(mdImageData2)
               );
-              if (!isMdVideo && String(extension_settings50[extensionName].convertToJpegStorage) === "true") {
+              if (!isMdVideo && String(extension_settings51[extensionName].convertToJpegStorage) === "true") {
                 imageUrl = await convertImageToJpeg(imageUrl);
               }
               addLog("[Banana] Successfully converted Markdown image to base64.");
@@ -49894,7 +50862,7 @@ async function bananaGenerate(requestData) {
     try {
       const { image: imageUrl, change: returnedChange, isVideo, format, genParams } = await generateComfyUIImage({ prompt: prompt2, width, height, change, extraNegativePrompt: void 0 });
       const cleanedChange = returnedChange.replaceAll("{ComfyUI\u5C40\u90E8\u91CD\u7ED8}", "");
-      if (extension_settings50[extensionName].cache != "0") {
+      if (extension_settings51[extensionName].cache != "0") {
         await setItemImg(prompt2, imageUrl, {
           change: cleanedChange,
           genParams,
@@ -49936,7 +50904,7 @@ async function bananaGenerate(requestData) {
   }
   try {
     const { image: imageUrl, change: returnedChange, isVideo, format, originalUrl, genParams } = await generateBananaImage({ prompt: prompt2, width, height, change, retouchPrompt, retouchImage, videoPrompt, videoImage });
-    if (extension_settings50[extensionName].cache != "0") {
+    if (extension_settings51[extensionName].cache != "0") {
       await setItemImg(prompt2, imageUrl, {
         change: change_,
         isVideo: isVideo || false,
@@ -49950,12 +50918,12 @@ async function bananaGenerate(requestData) {
           if (typeof toastr !== "undefined") toastr.error(msg);
         }
       });
-      if (extension_settings50[extensionName].banana.cishu) {
-        extension_settings50[extensionName].banana.cishu = extension_settings50[extensionName].banana.cishu + 1;
-        addLog(`\u5F53\u524D\u751F\u56FE\u6B21\u6570\u4E3A for prompt: ${extension_settings50[extensionName].banana.cishu}`);
+      if (extension_settings51[extensionName].banana.cishu) {
+        extension_settings51[extensionName].banana.cishu = extension_settings51[extensionName].banana.cishu + 1;
+        addLog(`\u5F53\u524D\u751F\u56FE\u6B21\u6570\u4E3A for prompt: ${extension_settings51[extensionName].banana.cishu}`);
       } else {
-        extension_settings50[extensionName].banana.cishu = 1;
-        addLog(`\u5F53\u524D\u751F\u56FE\u6B21\u6570\u4E3A for prompt: ${extension_settings50[extensionName].banana.cishu}`);
+        extension_settings51[extensionName].banana.cishu = 1;
+        addLog(`\u5F53\u524D\u751F\u56FE\u6B21\u6570\u4E3A for prompt: ${extension_settings51[extensionName].banana.cishu}`);
       }
     } else {
       addLog(`\u7F13\u5B58\u8BBE\u7F6E\u4E3A\u4E0D\u5B58\u5165\u6570\u636E\u5E93`);
@@ -50036,7 +51004,7 @@ function initializeBananaListener() {
   addLog("banana \u751F\u56FE\u4E8B\u4EF6\u76D1\u542C\u5668\u5DF2\u521D\u59CB\u5316\u3002");
 }
 async function replaceWithBanana() {
-  if (isPluginEnabled() && extension_settings50[extensionName].mode == "banana") {
+  if (isPluginEnabled() && extension_settings51[extensionName].mode == "banana") {
     if (!window.initializeBananaListener) {
       window.initializeBananaListener = true;
       initializeBananaListener();
@@ -50334,32 +51302,23 @@ async function generateRunningHubImage({ prompt: link, width: Xwidth, height: Xh
   } else {
     change_ = link;
   }
-  const sizeRegex = /,?\s*(\d{2,4})x(\d{2,4})(?=[;\s]|$)/i;
-  if (typeof link === "string") {
-    const match = link.match(sizeRegex);
-    if (match) {
-      if (String(extension_settings51[extensionName].aiAutonomousResolution) !== "false") {
-        Xwidth = parseInt(match[1], 10);
-        Xheight = parseInt(match[2], 10);
-      }
-    }
-    link = link.replace(sizeRegex, "");
+  const _rhLinkSize = extractAndStripPromptSize(link);
+  if (_rhLinkSize.matched && String(extension_settings52[extensionName].aiAutonomousResolution) !== "false") {
+    Xwidth = _rhLinkSize.width;
+    Xheight = _rhLinkSize.height;
   }
-  if (typeof change_ === "string") {
-    const match = change_.match(sizeRegex);
-    if (match) {
-      if (String(extension_settings51[extensionName].aiAutonomousResolution) !== "false") {
-        Xwidth = parseInt(match[1], 10);
-        Xheight = parseInt(match[2], 10);
-      }
-    }
-    change_ = change_.replace(sizeRegex, "");
+  link = _rhLinkSize.text;
+  const _rhChangeSize = extractAndStripPromptSize(change_);
+  if (_rhChangeSize.matched && String(extension_settings52[extensionName].aiAutonomousResolution) !== "false") {
+    Xwidth = _rhChangeSize.width;
+    Xheight = _rhChangeSize.height;
   }
+  change_ = _rhChangeSize.text;
   link = processCharacterPrompt(link);
   link = await stripChineseAnnotations(link);
   change_ = processCharacterPrompt(change_);
   change_ = await stripChineseAnnotations(change_);
-  const settings3 = extension_settings51[extensionName];
+  const settings3 = extension_settings52[extensionName];
   const rawApiKey = settings3.runninghub_apiKey;
   let workflowCategoryName = "\u4E3B\u5DE5\u4F5C\u6D41";
   let targetWorkerid = settings3.runninghub_workerid;
@@ -50390,7 +51349,13 @@ async function generateRunningHubImage({ prompt: link, width: Xwidth, height: Xh
   addLog(`\u5F00\u59CB RunningHub \u751F\u56FE\u6D41\u7A0B\u3002\u5DE5\u4F5C\u6D41\u5206\u7C7B: \u3010${workflowCategoryName}\u3011\uFF0C\u5DE5\u4F5C\u6D41 ID: ${workflowId}`);
   addLog(`\u8BF7\u6C42\u5DE5\u4F5C\u6D41\u9884\u8BBE: ${targetWorkerid || "\u9ED8\u8BA4"}`);
   addLog(`\u8BF7\u6C42\u5C3A\u5BF8: \u5BBD\u5EA6 - ${Xwidth || "\u9ED8\u8BA4"}, \u9AD8\u5EA6 - ${Xheight || "\u9ED8\u8BA4"}`);
-  const promptForGeneration = change_ && change_.trim() !== "" ? change_ : link;
+  let promptForGeneration = change_ && change_.trim() !== "" ? change_ : link;
+  const _rh_base_yushe_id = getRandomYusheId("yusheid_runninghub");
+  const _rh_trigger_res = resolvePromptTriggers(promptForGeneration, _rh_base_yushe_id, {
+    notifyToast: true,
+    baseIsRandom: settings3.randomYushe === "true"
+  });
+  promptForGeneration = _rh_trigger_res.cleanedPrompt;
   addLog(`\u7528\u4E8E\u751F\u6210\u7684Tag: ${promptForGeneration}`);
   let Divide_roles = false;
   if (promptForGeneration.includes("Scene Composition")) {
@@ -50423,8 +51388,12 @@ async function generateRunningHubImage({ prompt: link, width: Xwidth, height: Xh
       }
     }
   }
-  const _rh_yushe_id = getRandomYusheId("yusheid_runninghub");
-  const _rh_preset = settings3.yushe?.[_rh_yushe_id] || { fixedPrompt: "", fixedPrompt_end: "", negativePrompt: "" };
+  const _rh_yushe_id = _rh_trigger_res.effectivePresetLabel;
+  const _rh_preset = {
+    fixedPrompt: _rh_trigger_res.fixedPrompt,
+    fixedPrompt_end: _rh_trigger_res.fixedPrompt_end,
+    negativePrompt: _rh_trigger_res.negativePrompt
+  };
   let prompt2 = await zhengmian(
     _rh_preset.fixedPrompt,
     modifiedPrompt,
@@ -50485,7 +51454,8 @@ async function generateRunningHubImage({ prompt: link, width: Xwidth, height: Xh
   const _rh_gen_params = buildGenParams("RunningHub", {
     model: workflowId,
     yushe: _rh_yushe_id,
-    yusheRandom: settings3.randomYushe === "true",
+    yusheRandom: _rh_trigger_res.isRandomHit,
+    promptTriggers: _rh_trigger_res.triggerSummaryText,
     promptReplaceId: settings3.prompt_replace_id,
     resolvedPrompt: prompt2,
     negativePrompt: negative_prompt,
@@ -50738,7 +51708,7 @@ async function runninghubgenerate(requestData) {
       change,
       extraNegativePrompt
     });
-    if (extension_settings51[extensionName].cache != "0") {
+    if (extension_settings52[extensionName].cache != "0") {
       await setItemImg(prompt2, imageUrl, {
         change: returnedChange || "",
         isVideo: isVideo || false,
@@ -50791,7 +51761,7 @@ function initializeRunningHubListener() {
   addLog("RunningHub \u751F\u56FE\u4E8B\u4EF6\u76D1\u542C\u5668\u5DF2\u521D\u59CB\u5316\u3002");
 }
 async function replaceWithRunningHub() {
-  if (isPluginEnabled() && extension_settings51[extensionName].mode === "runninghub") {
+  if (isPluginEnabled() && extension_settings52[extensionName].mode === "runninghub") {
     if (!window.initializeRunningHubListener) {
       window.initializeRunningHubListener = true;
       initializeRunningHubListener();
@@ -50812,6 +51782,7 @@ var init_runninghub = __esm({
     init_config();
     init_database();
     init_genParams();
+    init_promptTrigger();
     init_iframe2();
     init_taskQueue();
     init_characterprompt();
@@ -51179,7 +52150,7 @@ async function uploadBlankPngWithCache(apiKey) {
     throw new Error("\u8BF7\u5148\u5728\u8BBE\u7F6E\u4E2D\u586B\u5199 RunningHub API Key");
   }
   const fileId = "__st_blank_placeholder_png__";
-  const settings3 = extension_settings52[extensionName];
+  const settings3 = extension_settings53[extensionName];
   if (!settings3.runninghub_upload_cache) {
     settings3.runninghub_upload_cache = {};
   }
@@ -51249,7 +52220,7 @@ async function uploadBlankAudioWithCache(apiKey) {
     throw new Error("\u8BF7\u5148\u5728\u8BBE\u7F6E\u4E2D\u586B\u5199 RunningHub API Key");
   }
   const fileId = "__st_blank_placeholder_aud__";
-  const settings3 = extension_settings52[extensionName];
+  const settings3 = extension_settings53[extensionName];
   if (!settings3.runninghub_upload_cache) {
     settings3.runninghub_upload_cache = {};
   }
@@ -51292,7 +52263,7 @@ async function uploadImageBlobWithCache(imageSource, cacheKey, apiKey) {
   if (!validApiKey) {
     throw new Error("\u8BF7\u5148\u5728\u8BBE\u7F6E\u4E2D\u586B\u5199 RunningHub API Key");
   }
-  const settings3 = extension_settings52[extensionName];
+  const settings3 = extension_settings53[extensionName];
   if (!settings3.runninghub_upload_cache) {
     settings3.runninghub_upload_cache = {};
   }
@@ -51339,7 +52310,7 @@ async function uploadMediaWithCache(fileId, kind, apiKey) {
   if (!validApiKey) {
     throw new Error("\u8BF7\u5148\u5728\u8BBE\u7F6E\u4E2D\u586B\u5199 RunningHub API Key");
   }
-  const settings3 = extension_settings52[extensionName];
+  const settings3 = extension_settings53[extensionName];
   if (!settings3.runninghub_upload_cache) {
     settings3.runninghub_upload_cache = {};
   }
@@ -51503,7 +52474,7 @@ async function generateRunningHubRefVideo({ prompt: rawPrompt, width: Xwidth, he
   if (!isPluginToastDisabled()) {
     toastr.info(`\u{1F3AC} \u5DF2\u53D1\u8D77 ${taskTypeName} \u8BF7\u6C42...`);
   }
-  const settings3 = extension_settings52[extensionName];
+  const settings3 = extension_settings53[extensionName];
   const rawApiKey = settings3.runninghub_apiKey;
   if (!rawApiKey) {
     taskQueue.completeTask(taskId, false);
@@ -51857,7 +52828,7 @@ async function executeRunningHubVideoDirectTest({
   if (!workflowId) {
     throw new Error("\u8BF7\u5148\u914D\u7F6E\u8BE5\u9884\u8BBE\u5BF9\u5E94\u7684 RunningHub Workflow ID");
   }
-  const settings3 = extension_settings52[extensionName] || {};
+  const settings3 = extension_settings53[extensionName] || {};
   notify("\u6B63\u5728\u4ECE Key \u6C60\u5206\u914D\u7A7A\u95F2\u4E14\u6709\u4F59\u989D\u7684 API Key...");
   const candidateKeys = specifiedApiKey ? [specifiedApiKey] : specifiedApiKeys;
   const testTaskId = "test_" + Date.now();
@@ -52363,7 +53334,7 @@ function createBlankPngBlob2(width = 512, height = 512, color = "#000000") {
 }
 async function uploadBlankPngToComfyUIWithCache(comfyuiUrl) {
   const fileId = "__st_blank_placeholder_png__";
-  const settings3 = extension_settings53[extensionName];
+  const settings3 = extension_settings54[extensionName];
   if (!settings3.comfyui_upload_cache) {
     settings3.comfyui_upload_cache = {};
   }
@@ -52429,7 +53400,7 @@ function createSilentWavBlob2(durationSeconds = 1, sampleRate = 16e3) {
 }
 async function uploadBlankAudioToComfyUIWithCache(comfyuiUrl) {
   const fileId = "__st_blank_placeholder_aud__";
-  const settings3 = extension_settings53[extensionName];
+  const settings3 = extension_settings54[extensionName];
   if (!settings3.comfyui_upload_cache) {
     settings3.comfyui_upload_cache = {};
   }
@@ -52468,7 +53439,7 @@ async function uploadBlankAudioToComfyUIWithCache(comfyuiUrl) {
 }
 async function uploadImageBlobToComfyUIWithCache(imageSource, cacheKey, comfyuiUrl) {
   if (!imageSource) return null;
-  const settings3 = extension_settings53[extensionName];
+  const settings3 = extension_settings54[extensionName];
   if (!settings3.comfyui_upload_cache) {
     settings3.comfyui_upload_cache = {};
   }
@@ -52511,7 +53482,7 @@ async function uploadImageBlobToComfyUIWithCache(imageSource, cacheKey, comfyuiU
 }
 async function uploadMediaToComfyUIWithCache(fileId, kind, comfyuiUrl) {
   if (!fileId) return null;
-  const settings3 = extension_settings53[extensionName];
+  const settings3 = extension_settings54[extensionName];
   if (!settings3.comfyui_upload_cache) {
     settings3.comfyui_upload_cache = {};
   }
@@ -52679,7 +53650,7 @@ async function generateComfyUIRefVideo({ prompt: rawPrompt, width: Xwidth, heigh
   taskQueue.updateStatus(taskId, TaskStatus.RUNNING);
   const startTime = Date.now();
   toastr.info(`\u{1F3AC} \u5DF2\u53D1\u8D77 ${taskTypeName} \u8BF7\u6C42...`);
-  const settings3 = extension_settings53[extensionName];
+  const settings3 = extension_settings54[extensionName];
   const url = (settings3.comfyuiUrl || "http://localhost:8188").trim();
   const abortController = new AbortController();
   registerActiveComfyUIVideoTask(taskId, { abortController, url, promptId: null });
@@ -52999,7 +53970,7 @@ async function executeComfyUIVideoDirectTest({
       onStatusUpdate(msg, isError);
     }
   };
-  const settings3 = extension_settings53[extensionName] || {};
+  const settings3 = extension_settings54[extensionName] || {};
   const url = (comfyuiUrl || settings3.comfyuiUrl || "http://localhost:8188").trim();
   if (!url) {
     throw new Error("\u8BF7\u5148\u5728\u8BBE\u7F6E\u4E2D\u586B\u5199 ComfyUI API \u5730\u5740");
@@ -53975,7 +54946,7 @@ function createAndShowImage(container, imageUrl, alt, button, change, isVideo = 
         clearTimeout(clickTimer);
         clickTimer = null;
       }
-      if (button && extension_settings54[extensionName].longPressToEdit == "true") {
+      if (button && extension_settings55[extensionName].longPressToEdit == "true") {
         showEditDialog(media, button);
       }
     }, longPressThreshold);
@@ -54001,14 +54972,14 @@ function createAndShowImage(container, imageUrl, alt, button, change, isVideo = 
     }
     isLongPress2 = false;
     if (isVideo) {
-      if (extension_settings54[extensionName].dbclike === "true" && button) {
+      if (extension_settings55[extensionName].dbclike === "true" && button) {
         addSmoothShakeEffect(media);
         triggerGeneration(button);
       } else if (playerHelper && typeof playerHelper.toggleVideoFullscreen === "function") {
         playerHelper.toggleVideoFullscreen(e);
       }
     } else {
-      if (extension_settings54[extensionName].dbclike === "true" && button) {
+      if (extension_settings55[extensionName].dbclike === "true" && button) {
         addSmoothShakeEffect(media);
         triggerGeneration(button);
       }
@@ -54034,7 +55005,7 @@ function createAndShowImage(container, imageUrl, alt, button, change, isVideo = 
     } else {
       clickTimer = setTimeout(() => {
         clickTimer = null;
-        if (button && extension_settings54[extensionName].clickToPreview === "true") {
+        if (button && extension_settings55[extensionName].clickToPreview === "true") {
           if (_showImagePreview) {
             _showImagePreview(media, button);
           }
@@ -54052,7 +55023,7 @@ function createAndShowImage(container, imageUrl, alt, button, change, isVideo = 
   eventTarget.addEventListener("touchcancel", handlePressEnd);
   eventTarget.addEventListener("contextmenu", (e) => {
     e.stopPropagation();
-    if (extension_settings54[extensionName].longPressToEdit == "true") {
+    if (extension_settings55[extensionName].longPressToEdit == "true") {
       e.preventDefault();
     }
   });
@@ -54063,7 +55034,7 @@ function createAndShowImage(container, imageUrl, alt, button, change, isVideo = 
   div.addEventListener("contextmenu", (e) => {
     e.stopPropagation();
   });
-  if (String(extension_settings54[extensionName]?.collapseImage) === "true") {
+  if (String(extension_settings55[extensionName]?.collapseImage) === "true") {
     const wrapper = doc.createElement("div");
     wrapper.className = "st-chatu8-collapse-wrapper";
     wrapper.dataset.mediaType = isVideo ? "video" : "image";
@@ -54152,7 +55123,7 @@ var init_generation = __esm({
       const isAssetManifest = /asset_manifest\s*:/i.test(link || "") || /asset_manifest\s*:/i.test(video || "") || /asset_manifest\s*:/i.test(change || "");
       const currentTargetText = ((isVideoMode || isAssetManifest ? video || button.dataset.videoPrompt || (/asset_manifest\s*:/i.test(link) ? link : "") : change || link) || "").trim();
       if (/^\s*asset_manifest\s*:/im.test(currentTargetText) || /asset_manifest\s*:\s*\{/i.test(currentTargetText)) {
-        const channel = extension_settings54[extensionName]?.videoChannel || "runninghub";
+        const channel = extension_settings55[extensionName]?.videoChannel || "runninghub";
         const isRh = channel === "runninghub";
         const isComfy = channel === "comfyui";
         if (isRh || isComfy) {
@@ -54180,7 +55151,7 @@ var init_generation = __esm({
                 prompt: link,
                 change: currentTargetText
               });
-              if (extension_settings54[extensionName].cache != "0") {
+              if (extension_settings55[extensionName].cache != "0") {
                 await setItemImg(link, result.mediaData, {
                   change: currentTargetText,
                   isVideo: true,
@@ -54211,7 +55182,7 @@ var init_generation = __esm({
                 const buttons = doc.querySelectorAll(`button[data-request-id="${requestId}"]`);
                 buttons.forEach((btn) => {
                   btn.removeAttribute("data-loading");
-                  if (extension_settings54[extensionName].dbclike === "true") {
+                  if (extension_settings55[extensionName].dbclike === "true") {
                     btn.style.setProperty("display", "none", "important");
                   } else {
                     btn.disabled = false;
@@ -54346,7 +55317,7 @@ var init_generation = __esm({
               buttons.forEach((b) => {
                 b.removeAttribute("data-loading");
                 delete b.dataset.loadingStartedAt;
-                if (responseData && responseData.success && extension_settings54[extensionName].dbclike == "true") {
+                if (responseData && responseData.success && extension_settings55[extensionName].dbclike == "true") {
                   b.style.setProperty("display", "none", "important");
                 } else {
                   b.disabled = false;
@@ -54374,7 +55345,7 @@ var init_generation = __esm({
           if (requestChange) {
             const changeMatch = requestChange.match(sizeRegex);
             if (changeMatch) {
-              if (String(extension_settings54[extensionName].aiAutonomousResolution) !== "false") {
+              if (String(extension_settings55[extensionName].aiAutonomousResolution) !== "false") {
                 finalWidth = changeMatch[1];
                 finalHeight = changeMatch[2];
               }
@@ -54384,7 +55355,7 @@ var init_generation = __esm({
           const linkMatch = requestPrompt.match(sizeRegex);
           if (linkMatch) {
             if (!isSizeExplicitlySet) {
-              if (String(extension_settings54[extensionName].aiAutonomousResolution) !== "false") {
+              if (String(extension_settings55[extensionName].aiAutonomousResolution) !== "false") {
                 finalWidth = linkMatch[1];
                 finalHeight = linkMatch[2];
               }
@@ -54438,7 +55409,7 @@ var init_generation = __esm({
                 if (associatedButton && associatedButton.matches(`button[data-request-id="${requestId}"]`)) {
                   createAndShowImage(span, imageUrl, "Generated Image", associatedButton, dbChange, isVideo, dbOriginalUrl || "", dbVideo, dbActiveMode);
                   associatedButton.removeAttribute("data-loading");
-                  if (extension_settings54[extensionName].dbclike === "true") {
+                  if (extension_settings55[extensionName].dbclike === "true") {
                     associatedButton.style.setProperty("display", "none", "important");
                   } else {
                     associatedButton.disabled = false;
@@ -54501,7 +55472,7 @@ function clearHandledAutoClickCache() {
   handledAutoClickPromptMd5s.clear();
 }
 function getImageTags4() {
-  const settings3 = extension_settings55[extensionName];
+  const settings3 = extension_settings56[extensionName];
   const startTag = settings3?.startTag || "image###";
   const endTag = settings3?.endTag || "###";
   return { startTag, endTag };
@@ -54829,7 +55800,7 @@ async function createButtonAtPosition(insertPosition, tag, nodeInfos, doc, rootE
 }
 function isButtonEligibleForAutoClick(button) {
   if (!button) return false;
-  const isPermanent = String(extension_settings55[extensionName]?.zidongdianji2) === "true";
+  const isPermanent = String(extension_settings56[extensionName]?.zidongdianji2) === "true";
   if (!window.zidongdianji && !isPermanent) {
     return false;
   }
@@ -54921,7 +55892,7 @@ async function findAndReplaceInElement(rootElement, imageAlt = "Generated Image"
       console.log("[iframe] \u81EA\u52A8\u70B9\u51FB\u4EFB\u52A1\u5DF2\u901A\u77E5\u5B8C\u6210, taskId:", taskId, "success:", success);
     }
   };
-  const settings3 = extension_settings55[extensionName];
+  const settings3 = extension_settings56[extensionName];
   let isEditedContentReprocess = false;
   if (rootElement.dataset && rootElement.dataset.chatu8Processed === "true") {
     const anyButton = rootElement.querySelector("button.image-tag-button");
@@ -54938,7 +55909,7 @@ async function findAndReplaceInElement(rootElement, imageAlt = "Generated Image"
       if (mountPromises.length > 0) {
         await Promise.all(mountPromises);
       }
-      const isPermanent2 = String(extension_settings55[extensionName]?.zidongdianji2) === "true";
+      const isPermanent2 = String(extension_settings56[extensionName]?.zidongdianji2) === "true";
       const isAutoClickEnabled2 = String(settings3?.zidongdianji) === "true";
       const shouldAutoClickExisting = isAutoClickEnabled2 && (window.zidongdianji || isPermanent2);
       if (shouldAutoClickExisting) {
@@ -54954,7 +55925,7 @@ async function findAndReplaceInElement(rootElement, imageAlt = "Generated Image"
         if (eligibleButtons.length > 0) {
           console.log("[iframe] \u81EA\u52A8\u70B9\u51FB\u5BF9\u5143\u7D20\u4E2D\u65B0\u6309\u94AE\u9519\u5CF0\u89E6\u53D1\u751F\u6210\uFF0C\u6570\u91CF:", eligibleButtons.length);
           for (let i = 0; i < eligibleButtons.length; i++) {
-            if (String(extension_settings55[extensionName]?.zidongdianji2) !== "true" && !window.zidongdianji) {
+            if (String(extension_settings56[extensionName]?.zidongdianji2) !== "true" && !window.zidongdianji) {
               console.log("[iframe] \u81EA\u52A8\u70B9\u51FB\u7A97\u53E3\u5DF2\u5173\u95ED\uFF0C\u505C\u6B62\u7EE7\u7EED\u89E6\u53D1");
               break;
             }
@@ -54971,11 +55942,11 @@ async function findAndReplaceInElement(rootElement, imageAlt = "Generated Image"
             btn.dataset.autoClickHandled = "true";
             triggerGeneration(btn);
             if (i < eligibleButtons.length - 1) {
-              const clickInterval = Math.max(100, Math.min(500, parseInt(extension_settings55[extensionName]?.imageGenInterval, 10) || 300));
+              const clickInterval = Math.max(100, Math.min(500, parseInt(extension_settings56[extensionName]?.imageGenInterval, 10) || 300));
               await sleep(clickInterval);
             }
           }
-          if (String(extension_settings55[extensionName]?.zidongdianji2) !== "true") {
+          if (String(extension_settings56[extensionName]?.zidongdianji2) !== "true") {
             deactivateAutoClickWindow();
           }
         }
@@ -55013,10 +55984,10 @@ async function findAndReplaceInElement(rootElement, imageAlt = "Generated Image"
     notifyAutoClick(false);
     return;
   }
-  const escapeRegExp2 = (string) => {
+  const escapeRegExp3 = (string) => {
     return string.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   };
-  const pattern = new RegExp(`${escapeRegExp2(settings3.startTag)}([\\s\\S]*?)${escapeRegExp2(settings3.endTag)}`, "g");
+  const pattern = new RegExp(`${escapeRegExp3(settings3.startTag)}([\\s\\S]*?)${escapeRegExp3(settings3.endTag)}`, "g");
   const doc = rootElement.ownerDocument || rootElement;
   const firstDirectDiv = rootElement.querySelector(":scope > div");
   if (firstDirectDiv) {
@@ -55107,7 +56078,7 @@ async function findAndReplaceInElement(rootElement, imageAlt = "Generated Image"
     notifyAutoClick(true);
     return;
   }
-  const isPermanent = String(extension_settings55[extensionName]?.zidongdianji2) === "true";
+  const isPermanent = String(extension_settings56[extensionName]?.zidongdianji2) === "true";
   const isAutoClickEnabled = String(settings3?.zidongdianji) === "true";
   const shouldAutoClickBatch = isAutoClickEnabled && (window.zidongdianji || isPermanent);
   const clickPromises = [];
@@ -55208,7 +56179,7 @@ async function findAndReplaceInElement(rootElement, imageAlt = "Generated Image"
         isLongPress2 = true;
         pressTimer = null;
         e.preventDefault();
-        if (extension_settings55[extensionName].longPressToEdit == "true") {
+        if (extension_settings56[extensionName].longPressToEdit == "true") {
           showEditDialog(null, button);
         }
       }, longPressThreshold);
@@ -55254,7 +56225,7 @@ async function findAndReplaceInElement(rootElement, imageAlt = "Generated Image"
       }
       if (imageUrl) {
         createAndShowImage(imgSpan, imageUrl, imageAlt, button, change, isVideo, originalUrl, video, resolvedMode);
-        if (extension_settings55[extensionName].dbclike === "true") {
+        if (extension_settings56[extensionName].dbclike === "true") {
           button.style.setProperty("display", "none", "important");
         }
       } else if (isGenerating(link)) {
@@ -55272,7 +56243,7 @@ async function findAndReplaceInElement(rootElement, imageAlt = "Generated Image"
       if (buttonsInOrder.length > 0) {
         console.log("[iframe] \u6309 DOM \u81EA\u7136\u6B63\u5E8F\uFF08\u4ECE\u4E0A\u5230\u4E0B\uFF09\u9519\u5CF0\u89E6\u53D1\u81EA\u52A8\u751F\u6210\uFF0C\u6309\u94AE\u6570\u91CF:", buttonsInOrder.length);
         for (let i = 0; i < buttonsInOrder.length; i++) {
-          if (String(extension_settings55[extensionName]?.zidongdianji2) !== "true" && !window.zidongdianji) {
+          if (String(extension_settings56[extensionName]?.zidongdianji2) !== "true" && !window.zidongdianji) {
             console.log("[iframe] \u81EA\u52A8\u70B9\u51FB\u7A97\u53E3\u5DF2\u5173\u95ED\uFF0C\u505C\u6B62\u7EE7\u7EED\u89E6\u53D1");
             break;
           }
@@ -55290,11 +56261,11 @@ async function findAndReplaceInElement(rootElement, imageAlt = "Generated Image"
           btn.dataset.autoClickHandled = "true";
           triggerGeneration(btn);
           if (i < buttonsInOrder.length - 1) {
-            const clickInterval = Math.max(100, Math.min(500, parseInt(extension_settings55[extensionName]?.imageGenInterval, 10) || 300));
+            const clickInterval = Math.max(100, Math.min(500, parseInt(extension_settings56[extensionName]?.imageGenInterval, 10) || 300));
             await sleep(clickInterval);
           }
         }
-        if (String(extension_settings55[extensionName]?.zidongdianji2) !== "true") {
+        if (String(extension_settings56[extensionName]?.zidongdianji2) !== "true") {
           deactivateAutoClickWindow();
         }
       }
@@ -56908,7 +57879,7 @@ function deactivateAutoClickWindow() {
   window.zidongdianjiStartTime = 0;
 }
 function activateAutoClickWindow() {
-  if (String(extension_settings57[extensionName]?.zidongdianji) !== "true") {
+  if (String(extension_settings58[extensionName]?.zidongdianji) !== "true") {
     deactivateAutoClickWindow();
     return;
   }
@@ -56917,7 +57888,7 @@ function activateAutoClickWindow() {
   if (autoClickTimer) {
     clearTimeout(autoClickTimer);
   }
-  if (String(extension_settings57[extensionName]?.zidongdianji2) !== "true") {
+  if (String(extension_settings58[extensionName]?.zidongdianji2) !== "true") {
     autoClickTimer = setTimeout(() => {
       deactivateAutoClickWindow();
     }, 1e4);
@@ -57083,10 +58054,10 @@ function processImagePlaceholdersForElement(targetElement, taskId = null) {
   return findAndReplaceInElement(targetElement, "Generated Image", taskId);
 }
 function initializeImageProcessing() {
-  if (extension_settings57[extensionName]) {
-    const currentTheme = extension_settings57[extensionName].themes?.[extension_settings57[extensionName].theme_id] || {};
-    applyGenerateButtonStyle(extension_settings57[extensionName].generate_btn_style || "\u9ED8\u8BA4", isThemeDark(currentTheme));
-    applyImageFrameStyle(extension_settings57[extensionName].image_frame_style || "\u65E0\u6837\u5F0F", isThemeDark(currentTheme));
+  if (extension_settings58[extensionName]) {
+    const currentTheme = extension_settings58[extensionName].themes?.[extension_settings58[extensionName].theme_id] || {};
+    applyGenerateButtonStyle(extension_settings58[extensionName].generate_btn_style || "\u9ED8\u8BA4", isThemeDark(currentTheme));
+    applyImageFrameStyle(extension_settings58[extensionName].image_frame_style || "\u65E0\u6837\u5F0F", isThemeDark(currentTheme));
   }
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", processAllImagePlaceholders);
@@ -57126,7 +58097,7 @@ var init_iframe = __esm({
       setTimeout(processLatestMessagesNow, 80);
     });
     eventSource29.on(event_types4.MESSAGE_SWIPED, async (data) => {
-      if (String(extension_settings57[extensionName]?.zidongdianji2) !== "true") {
+      if (String(extension_settings58[extensionName]?.zidongdianji2) !== "true") {
         deactivateAutoClickWindow();
       }
       setTimeout(() => {
@@ -57140,7 +58111,7 @@ var init_iframe = __esm({
       setTimeout(processLatestMessagesNow, 80);
     });
     eventSource29.on(event_types4.MESSAGE_EDITED, async (data) => {
-      if (String(extension_settings57[extensionName]?.zidongdianji2) !== "true") {
+      if (String(extension_settings58[extensionName]?.zidongdianji2) !== "true") {
         deactivateAutoClickWindow();
       }
     });
@@ -57445,6 +58416,9 @@ function formatTimestamp2(timestamp) {
   const seconds = String(date.getSeconds()).padStart(2, "0");
   return `${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
 }
+function collectValidationError(field, reason) {
+  collectError("validation", `\u9A8C\u8BC1\u5931\u8D25: ${field}`, { reason });
+}
 var errorEntries, MAX_ERROR_ENTRIES, ERROR_DEDUPE_WINDOW_MS, PLUGIN_MARKERS, globalErrorHandlerInstalled;
 var init_errorCollector = __esm({
   "utils/errorCollector.js"() {
@@ -57492,7 +58466,7 @@ var init_avatarConfig = __esm({
 
 
 function ensureDataStructure() {
-  const settings3 = extension_settings86[extensionName];
+  const settings3 = extension_settings88[extensionName];
   if (!settings3.personaProfiles) {
     settings3.personaProfiles = {
       presets: {},
@@ -57589,7 +58563,7 @@ async function onPresetChange() {
   const newPresetId = $container2?.find("#ch-persona-preset-id").val() || "";
   profiles.currentPresetId = newPresetId;
   await loadPersonaPresetData();
-  saveSettingsDebounced58();
+  saveSettingsDebounced59();
 }
 async function onNewPreset() {
   clearTimeout(_autoSaveTimer);
@@ -57607,7 +58581,7 @@ async function onNewPreset() {
   });
   profiles.presets[name] = emptyPreset;
   profiles.currentPresetId = name;
-  saveSettingsDebounced58();
+  saveSettingsDebounced59();
   loadPersonaPresetList();
   clearPersonaFields();
   toastr.success(`\u4EBA\u8BBE\u9884\u8BBE\u300C${name}\u300D\u5DF2\u521B\u5EFA\u3002`);
@@ -57630,7 +58604,7 @@ async function onSaveAsPreset() {
   const name = result.trim();
   saveCurrentPersonaData(name);
   profiles.currentPresetId = name;
-  saveSettingsDebounced58();
+  saveSettingsDebounced59();
   loadPersonaPresetList();
   toastr.success(`\u4EBA\u8BBE\u9884\u8BBE\u300C${name}\u300D\u5DF2\u4FDD\u5B58\u3002`);
 }
@@ -57658,7 +58632,7 @@ async function onRenamePreset() {
   if (profiles.currentUserPresetId === currentName) {
     profiles.currentUserPresetId = newName;
   }
-  saveSettingsDebounced58();
+  saveSettingsDebounced59();
   loadPersonaPresetList();
   toastr.success(`\u4EBA\u8BBE\u9884\u8BBE\u5DF2\u91CD\u547D\u540D\u4E3A\u300C${newName}\u300D`);
 }
@@ -57683,7 +58657,7 @@ async function onDeletePreset() {
   delete profiles.presets[presetId];
   const remaining = Object.keys(profiles.presets);
   profiles.currentPresetId = remaining.length > 0 ? remaining[0] : "";
-  saveSettingsDebounced58();
+  saveSettingsDebounced59();
   loadPersonaPresetList();
   await loadPersonaPresetData();
   toastr.success(`\u4EBA\u8BBE\u9884\u8BBE\u300C${presetId}\u300D\u5DF2\u5220\u9664\u3002`);
@@ -57792,7 +58766,7 @@ async function onImportPreset(event) {
     if (firstKey) {
       profiles.currentPresetId = firstKey;
     }
-    saveSettingsDebounced58();
+    saveSettingsDebounced59();
     loadPersonaPresetList();
     await loadPersonaPresetData();
     const total = Object.keys(presetsToImport).length;
@@ -57806,7 +58780,7 @@ async function onImportPreset(event) {
 function onGlobalSettingChange() {
   const profiles = ensureDataStructure();
   profiles.enabled = $container2?.find("#ch-persona-enabled").prop("checked") || false;
-  saveSettingsDebounced58();
+  saveSettingsDebounced59();
 }
 function bindFieldAutoSave(container) {
   PERSONA_FIELDS.forEach((field) => {
@@ -57850,7 +58824,7 @@ function createPersonaPreset(name, data = {}) {
   });
   profiles.presets[finalName] = preset;
   profiles.currentPresetId = finalName;
-  saveSettingsDebounced58();
+  saveSettingsDebounced59();
   loadPersonaPresetList();
   loadPersonaPresetData();
   return finalName;
@@ -57865,7 +58839,7 @@ function saveCurrentPersonaData(presetId) {
     }
   });
   profiles.presets[presetId] = preset;
-  saveSettingsDebounced58();
+  saveSettingsDebounced59();
 }
 function downloadJson(data, filename) {
   const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
@@ -57909,7 +58883,7 @@ async function onPersonaAvatarUpload(event) {
         await deleteConfigImage(oldAvatarId);
       }
       profiles.presets[presetId].avatarId = avatarId;
-      saveSettingsDebounced58();
+      saveSettingsDebounced59();
     }
     displayPersonaAvatar(compressedBase64);
     toastr.success("\u5934\u50CF\u4E0A\u4F20\u6210\u529F\uFF01");
@@ -57934,7 +58908,7 @@ async function onPersonaAvatarRemove() {
   try {
     await deleteConfigImage(avatarId);
     profiles.presets[presetId].avatarId = "";
-    saveSettingsDebounced58();
+    saveSettingsDebounced59();
     clearPersonaAvatarDisplay();
     toastr.success("\u5934\u50CF\u5DF2\u79FB\u9664\u3002");
   } catch (error) {
@@ -58345,7 +59319,7 @@ __export(send_data_exports, {
 
 
 function getWorldBookConfig() {
-  const settings3 = extension_settings87[extensionName];
+  const settings3 = extension_settings89[extensionName];
   if (!settings3.worldBookConfig) {
     settings3.worldBookConfig = {
       worldBookSelections: {},
@@ -58396,7 +59370,7 @@ function recalculateEffectiveWorldBooks() {
     }
   }
   config.worldEntrySelections = effectiveEntries;
-  saveSettingsDebounced59();
+  saveSettingsDebounced60();
 }
 function saveWorldBookConfig() {
   const config = getWorldBookConfig();
@@ -59039,7 +60013,7 @@ function initSendData(settingsModal) {
   eventSource36.on(event_types5.GENERATION_STARTED, loadAndRenderWorlds);
   const intervalId = setInterval(async () => {
     let conet = getContext17();
-    const settings3 = extension_settings87[extensionName];
+    const settings3 = extension_settings89[extensionName];
     if (conet && conet.chatId && conet.chat && conet.chat.length > 0) {
       if (!conet.chatMetadata) conet.chatMetadata = {};
       if (!conet.chatMetadata.variables) conet.chatMetadata.variables = {};
@@ -59060,7 +60034,7 @@ function initSendData(settingsModal) {
       console.error("[send_data] \u540C\u6B65\u89D2\u8272\u4E16\u754C\u4E66\u5931\u8D25:", e);
     }
     let conet = getContext17();
-    const settings3 = extension_settings87[extensionName];
+    const settings3 = extension_settings89[extensionName];
     if (conet && conet.chatId && conet.chat && conet.chat.length > 0) {
       if (!conet.chatMetadata) conet.chatMetadata = {};
       if (!conet.chatMetadata.variables) conet.chatMetadata.variables = {};
@@ -59561,7 +60535,7 @@ function setFloorTargetElement(element) {
       text: cleanedText,
       timestamp: Date.now()
     });
-    const settings3 = extension_settings88[extensionName]?.chatu8_ai_assistant;
+    const settings3 = extension_settings90[extensionName]?.chatu8_ai_assistant;
     const maxCount = settings3?.floor_count || 1;
     if (manualCollectedMessages.length > maxCount) {
       const removed = manualCollectedMessages.splice(0, manualCollectedMessages.length - maxCount);
@@ -59654,7 +60628,7 @@ function processTextThroughRegex2(text) {
   });
 }
 async function buildFloorContext() {
-  const settings3 = extension_settings88[extensionName]?.chatu8_ai_assistant;
+  const settings3 = extension_settings90[extensionName]?.chatu8_ai_assistant;
   if (!settings3?.floor_message_enabled) {
     return "";
   }
@@ -59695,7 +60669,7 @@ async function showFloorInfoPanel() {
     console.warn("[FloorMessage] \u672A\u6536\u96C6\u697C\u5C42\u4FE1\u606F");
     return;
   }
-  const settings3 = extension_settings88[extensionName]?.chatu8_ai_assistant;
+  const settings3 = extension_settings90[extensionName]?.chatu8_ai_assistant;
   const count = settings3?.floor_count || 1;
   const messages = await collectFloorMessagesFromContext(count);
   if (messages.length === 0) {
@@ -60467,7 +61441,7 @@ async function handlePersonaGenRequest(el = null, extraContext = "", overrideDem
     let contextElements = [];
     let nowtxt = extraContext || "";
     if (el) {
-      const historyDepth = (extension_settings89[extensionName]?.llm_history_depth ?? 2) + 1;
+      const historyDepth = (extension_settings91[extensionName]?.llm_history_depth ?? 2) + 1;
       contextElements = await getElContext(el, historyDepth) || [];
       if (contextElements.length > 0) {
         nowtxt = contextElements[contextElements.length - 1];
@@ -60537,11 +61511,11 @@ ${extraContext}`);
 `;
     }
     updateCombinedPrompt(prompt2, diagnosticText);
-    const isRegexTestMode = extension_settings89[extensionName]?.regexTestMode ?? false;
+    const isRegexTestMode = extension_settings91[extensionName]?.regexTestMode ?? false;
     if (isRegexTestMode) {
       setStatus(statusEl, "\u{1F9EA} \u6B63\u5219\u6D4B\u8BD5\u6A21\u5F0F\uFF1A\u5DF2\u505C\u6B62 LLM \u8BF7\u6C42\uFF0C\u4EC5\u5C55\u793A Prompt");
       console.log("[PersonaGen] \u6B63\u5219\u6D4B\u8BD5\u6A21\u5F0F - LLM \u8BF7\u6C42\u5DF2\u8DF3\u8FC7");
-      extension_settings89[extensionName].regexTestMode = false;
+      extension_settings91[extensionName].regexTestMode = false;
       $("#ch-regex-test-mode").prop("checked", false);
       console.log("[PersonaGen] \u6B63\u5219\u6D4B\u8BD5\u6A21\u5F0F\u5DF2\u81EA\u52A8\u5173\u95ED\uFF08\u4E00\u6B21\u6027\u89E6\u53D1\uFF09");
       if (btnEl) btnEl.disabled = false;
@@ -61130,7 +62104,7 @@ async function refreshWorldBookCache(worldName) {
   }
 }
 function getKnowledgeBaseConfig() {
-  const settings3 = extension_settings92[extensionName];
+  const settings3 = extension_settings94[extensionName];
   if (!settings3.knowledgeBaseConfig) {
     settings3.knowledgeBaseConfig = {
       enabled: false,
@@ -61154,7 +62128,7 @@ function isKnowledgeBaseEnabled() {
 }
 function setKnowledgeBaseEnabled(enabled) {
   getKnowledgeBaseConfig().enabled = enabled;
-  saveSettingsDebounced61();
+  saveSettingsDebounced62();
 }
 async function buildKnowledgeBasePromptContent(lastUserText = "") {
   const config = getKnowledgeBaseConfig();
@@ -61388,7 +62362,7 @@ var init_knowledgeBaseService = __esm({
 
 
 function ensureDataStructure2() {
-  const settings3 = extension_settings93[extensionName];
+  const settings3 = extension_settings95[extensionName];
   if (!settings3.personaProfiles) {
     settings3.personaProfiles = {
       presets: {},
@@ -61497,7 +62471,7 @@ async function onPresetChange2() {
   const newPresetId = $container3?.find("#ch-user-preset-id").val() || "";
   profiles.currentUserPresetId = newPresetId;
   await loadUserPresetData();
-  saveSettingsDebounced62();
+  saveSettingsDebounced63();
 }
 async function onNewPreset2() {
   clearTimeout(_autoSaveTimer2);
@@ -61515,7 +62489,7 @@ async function onNewPreset2() {
   });
   profiles.presets[name] = emptyPreset;
   profiles.currentUserPresetId = name;
-  saveSettingsDebounced62();
+  saveSettingsDebounced63();
   loadUserPresetList();
   clearUserFields();
   toastr.success(`User\u9884\u8BBE\u300C${name}\u300D\u5DF2\u521B\u5EFA\u3002`);
@@ -61538,7 +62512,7 @@ async function onSaveAsPreset2() {
   const name = result.trim();
   saveCurrentUserData(name);
   profiles.currentUserPresetId = name;
-  saveSettingsDebounced62();
+  saveSettingsDebounced63();
   loadUserPresetList();
   toastr.success(`User\u9884\u8BBE\u300C${name}\u300D\u5DF2\u4FDD\u5B58\u3002`);
 }
@@ -61566,7 +62540,7 @@ async function onRenamePreset2() {
   if (profiles.currentPresetId === currentName) {
     profiles.currentPresetId = newName;
   }
-  saveSettingsDebounced62();
+  saveSettingsDebounced63();
   loadUserPresetList();
   toastr.success(`User\u9884\u8BBE\u5DF2\u91CD\u547D\u540D\u4E3A\u300C${newName}\u300D`);
 }
@@ -61594,7 +62568,7 @@ async function onDeletePreset2() {
   if (profiles.currentPresetId === presetId) {
     profiles.currentPresetId = "";
   }
-  saveSettingsDebounced62();
+  saveSettingsDebounced63();
   loadUserPresetList();
   await loadUserPresetData();
   toastr.success(`\u9884\u8BBE\u300C${presetId}\u300D\u5DF2\u5220\u9664\u3002`);
@@ -61701,7 +62675,7 @@ async function onImportPreset2(event) {
     if (firstKey) {
       profiles.currentUserPresetId = firstKey;
     }
-    saveSettingsDebounced62();
+    saveSettingsDebounced63();
     loadUserPresetList();
     await loadUserPresetData();
     const total = Object.keys(presetsToImport).length;
@@ -61715,7 +62689,7 @@ async function onImportPreset2(event) {
 function onGlobalSettingChange2() {
   const profiles = ensureDataStructure2();
   profiles.userEnabled = $container3?.find("#ch-user-enabled").prop("checked") || false;
-  saveSettingsDebounced62();
+  saveSettingsDebounced63();
 }
 function bindFieldAutoSave2(container) {
   PERSONA_FIELDS.forEach((field) => {
@@ -61755,7 +62729,7 @@ function saveCurrentUserData(presetId) {
     }
   });
   profiles.presets[presetId] = preset;
-  saveSettingsDebounced62();
+  saveSettingsDebounced63();
 }
 function downloadJson2(data, filename) {
   const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
@@ -61799,7 +62773,7 @@ async function onUserAvatarUpload(event) {
         await deleteConfigImage(oldAvatarId);
       }
       profiles.presets[presetId].avatarId = avatarId;
-      saveSettingsDebounced62();
+      saveSettingsDebounced63();
     }
     displayUserAvatar(compressedBase64);
     toastr.success("\u5934\u50CF\u4E0A\u4F20\u6210\u529F\uFF01");
@@ -61824,7 +62798,7 @@ async function onUserAvatarRemove() {
   try {
     await deleteConfigImage(avatarId);
     profiles.presets[presetId].avatarId = "";
-    saveSettingsDebounced62();
+    saveSettingsDebounced63();
     clearUserAvatarDisplay();
     toastr.success("\u5934\u50CF\u5DF2\u79FB\u9664\u3002");
   } catch (error) {
@@ -61920,12 +62894,12 @@ var init_userPreset = __esm({
 // utils/settings/knowledgeBase/personaService.js
 
 function isPersonaEnabled() {
-  const profiles = extension_settings94[extensionName]?.personaProfiles;
+  const profiles = extension_settings96[extensionName]?.personaProfiles;
   if (!profiles) return false;
   return profiles.enabled === true && !!profiles.currentPresetId && !!profiles.presets?.[profiles.currentPresetId];
 }
 function getCurrentPersona() {
-  const profiles = extension_settings94[extensionName]?.personaProfiles;
+  const profiles = extension_settings96[extensionName]?.personaProfiles;
   if (!profiles || !profiles.currentPresetId) return null;
   return profiles.presets?.[profiles.currentPresetId] || null;
 }
@@ -62004,12 +62978,12 @@ var init_personaService = __esm({
 // utils/settings/knowledgeBase/userService.js
 
 function isUserEnabled() {
-  const profiles = extension_settings95[extensionName]?.personaProfiles;
+  const profiles = extension_settings97[extensionName]?.personaProfiles;
   if (!profiles) return false;
   return profiles.userEnabled === true && !!profiles.currentUserPresetId && !!profiles.presets?.[profiles.currentUserPresetId];
 }
 function getCurrentUser() {
-  const profiles = extension_settings95[extensionName]?.personaProfiles;
+  const profiles = extension_settings97[extensionName]?.personaProfiles;
   if (!profiles || !profiles.currentUserPresetId) return null;
   return profiles.presets?.[profiles.currentUserPresetId] || null;
 }
@@ -62129,12 +63103,12 @@ function clearAvatarCache() {
   _userAvatarCache = { key: null, value: null };
 }
 async function getCurrentCharAvatar() {
-  const aiConfig = extension_settings98[extensionName]?.chatu8_ai_assistant || {};
+  const aiConfig = extension_settings100[extensionName]?.chatu8_ai_assistant || {};
   const systemPromptKey = aiConfig.system_prompt_key || "default";
   if (systemPromptKey !== "custom") {
     return DEFAULT_AVATARS.persona;
   }
-  const personaProfiles = extension_settings98[extensionName]?.personaProfiles;
+  const personaProfiles = extension_settings100[extensionName]?.personaProfiles;
   if (!personaProfiles || !personaProfiles.enabled) {
     return DEFAULT_AVATARS.persona;
   }
@@ -62151,12 +63125,12 @@ async function getCurrentCharAvatar() {
   return result;
 }
 async function getCurrentUserAvatar() {
-  const aiConfig = extension_settings98[extensionName]?.chatu8_ai_assistant || {};
+  const aiConfig = extension_settings100[extensionName]?.chatu8_ai_assistant || {};
   const systemPromptKey = aiConfig.system_prompt_key || "default";
   if (systemPromptKey !== "custom") {
     return DEFAULT_AVATARS.user;
   }
-  const personaProfiles = extension_settings98[extensionName]?.personaProfiles;
+  const personaProfiles = extension_settings100[extensionName]?.personaProfiles;
   if (!personaProfiles || !personaProfiles.userEnabled) {
     return DEFAULT_AVATARS.user;
   }
@@ -62173,10 +63147,10 @@ async function getCurrentUserAvatar() {
   return result;
 }
 function getAssistantDisplayName() {
-  const aiConfig = extension_settings98[extensionName]?.chatu8_ai_assistant || {};
+  const aiConfig = extension_settings100[extensionName]?.chatu8_ai_assistant || {};
   const systemPromptKey = aiConfig.system_prompt_key || "default";
   if (systemPromptKey === "custom") {
-    const personaProfiles = extension_settings98[extensionName]?.personaProfiles;
+    const personaProfiles = extension_settings100[extensionName]?.personaProfiles;
     if (personaProfiles?.enabled) {
       const presetId = personaProfiles.currentPresetId;
       const preset = presetId ? personaProfiles.presets?.[presetId] : null;
@@ -62209,11 +63183,11 @@ async function updateChatAvatars(chatBody) {
 function initAvatarUpdateListener(chatBody) {
   if (!chatBody || !chatBody.length) return;
   const checkInterval = setInterval(async () => {
-    const personaProfiles = extension_settings98[extensionName]?.personaProfiles;
+    const personaProfiles = extension_settings100[extensionName]?.personaProfiles;
     if (!personaProfiles) return;
     const currentPresetId = personaProfiles.currentPresetId;
     const currentUserPresetId = personaProfiles.currentUserPresetId;
-    const aiConfig = extension_settings98[extensionName]?.chatu8_ai_assistant || {};
+    const aiConfig = extension_settings100[extensionName]?.chatu8_ai_assistant || {};
     const currentPromptKey = aiConfig.system_prompt_key || "default";
     const lastPresetId = chatBody.data("last-persona-preset-id");
     const lastUserPresetId = chatBody.data("last-user-preset-id");
@@ -62621,18 +63595,18 @@ Step 2: \u7B2C\u4E00\u4EBA\u79F0\u5177\u8C61\u5316\u6B63\u6587\u8F93\u51FA
 
 
 function saveEdgePingToSettings() {
-  if (!extension_settings99[extensionName]) return;
-  extension_settings99[extensionName].edgePingCache = {
+  if (!extension_settings101[extensionName]) return;
+  extension_settings101[extensionName].edgePingCache = {
     servers: availableEdgeServers.map((s) => ({ name: s.name, url: s.url, latency: s.latency })),
     pingResult: lastEdgePingResult,
     pingTime: lastEdgePingTime
   };
-  saveSettingsDebounced65();
+  saveSettingsDebounced66();
   log("\u{1F4BE} Edge ping \u7ED3\u679C\u5DF2\u4FDD\u5B58\u5230\u63D2\u4EF6\u8BBE\u7F6E (edgePingCache)");
 }
 function loadEdgePingFromSettings() {
-  if (!extension_settings99[extensionName]) return false;
-  const cache = extension_settings99[extensionName].edgePingCache;
+  if (!extension_settings101[extensionName]) return false;
+  const cache = extension_settings101[extensionName].edgePingCache;
   if (!cache || !cache.servers || !cache.pingTime) return false;
   const validUrls = new Set(EDGE_TTS_CONFIG.proxyServers.map((s) => s.url));
   const validServers = cache.servers.filter((s) => validUrls.has(s.url));
@@ -63639,7 +64613,7 @@ function log2(msg) {
   console.log("[ASR]", msg);
 }
 function getASRConfig() {
-  const settings3 = extension_settings100[extensionName];
+  const settings3 = extension_settings102[extensionName];
   const defaults = defaultSettings.asr;
   return {
     ...defaults,
@@ -63647,12 +64621,12 @@ function getASRConfig() {
   };
 }
 function saveASRConfig(partial) {
-  if (!extension_settings100[extensionName]) return;
-  if (!extension_settings100[extensionName].asr) {
-    extension_settings100[extensionName].asr = { ...defaultSettings.asr };
+  if (!extension_settings102[extensionName]) return;
+  if (!extension_settings102[extensionName].asr) {
+    extension_settings102[extensionName].asr = { ...defaultSettings.asr };
   }
-  Object.assign(extension_settings100[extensionName].asr, partial);
-  saveSettingsDebounced66();
+  Object.assign(extension_settings102[extensionName].asr, partial);
+  saveSettingsDebounced67();
 }
 async function ensureMic() {
   if (persistentStream && persistentStream.active) return true;
@@ -64536,7 +65510,7 @@ function notifyAiGenerating() {
 }
 function notifyAiGenerationDone() {
   if (!conversationModeActive) return;
-  const settings3 = extension_settings100[extensionName];
+  const settings3 = extension_settings102[extensionName];
   const aiConfig = settings3?.chatu8_ai_assistant || {};
   if (!aiConfig.tts_enabled) {
     conversationMuted = false;
@@ -71586,6 +72560,9 @@ var init_configDescriptions = __esm({
       fabThemes: "\u60AC\u6D6E\u7403\u4E3B\u9898\u9884\u8BBE\u96C6\u5408",
       cacheStorageMigrated: "\u6807\u8BB0 cache \u6570\u636E\u662F\u5426\u5DF2\u8FC1\u79FB\u5230 configDatabase\uFF08comfyuiCache \u548C sdCache \u5DF2\u4E0D\u518D\u5B58\u50A8\u5728 settings.json \u4E2D\uFF09",
       prompt_replace: "\u6587\u672C\u66FF\u6362\u89C4\u5219\u96C6\u5408",
+      promptTriggersEnabled: "\u662F\u5426\u542F\u7528\u63D0\u793A\u8BCD\u89E6\u53D1\u5668\u603B\u5F00\u5173 (\u5E03\u5C14\u5B57\u7B26\u4E32 'true'/'false')",
+      promptTriggerProfileId: "\u5F53\u524D\u6FC0\u6D3B\u7684\u63D0\u793A\u8BCD\u89E6\u53D1\u5668\u65B9\u6848\u540D\u79F0",
+      promptTriggerProfiles: "\u63D0\u793A\u8BCD\u89E6\u53D1\u5668\u65B9\u6848\u96C6\u5408\uFF0C\u6309\u6761\u4EF6\u52A8\u6001\u8986\u76D6/\u8FFD\u52A0/\u6E05\u7A7A yushe \u9884\u8BBE\u6216\u6267\u884C\u4F4D\u7F6E\u6807\u8BB0\u586B\u5165",
       regex_profiles: "\u6B63\u5219\u8868\u8FBE\u5F0F\u66FF\u6362\u89C4\u5219\u96C6\u5408",
       llm_profiles: "LLM \u63A5\u53E3\u914D\u7F6E\u96C6\u5408\uFF0C\u5305\u542B\u591A\u4E2A API \u7AEF\u70B9/\u5BC6\u94A5\u914D\u7F6E",
       // Banana / grok 配置
@@ -71685,7 +72662,7 @@ __export(configUIRefresh_exports, {
 
 async function refreshAffectedUI(changedSettings) {
   try {
-    const settings3 = extension_settings101[extensionName];
+    const settings3 = extension_settings103[extensionName];
     if (changedSettings.workers || changedSettings.workerid || changedSettings.editWorkerid) {
       refreshWorkflowSelectors(settings3);
     }
@@ -72671,7 +73648,7 @@ function syncRangeInputs(key, value) {
     const maxTokensSlider2 = document.getElementById("ch-llm_max_tokens");
     const maxTokensInput = document.getElementById("ch-llm_max_tokens_value");
     if (maxTokensSlider2 && maxTokensInput) {
-      const settings3 = extension_settings101[extensionName];
+      const settings3 = extension_settings103[extensionName];
       const currentProfile = settings3.llm_profiles?.[settings3.current_llm_profile];
       if (currentProfile?.max_tokens !== void 0) {
         if (document.activeElement !== maxTokensSlider2) {
@@ -72694,7 +73671,7 @@ var init_configUIRefresh = __esm({
 
 
 function getExposedSettings() {
-  const rawSettings = extension_settings102[extensionName];
+  const rawSettings = extension_settings104[extensionName];
   if (!rawSettings) return {};
   const safeSettings = JSON.parse(JSON.stringify(rawSettings));
   delete safeSettings.themes;
@@ -72703,7 +73680,7 @@ function getExposedSettings() {
 }
 function updateSettingSafely(newSettings) {
   if (!newSettings || typeof newSettings !== "object") return false;
-  const currentSettings = extension_settings102[extensionName];
+  const currentSettings = extension_settings104[extensionName];
   if (!currentSettings) return false;
   let isModified = false;
   for (const [key, value] of Object.entries(newSettings)) {
@@ -72716,7 +73693,7 @@ function updateSettingSafely(newSettings) {
     }
   }
   if (isModified) {
-    saveSettingsDebounced67();
+    saveSettingsDebounced68();
     document.dispatchEvent(new CustomEvent("st-chatu8-config-updated", { detail: { changed: newSettings } }));
     refreshAffectedUI(newSettings);
     return true;
@@ -72724,12 +73701,12 @@ function updateSettingSafely(newSettings) {
   return false;
 }
 function getDetailedConfigKeys() {
-  const rawSettings = extension_settings102[extensionName];
+  const rawSettings = extension_settings104[extensionName];
   if (!rawSettings) return [];
   return Object.keys(rawSettings);
 }
 function getSpecificConfigData(key) {
-  const rawSettings = extension_settings102[extensionName];
+  const rawSettings = extension_settings104[extensionName];
   if (!rawSettings || !(key in rawSettings)) {
     return `[\u83B7\u53D6\u5931\u8D25] \u6240\u6709\u7684\u8BBE\u7F6E\u4E2D\u4E0D\u5B58\u5728\u952E\u540D\u4E3A: ${key} \u7684\u6570\u636E\u3002`;
   }
@@ -72744,7 +73721,7 @@ function getSpecificConfigData(key) {
   return String(data);
 }
 function checkRequiredConfigs() {
-  const s = extension_settings102[extensionName];
+  const s = extension_settings104[extensionName];
   if (!s) return "\u274C \u63D2\u4EF6\u914D\u7F6E\u5C1A\u672A\u521D\u59CB\u5316\u3002";
   const results = [];
   const mode = s.mode || "comfyui";
@@ -72835,7 +73812,7 @@ var init_configValidation = __esm({
 
 
 function resolveConfigPath(dotPath) {
-  const rawSettings = extension_settings103[extensionName];
+  const rawSettings = extension_settings105[extensionName];
   if (!rawSettings) return { target: null, error: "[\u9519\u8BEF] \u63D2\u4EF6\u914D\u7F6E\u5C1A\u672A\u521D\u59CB\u5316\u3002" };
   if (!dotPath || dotPath === "") {
     return { target: rawSettings, error: null };
@@ -72937,7 +73914,7 @@ ${jsonStr}`;
 }
 function writeConfigPath(dotPath, newValue) {
   if (!dotPath) return "[\u9519\u8BEF] write \u64CD\u4F5C\u9700\u8981\u6307\u5B9A\u8DEF\u5F84\u3002";
-  const rawSettings = extension_settings103[extensionName];
+  const rawSettings = extension_settings105[extensionName];
   if (!rawSettings) return "[\u9519\u8BEF] \u63D2\u4EF6\u914D\u7F6E\u5C1A\u672A\u521D\u59CB\u5316\u3002";
   const parts = dotPath.split(".");
   const lastKey = parts.pop();
@@ -72989,7 +73966,7 @@ function writeConfigPath(dotPath, newValue) {
   }
   const oldValue = isNewKey ? void 0 : parent[lastKey];
   parent[lastKey] = newValue;
-  saveSettingsDebounced68();
+  saveSettingsDebounced69();
   document.dispatchEvent(new CustomEvent("st-chatu8-config-updated", {
     detail: { changed: { [dotPath]: newValue } }
   }));
@@ -73252,7 +74229,7 @@ var init_configRegexBridge = __esm({
 
 
 function getWorkflowStorage(target = "comfyui", name = "") {
-  const s = extension_settings104[extensionName];
+  const s = extension_settings106[extensionName];
   if (!s) return { storage: null, currentId: "", currentIdKey: "", currentContentKey: "", targetLabel: "", settings: null };
   const t = String(target || "").toLowerCase().trim();
   let isRunningHub = false;
@@ -73340,7 +74317,7 @@ function getWorkflowList(target = "comfyui") {
 `;
   }
   const t = String(target || "").toLowerCase().trim();
-  const s = extension_settings104[extensionName];
+  const s = extension_settings106[extensionName];
   if ((t === "comfyui" || t === "") && s?.comfyui_video_workers) {
     const videoCount = Object.keys(s.comfyui_video_workers).length;
     result += `
@@ -73495,7 +74472,7 @@ function replaceWorkflowVariable(name, variable, value, target = "comfyui") {
   if (currentId === name && settings3 && currentContentKey) {
     settings3[currentContentKey] = content;
   }
-  saveSettingsDebounced69();
+  saveSettingsDebounced70();
   try {
     refreshWorkflowSelectors(settings3);
   } catch (_e) {
@@ -73517,7 +74494,7 @@ function saveWorkflow(name, content, target = "comfyui") {
   if (currentId === name && currentContentKey) {
     settings3[currentContentKey] = content;
   }
-  saveSettingsDebounced69();
+  saveSettingsDebounced70();
   try {
     refreshWorkflowSelectors(settings3);
   } catch (_e) {
@@ -73621,7 +74598,7 @@ function updateWorkflowNodeInput(name, nodeId, inputKey, value, target = "comfyu
   if (currentId === name && settings3 && currentContentKey) {
     settings3[currentContentKey] = newContent;
   }
-  saveSettingsDebounced69();
+  saveSettingsDebounced70();
   try {
     refreshWorkflowSelectors(settings3);
   } catch (_e) {
@@ -73689,7 +74666,7 @@ function batchUpdateWorkflowNodes(name, updates, target = "comfyui") {
   if (currentId === name && settings3 && currentContentKey) {
     settings3[currentContentKey] = newContent;
   }
-  saveSettingsDebounced69();
+  saveSettingsDebounced70();
   try {
     refreshWorkflowSelectors(settings3);
   } catch (_e) {
@@ -73730,7 +74707,7 @@ function deleteWorkflowNode(name, nodeId, target = "comfyui") {
   if (currentId === name && settings3 && currentContentKey) {
     settings3[currentContentKey] = newContent;
   }
-  saveSettingsDebounced69();
+  saveSettingsDebounced70();
   try {
     refreshWorkflowSelectors(settings3);
   } catch (_e) {
@@ -73765,7 +74742,7 @@ function addWorkflowNode(name, nodeId, nodeData, target = "comfyui") {
   if (currentId === name && settings3 && currentContentKey) {
     settings3[currentContentKey] = newContent;
   }
-  saveSettingsDebounced69();
+  saveSettingsDebounced70();
   try {
     refreshWorkflowSelectors(settings3);
   } catch (_e) {
@@ -75252,7 +76229,7 @@ function extractDialogueForTTS(rawReply, scope = "dialogue") {
   return { text: joinedText, segments };
 }
 function getEdgeTTSParams() {
-  const aiConfig = extension_settings105[extensionName]?.chatu8_ai_assistant || {};
+  const aiConfig = extension_settings107[extensionName]?.chatu8_ai_assistant || {};
   if (aiConfig.tts_engine !== "edge") return {};
   return {
     edgeVoice: aiConfig.tts_edge_voice,
@@ -75262,7 +76239,7 @@ function getEdgeTTSParams() {
   };
 }
 function speakNotification(text) {
-  const aiConfig = extension_settings105[extensionName]?.chatu8_ai_assistant || {};
+  const aiConfig = extension_settings107[extensionName]?.chatu8_ai_assistant || {};
   if (!aiConfig.tts_enabled || !text) return;
   eventSource43.emit(eventNames.TTS_STOP);
   const reqId = "tts-notify-" + Date.now();
@@ -75270,7 +76247,7 @@ function speakNotification(text) {
   eventSource43.emit(eventNames.TTS_REQUEST, { id: reqId, text, ...edgeParams });
 }
 function injectTTSStyleInstruction(systemPromptStr) {
-  const aiConfig = extension_settings105[extensionName]?.chatu8_ai_assistant || {};
+  const aiConfig = extension_settings107[extensionName]?.chatu8_ai_assistant || {};
   if (!aiConfig.tts_enabled || aiConfig.tts_engine !== "edge") return systemPromptStr;
   const voiceId = aiConfig.tts_edge_voice || "zh-CN-XiaoxiaoNeural";
   const styles = getEdgeVoiceStyles(voiceId);
@@ -75416,7 +76393,7 @@ function playCachedAudio(blobUrls, messageIndex) {
   playNext();
 }
 function tryPlayTTS(accumulatedReply, messageIndex = -1) {
-  const aiConfig = extension_settings105[extensionName]?.chatu8_ai_assistant || {};
+  const aiConfig = extension_settings107[extensionName]?.chatu8_ai_assistant || {};
   if (!aiConfig.tts_enabled) return;
   const scope = aiConfig.tts_scope || "dialogue";
   const result = extractDialogueForTTS(accumulatedReply, scope);
@@ -75464,7 +76441,7 @@ function handleTTSButtonClick(messageIndex) {
   const msgContent = activeChat.messages[messageIndex].content;
   const rawText = typeof msgContent === "string" ? msgContent : "";
   if (!rawText) return;
-  const aiConfig = extension_settings105[extensionName]?.chatu8_ai_assistant || {};
+  const aiConfig = extension_settings107[extensionName]?.chatu8_ai_assistant || {};
   const scope = aiConfig.tts_scope || "dialogue";
   const result = extractDialogueForTTS(rawText, scope);
   if (!result || !result.text) {
@@ -75516,7 +76493,7 @@ function setupTTSEventListeners() {
           if (activeChat && activeChat.messages[ttsActiveMessageIndex]) {
             const msgContent = activeChat.messages[ttsActiveMessageIndex].content;
             const rawText = typeof msgContent === "string" ? msgContent : "";
-            const aiConfig = extension_settings105[extensionName]?.chatu8_ai_assistant || {};
+            const aiConfig = extension_settings107[extensionName]?.chatu8_ai_assistant || {};
             const scope = aiConfig.tts_scope || "dialogue";
             const cacheResult = extractDialogueForTTS(rawText, scope);
             if (cacheResult && cacheResult.text) {
@@ -75573,6 +76550,50 @@ var init_assistantTTS = __esm({
 });
 
 // utils/assistant/assistantScrollManager.js
+function getDefaultPageSize() {
+  if (typeof window === "undefined") return 40;
+  const isNarrow = window.innerWidth <= 768;
+  const isCoarsePointer = Boolean(window.matchMedia?.("(pointer: coarse)")?.matches);
+  return isNarrow || isCoarsePointer ? 25 : 40;
+}
+function collectImageRefs(messages) {
+  if (!Array.isArray(messages) || messages.length === 0) return [];
+  const refs = /* @__PURE__ */ new Set();
+  for (const msg of messages) {
+    if (Array.isArray(msg?.imageRefs)) {
+      for (const refId of msg.imageRefs) {
+        if (refId) refs.add(refId);
+      }
+    }
+  }
+  return Array.from(refs);
+}
+function extractMessageRenderData(msg, imageCache = {}) {
+  let content = "";
+  let images = null;
+  if (Array.isArray(msg.imageRefs) && msg.imageRefs.length > 0) {
+    content = msg.content || "";
+    images = msg.imageRefs.filter((refId) => imageCache[refId]).map((refId) => ({
+      data: imageCache[refId],
+      name: "\u56FE\u7247"
+    }));
+    if (images.length === 0) images = null;
+  } else if (Array.isArray(msg.content)) {
+    const textPart = msg.content.find((c) => c.type === "text");
+    content = textPart?.text || "";
+    const imageParts = msg.content.filter((c) => c.type === "image_url");
+    if (imageParts.length > 0) {
+      images = imageParts.map((img) => ({
+        data: img.image_url?.url || img.image_url,
+        name: "\u751F\u6210\u7684\u56FE\u7247"
+      }));
+    }
+  } else {
+    content = msg.content || "";
+    images = msg.images || null;
+  }
+  return { content, images };
+}
 function updateScrollStateAfterEdit(newTotal) {
   scrollState.totalMessages = newTotal;
   if (scrollState.renderedEnd > newTotal) {
@@ -75587,10 +76608,27 @@ function resetScrollState() {
   scrollState.totalMessages = 0;
   scrollState.renderedStart = 0;
   scrollState.renderedEnd = 0;
+  scrollState.pageSize = getDefaultPageSize();
   scrollState.isLoading = false;
   scrollState.hasMore = true;
   scrollState.scrollLocked = false;
   scrollState.unreadCount = 0;
+}
+async function createMessageElement(msg, absoluteIndex, appendMessage2, imageCache = {}) {
+  if (!msg || typeof msg !== "object") {
+    return null;
+  }
+  const { content, images } = extractMessageRenderData(msg, imageCache);
+  const $tempContainer = $("<div>");
+  const originalChatBody = dom.chatBody;
+  dom.chatBody = $tempContainer;
+  try {
+    await appendMessage2(msg.role, content, images, absoluteIndex, true, {});
+    const $msgElement = $tempContainer.children().first();
+    return $msgElement;
+  } finally {
+    dom.chatBody = originalChatBody;
+  }
 }
 async function renderMessagesWithPagination(messages, appendMessage2, scrollToEnd = true) {
   const validMessages = Array.isArray(messages) ? messages.filter((msg) => msg && typeof msg === "object") : [];
@@ -75600,190 +76638,132 @@ async function renderMessagesWithPagination(messages, appendMessage2, scrollToEn
   if (validMessages.length === 0) {
     return;
   }
-  const allImageRefs = [];
-  validMessages.forEach((msg) => {
-    if (Array.isArray(msg.imageRefs)) {
-      allImageRefs.push(...msg.imageRefs);
-    }
-  });
-  let imageCache = {};
-  if (allImageRefs.length > 0) {
-    try {
-      imageCache = await getChatImagesBatch(allImageRefs);
-      console.log("[ScrollManager] \u6279\u91CF\u52A0\u8F7D\u56FE\u7247\u5B8C\u6210\uFF0C\u5171", Object.keys(imageCache).length, "\u5F20");
-    } catch (err) {
-      console.error("[ScrollManager] \u6279\u91CF\u52A0\u8F7D\u56FE\u7247\u5931\u8D25:", err);
-    }
-  }
-  if (validMessages.length <= scrollState.pageSize) {
-    console.log("[ScrollManager] \u6D88\u606F\u6570 <= pageSize\uFF0C\u5168\u90E8\u6E32\u67D3");
-    scrollState.renderedStart = 0;
+  scrollState.scrollLocked = true;
+  let unlockDeferred = false;
+  try {
+    const visibleStart = Math.max(0, validMessages.length - scrollState.pageSize);
+    const visibleMessages = validMessages.slice(visibleStart);
+    scrollState.renderedStart = visibleStart;
     scrollState.renderedEnd = validMessages.length;
-    scrollState.hasMore = false;
-    for (const [index, msg] of validMessages.entries()) {
-      let content = "";
-      let images = null;
-      if (Array.isArray(msg.imageRefs) && msg.imageRefs.length > 0) {
-        content = msg.content || "";
-        images = msg.imageRefs.filter((refId) => imageCache[refId]).map((refId) => ({
-          data: imageCache[refId],
-          name: "\u56FE\u7247"
-        }));
-        if (images.length === 0) images = null;
-      } else if (Array.isArray(msg.content)) {
-        const textPart = msg.content.find((c) => c.type === "text");
-        content = textPart?.text || "";
-        const imageParts = msg.content.filter((c) => c.type === "image_url");
-        if (imageParts.length > 0) {
-          images = imageParts.map((img) => ({
-            data: img.image_url?.url || img.image_url,
-            name: "\u751F\u6210\u7684\u56FE\u7247"
-          }));
-        }
-      } else {
-        content = msg.content || "";
-        images = msg.images || null;
+    scrollState.hasMore = visibleStart > 0;
+    console.log("[ScrollManager] \u6E32\u67D3\u5206\u9875\u5207\u7247:", visibleStart, "-", scrollState.renderedEnd, `(pageSize=${scrollState.pageSize})`);
+    const visibleImageRefs = collectImageRefs(visibleMessages);
+    let imageCache = {};
+    if (visibleImageRefs.length > 0) {
+      try {
+        imageCache = await getChatImagesBatch(visibleImageRefs);
+        console.log("[ScrollManager] \u6309\u9700\u6279\u91CF\u52A0\u8F7D\u53EF\u89C1\u56FE\u7247\u5B8C\u6210\uFF0C\u5171", Object.keys(imageCache).length, "\u5F20");
+      } catch (err) {
+        console.error("[ScrollManager] \u6279\u91CF\u52A0\u8F7D\u53EF\u89C1\u56FE\u7247\u5931\u8D25:", err);
       }
-      await appendMessage2(msg.role, content, images, index, true, {});
     }
-  } else {
-    console.log("[ScrollManager] \u6D88\u606F\u6570 > pageSize\uFF0C\u6E32\u67D3\u6700\u540E", scrollState.pageSize, "\u6761");
-    scrollState.renderedStart = validMessages.length - scrollState.pageSize;
-    scrollState.renderedEnd = validMessages.length;
-    scrollState.hasMore = scrollState.renderedStart > 0;
     if (scrollState.hasMore) {
-      prependLoadMoreIndicator();
+      prependLoadMoreIndicator(appendMessage2);
     }
-    const visibleMessages = validMessages.slice(scrollState.renderedStart, scrollState.renderedEnd);
     for (const [relativeIndex, msg] of visibleMessages.entries()) {
-      const absoluteIndex = scrollState.renderedStart + relativeIndex;
-      let content = "";
-      let images = null;
-      if (Array.isArray(msg.imageRefs) && msg.imageRefs.length > 0) {
-        content = msg.content || "";
-        images = msg.imageRefs.filter((refId) => imageCache[refId]).map((refId) => ({
-          data: imageCache[refId],
-          name: "\u56FE\u7247"
-        }));
-        if (images.length === 0) images = null;
-      } else if (Array.isArray(msg.content)) {
-        const textPart = msg.content.find((c) => c.type === "text");
-        content = textPart?.text || "";
-        const imageParts = msg.content.filter((c) => c.type === "image_url");
-        if (imageParts.length > 0) {
-          images = imageParts.map((img) => ({
-            data: img.image_url?.url || img.image_url,
-            name: "\u751F\u6210\u7684\u56FE\u7247"
-          }));
-        }
-      } else {
-        content = msg.content || "";
-        images = msg.images || null;
-      }
+      const absoluteIndex = visibleStart + relativeIndex;
+      const { content, images } = extractMessageRenderData(msg, imageCache);
       await appendMessage2(msg.role, content, images, absoluteIndex, true, {});
     }
+    unlockDeferred = true;
+    if (scrollToEnd) {
+      requestAnimationFrame(() => {
+        if (dom.chatBody && dom.chatBody[0]) {
+          dom.chatBody.scrollTop(dom.chatBody[0].scrollHeight);
+          console.log("[ScrollManager] \u6EDA\u52A8\u5230\u5E95\u90E8\u5B8C\u6210");
+        }
+        requestAnimationFrame(() => {
+          scrollState.scrollLocked = false;
+        });
+      });
+    } else {
+      requestAnimationFrame(() => {
+        scrollState.scrollLocked = false;
+      });
+    }
+    console.log("[ScrollManager] \u5206\u9875\u6E32\u67D3\u5B8C\u6210\uFF0C\u5DF2\u6E32\u67D3:", scrollState.renderedStart, "-", scrollState.renderedEnd);
+  } finally {
+    if (!unlockDeferred) {
+      scrollState.scrollLocked = false;
+    }
   }
-  if (scrollToEnd) {
-    requestAnimationFrame(() => {
-      dom.chatBody.scrollTop(dom.chatBody[0].scrollHeight);
-      console.log("[ScrollManager] \u6EDA\u52A8\u5230\u5E95\u90E8\u5B8C\u6210");
-    });
-  }
-  console.log("[ScrollManager] \u5206\u9875\u6E32\u67D3\u5B8C\u6210\uFF0C\u5DF2\u6E32\u67D3:", scrollState.renderedStart, "-", scrollState.renderedEnd);
 }
 async function loadMoreMessages(messages, appendMessage2) {
-  if (scrollState.isLoading || !scrollState.hasMore) {
+  if (scrollState.isLoading || !scrollState.hasMore || scrollState.scrollLocked) {
+    return;
+  }
+  if (!dom.chatBody || !dom.chatBody[0]) {
     return;
   }
   const validMessages = Array.isArray(messages) ? messages.filter((msg) => msg && typeof msg === "object") : [];
   console.log("[ScrollManager] \u5F00\u59CB\u52A0\u8F7D\u66F4\u591A\u6D88\u606F...");
   scrollState.isLoading = true;
+  scrollState.scrollLocked = true;
+  let unlockDeferred = false;
   updateLoadMoreIndicator("\u6B63\u5728\u52A0\u8F7D...");
-  const oldScrollHeight = dom.chatBody[0].scrollHeight;
-  const oldScrollTop = dom.chatBody[0].scrollTop;
-  const newStart = Math.max(0, scrollState.renderedStart - scrollState.pageSize);
-  const loadCount = scrollState.renderedStart - newStart;
-  if (loadCount === 0) {
-    scrollState.hasMore = false;
-    updateLoadMoreIndicator("\u5DF2\u5230\u8FBE\u9876\u90E8");
-    scrollState.isLoading = false;
-    console.log("[ScrollManager] \u5DF2\u5230\u8FBE\u9876\u90E8\uFF0C\u65E0\u66F4\u591A\u6D88\u606F");
-    return;
-  }
-  console.log("[ScrollManager] \u52A0\u8F7D\u6D88\u606F\u8303\u56F4:", newStart, "-", scrollState.renderedStart);
-  const newMessages = validMessages.slice(newStart, scrollState.renderedStart);
-  const imageRefs = [];
-  newMessages.forEach((msg) => {
-    if (Array.isArray(msg.imageRefs)) {
-      imageRefs.push(...msg.imageRefs);
+  try {
+    const oldScrollHeight = dom.chatBody[0].scrollHeight;
+    const oldScrollTop = dom.chatBody[0].scrollTop;
+    const newStart = Math.max(0, scrollState.renderedStart - scrollState.pageSize);
+    const loadCount = scrollState.renderedStart - newStart;
+    if (loadCount === 0) {
+      scrollState.hasMore = false;
+      updateLoadMoreIndicator("\u5DF2\u5230\u8FBE\u9876\u90E8");
+      console.log("[ScrollManager] \u5DF2\u5230\u8FBE\u9876\u90E8\uFF0C\u65E0\u66F4\u591A\u6D88\u606F");
+      return;
     }
-  });
-  let imageCache = {};
-  if (imageRefs.length > 0) {
-    try {
-      imageCache = await getChatImagesBatch(imageRefs);
-    } catch (err) {
-      console.error("[ScrollManager] \u52A0\u8F7D\u56FE\u7247\u5931\u8D25:", err);
-    }
-  }
-  const $loadMoreIndicator = dom.chatBody.find(".st-chatu8-ai-load-more-indicator");
-  const $newElements = [];
-  for (const [relativeIndex, msg] of newMessages.entries()) {
-    const absoluteIndex = newStart + relativeIndex;
-    let content = "";
-    let images = null;
-    if (Array.isArray(msg.imageRefs) && msg.imageRefs.length > 0) {
-      content = msg.content || "";
-      images = msg.imageRefs.filter((refId) => imageCache[refId]).map((refId) => ({
-        data: imageCache[refId],
-        name: "\u56FE\u7247"
-      }));
-      if (images.length === 0) images = null;
-    } else if (Array.isArray(msg.content)) {
-      const textPart = msg.content.find((c) => c.type === "text");
-      content = textPart?.text || "";
-      const imageParts = msg.content.filter((c) => c.type === "image_url");
-      if (imageParts.length > 0) {
-        images = imageParts.map((img) => ({
-          data: img.image_url?.url || img.image_url,
-          name: "\u751F\u6210\u7684\u56FE\u7247"
-        }));
+    console.log("[ScrollManager] \u52A0\u8F7D\u6D88\u606F\u8303\u56F4:", newStart, "-", scrollState.renderedStart);
+    const newMessages = validMessages.slice(newStart, scrollState.renderedStart);
+    const imageRefs = collectImageRefs(newMessages);
+    let imageCache = {};
+    if (imageRefs.length > 0) {
+      try {
+        imageCache = await getChatImagesBatch(imageRefs);
+      } catch (err) {
+        console.error("[ScrollManager] \u52A0\u8F7D\u56FE\u7247\u5931\u8D25:", err);
       }
+    }
+    const $newElements = [];
+    for (const [relativeIndex, msg] of newMessages.entries()) {
+      const absoluteIndex = newStart + relativeIndex;
+      const $msgElement = await createMessageElement(msg, absoluteIndex, appendMessage2, imageCache);
+      if ($msgElement && $msgElement.length) {
+        $newElements.push($msgElement);
+      }
+    }
+    const $loadMoreIndicator = dom.chatBody.find(".st-chatu8-ai-load-more-indicator");
+    if ($loadMoreIndicator.length) {
+      $loadMoreIndicator.after($newElements);
     } else {
-      content = msg.content || "";
-      images = msg.images || null;
+      dom.chatBody.prepend($newElements);
     }
-    const $tempContainer = $("<div>");
-    const originalChatBody = dom.chatBody;
-    dom.chatBody = $tempContainer;
-    try {
-      await appendMessage2(msg.role, content, images, absoluteIndex, true, {});
-      const $msgElement = $tempContainer.children().first();
-      $newElements.push($msgElement);
-    } finally {
-      dom.chatBody = originalChatBody;
+    scrollState.renderedStart = newStart;
+    scrollState.hasMore = newStart > 0;
+    unlockDeferred = true;
+    requestAnimationFrame(() => {
+      if (dom.chatBody && dom.chatBody[0]) {
+        const newScrollHeight = dom.chatBody[0].scrollHeight;
+        const scrollDiff = newScrollHeight - oldScrollHeight;
+        dom.chatBody[0].scrollTop = oldScrollTop + scrollDiff;
+        console.log("[ScrollManager] \u6EDA\u52A8\u4F4D\u7F6E\u5DF2\u6062\u590D\uFF0C\u504F\u79FB:", scrollDiff);
+      }
+      requestAnimationFrame(() => {
+        scrollState.scrollLocked = false;
+        scrollState.isLoading = false;
+      });
+    });
+    if (!scrollState.hasMore) {
+      updateLoadMoreIndicator("\u5DF2\u5230\u8FBE\u9876\u90E8");
+    } else {
+      updateLoadMoreIndicator("\u5411\u4E0A\u6EDA\u52A8\u6216\u70B9\u51FB\u52A0\u8F7D\u66F4\u591A\u5386\u53F2\u6D88\u606F...");
+    }
+    console.log("[ScrollManager] \u52A0\u8F7D\u5B8C\u6210\uFF0C\u5F53\u524D\u5DF2\u6E32\u67D3:", scrollState.renderedStart, "-", scrollState.renderedEnd);
+  } finally {
+    if (!unlockDeferred) {
+      scrollState.scrollLocked = false;
+      scrollState.isLoading = false;
     }
   }
-  if ($loadMoreIndicator.length) {
-    $loadMoreIndicator.after($newElements);
-  } else {
-    dom.chatBody.prepend($newElements);
-  }
-  scrollState.renderedStart = newStart;
-  scrollState.hasMore = newStart > 0;
-  requestAnimationFrame(() => {
-    const newScrollHeight = dom.chatBody[0].scrollHeight;
-    const scrollDiff = newScrollHeight - oldScrollHeight;
-    dom.chatBody[0].scrollTop = oldScrollTop + scrollDiff;
-    console.log("[ScrollManager] \u6EDA\u52A8\u4F4D\u7F6E\u5DF2\u6062\u590D\uFF0C\u504F\u79FB:", scrollDiff);
-  });
-  if (!scrollState.hasMore) {
-    updateLoadMoreIndicator("\u5DF2\u5230\u8FBE\u9876\u90E8");
-  } else {
-    updateLoadMoreIndicator("\u5411\u4E0A\u6EDA\u52A8\u52A0\u8F7D\u66F4\u591A\u5386\u53F2\u6D88\u606F...");
-  }
-  scrollState.isLoading = false;
-  console.log("[ScrollManager] \u52A0\u8F7D\u5B8C\u6210\uFF0C\u5F53\u524D\u5DF2\u6E32\u67D3:", scrollState.renderedStart, "-", scrollState.renderedEnd);
 }
 function scrollToBottom(smooth = true) {
   if (!dom.chatBody || !dom.chatBody[0]) return;
@@ -75821,16 +76801,30 @@ function isNearBottom(threshold = 100) {
   const clientHeight = dom.chatBody[0].clientHeight;
   return scrollHeight - scrollTop - clientHeight < threshold;
 }
-function prependLoadMoreIndicator() {
+function prependLoadMoreIndicator(appendMessage2) {
   if (dom.chatBody.find(".st-chatu8-ai-load-more-indicator").length > 0) {
     return;
   }
   const $indicator = $(`
-        <div class="st-chatu8-ai-load-more-indicator">
+        <div class="st-chatu8-ai-load-more-indicator" role="button" tabindex="0" title="\u70B9\u51FB\u6216\u5411\u4E0A\u6EDA\u52A8\u52A0\u8F7D\u66F4\u591A\u5386\u53F2\u6D88\u606F">
             <i class="fa-solid fa-arrow-up"></i>
-            <span>\u5411\u4E0A\u6EDA\u52A8\u52A0\u8F7D\u66F4\u591A\u5386\u53F2\u6D88\u606F...</span>
+            <span>\u5411\u4E0A\u6EDA\u52A8\u6216\u70B9\u51FB\u52A0\u8F7D\u66F4\u591A\u5386\u53F2\u6D88\u606F...</span>
         </div>
     `);
+  if (typeof appendMessage2 === "function") {
+    const triggerLoadMore = () => {
+      if (activeChat?.messages && scrollState.hasMore && !scrollState.isLoading && !scrollState.scrollLocked) {
+        loadMoreMessages(activeChat.messages, appendMessage2);
+      }
+    };
+    $indicator.on("click", triggerLoadMore);
+    $indicator.on("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        triggerLoadMore();
+      }
+    });
+  }
   dom.chatBody.prepend($indicator);
 }
 function updateLoadMoreIndicator(text) {
@@ -75893,12 +76887,13 @@ function initScrollListener(appendMessage2) {
     rAFPending = true;
     requestAnimationFrame(() => {
       rAFPending = false;
+      if (dom.dialog && !dom.dialog.hasClass("active")) return;
       if (!activeChat || !activeChat.messages || !dom.chatBody || !dom.chatBody[0]) return;
       const chatEl = dom.chatBody[0];
       const scrollTop = chatEl.scrollTop;
       const scrollHeight = chatEl.scrollHeight;
       const clientHeight = chatEl.clientHeight;
-      if (scrollTop < 200 && scrollState.hasMore && !scrollState.isLoading) {
+      if (scrollTop < 200 && scrollState.hasMore && !scrollState.isLoading && !scrollState.scrollLocked) {
         loadMoreMessages(activeChat.messages, appendMessage2);
       }
       const distanceFromBottom = scrollHeight - scrollTop - clientHeight;
@@ -75927,14 +76922,14 @@ var init_assistantScrollManager = __esm({
       // 已渲染的起始索引
       renderedEnd: 0,
       // 已渲染的结束索引
-      pageSize: 100,
+      pageSize: getDefaultPageSize(),
       // 每页消息数
       isLoading: false,
       // 是否正在加载
       hasMore: true,
       // 是否还有更多消息
       scrollLocked: false,
-      // 滚动位置锁定（加载时使用）
+      // 滚动位置锁定（渲染置底/恢复位置时防止误触发加载）
       unreadCount: 0
       // 未读消息数（用户不在底部时）
     };
@@ -76328,7 +77323,7 @@ async function appendMessage(role, text, images = null, messageIndex = null, ski
   if (images && images.length > 0) {
     innerContent += '<div class="st-chatu8-ai-message-images">';
     images.forEach((img) => {
-      innerContent += `<img src="${img.data}" alt="${escapeHTML(img.name)}" class="st-chatu8-ai-message-image" style="cursor: zoom-in;" data-fullscreen-url="${img.data}" />`;
+      innerContent += `<img src="${img.data}" alt="${escapeHTML(img.name)}" class="st-chatu8-ai-message-image" style="cursor: zoom-in;" loading="lazy" decoding="async" />`;
     });
     innerContent += "</div>";
   }
@@ -76899,19 +77894,7 @@ async function switchChat(chatId, appendMessage2) {
       newMgr.importData(targetChat.summaryData);
     }
   }
-  const msgs = _sanitizeChatMessages(targetChat, `switchChat:${chatId}`);
-  console.log("[AI Assistant] \u5F00\u59CB\u6E32\u67D3\u4F1A\u8BDD:", chatId, ", \u6D88\u606F\u6570:", msgs.length);
-  if (!dom.chatBody || !dom.chatBody.length) {
-    console.error("[AI Assistant] switchChat: dom.chatBody \u4E0D\u5B58\u5728\uFF01");
-    return;
-  }
-  dom.chatBody.empty();
-  if (msgs.length === 0) {
-    await appendMessage2("system", `\u4F60\u597D\u5440\uFF01\u6211\u662F${getAssistantDisplayName()} AI \u52A9\u624B\uFF0C\u8BA9\u6211\u4EEC\u5F00\u59CB\u65B0\u7684\u5BF9\u8BDD\u5427\uFF01`);
-  } else {
-    await renderMessagesWithPagination(msgs, appendMessage2, true);
-  }
-  console.log("[AI Assistant] \u4F1A\u8BDD\u6E32\u67D3\u5B8C\u6210\uFF0C\u6700\u7EC8\u6D88\u606F\u6570:", dom.chatBody.children().length);
+  await _renderChatMessages(targetChat, appendMessage2, `switchChat:${chatId}`);
   dom.historyPanel.removeClass("active");
   try {
     await saveChatIndex(chatIndex);
@@ -76919,24 +77902,39 @@ async function switchChat(chatId, appendMessage2) {
     console.error("[AI Assistant] \u4FDD\u5B58\u7D22\u5F15\u5931\u8D25:", err);
   }
 }
+function _notifyLongChatIfNeeded(chatId, messageCount) {
+  if (!chatId || messageCount < LONG_CHAT_WARN_THRESHOLD || _warnedLongChatIds.has(chatId)) {
+    return;
+  }
+  _warnedLongChatIds.add(chatId);
+  toastr?.info(
+    `\u5F53\u524D\u5BF9\u8BDD\u5DF2\u8FBE ${messageCount} \u6761\u6D88\u606F\uFF08\u4EC5\u9996\u5C4F\u5C55\u793A\u6700\u8FD1\u5185\u5BB9\uFF0C\u5386\u53F2\u8BB0\u5F55\u53EF\u4E0A\u6ED1\u6216\u70B9\u51FB\u52A0\u8F7D\uFF09\u3002\u4E3A\u4FDD\u6301\u624B\u673A\u7AEF\u6D41\u7545\uFF0C\u5EFA\u8BAE\u5B9A\u671F\u300C\u603B\u7ED3\u300D\u6216\u300C\u5F00\u542F\u65B0\u5BF9\u8BDD\u300D\u3002`,
+    "\u957F\u5BF9\u8BDD\u6027\u80FD\u63D0\u793A",
+    { timeOut: 6e3 }
+  );
+}
+async function _renderChatMessages(chat4, appendMessage2, sourceLabel) {
+  const msgs = _sanitizeChatMessages(chat4, sourceLabel);
+  console.log(`[AI Assistant] \u5F00\u59CB\u6E32\u67D3\u4F1A\u8BDD (${sourceLabel}):`, chat4.id, ", \u6D88\u606F\u6570:", msgs.length);
+  if (!dom.chatBody || !dom.chatBody.length) {
+    console.error(`[AI Assistant] ${sourceLabel}: dom.chatBody \u4E0D\u5B58\u5728\uFF01`);
+    return;
+  }
+  dom.chatBody.empty();
+  if (msgs.length === 0) {
+    await appendMessage2("system", `\u4F60\u597D\u5440\uFF01\u6211\u662F${getAssistantDisplayName()} AI \u52A9\u624B\uFF0C\u8BA9\u6211\u4EEC\u5F00\u59CB\u65B0\u7684\u5BF9\u8BDD\u5427\uFF01`);
+  } else {
+    _notifyLongChatIfNeeded(chat4.id, msgs.length);
+    await renderMessagesWithPagination(msgs, appendMessage2, true);
+  }
+  console.log(`[AI Assistant] \u4F1A\u8BDD\u6E32\u67D3\u5B8C\u6210 (${sourceLabel})\uFF0C\u6700\u7EC8\u6D88\u606F\u6570:`, dom.chatBody.children().length);
+}
 async function _renderActiveChat(appendMessage2) {
   if (!activeChat) {
     console.warn("[AI Assistant] _renderActiveChat: activeChat \u4E3A\u7A7A");
     return;
   }
-  console.log("[AI Assistant] \u5F00\u59CB\u6E32\u67D3\u6D3B\u52A8\u4F1A\u8BDD:", activeChat.id, ", \u6D88\u606F\u6570:", activeChat.messages?.length);
-  if (!dom.chatBody || !dom.chatBody.length) {
-    console.error("[AI Assistant] _renderActiveChat: dom.chatBody \u4E0D\u5B58\u5728\uFF01");
-    return;
-  }
-  dom.chatBody.empty();
-  const msgs = _sanitizeChatMessages(activeChat, `_renderActiveChat:${activeChat.id}`);
-  if (msgs.length === 0) {
-    await appendMessage2("system", `\u4F60\u597D\u5440\uFF01\u6211\u662F${getAssistantDisplayName()} AI \u52A9\u624B\uFF0C\u8BA9\u6211\u4EEC\u5F00\u59CB\u65B0\u7684\u5BF9\u8BDD\u5427\uFF01`);
-    return;
-  }
-  await renderMessagesWithPagination(msgs, appendMessage2, true);
-  console.log("[AI Assistant] \u6D3B\u52A8\u4F1A\u8BDD\u6E32\u67D3\u5B8C\u6210\uFF0C\u6700\u7EC8\u6D88\u606F\u6570:", dom.chatBody.children().length);
+  await _renderChatMessages(activeChat, appendMessage2, `_renderActiveChat:${activeChat.id}`);
 }
 async function initChatSession(appendMessage2) {
   if (initialized) {
@@ -77177,46 +78175,57 @@ function initSessionEvents(appendMessage2) {
   let isRendering = false;
   $(document).off("click", "#st-chatu8-ai-trigger");
   $(document).on("click", "#st-chatu8-ai-trigger", async function(e) {
-    const wasActive = dialog.hasClass("active");
-    dialog.toggleClass("active");
-    if (dialog.hasClass("active") && !wasActive) {
-      if (isRendering) {
-        console.log("[AI Assistant] \u6B63\u5728\u6E32\u67D3\u4E2D\uFF0C\u8DF3\u8FC7\u91CD\u590D\u8BF7\u6C42");
+    if (dialog.hasClass("active")) {
+      closeAiDialog();
+      return;
+    }
+    cancelPendingDialogCleanup();
+    dialog.addClass("active");
+    if (isRendering) {
+      console.log("[AI Assistant] \u6B63\u5728\u6E32\u67D3\u4E2D\uFF0C\u8DF3\u8FC7\u91CD\u590D\u8BF7\u6C42");
+      return;
+    }
+    isRendering = true;
+    addLog("[UI] \u5524\u9192\u667A\u7ED8\u59ECAI\u52A9\u624B");
+    fitDialogToViewport(dialog, { centerOnOpen: true });
+    checkAndShowSettings();
+    const finishOpen = () => {
+      isRendering = false;
+      if (!dialog.hasClass("active")) {
+        if (!isAiGenerating) {
+          dom.chatBody?.empty();
+          resetScrollState();
+        }
         return;
       }
-      isRendering = true;
-      addLog("[UI] \u5524\u9192\u667A\u7ED8\u59ECAI\u52A9\u624B");
-      const dialogWidth = dialog.outerWidth();
-      const dialogHeight = dialog.outerHeight();
-      const viewportWidth = window.innerWidth;
-      const viewportHeight = window.innerHeight;
-      const centerLeft = (viewportWidth - dialogWidth) / 2;
-      const centerTop = (viewportHeight - dialogHeight) / 2;
-      dialog.css({
-        left: Math.max(0, centerLeft) + "px",
-        top: Math.max(0, centerTop) + "px"
-      });
-      checkAndShowSettings();
-      requestAnimationFrame(() => {
-        if (!initialized) {
-          initChatSession(appendMessage2).then(() => {
-            setTimeout(() => inputArea.focus(), 100);
-            isRendering = false;
-          }).catch((err) => {
-            console.error("[AI Assistant] \u521D\u59CB\u5316\u4F1A\u8BDD\u5931\u8D25:", err);
-            isRendering = false;
-          });
-        } else {
-          _renderActiveChat(appendMessage2).then(() => {
-            setTimeout(() => inputArea.focus(), 100);
-            isRendering = false;
-          }).catch((err) => {
-            console.error("[AI Assistant] \u6E32\u67D3\u4F1A\u8BDD\u5931\u8D25:", err);
-            isRendering = false;
-          });
+      fitDialogToViewport(dialog);
+      setTimeout(() => {
+        if (!dialog.hasClass("active")) return;
+        const inputEl = inputArea?.[0];
+        if (inputEl) {
+          try {
+            inputEl.focus({ preventScroll: true });
+          } catch (_err) {
+            inputEl.focus();
+          }
         }
-      });
-    }
+      }, 80);
+    };
+    requestAnimationFrame(() => {
+      if (!initialized) {
+        initChatSession(appendMessage2).then(finishOpen).catch((err) => {
+          console.error("[AI Assistant] \u521D\u59CB\u5316\u4F1A\u8BDD\u5931\u8D25:", err);
+          isRendering = false;
+        });
+      } else if (isAiGenerating && dom.chatBody && dom.chatBody.children().length > 0) {
+        finishOpen();
+      } else {
+        _renderActiveChat(appendMessage2).then(finishOpen).catch((err) => {
+          console.error("[AI Assistant] \u6E32\u67D3\u4F1A\u8BDD\u5931\u8D25:", err);
+          isRendering = false;
+        });
+      }
+    });
   });
   newChatBtn.on("click", async function() {
     if (confirm("\u786E\u5B9A\u8981\u4FDD\u7559\u5F53\u524D\u804A\u5929\uFF0C\u5F00\u542F\u65B0\u5BF9\u8BDD\u5417\uFF1F")) {
@@ -77345,6 +78354,7 @@ function initSessionEvents(appendMessage2) {
     }
   });
 }
+var LONG_CHAT_WARN_THRESHOLD, _warnedLongChatIds;
 var init_assistantSession = __esm({
   "utils/assistant/assistantSession.js"() {
     init_assistantContext();
@@ -77359,13 +78369,15 @@ var init_assistantSession = __esm({
     init_assistantAvatar();
     init_llm();
     init_assistantMessage();
+    LONG_CHAT_WARN_THRESHOLD = 150;
+    _warnedLongChatIds = /* @__PURE__ */ new Set();
   }
 });
 
 // utils/assistant/assistantCommand.js
 
 function getAutoExecuteMode() {
-  const aiConfig = extension_settings107[extensionName]?.chatu8_ai_assistant || {};
+  const aiConfig = extension_settings109[extensionName]?.chatu8_ai_assistant || {};
   return aiConfig.auto_execute_commands === true;
 }
 function createPendingCommand(messageElement, commandContent) {
@@ -77845,11 +78857,11 @@ __export(assistantLLM_exports, {
 
 
 function isCustomMode() {
-  const aiConfig = extension_settings108[extensionName]?.chatu8_ai_assistant || {};
+  const aiConfig = extension_settings110[extensionName]?.chatu8_ai_assistant || {};
   return (aiConfig.system_prompt_key || defaultSystemPromptKey) === "custom";
 }
 function buildProfileData() {
-  const aiConfig = extension_settings108[extensionName]?.chatu8_ai_assistant || {};
+  const aiConfig = extension_settings110[extensionName]?.chatu8_ai_assistant || {};
   const useLlmApi = !!aiConfig.use_llm_api;
   let effectiveCfg = null;
   try {
@@ -77923,7 +78935,7 @@ function buildProfileData() {
   };
 }
 async function buildSystemPrompt(kbTriggerText = "") {
-  const aiConfig = extension_settings108[extensionName]?.chatu8_ai_assistant || {};
+  const aiConfig = extension_settings110[extensionName]?.chatu8_ai_assistant || {};
   const promptKey = aiConfig.system_prompt_key || defaultSystemPromptKey;
   if (promptKey === "custom") {
     return null;
@@ -77938,7 +78950,7 @@ async function buildSystemPrompt(kbTriggerText = "") {
     systemPromptStr = systemPromptStr.replace("{settings}", "\n" + contextStr + "\n");
   }
   if (systemPromptStr.includes("{chatu8_code}")) {
-    const settings3 = extension_settings108[extensionName];
+    const settings3 = extension_settings110[extensionName];
     const chatu8Code = settings3?.chatu8_code || "\u672A\u5206\u914D";
     systemPromptStr = systemPromptStr.replace(/{chatu8_code}/g, chatu8Code);
   }
@@ -78337,7 +79349,7 @@ function _buildConversationHistory(rawMessages, imageCache) {
 }
 async function runLlmChain(activeChatRef, profileData, requestId, iterState, handleSendFn, handleRegenerateFn, boundAppendMessage) {
   const chatMessages = Array.isArray(activeChatRef.messages) ? activeChatRef.messages.filter((msg) => msg && typeof msg === "object") : [];
-  const kbConfig = extension_settings108[extensionName]?.knowledgeBaseConfig || {};
+  const kbConfig = extension_settings110[extensionName]?.knowledgeBaseConfig || {};
   const kbTriggerDepth = typeof kbConfig.triggerDepth === "number" ? kbConfig.triggerDepth : 1;
   const kbTriggerMessages = chatMessages.slice(-(kbTriggerDepth + 1));
   const kbTriggerText = kbTriggerMessages.map((m) => Array.isArray(m.content) ? m.content.find((c) => c.type === "text")?.text || "" : String(m.content || "")).filter((t) => t.trim()).join("\n");
@@ -78676,7 +79688,7 @@ async function handleSend(handleSendFn, handleRegenerateFn, boundAppendMessage, 
       return;
     }
   }
-  const aiConfig = extension_settings108[extensionName]?.chatu8_ai_assistant || {};
+  const aiConfig = extension_settings110[extensionName]?.chatu8_ai_assistant || {};
   const apiKey = (aiConfig.api_key || "").trim();
   if (!apiKey) {
     toastr?.error("\u672A\u914D\u7F6E\u667A\u7ED8\u59EC API Key\uFF0C\u8BF7\u70B9\u51FB\u9F7F\u8F6E\u56FE\u6807\u8BBE\u7F6E\u3002");
@@ -80030,6 +81042,102 @@ ${lines.join("\n")}</\u4EE5\u524D\u5BF9\u8BDD\u7684\u603B\u7ED3>`;
 // utils/assistant/assistantDialog.js
 
 
+function cancelPendingDialogCleanup() {
+  if (_closeCleanupTimer) {
+    clearTimeout(_closeCleanupTimer);
+    _closeCleanupTimer = null;
+  }
+}
+function _getAvailableViewport() {
+  const vv = window.visualViewport;
+  return {
+    width: vv ? Math.min(window.innerWidth, vv.width) : window.innerWidth,
+    height: vv ? Math.min(window.innerHeight, vv.height) : window.innerHeight,
+    offsetLeft: vv ? vv.offsetLeft || 0 : 0,
+    offsetTop: vv ? vv.offsetTop || 0 : 0
+  };
+}
+function fitDialogToViewport(dialog, { centerOnOpen = false } = {}) {
+  if (!dialog || !dialog.length) return;
+  const el = dialog[0];
+  const vp = _getAvailableViewport();
+  const margin = vp.width <= 768 ? 8 : 12;
+  const maxAllowedWidth = Math.max(260, vp.width - margin * 2);
+  const maxAllowedHeight = Math.max(220, vp.height - margin * 2);
+  const isNarrowOrKeyboardTight = vp.width <= 768 || vp.height < 560;
+  if (isNarrowOrKeyboardTight) {
+    el.style.maxWidth = `${maxAllowedWidth}px`;
+    el.style.maxHeight = `${maxAllowedHeight}px`;
+  } else {
+    el.style.maxWidth = "";
+    el.style.maxHeight = "";
+  }
+  const effectiveWidth = Math.min(el.offsetWidth || dialog.outerWidth() || 350, maxAllowedWidth);
+  const effectiveHeight = Math.min(el.offsetHeight || dialog.outerHeight() || 500, maxAllowedHeight);
+  const minLeft = vp.offsetLeft + margin;
+  const maxLeft = Math.max(minLeft, vp.offsetLeft + vp.width - effectiveWidth - margin);
+  const minTop = vp.offsetTop + margin;
+  const maxTop = Math.max(minTop, vp.offsetTop + vp.height - effectiveHeight - margin);
+  let targetLeft;
+  let targetTop;
+  if (centerOnOpen) {
+    targetLeft = vp.offsetLeft + (vp.width - effectiveWidth) / 2;
+    targetTop = vp.offsetTop + (vp.height - effectiveHeight) / 2;
+  } else {
+    const currentLeft = parseFloat(el.style.left);
+    const currentTop = parseFloat(el.style.top);
+    targetLeft = Number.isFinite(currentLeft) ? currentLeft : vp.offsetLeft + (vp.width - effectiveWidth) / 2;
+    targetTop = Number.isFinite(currentTop) ? currentTop : vp.offsetTop + (vp.height - effectiveHeight) / 2;
+  }
+  const clampedLeft = Math.min(Math.max(targetLeft, minLeft), maxLeft);
+  const clampedTop = Math.min(Math.max(targetTop, minTop), maxTop);
+  dialog.css({
+    left: Math.round(clampedLeft) + "px",
+    top: Math.round(clampedTop) + "px"
+  });
+}
+function closeAiDialog() {
+  const dialog = dom.dialog;
+  if (!dialog || !dialog.length) return;
+  if (dom.inputArea && dom.inputArea[0] && document.activeElement === dom.inputArea[0]) {
+    dom.inputArea[0].blur();
+  }
+  dialog.removeClass("active");
+  cancelPendingDialogCleanup();
+  _closeCleanupTimer = setTimeout(() => {
+    _closeCleanupTimer = null;
+    if (dialog.hasClass("active") || isAiGenerating) {
+      return;
+    }
+    if (dom.chatBody && dom.chatBody.length) {
+      dom.chatBody.empty();
+    }
+    resetScrollState();
+  }, 320);
+}
+function _bindViewportResizeListener(dialog) {
+  if (_viewportResizeBound) return;
+  _viewportResizeBound = true;
+  const onViewportChange = () => {
+    if (!dialog || !dialog.hasClass("active")) return;
+    if (_viewportResizeRafPending) return;
+    _viewportResizeRafPending = true;
+    const wasNearBottom = isNearBottom(120);
+    requestAnimationFrame(() => {
+      _viewportResizeRafPending = false;
+      if (!dialog.hasClass("active")) return;
+      fitDialogToViewport(dialog);
+      if (wasNearBottom) {
+        scrollToBottom(false);
+      }
+    });
+  };
+  window.addEventListener("resize", onViewportChange, { passive: true });
+  if (window.visualViewport) {
+    window.visualViewport.addEventListener("resize", onViewportChange, { passive: true });
+    window.visualViewport.addEventListener("scroll", onViewportChange, { passive: true });
+  }
+}
 function makeDraggable(element, handle, excludeSelector) {
   let isDragging = false;
   let startClientX, startClientY;
@@ -80265,7 +81373,7 @@ function updateLlmApiToggleUI(isUseLlmApi) {
   }
 }
 function refreshSettingsPanel() {
-  const aiConfig = extension_settings110[extensionName]?.chatu8_ai_assistant || {};
+  const aiConfig = extension_settings112[extensionName]?.chatu8_ai_assistant || {};
   const useLlmApi = !!aiConfig.use_llm_api;
   dom.checkUseLlmApi?.prop("checked", useLlmApi);
   updateLlmApiToggleUI(useLlmApi);
@@ -80339,7 +81447,7 @@ function refreshSettingsPanel() {
   dom.inputTopP.val(aiConfig.top_p ?? 1);
 }
 function checkAndShowSettings() {
-  const aiConfig = extension_settings110[extensionName]?.chatu8_ai_assistant || {};
+  const aiConfig = extension_settings112[extensionName]?.chatu8_ai_assistant || {};
   if (!aiConfig.api_key) {
     dom.settingsPanel.addClass("active");
     toastr?.info("\u521D\u6B21\u4F7F\u7528\u8BF7\u5148\u914D\u7F6E\u597D API \u548C \u6A21\u578B\u4FE1\u606F\u54E6~");
@@ -80347,10 +81455,10 @@ function checkAndShowSettings() {
   refreshSettingsPanel();
 }
 function autoSaveSettings() {
-  if (!extension_settings110[extensionName].chatu8_ai_assistant) {
-    extension_settings110[extensionName].chatu8_ai_assistant = {};
+  if (!extension_settings112[extensionName].chatu8_ai_assistant) {
+    extension_settings112[extensionName].chatu8_ai_assistant = {};
   }
-  const aiConfig = extension_settings110[extensionName].chatu8_ai_assistant;
+  const aiConfig = extension_settings112[extensionName].chatu8_ai_assistant;
   aiConfig.api_url = dom.inputApiUrl.val().trim();
   aiConfig.api_key = dom.inputApiKey.val().trim();
   aiConfig.model = dom.inputModel.val().trim();
@@ -80384,7 +81492,7 @@ function autoSaveSettings() {
   aiConfig.temperature = !isNaN(temp) ? temp : 0.8;
   const topP = parseFloat(dom.inputTopP.val());
   aiConfig.top_p = !isNaN(topP) ? topP : 1;
-  saveSettingsDebounced70();
+  saveSettingsDebounced71();
 }
 function debouncedAutoSaveSettings() {
   if (assistantAutoSaveTimer) clearTimeout(assistantAutoSaveTimer);
@@ -80514,7 +81622,7 @@ function initDialogEvents() {
     setTTSEngineType(engine);
     ttsQwenOptions.toggle(engine === "qwen");
     ttsEdgeOptions.toggle(engine === "edge");
-    const aiConfig = extension_settings110[extensionName]?.chatu8_ai_assistant || {};
+    const aiConfig = extension_settings112[extensionName]?.chatu8_ai_assistant || {};
     if (engine === "qwen") {
       populateQwenVoices(aiConfig.tts_qwen_voice);
     } else if (engine === "edge") {
@@ -80558,11 +81666,11 @@ function initDialogEvents() {
         bestLatency: result.servers.length > 0 ? result.servers[0].latency : 0,
         timestamp: result.timestamp
       };
-      if (!extension_settings110[extensionName].chatu8_ai_assistant) {
-        extension_settings110[extensionName].chatu8_ai_assistant = {};
+      if (!extension_settings112[extensionName].chatu8_ai_assistant) {
+        extension_settings112[extensionName].chatu8_ai_assistant = {};
       }
-      extension_settings110[extensionName].chatu8_ai_assistant.tts_edge_ping = pingData;
-      saveSettingsDebounced70();
+      extension_settings112[extensionName].chatu8_ai_assistant.tts_edge_ping = pingData;
+      saveSettingsDebounced71();
       updatePingStatusDisplay(pingData);
     } catch (e) {
       ttsEdgePingStatus.text("\u68C0\u6D4B\u5931\u8D25: " + e.message).css("color", "#f44336");
@@ -80748,7 +81856,7 @@ function initDialogEvents() {
   let pipVideoElement = null;
   checkDesktopPet.on("change", async function() {
     const checked = $(this).prop("checked");
-    const settings3 = extension_settings110[extensionName];
+    const settings3 = extension_settings112[extensionName];
     if (checked) {
       try {
         const videoModeWasOff = !(settings3.enable_chatu8_fab_video === true || settings3.enable_chatu8_fab_video === "true");
@@ -80865,8 +81973,9 @@ function initDialogEvents() {
     settingsPanel.removeClass("active");
   });
   closeBtn.on("click", function() {
-    dialog.removeClass("active");
+    closeAiDialog();
   });
+  _bindViewportResizeListener(dialog);
   selectModel.on("change", function() {
     const selectedModel = $(this).val();
     if (selectedModel) {
@@ -80964,7 +82073,7 @@ function initDialogEvents() {
     }
   });
 }
-var assistantAutoSaveTimer;
+var _closeCleanupTimer, _viewportResizeBound, _viewportResizeRafPending, assistantAutoSaveTimer;
 var init_assistantDialog = __esm({
   "utils/assistant/assistantDialog.js"() {
     init_assistantContext();
@@ -80978,6 +82087,10 @@ var init_assistantDialog = __esm({
     init_assistantSummary();
     init_ui_common();
     init_llmService();
+    init_assistantScrollManager();
+    _closeCleanupTimer = null;
+    _viewportResizeBound = false;
+    _viewportResizeRafPending = false;
     assistantAutoSaveTimer = null;
   }
 });
@@ -81130,6 +82243,7 @@ init_config();
 // utils/sd.js
 init_utils();
 init_genParams();
+init_promptTrigger();
 init_database();
 init_config();
 init_iframe2();
@@ -81181,35 +82295,32 @@ async function generateSDImage({ prompt: link, width: Xwidth, height: Xheight, c
   } else {
     change_ = link;
   }
-  const sizeRegex = /,?\s*(\d{2,4})x(\d{2,4})(?=[;\s]|$)/i;
-  if (typeof link === "string") {
-    const match = link.match(sizeRegex);
-    if (match) {
-      if (String(extension_settings58[extensionName].aiAutonomousResolution) !== "false") {
-        Xwidth = parseInt(match[1], 10);
-        Xheight = parseInt(match[2], 10);
-      }
-    }
-    link = link.replace(sizeRegex, "");
+  const _sdLinkSize = extractAndStripPromptSize(link);
+  if (_sdLinkSize.matched && String(extension_settings59[extensionName].aiAutonomousResolution) !== "false") {
+    Xwidth = _sdLinkSize.width;
+    Xheight = _sdLinkSize.height;
   }
-  if (typeof change === "string") {
-    const match = change.match(sizeRegex);
-    if (match) {
-      if (String(extension_settings58[extensionName].aiAutonomousResolution) !== "false") {
-        Xwidth = parseInt(match[1], 10);
-        Xheight = parseInt(match[2], 10);
-      }
-    }
-    change = change.replace(sizeRegex, "");
+  link = _sdLinkSize.text;
+  const _sdChangeSize = extractAndStripPromptSize(change);
+  if (_sdChangeSize.matched && String(extension_settings59[extensionName].aiAutonomousResolution) !== "false") {
+    Xwidth = _sdChangeSize.width;
+    Xheight = _sdChangeSize.height;
   }
+  change = _sdChangeSize.text;
   link = processCharacterPrompt(link);
   change = processCharacterPrompt(change);
   link = await stripChineseAnnotations(link);
   change = await stripChineseAnnotations(change);
-  const url = extension_settings58[extensionName].sdUrl.trim();
-  const extension_settingss = extension_settings58[extensionName];
+  const url = extension_settings59[extensionName].sdUrl.trim();
+  const extension_settingss = extension_settings59[extensionName];
   addLog(`\u6B63\u5728\u901A\u8FC7sdwebui\u751F\u6210\u56FE\u7247...\u5BA2\u6237\u7AEF\u4E3A${extension_settingss.client},\u6A21\u578B\u4E3A${extension_settingss.sd_cchatu_8_model}`);
-  const promptForGeneration = change && change.trim() !== "" ? change : link;
+  let promptForGeneration = change && change.trim() !== "" ? change : link;
+  const _sd_base_yushe_id = getRandomYusheId("yusheid_sd");
+  const _sd_trigger_res = resolvePromptTriggers(promptForGeneration, _sd_base_yushe_id, {
+    notifyToast: true,
+    baseIsRandom: isSettingTrue2(extension_settings59[extensionName].randomYushe)
+  });
+  promptForGeneration = _sd_trigger_res.cleanedPrompt;
   addLog(`\u7528\u4E8E\u751F\u6210\u7684Tag: ${promptForGeneration}`);
   let Divide_roles = false;
   if (promptForGeneration.includes("Scene Composition")) {
@@ -81242,22 +82353,26 @@ async function generateSDImage({ prompt: link, width: Xwidth, height: Xheight, c
       }
     }
   }
-  const _sd_yushe_id = getRandomYusheId("yusheid_sd");
-  if (!extension_settings58[extensionName].yushe || !extension_settings58[extensionName].yushe[_sd_yushe_id]) {
+  if (!_sd_trigger_res.basePresetFound) {
     toastr.error("\u672A\u80FD\u627E\u5230\u6240\u9009\u7684\u56FA\u5B9A\u63D0\u793A\u8BCD\u9884\u8BBE\u3002\u8BF7\u524D\u5F80\u63D2\u4EF6\u8BBE\u7F6E\u4E2D\u65B0\u5EFA\u6216\u9009\u62E9\u4E00\u4E2A\u56FA\u5B9A\u63D0\u793A\u8BCD\u3002", "SD \u751F\u56FE\u9519\u8BEF");
     taskQueue.completeTask(taskId, false);
     currentTaskId4 = null;
     throw new Error("\u56FA\u5B9A\u63D0\u793A\u8BCD\u9884\u8BBE\u672A\u914D\u7F6E");
   }
-  const _sd_preset = extension_settings58[extensionName].yushe[_sd_yushe_id];
+  const _sd_yushe_id = _sd_trigger_res.effectivePresetLabel;
+  const _sd_preset = {
+    fixedPrompt: _sd_trigger_res.fixedPrompt,
+    fixedPrompt_end: _sd_trigger_res.fixedPrompt_end,
+    negativePrompt: _sd_trigger_res.negativePrompt
+  };
   let prompt2 = await zhengmian(
     _sd_preset.fixedPrompt,
     modifiedPrompt,
     _sd_preset.fixedPrompt_end,
-    extension_settings58[extensionName].AQT_sd,
+    extension_settings59[extensionName].AQT_sd,
     insertions
   );
-  let negative_prompt = await fumian(_sd_preset.negativePrompt, extension_settings58[extensionName].UCP_sd);
+  let negative_prompt = await fumian(_sd_preset.negativePrompt, extension_settings59[extensionName].UCP_sd);
   if (!Divide_roles && window.collectedCharacterNegatives) {
     const characterNegatives = window.collectedCharacterNegatives.trim();
     if (characterNegatives) {
@@ -81273,7 +82388,7 @@ async function generateSDImage({ prompt: link, width: Xwidth, height: Xheight, c
     console.log("[SD] \u5408\u5E76\u667A\u7ED8\u59EC\u989D\u5916\u8D1F\u9762\u63D0\u793A\u8BCD:", trimmedExtra);
   }
   addLog(`\u8D1F\u9762\u4E3A: ${negative_prompt}`);
-  extension_settings58["sd"]["auto_url"] = url;
+  extension_settings59["sd"]["auto_url"] = url;
   await saveSettingsDebounced33();
   try {
     if (extension_settingss.client === "jiuguan") {
@@ -81380,8 +82495,9 @@ async function generateSDImage({ prompt: link, width: Xwidth, height: Xheight, c
   const _sd_gen_params = buildGenParams("Stable Diffusion", {
     model: extension_settingss.sd_cchatu_8_model,
     yushe: _sd_yushe_id,
-    yusheRandom: isSettingTrue2(extension_settings58[extensionName].randomYushe),
-    promptReplaceId: extension_settings58[extensionName].prompt_replace_id,
+    yusheRandom: _sd_trigger_res.isRandomHit,
+    promptTriggers: _sd_trigger_res.triggerSummaryText,
+    promptReplaceId: extension_settings59[extensionName].prompt_replace_id,
     resolvedPrompt: prompt2,
     negativePrompt: negative_prompt,
     width: payload.width,
@@ -81452,7 +82568,7 @@ async function generateSDImage({ prompt: link, width: Xwidth, height: Xheight, c
         toastr.success(`\u2705 SD \u751F\u56FE\u5B8C\u6210\uFF0C\u8017\u65F6 ${duration} \u79D2`);
       }
       currentTaskId4 = null;
-      if (String(extension_settings58[extensionName].convertToJpegStorage) === "true") {
+      if (String(extension_settings59[extensionName].convertToJpegStorage) === "true") {
         imageUrl = await convertImageToJpeg(imageUrl);
       }
       return { image: imageUrl, change: change || "", genParams: _sd_gen_params };
@@ -81482,7 +82598,7 @@ async function generateSDImage({ prompt: link, width: Xwidth, height: Xheight, c
         toastr.success(`\u2705 SD \u751F\u56FE\u5B8C\u6210\uFF0C\u8017\u65F6 ${duration} \u79D2`);
       }
       currentTaskId4 = null;
-      if (String(extension_settings58[extensionName].convertToJpegStorage) === "true") {
+      if (String(extension_settings59[extensionName].convertToJpegStorage) === "true") {
         imageUrl = await convertImageToJpeg(imageUrl);
       }
       return { image: imageUrl, change: change_ || "", genParams: _sd_gen_params };
@@ -81498,7 +82614,7 @@ async function generateSDImage({ prompt: link, width: Xwidth, height: Xheight, c
     throw error;
   } finally {
     if (lockAcquired) {
-      const interval = Math.max(0, parseInt(extension_settings58[extensionName]?.imageGenInterval, 10) || 0);
+      const interval = Math.max(0, parseInt(extension_settings59[extensionName]?.imageGenInterval, 10) || 0);
       releaseSerialLock(taskId, interval);
     }
   }
@@ -81518,7 +82634,7 @@ async function sdGenerate(requestData) {
     try {
       const { image: imageUrl, change: returnedChange, isVideo, format, genParams } = await generateComfyUIImage({ prompt: prompt2, width, height, change, extraNegativePrompt });
       const cleanedChange = returnedChange.replaceAll("{ComfyUI\u5C40\u90E8\u91CD\u7ED8}", "");
-      if (extension_settings58[extensionName].cache != "0") {
+      if (extension_settings59[extensionName].cache != "0") {
         await setItemImg(prompt2, imageUrl, {
           change: cleanedChange,
           genParams,
@@ -81560,7 +82676,7 @@ async function sdGenerate(requestData) {
   }
   try {
     const { image: imageUrl, change: returnedChange, genParams } = await generateSDImage({ prompt: prompt2, width, height, change, extraNegativePrompt });
-    if (extension_settings58[extensionName].cache != "0") {
+    if (extension_settings59[extensionName].cache != "0") {
       await setItemImg(prompt2, imageUrl, {
         change: returnedChange,
         genParams,
@@ -81602,7 +82718,7 @@ function initializeSDListener() {
   addLog("SD \u751F\u56FE\u4E8B\u4EF6\u76D1\u542C\u5668\u5DF2\u521D\u59CB\u5316\u3002");
 }
 async function replaceWithSd() {
-  if (isPluginEnabled() && extension_settings58[extensionName].mode == "sd") {
+  if (isPluginEnabled() && extension_settings59[extensionName].mode == "sd") {
     if (!window.initializeSDListener) {
       window.initializeSDListener = true;
       initializeSDListener();
@@ -81668,7 +82784,7 @@ async function hashKey(key) {
   }
 }
 function getQueueBaseUrl() {
-  return extension_settings59[extensionName].cloudQueueUrl || "";
+  return extension_settings60[extensionName].cloudQueueUrl || "";
 }
 async function joinQueue(keyHash, userId, taskId) {
   const baseUrl = getQueueBaseUrl();
@@ -81676,7 +82792,7 @@ async function joinQueue(keyHash, userId, taskId) {
     throw new Error("\u4E91\u7AEF\u961F\u5217\u670D\u52A1\u5730\u5740\u672A\u914D\u7F6E");
   }
   addLog(`[\u961F\u5217] \u6B63\u5728\u52A0\u5165\u961F\u5217... (taskId: ${taskId.substring(0, 8)}...)`);
-  const greeting = (extension_settings59[extensionName].cloudQueueGreeting || "").substring(0, 15);
+  const greeting = (extension_settings60[extensionName].cloudQueueGreeting || "").substring(0, 15);
   const response = await fetch(`${baseUrl}/join-queue`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
@@ -81743,7 +82859,7 @@ async function leaveQueue(keyHash, userId, taskId, lockToken = null) {
   }
 }
 async function waitForTurn(keyHash, userId, taskId, taskQueue2, options = {}) {
-  const queueTimeoutMs = Number(options.timeoutMs) || Number(extension_settings59[extensionName]?.cloudQueueTimeout) * 1e3 || 18e4;
+  const queueTimeoutMs = Number(options.timeoutMs) || Number(extension_settings60[extensionName]?.cloudQueueTimeout) * 1e3 || 18e4;
   const signal = options.signal || null;
   const queueStartTime = Date.now();
   const joinResult = await joinQueue(keyHash, userId, taskId);
@@ -81792,7 +82908,7 @@ async function waitForTurn(keyHash, userId, taskId, taskQueue2, options = {}) {
         toastr.info(`\u6392\u961F\u4E2D: \u7B2C ${status.position + 1}/${status.queue_size || "?"} \u4F4D (${curElapsedSec}/${maxSec}s)`, "\u961F\u5217", { timeOut: 3e3 });
         lastPosition = status.position;
       }
-      if (!shownGreeting && status.current_greeting && extension_settings59[extensionName].showQueueGreeting === "true") {
+      if (!shownGreeting && status.current_greeting && extension_settings60[extensionName].showQueueGreeting === "true") {
         logMsg += ` | \u524D\u65B9\u7528\u6237: "${status.current_greeting}"`;
         toastr.info(`\u524D\u65B9\u7528\u6237: "${status.current_greeting}"`, "\u961F\u5217", { timeOut: 5e3 });
         shownGreeting = true;
@@ -81831,7 +82947,7 @@ init_configDatabase();
 
 
 function getSettings() {
-  return extension_settings60[extensionName];
+  return extension_settings61[extensionName];
 }
 function shouldStoreVibeInServer() {
   return getSettings().vibeJiuguanchucun !== "false";
@@ -82035,7 +83151,7 @@ async function migrateVibeStorageToServer(options = {}) {
 // utils/settings/vibeGroupEditor.js
 init_bulkSelectControls();
 function ensureVibeGroupPresets() {
-  const settings3 = extension_settings61[extensionName];
+  const settings3 = extension_settings62[extensionName];
   if (!settings3.vibeGroups || typeof settings3.vibeGroups !== "object" || Array.isArray(settings3.vibeGroups)) {
     if (settings3.vibeGroups) {
       console.error("[VibeGroup] Corrupted vibeGroups data detected, resetting to default:", settings3.vibeGroups);
@@ -82084,7 +83200,7 @@ function ensureVibeGroupPresets() {
 }
 function showVibeGroupEditorDialog() {
   const parent = document.getElementById("st-chatu8-settings") || document.body;
-  const settings3 = extension_settings61[extensionName];
+  const settings3 = extension_settings62[extensionName];
   ensureVibeGroupPresets();
   void warmMissingVibePresetThumbnails();
   const backdrop = document.createElement("div");
@@ -82198,7 +83314,7 @@ function showVibeGroupEditorDialog() {
   saveBtn.onclick = () => saveCurrentGroup(groupSelect, statusDiv);
   deleteBtn.onclick = () => deleteCurrentGroup(groupSelect, statusDiv);
   addVibeBtn.onclick = () => {
-    const settings4 = extension_settings61[extensionName];
+    const settings4 = extension_settings62[extensionName];
     const vibeGroups = settings4.vibeGroups || {};
     const currentGroupId = groupSelect.value;
     const currentGroup = vibeGroups[currentGroupId];
@@ -82290,7 +83406,7 @@ function showVibeGroupEditorDialog() {
     }
   };
   exportAllBtn.onclick = async () => {
-    const settings4 = extension_settings61[extensionName];
+    const settings4 = extension_settings62[extensionName];
     const vibeGroups = settings4.vibeGroups || {};
     const groupCount = Object.keys(vibeGroups).length;
     if (groupCount === 0) {
@@ -82391,7 +83507,7 @@ function showVibeGroupEditorDialog() {
   console.log("[VibeGroup] Dialog opened");
 }
 function loadGroupPresetList(selectElement) {
-  const settings3 = extension_settings61[extensionName];
+  const settings3 = extension_settings62[extensionName];
   const vibeGroups = settings3.vibeGroups || {};
   const currentGroupId = settings3.vibeGroupId || "\u9ED8\u8BA4\u7EC4";
   selectElement.innerHTML = "";
@@ -82412,7 +83528,7 @@ function loadGroupPresetList(selectElement) {
   console.log("[VibeGroup] Loaded preset list:", groupNames.length, "groups");
 }
 function createNewGroup(selectElement, statusDiv, slotsContainer, addVibeBtn) {
-  const settings3 = extension_settings61[extensionName];
+  const settings3 = extension_settings62[extensionName];
   const vibeGroups = settings3.vibeGroups || {};
   const groupName = prompt("\u8BF7\u8F93\u5165\u65B0\u7EC4\u540D\u79F0:");
   if (!groupName) {
@@ -82452,7 +83568,7 @@ function createNewGroup(selectElement, statusDiv, slotsContainer, addVibeBtn) {
   console.log("[VibeGroup] Created new group:", trimmedName);
 }
 function saveCurrentGroup(selectElement, statusDiv) {
-  const settings3 = extension_settings61[extensionName];
+  const settings3 = extension_settings62[extensionName];
   const vibeGroups = settings3.vibeGroups || {};
   const currentGroupId = selectElement.value;
   if (!currentGroupId) {
@@ -82483,7 +83599,7 @@ function saveCurrentGroup(selectElement, statusDiv) {
   console.log("[VibeGroup] Saved group:", currentGroupId);
 }
 function deleteCurrentGroup(selectElement, statusDiv) {
-  const settings3 = extension_settings61[extensionName];
+  const settings3 = extension_settings62[extensionName];
   const vibeGroups = settings3.vibeGroups || {};
   const currentGroupId = selectElement.value;
   if (!currentGroupId) {
@@ -82555,7 +83671,7 @@ function showStatus(statusDiv, message, type = "info") {
   }, 5e3);
 }
 async function renderVibeSlots(slotsContainer, groupSelect, addVibeBtn) {
-  const settings3 = extension_settings61[extensionName];
+  const settings3 = extension_settings62[extensionName];
   const vibeGroups = settings3.vibeGroups || {};
   const currentGroupId = groupSelect.value;
   const currentGroup = vibeGroups[currentGroupId];
@@ -82810,7 +83926,7 @@ function warmMissingVibePresetThumbnails() {
     return vibeThumbnailWarmupPromise;
   }
   vibeThumbnailWarmupPromise = (async () => {
-    const settings3 = extension_settings61[extensionName];
+    const settings3 = extension_settings62[extensionName];
     const vibePresets = settings3.vibePresets || {};
     let updatedCount = 0;
     for (const presetName of Object.keys(vibePresets)) {
@@ -82977,7 +84093,7 @@ async function updateVibeSlot(slotsContainer, slotIndex, vibeRef, groupSelect, a
   slotsContainer.appendChild(slotDiv);
 }
 function setupStrengthSliderSync(rangeSlider, numberInput, label, slotIndex, groupSelect) {
-  const settings3 = extension_settings61[extensionName];
+  const settings3 = extension_settings62[extensionName];
   const updateStrength = (value) => {
     let clampedValue = Math.max(0, Math.min(1, parseFloat(value) || 0));
     rangeSlider.value = clampedValue.toString();
@@ -83016,7 +84132,7 @@ function setupStrengthSliderSync(rangeSlider, numberInput, label, slotIndex, gro
   };
 }
 function removeVibeFromSlot(slotIndex, slotsContainer, groupSelect, addVibeBtn) {
-  const settings3 = extension_settings61[extensionName];
+  const settings3 = extension_settings62[extensionName];
   const vibeGroups = settings3.vibeGroups || {};
   const currentGroupId = groupSelect.value;
   const currentGroup = vibeGroups[currentGroupId];
@@ -83043,7 +84159,7 @@ function removeVibeFromSlot(slotIndex, slotsContainer, groupSelect, addVibeBtn) 
 }
 async function showVibeVisualSelector(onSelect) {
   const parent = document.getElementById("st-chatu8-settings") || document.body;
-  const settings3 = extension_settings61[extensionName];
+  const settings3 = extension_settings62[extensionName];
   const vibePresets = settings3.vibePresets || {};
   void warmMissingVibePresetThumbnails();
   let currentPage = 1;
@@ -83316,7 +84432,7 @@ async function showVibeVisualSelector(onSelect) {
   console.log("[VibeGroup] Visual selector opened with", allPresetNames.length, "presets");
 }
 async function exportVibeGroup(groupId) {
-  const settings3 = extension_settings61[extensionName];
+  const settings3 = extension_settings62[extensionName];
   const vibeGroups = settings3.vibeGroups || {};
   const group = vibeGroups[groupId];
   if (!group) {
@@ -83403,7 +84519,7 @@ async function exportVibeGroup(groupId) {
   console.log("[VibeGroup] Exported group:", groupId, "with", vibeIds.length, "Vibes,", Object.keys(relatedPresets).length, "presets");
 }
 async function exportAllVibeGroups() {
-  const settings3 = extension_settings61[extensionName];
+  const settings3 = extension_settings62[extensionName];
   const vibeGroups = settings3.vibeGroups || {};
   const allVibeIds = /* @__PURE__ */ new Set();
   for (const groupId in vibeGroups) {
@@ -83529,7 +84645,7 @@ async function importVibeGroup(jsonString) {
       result.errors.push("\u6587\u4EF6\u683C\u5F0F\u9519\u8BEF: \u7F3A\u5C11 vibeData \u5B57\u6BB5");
       return result;
     }
-    const settings3 = extension_settings61[extensionName];
+    const settings3 = extension_settings62[extensionName];
     const vibeGroups = settings3.vibeGroups || {};
     const savedVibeIds = /* @__PURE__ */ new Set();
     const vibeDataKeys = Object.keys(importData.vibeData);
@@ -83762,7 +84878,7 @@ function validateVibeGroupStorage(group, groupName) {
   return isValid;
 }
 function validateAllVibeGroups() {
-  const settings3 = extension_settings61[extensionName];
+  const settings3 = extension_settings62[extensionName];
   const vibeGroups = settings3.vibeGroups || {};
   const result = {
     totalGroups: 0,
@@ -83834,7 +84950,7 @@ async function findExistingVibeData(vibeData) {
   if (!vibeData || typeof vibeData !== "object") {
     return null;
   }
-  const settings3 = extension_settings61[extensionName];
+  const settings3 = extension_settings62[extensionName];
   const vibeGroups = settings3.vibeGroups || {};
   const vibePresets = settings3.vibePresets || {};
   const allVibeIds = /* @__PURE__ */ new Set();
@@ -83950,7 +85066,7 @@ async function saveVibeDataWithDuplicatePrevention(vibeData) {
 }
 async function showVibeGroupVisualSelector(onSelect) {
   const parent = document.getElementById("st-chatu8-settings") || document.body;
-  const settings3 = extension_settings61[extensionName];
+  const settings3 = extension_settings62[extensionName];
   ensureVibeGroupPresets();
   let currentPage = 1;
   let pageSize = 12;
@@ -84691,7 +85807,7 @@ async function showVibeGroupVisualSelector(onSelect) {
   console.log("[VibeGroupVisualSelector] Dialog opened");
 }
 async function handleBulkDelete(selectedPresets, onRefreshGrid) {
-  const settings3 = extension_settings61[extensionName];
+  const settings3 = extension_settings62[extensionName];
   const vibeGroups = settings3.vibeGroups || {};
   const currentGroupId = settings3.vibeGroupId;
   const confirmed = confirm(`\u786E\u5B9A\u8981\u5220\u9664\u9009\u4E2D\u7684 ${selectedPresets.size} \u4E2A Vibe \u7EC4\u9884\u8BBE\u5417\uFF1F\u6B64\u64CD\u4F5C\u65E0\u6CD5\u64A4\u9500\u3002`);
@@ -84790,7 +85906,7 @@ init_configDatabase();
 
 
 function ensureCharRefGroups() {
-  const settings3 = extension_settings62[extensionName];
+  const settings3 = extension_settings63[extensionName];
   if (!settings3.charRefGroups || typeof settings3.charRefGroups !== "object" || Array.isArray(settings3.charRefGroups)) {
     if (settings3.charRefGroups) {
       console.error("[CharRef] Corrupted charRefGroups data detected, resetting to default:", settings3.charRefGroups);
@@ -84858,7 +85974,7 @@ function showCharRefStatus(statusDiv, message, type = "info") {
   }, 5e3);
 }
 function ensureCharRefPresets() {
-  const settings3 = extension_settings62[extensionName];
+  const settings3 = extension_settings63[extensionName];
   if (!settings3.charRefPresets || typeof settings3.charRefPresets !== "object" || Array.isArray(settings3.charRefPresets)) {
     if (settings3.charRefPresets) {
       console.error("[CharRef] Corrupted charRefPresets data detected, resetting to default:", settings3.charRefPresets);
@@ -84889,7 +86005,7 @@ function ensureCharRefPresets() {
 }
 function showCharRefUploadDialog() {
   const parent = document.getElementById("st-chatu8-settings") || document.body;
-  const settings3 = extension_settings62[extensionName];
+  const settings3 = extension_settings63[extensionName];
   ensureCharRefPresets();
   const backdrop = document.createElement("div");
   backdrop.className = "st-chatu8-workflow-viz-backdrop";
@@ -85263,7 +86379,7 @@ function showCharRefUploadDialog() {
   console.log("[CharRef] Upload dialog opened");
 }
 function loadCharRefGroupList(selectElement) {
-  const settings3 = extension_settings62[extensionName];
+  const settings3 = extension_settings63[extensionName];
   const charRefGroups = settings3.charRefGroups || {};
   const currentGroupId = settings3.charRefGroupId || "\u9ED8\u8BA4\u7EC4";
   selectElement.innerHTML = "";
@@ -85284,7 +86400,7 @@ function loadCharRefGroupList(selectElement) {
   console.log("[CharRef] Loaded preset list:", groupNames.length, "groups");
 }
 function createNewCharRefGroup(selectElement, statusDiv) {
-  const settings3 = extension_settings62[extensionName];
+  const settings3 = extension_settings63[extensionName];
   const charRefGroups = settings3.charRefGroups || {};
   const groupName = prompt("\u8BF7\u8F93\u5165\u65B0\u7EC4\u540D\u79F0:");
   if (!groupName) {
@@ -85323,7 +86439,7 @@ function createNewCharRefGroup(selectElement, statusDiv) {
   console.log("[CharRef] Created new group:", trimmedName);
 }
 function saveCurrentCharRefGroup(selectElement, statusDiv) {
-  const settings3 = extension_settings62[extensionName];
+  const settings3 = extension_settings63[extensionName];
   const charRefGroups = settings3.charRefGroups || {};
   const currentGroupId = selectElement.value;
   if (!currentGroupId) {
@@ -85354,7 +86470,7 @@ function saveCurrentCharRefGroup(selectElement, statusDiv) {
   console.log("[CharRef] Saved group:", currentGroupId);
 }
 async function deleteCharRefGroup(selectElement, statusDiv) {
-  const settings3 = extension_settings62[extensionName];
+  const settings3 = extension_settings63[extensionName];
   const charRefGroups = settings3.charRefGroups || {};
   const currentGroupId = selectElement.value;
   if (!currentGroupId) {
@@ -85412,7 +86528,7 @@ async function deleteCharRefGroup(selectElement, statusDiv) {
 }
 function showCharRefGroupEditorDialog() {
   const parent = document.getElementById("st-chatu8-settings") || document.body;
-  const settings3 = extension_settings62[extensionName];
+  const settings3 = extension_settings63[extensionName];
   ensureCharRefGroups();
   const backdrop = document.createElement("div");
   backdrop.className = "st-chatu8-workflow-viz-backdrop";
@@ -85485,7 +86601,7 @@ function showCharRefGroupEditorDialog() {
   console.log("[CharRef] Group editor dialog opened");
 }
 async function renderCharRefSlots(slotsContainer, groupSelect, addRefBtn) {
-  const settings3 = extension_settings62[extensionName];
+  const settings3 = extension_settings63[extensionName];
   const charRefGroups = settings3.charRefGroups || {};
   const currentGroupId = groupSelect.value;
   const currentGroup = charRefGroups[currentGroupId];
@@ -85597,7 +86713,7 @@ async function renderCharRefSlots(slotsContainer, groupSelect, addRefBtn) {
 }
 async function showCharRefImageLibrary(onSelect) {
   const parent = document.getElementById("st-chatu8-settings") || document.body;
-  const settings3 = extension_settings62[extensionName];
+  const settings3 = extension_settings63[extensionName];
   ensureCharRefPresets();
   const charRefPresets = settings3.charRefPresets || {};
   let currentPage = 1;
@@ -85797,7 +86913,7 @@ async function showCharRefImageLibrary(onSelect) {
   renderCurrentPage();
 }
 function addCharRefToGroup(groupSelect, slotsContainer, addRefBtn, statusDiv) {
-  const settings3 = extension_settings62[extensionName];
+  const settings3 = extension_settings63[extensionName];
   const charRefGroups = settings3.charRefGroups || {};
   const currentGroupId = groupSelect.value;
   const currentGroup = charRefGroups[currentGroupId];
@@ -85866,7 +86982,7 @@ function addCharRefToGroup(groupSelect, slotsContainer, addRefBtn, statusDiv) {
   }
 }
 async function removeCharRefFromGroup(index, groupSelect, slotsContainer, addRefBtn, statusDiv) {
-  const settings3 = extension_settings62[extensionName];
+  const settings3 = extension_settings63[extensionName];
   const charRefGroups = settings3.charRefGroups || {};
   const currentGroupId = groupSelect.value;
   const currentGroup = charRefGroups[currentGroupId];
@@ -85897,7 +87013,7 @@ async function removeCharRefFromGroup(index, groupSelect, slotsContainer, addRef
   console.log("[CharRef] Removed reference at index:", index);
 }
 function bindCharRefSlotEvents(slotsContainer, groupSelect, addRefBtn) {
-  const settings3 = extension_settings62[extensionName];
+  const settings3 = extension_settings63[extensionName];
   const charRefGroups = settings3.charRefGroups || {};
   const currentGroupId = groupSelect.value;
   const currentGroup = charRefGroups[currentGroupId];
@@ -86058,7 +87174,7 @@ function supportsOutfitPreference(type) {
   return Boolean(PRECISE_REF_TYPE_MAP[type]?.supportsOutfitPref);
 }
 function ensurePreciseCharRefGroups() {
-  const settings3 = extension_settings63[extensionName];
+  const settings3 = extension_settings64[extensionName];
   if (!settings3.preciseCharRefGroups || typeof settings3.preciseCharRefGroups !== "object" || Array.isArray(settings3.preciseCharRefGroups)) {
     if (settings3.preciseCharRefGroups) {
       console.error("[PreciseCharRef] \u68C0\u6D4B\u5230\u635F\u574F\u7684\u7EC4\u6570\u636E\uFF0C\u6B63\u5728\u91CD\u7F6E\u4E3A\u9ED8\u8BA4\u7EC4:", settings3.preciseCharRefGroups);
@@ -86168,7 +87284,7 @@ function showPreciseStatus(statusDiv, message, type = "info") {
   }, 5e3);
 }
 function loadPreciseGroupList(selectElement) {
-  const settings3 = extension_settings63[extensionName];
+  const settings3 = extension_settings64[extensionName];
   const groups = settings3.preciseCharRefGroups || {};
   const currentGroupId = settings3.preciseCharRefGroupId || DEFAULT_GROUP_NAME;
   selectElement.innerHTML = "";
@@ -86188,7 +87304,7 @@ function loadPreciseGroupList(selectElement) {
   });
 }
 async function createNewPreciseGroup(selectElement, slotsContainer, addRefBtn, statusDiv) {
-  const settings3 = extension_settings63[extensionName];
+  const settings3 = extension_settings64[extensionName];
   const groups = settings3.preciseCharRefGroups || {};
   const groupName = await stylInput("\u8BF7\u8F93\u5165\u65B0\u7CBE\u51C6\u89D2\u8272\u7EC4\u540D\u79F0:");
   if (!groupName) return;
@@ -86219,7 +87335,7 @@ async function createNewPreciseGroup(selectElement, slotsContainer, addRefBtn, s
   showPreciseStatus(statusDiv, `\u5DF2\u521B\u5EFA\u7CBE\u51C6\u89D2\u8272\u7EC4 "${trimmedName}"`, "success");
 }
 function saveCurrentPreciseGroup(selectElement, statusDiv) {
-  const settings3 = extension_settings63[extensionName];
+  const settings3 = extension_settings64[extensionName];
   const groups = settings3.preciseCharRefGroups || {};
   const currentGroupId = selectElement.value;
   if (!currentGroupId || !groups[currentGroupId]) {
@@ -86243,7 +87359,7 @@ ${errors.join("\n")}`, "error");
   }
 }
 async function deleteCurrentPreciseGroup(selectElement, slotsContainer, addRefBtn, statusDiv) {
-  const settings3 = extension_settings63[extensionName];
+  const settings3 = extension_settings64[extensionName];
   const groups = settings3.preciseCharRefGroups || {};
   const currentGroupId = selectElement.value;
   if (!currentGroupId) {
@@ -86283,7 +87399,7 @@ async function deleteCurrentPreciseGroup(selectElement, slotsContainer, addRefBt
   showPreciseStatus(statusDiv, `\u5DF2\u5220\u9664\u7EC4 "${currentGroupId}"`, "success");
 }
 function addReferenceToPreciseGroup(groupSelect, slotsContainer, addRefBtn, statusDiv) {
-  const settings3 = extension_settings63[extensionName];
+  const settings3 = extension_settings64[extensionName];
   const groups = settings3.preciseCharRefGroups || {};
   const currentGroupId = groupSelect.value;
   const currentGroup = groups[currentGroupId];
@@ -86482,7 +87598,7 @@ function createPreciseSlotElement(rawRef, index, imageDataUrl, callbacks) {
 }
 async function renderPreciseSlots(slotsContainer, groupSelect, addRefBtn, statusDiv) {
   const currentRenderToken = ++renderSeqToken;
-  const settings3 = extension_settings63[extensionName];
+  const settings3 = extension_settings64[extensionName];
   const groups = settings3.preciseCharRefGroups || {};
   const currentGroupId = groupSelect.value;
   const currentGroup = groups[currentGroupId];
@@ -86583,7 +87699,7 @@ async function renderPreciseSlots(slotsContainer, groupSelect, addRefBtn, status
 }
 function showPreciseCharRefGroupEditorDialog() {
   const parent = document.getElementById("st-chatu8-settings") || document.body;
-  const settings3 = extension_settings63[extensionName];
+  const settings3 = extension_settings64[extensionName];
   ensurePreciseCharRefGroups();
   const backdrop = document.createElement("div");
   backdrop.className = "st-chatu8-workflow-viz-backdrop";
@@ -86673,6 +87789,7 @@ function initPreciseCharRefGroupEditor(settingsModal) {
 
 // utils/novelai.js
 init_genParams();
+init_promptTrigger();
 var NOVELAI_TIMEOUT_SECONDS = 300;
 function isSettingTrue3(val) {
   return val === true || val === "true";
@@ -86708,7 +87825,7 @@ function evictNovelAIUrlCache(rawOtherSite, endpointPath = "/ai/generate-image")
   workingNovelAIUrlCache.delete(`${rawOtherSite}|${normalizedPath}`);
 }
 function getNovelAICandidateUrls(endpointPath = "/ai/generate-image") {
-  const settings3 = extension_settings64[extensionName];
+  const settings3 = extension_settings65[extensionName];
   if (settings3.novelaisite === "\u5B98\u7F51") {
     return {
       candidates: [`https://image.novelai.net${endpointPath}`],
@@ -86874,7 +87991,7 @@ function cleanNovelAIPayload(payload, modelVersion) {
     delete cleanedPayload.reference_image_multiple;
     delete cleanedPayload.reference_information_extracted_multiple;
     delete cleanedPayload.skip_cfg_above_sigma;
-    const v5Schedule = extension_settings64[extensionName]?.novelai_v5_schedule;
+    const v5Schedule = extension_settings65[extensionName]?.novelai_v5_schedule;
     if (!v5Schedule || v5Schedule === "none") {
       delete cleanedPayload.noise_schedule;
       addLog("[PayloadClean] NAI5 \u566A\u70B9\u8868\u8BBE\u4E3A\u4E0D\u53D1\u9001 (\u9ED8\u8BA4)\uFF0C\u5DF2\u6E05\u7406 noise_schedule");
@@ -86970,8 +88087,8 @@ async function applySingleVibeTransfer(preset_data) {
   try {
     addLog("[SingleVibe] \u5904\u7406 NAI3 \u5355\u4E2A Vibe Transfer");
     const processedImage = await processReferenceImage(window.nai3VibeTransferImage);
-    const infoExtracted = Number(extension_settings64[extensionName].InformationExtracted);
-    const strength = Number(extension_settings64[extensionName].ReferenceStrength);
+    const infoExtracted = Number(extension_settings65[extensionName].InformationExtracted);
+    const strength = Number(extension_settings65[extensionName].ReferenceStrength);
     if (isNaN(infoExtracted) || infoExtracted < 0 || infoExtracted > 1) {
       throw new Error(`InformationExtracted \u503C\u65E0\u6548: ${infoExtracted}\u3002\u5FC5\u987B\u5728 0 \u5230 1 \u4E4B\u95F4\u3002`);
     }
@@ -87034,7 +88151,7 @@ function createLoggableNovelAIPayload(payload) {
   return loggablePayload;
 }
 async function applyVibeGroupTransfer(preset_data) {
-  const settings3 = extension_settings64[extensionName];
+  const settings3 = extension_settings65[extensionName];
   const vibeGroups = settings3.vibeGroups || {};
   const currentGroupId = getRandomVibeGroupId();
   if (!vibeGroups || Object.keys(vibeGroups).length === 0) {
@@ -87139,8 +88256,8 @@ async function applyVibeGroupTransfer(preset_data) {
     return;
   }
   const totalStrength = vibeDataArray.reduce((sum, v) => sum + v.strength, 0);
-  const shouldNormalize = extension_settings64[extensionName].normalizeRefStrength === "true";
-  const isNAI45Model = ["nai-diffusion-4-5-full", "nai-diffusion-4-5-curated"].includes(extension_settings64[extensionName].novelaimode);
+  const shouldNormalize = extension_settings65[extensionName].normalizeRefStrength === "true";
+  const isNAI45Model = ["nai-diffusion-4-5-full", "nai-diffusion-4-5-curated"].includes(extension_settings65[extensionName].novelaimode);
   let normalizedStrength;
   if (shouldNormalize && isNAI45Model) {
     normalizedStrength = vibeDataArray.map((v) => v.strength);
@@ -87177,7 +88294,7 @@ async function applyVibeGroupTransfer(preset_data) {
   return currentGroup.name || currentGroupId;
 }
 async function applyCharacterReferenceGroup(preset_data) {
-  const settings3 = extension_settings64[extensionName];
+  const settings3 = extension_settings65[extensionName];
   const charRefGroups = settings3.charRefGroups || {};
   const currentGroupId = settings3.charRefGroupId;
   if (!charRefGroups || Object.keys(charRefGroups).length === 0) {
@@ -87289,7 +88406,7 @@ function resolvePreciseBaseCaption(ref) {
   return "character";
 }
 async function applyPreciseCharacterReferenceGroup(preset_data) {
-  const settings3 = extension_settings64[extensionName];
+  const settings3 = extension_settings65[extensionName];
   const groups = settings3.preciseCharRefGroups || {};
   const currentGroupId = settings3.preciseCharRefGroupId;
   if (!groups || Object.keys(groups).length === 0) {
@@ -87559,7 +88676,7 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
   if (!isPluginToastDisabled()) {
     toastr.info("\u{1F3A8} \u5DF2\u53D1\u8D77 NovelAI \u751F\u56FE\u8BF7\u6C42...");
   }
-  addLog(`\u5F00\u59CB NovelAI \u751F\u56FE\u6D41\u7A0B...\u5BA2\u6237\u7AEF\u4E3A${extension_settings64[extensionName].client}`);
+  addLog(`\u5F00\u59CB NovelAI \u751F\u56FE\u6D41\u7A0B...\u5BA2\u6237\u7AEF\u4E3A${extension_settings65[extensionName].client}`);
   addLog(`\u8BF7\u6C42\u5C3A\u5BF8: \u5BBD\u5EA6 - ${Xwidth || "\u9ED8\u8BA4"}, \u9AD8\u5EA6 - ${Xheight || "\u9ED8\u8BA4"}`);
   let _nai_vibe_group_name;
   let _nai_gen_params = null;
@@ -87570,63 +88687,60 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
   } else {
     change_ = link;
   }
-  const sizeRegex = /,?\s*(\d{2,4})x(\d{2,4})(?=[;\s]|$)/i;
-  if (typeof link === "string") {
-    const match = link.match(sizeRegex);
-    if (match) {
-      if (String(extension_settings64[extensionName].aiAutonomousResolution) !== "false") {
-        Xwidth = parseInt(match[1], 10);
-        Xheight = parseInt(match[2], 10);
-      }
-    }
-    link = link.replace(sizeRegex, "");
+  const _naiLinkSize = extractAndStripPromptSize(link);
+  if (_naiLinkSize.matched && String(extension_settings65[extensionName].aiAutonomousResolution) !== "false") {
+    Xwidth = _naiLinkSize.width;
+    Xheight = _naiLinkSize.height;
   }
-  if (typeof change === "string") {
-    const match = change.match(sizeRegex);
-    if (match) {
-      if (String(extension_settings64[extensionName].aiAutonomousResolution) !== "false") {
-        Xwidth = parseInt(match[1], 10);
-        Xheight = parseInt(match[2], 10);
-      }
-    }
-    change = change.replace(sizeRegex, "");
+  link = _naiLinkSize.text;
+  const _naiChangeSize = extractAndStripPromptSize(change);
+  if (_naiChangeSize.matched && String(extension_settings65[extensionName].aiAutonomousResolution) !== "false") {
+    Xwidth = _naiChangeSize.width;
+    Xheight = _naiChangeSize.height;
   }
+  change = _naiChangeSize.text;
   link = processCharacterPrompt(link);
   change = processCharacterPrompt(change);
   console.log("11111122" + JSON.stringify(link));
   link = await stripChineseAnnotations(link);
   change = await stripChineseAnnotations(change);
   console.log("\u6B63\u5728\u5904\u7406\u4E2D\u6587\u6CE8\u91CA\u5B8C\u6210...", link);
-  if (extension_settings64[extensionName].novelaiApi == "000000") {
+  if (extension_settings65[extensionName].novelaiApi == "000000") {
     addLog("\u8BF7\u586B\u5199 NovelAI API Key");
     toastr.error("\u8BF7\u586B\u5199 NovelAI API Key");
     taskQueue.completeTask(taskId, false);
     currentTaskId = null;
     throw new Error("\u8BF7\u586B\u5199 NovelAI API Key");
   }
-  const promptForGeneration = change && change.trim() !== "" ? change : link;
+  let promptForGeneration = change && change.trim() !== "" ? change : link;
+  const _nai_base_yushe_id = getRandomYusheId("yusheid_novelai");
+  const _nai_trigger_res = resolvePromptTriggers(promptForGeneration, _nai_base_yushe_id, {
+    notifyToast: true,
+    baseIsRandom: isSettingTrue3(extension_settings65[extensionName].randomYushe)
+  });
+  promptForGeneration = _nai_trigger_res.cleanedPrompt;
   addLog(`\u7528\u4E8E\u751F\u6210\u7684Tag: ${promptForGeneration}`);
   let Divide_roles = false;
-  const modelMode = extension_settings64[extensionName].novelaimode || "";
+  const modelMode = extension_settings65[extensionName].novelaimode || "";
   if (promptForGeneration.includes("Scene Composition") && (modelMode.includes("nai-diffusion-4") || modelMode.includes("nai-diffusion-5"))) {
     Divide_roles = true;
   }
   addLog(`\u662F\u5426\u542F\u7528\u5206\u89D2\u8272\u6A21\u5F0F (Divide_roles): ${Divide_roles}`);
-  let access_token = (extension_settings64[extensionName].novelaiApi || "").trim();
+  let access_token = (extension_settings65[extensionName].novelaiApi || "").trim();
   let aqt = "";
-  if (extension_settings64[extensionName].AQT_novelai != "" && extension_settings64[extensionName].novelaimode == "nai-diffusion-4-curated-preview") {
+  if (extension_settings65[extensionName].AQT_novelai != "" && extension_settings65[extensionName].novelaimode == "nai-diffusion-4-curated-preview") {
     aqt = "rating:general, best quality, very aesthetic, absurdres";
-  } else if (extension_settings64[extensionName].AQT_novelai != "" && extension_settings64[extensionName].novelaimode == "nai-diffusion-4-full") {
+  } else if (extension_settings65[extensionName].AQT_novelai != "" && extension_settings65[extensionName].novelaimode == "nai-diffusion-4-full") {
     aqt = "no text, best quality, very aesthetic, absurdres";
-  } else if (extension_settings64[extensionName].AQT_novelai != "" && extension_settings64[extensionName].novelaimode == "nai-diffusion-4-5-full") {
+  } else if (extension_settings65[extensionName].AQT_novelai != "" && extension_settings65[extensionName].novelaimode == "nai-diffusion-4-5-full") {
     aqt = "very aesthetic, masterpiece, no text";
-  } else if (extension_settings64[extensionName].AQT_novelai != "" && extension_settings64[extensionName].novelaimode == "nai-diffusion-4-5-curated") {
+  } else if (extension_settings65[extensionName].AQT_novelai != "" && extension_settings65[extensionName].novelaimode == "nai-diffusion-4-5-curated") {
     aqt = "very aesthetic, masterpiece, no text, -0.8::feet::, rating:general";
-  } else if (extension_settings64[extensionName].AQT_novelai != "" && extension_settings64[extensionName].novelaimode == "nai-diffusion-5-full") {
+  } else if (extension_settings65[extensionName].AQT_novelai != "" && extension_settings65[extensionName].novelaimode == "nai-diffusion-5-full") {
     aqt = "very aesthetic, masterpiece, no text";
-  } else if (extension_settings64[extensionName].AQT_novelai != "" && extension_settings64[extensionName].novelaimode == "nai-diffusion-5-curated") {
+  } else if (extension_settings65[extensionName].AQT_novelai != "" && extension_settings65[extensionName].novelaimode == "nai-diffusion-5-curated") {
     aqt = "very aesthetic, masterpiece, no text";
-  } else if (extension_settings64[extensionName].AQT_novelai != "" && extension_settings64[extensionName].novelaimode == "nai-diffusion-3") {
+  } else if (extension_settings65[extensionName].AQT_novelai != "" && extension_settings65[extensionName].novelaimode == "nai-diffusion-3") {
     aqt = "best quality, amazing quality, very aesthetic, absurdres";
   }
   addLog(`AQT (\u8D28\u91CF\u6807\u7B7E) \u8BBE\u7F6E: ${aqt || "\u65E0"}`);
@@ -87641,7 +88755,7 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
     const charIds = getSortedCharacterIds(prompt_data);
     for (const i of charIds) {
       if (prompt_data[`Character ${i} coordinates`]) {
-        const isAiDefaultCoords2 = extension_settings64[extensionName].AI_use_coords === true || extension_settings64[extensionName].AI_use_coords === "true";
+        const isAiDefaultCoords2 = extension_settings65[extensionName].AI_use_coords === true || extension_settings65[extensionName].AI_use_coords === "true";
         if (isAiDefaultCoords2) {
           prompt_data[`Character ${i} coordinates`] = {};
         }
@@ -87655,7 +88769,7 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
     mainPrompt = deduplicateTags(promptForGeneration);
   }
   let { modifiedPrompt, insertions } = await prompt_replace(mainPrompt, other_prompt);
-  if (Divide_roles && extension_settings64[extensionName].client == "jiuguan") {
+  if (Divide_roles && extension_settings65[extensionName].client == "jiuguan") {
     const charIds = getSortedCharacterIds(prompt_data);
     for (const i of charIds) {
       if (prompt_data[`Character ${i} Prompt`]) {
@@ -87663,14 +88777,18 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
       }
     }
   }
-  const _nai_yushe_id = getRandomYusheId("yusheid_novelai");
-  if (!extension_settings64[extensionName].yushe || !extension_settings64[extensionName].yushe[_nai_yushe_id]) {
+  if (!_nai_trigger_res.basePresetFound) {
     toastr.error("\u672A\u80FD\u627E\u5230\u6240\u9009\u7684\u56FA\u5B9A\u63D0\u793A\u8BCD\u9884\u8BBE\u3002\u8BF7\u524D\u5F80\u63D2\u4EF6\u8BBE\u7F6E\u4E2D\u65B0\u5EFA\u6216\u9009\u62E9\u4E00\u4E2A\u56FA\u5B9A\u63D0\u793A\u8BCD\u3002", "NovelAI \u751F\u56FE\u9519\u8BEF");
     taskQueue.completeTask(taskId, false);
     currentTaskId = null;
     throw new Error("\u56FA\u5B9A\u63D0\u793A\u8BCD\u9884\u8BBE\u672A\u914D\u7F6E");
   }
-  const _nai_preset = extension_settings64[extensionName].yushe[_nai_yushe_id];
+  const _nai_yushe_id = _nai_trigger_res.effectivePresetLabel;
+  const _nai_preset = {
+    fixedPrompt: _nai_trigger_res.fixedPrompt,
+    fixedPrompt_end: _nai_trigger_res.fixedPrompt_end,
+    negativePrompt: _nai_trigger_res.negativePrompt
+  };
   prompt2 = await zhengmian(
     _nai_preset.fixedPrompt,
     modifiedPrompt,
@@ -87678,61 +88796,61 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
     aqt,
     insertions
   );
-  if (isSettingTrue3(extension_settings64[extensionName].addFurryDataset)) {
+  if (isSettingTrue3(extension_settings65[extensionName].addFurryDataset)) {
     prompt2 = "fur dataset, " + prompt2;
     addLog("\u6DFB\u52A0\u4E86 'fur dataset' \u5230\u63D0\u793A\u8BCD\u3002");
   }
   let UCP_novelai = "";
-  addLog(`\u6B63\u5728\u6839\u636E\u6A21\u578B (${extension_settings64[extensionName].novelaimode}) \u548C UCP \u9884\u8BBE (${extension_settings64[extensionName].UCP_novelai}) \u9009\u62E9\u8D1F\u9762\u63D0\u793A\u8BCD...`);
-  if (extension_settings64[extensionName].novelaimode == "nai-diffusion-3" && extension_settings64[extensionName].UCP_novelai == "Heavy") {
+  addLog(`\u6B63\u5728\u6839\u636E\u6A21\u578B (${extension_settings65[extensionName].novelaimode}) \u548C UCP \u9884\u8BBE (${extension_settings65[extensionName].UCP_novelai}) \u9009\u62E9\u8D1F\u9762\u63D0\u793A\u8BCD...`);
+  if (extension_settings65[extensionName].novelaimode == "nai-diffusion-3" && extension_settings65[extensionName].UCP_novelai == "Heavy") {
     UCP_novelai = "lowres, {bad}, error, fewer, extra, missing, worst quality, jpeg artifacts, bad quality, watermark, unfinished, displeasing, chromatic aberration, signature, extra digits, artistic error, username, scan, [abstract]";
   }
-  if (extension_settings64[extensionName].novelaimode == "nai-diffusion-3" && extension_settings64[extensionName].UCP_novelai == "Light") {
+  if (extension_settings65[extensionName].novelaimode == "nai-diffusion-3" && extension_settings65[extensionName].UCP_novelai == "Light") {
     UCP_novelai = "lowres, jpeg artifacts, worst quality, watermark, blurry, very displeasing";
   }
-  if (extension_settings64[extensionName].novelaimode == "nai-diffusion-3" && extension_settings64[extensionName].UCP_novelai == "Human Focus") {
+  if (extension_settings65[extensionName].novelaimode == "nai-diffusion-3" && extension_settings65[extensionName].UCP_novelai == "Human Focus") {
     UCP_novelai = "lowres, {bad}, error, fewer, extra, missing, worst quality, jpeg artifacts, bad quality, watermark, unfinished, displeasing, chromatic aberration, signature, extra digits, artistic error, username, scan, [abstract], bad anatomy, bad hands, @_@, mismatched pupils, heart-shaped pupils, glowing eyes";
   }
-  if (extension_settings64[extensionName].novelaimode == "nai-diffusion-4-full" && extension_settings64[extensionName].UCP_novelai == "Human Focus") {
+  if (extension_settings65[extensionName].novelaimode == "nai-diffusion-4-full" && extension_settings65[extensionName].UCP_novelai == "Human Focus") {
   }
-  if (extension_settings64[extensionName].novelaimode == "nai-diffusion-4-full" && extension_settings64[extensionName].UCP_novelai == "Heavy") {
+  if (extension_settings65[extensionName].novelaimode == "nai-diffusion-4-full" && extension_settings65[extensionName].UCP_novelai == "Heavy") {
     UCP_novelai = "blurry, lowres, error, film grain, scan artifacts, worst quality, bad quality, jpeg artifacts, very displeasing, chromatic aberration, multiple views, logo, too many watermarks, white blank page, blank page";
   }
-  if (extension_settings64[extensionName].novelaimode == "nai-diffusion-4-full" && extension_settings64[extensionName].UCP_novelai == "Light") {
+  if (extension_settings65[extensionName].novelaimode == "nai-diffusion-4-full" && extension_settings65[extensionName].UCP_novelai == "Light") {
     UCP_novelai = "blurry, lowres, error, worst quality, bad quality, jpeg artifacts, very displeasing, white blank page, blank page";
   }
-  if (extension_settings64[extensionName].novelaimode == "nai-diffusion-4-curated-preview" && extension_settings64[extensionName].UCP_novelai == "Human Focus") {
+  if (extension_settings65[extensionName].novelaimode == "nai-diffusion-4-curated-preview" && extension_settings65[extensionName].UCP_novelai == "Human Focus") {
   }
-  if (extension_settings64[extensionName].novelaimode == "nai-diffusion-4-curated-preview" && extension_settings64[extensionName].UCP_novelai == "Heavy") {
+  if (extension_settings65[extensionName].novelaimode == "nai-diffusion-4-curated-preview" && extension_settings65[extensionName].UCP_novelai == "Heavy") {
     UCP_novelai = "blurry, lowres, error, film grain, scan artifacts, worst quality, bad quality, jpeg artifacts, very displeasing, chromatic aberration, logo, dated, signature, multiple views, gigantic breasts, white blank page, blank page";
   }
-  if (extension_settings64[extensionName].novelaimode == "nai-diffusion-4-curated-preview" && extension_settings64[extensionName].UCP_novelai == "Light") {
+  if (extension_settings65[extensionName].novelaimode == "nai-diffusion-4-curated-preview" && extension_settings65[extensionName].UCP_novelai == "Light") {
     UCP_novelai = "blurry, lowres, error, worst quality, bad quality, jpeg artifacts, very displeasing, logo, dated, signature, white blank page, blank page";
   }
-  if (extension_settings64[extensionName].novelaimode == "nai-diffusion-4-5-curated" && extension_settings64[extensionName].UCP_novelai == "Human Focus") {
+  if (extension_settings65[extensionName].novelaimode == "nai-diffusion-4-5-curated" && extension_settings65[extensionName].UCP_novelai == "Human Focus") {
     UCP_novelai = "blurry, lowres, upscaled, artistic error, film grain, scan artifacts, bad anatomy, bad hands, worst quality, bad quality, jpeg artifacts, very displeasing, chromatic aberration, halftone, multiple views, logo, too many watermarks, @_@, mismatched pupils, glowing eyes, negative space, blank page";
   }
-  if (extension_settings64[extensionName].novelaimode == "nai-diffusion-4-5-curated" && extension_settings64[extensionName].UCP_novelai == "Heavy") {
+  if (extension_settings65[extensionName].novelaimode == "nai-diffusion-4-5-curated" && extension_settings65[extensionName].UCP_novelai == "Heavy") {
     UCP_novelai = "blurry, lowres, upscaled, artistic error, film grain, scan artifacts, worst quality, bad quality, jpeg artifacts, very displeasing, chromatic aberration, halftone, multiple views, logo, too many watermarks, negative space, blank page";
   }
-  if (extension_settings64[extensionName].novelaimode == "nai-diffusion-4-5-curated" && extension_settings64[extensionName].UCP_novelai == "Light") {
+  if (extension_settings65[extensionName].novelaimode == "nai-diffusion-4-5-curated" && extension_settings65[extensionName].UCP_novelai == "Light") {
     UCP_novelai = "blurry, lowres, upscaled, artistic error, film grain, scan artifacts, worst quality, bad quality, jpeg artifacts, very displeasing, chromatic aberration, halftone, multiple views, logo, too many watermarks, negative space, blank page";
   }
-  if (extension_settings64[extensionName].novelaimode == "nai-diffusion-4-5-full" && extension_settings64[extensionName].UCP_novelai == "Human Focus") {
+  if (extension_settings65[extensionName].novelaimode == "nai-diffusion-4-5-full" && extension_settings65[extensionName].UCP_novelai == "Human Focus") {
     UCP_novelai = "lowres, artistic error, film grain, scan artifacts, worst quality, bad quality, jpeg artifacts, very displeasing, chromatic aberration, dithering, halftone, screentone, multiple views, logo, too many watermarks, negative space, blank page, @_@, mismatched pupils, glowing eyes, bad anatomy";
   }
-  if (extension_settings64[extensionName].novelaimode == "nai-diffusion-4-5-full" && extension_settings64[extensionName].UCP_novelai == "Heavy") {
+  if (extension_settings65[extensionName].novelaimode == "nai-diffusion-4-5-full" && extension_settings65[extensionName].UCP_novelai == "Heavy") {
     UCP_novelai = "lowres, artistic error, film grain, scan artifacts, worst quality, bad quality, jpeg artifacts, very displeasing, chromatic aberration, dithering, halftone, screentone, multiple views, logo, too many watermarks, negative space, blank page";
   }
-  if (extension_settings64[extensionName].novelaimode == "nai-diffusion-4-5-full" && extension_settings64[extensionName].UCP_novelai == "Light") {
+  if (extension_settings65[extensionName].novelaimode == "nai-diffusion-4-5-full" && extension_settings65[extensionName].UCP_novelai == "Light") {
     UCP_novelai = "lowres, artistic error, scan artifacts, worst quality, bad quality, jpeg artifacts, multiple views, very displeasing, too many watermarks, negative space, blank page";
   }
-  if (extension_settings64[extensionName].novelaimode == "nai-diffusion-4-5-full" && extension_settings64[extensionName].UCP_novelai == "Furry Focus") {
+  if (extension_settings65[extensionName].novelaimode == "nai-diffusion-4-5-full" && extension_settings65[extensionName].UCP_novelai == "Furry Focus") {
     UCP_novelai = "{worst quality}, distracting watermark, unfinished, bad quality, {widescreen}, upscale, {sequence}, {{grandfathered content}}, blurred foreground, chromatic aberration, sketch, everyone, [sketch background], simple, [flat colors], ych (character), outline, multiple scenes, [[horror (theme)]], comic";
   }
-  const isV5ModelUcp = extension_settings64[extensionName].novelaimode.includes("nai-diffusion-5");
+  const isV5ModelUcp = extension_settings65[extensionName].novelaimode.includes("nai-diffusion-5");
   if (isV5ModelUcp) {
-    const ucpKey = String(extension_settings64[extensionName].UCP_novelai || "").toLowerCase().replace(/[\s_-]+/g, "");
+    const ucpKey = String(extension_settings65[extensionName].UCP_novelai || "").toLowerCase().replace(/[\s_-]+/g, "");
     if (ucpKey === "humanfocus") {
       UCP_novelai = "lowres, artistic error, film grain, scan artifacts, worst quality, bad quality, jpeg artifacts, very displeasing, chromatic aberration, dithering, halftone, screentone, multiple views, logo, too many watermarks, negative space, blank page, @_@, mismatched pupils, glowing eyes, bad anatomy";
     } else if (ucpKey === "heavy") {
@@ -87760,47 +88878,46 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
     addLog(`[\u667A\u7ED8\u59EC] \u6DFB\u52A0\u989D\u5916\u8D1F\u9762\u63D0\u793A\u8BCD: ${trimmedExtra}`);
     console.log("[NovelAI] \u5408\u5E76\u667A\u7ED8\u59EC\u989D\u5916\u8D1F\u9762\u63D0\u793A\u8BCD:", trimmedExtra);
   }
-  const isAiDefaultCoords = extension_settings64[extensionName].AI_use_coords === true || extension_settings64[extensionName].AI_use_coords === "true";
+  const isAiDefaultCoords = extension_settings65[extensionName].AI_use_coords === true || extension_settings65[extensionName].AI_use_coords === "true";
   let use_coords = !isAiDefaultCoords;
   let preset_data = {
-    "params_version": extension_settings64[extensionName].novelaimode.includes("nai-diffusion-5") ? 4 : 3,
-    "width": Number(Xwidth ? Xwidth : extension_settings64[extensionName].novelai_width),
-    "height": Number(Xheight ? Xheight : extension_settings64[extensionName].novelai_height),
-    "scale": Number(extension_settings64[extensionName].nai3Scale),
+    "params_version": extension_settings65[extensionName].novelaimode.includes("nai-diffusion-5") ? 4 : 3,
+    "width": Number(Xwidth ? Xwidth : extension_settings65[extensionName].novelai_width),
+    "height": Number(Xheight ? Xheight : extension_settings65[extensionName].novelai_height),
+    "scale": Number(extension_settings65[extensionName].nai3Scale),
     //提示词关联性
-    "sampler": extension_settings64[extensionName].novelai_sampler,
+    "sampler": extension_settings65[extensionName].novelai_sampler,
     //"k_euler",//使用的采样器   "k_dpm_2"   "k_dpmpp_2m"    "ddim_v3"  "k_dpmpp_2s_ancestral"
-    "steps": Number(extension_settings64[extensionName].novelai_steps),
+    "steps": Number(extension_settings65[extensionName].novelai_steps),
     //生成的步数
     "n_samples": 1,
     "ucPreset": 3,
     //预设
     "qualityToggle": true,
-    "sm": isSettingFalse(extension_settings64[extensionName].sm) ? false : true,
-    "sm_dyn": isSettingFalse(extension_settings64[extensionName].dyn) || isSettingFalse(extension_settings64[extensionName].sm) ? false : true,
-    "dynamic_thresholding": isSettingFalse(extension_settings64[extensionName].nai3Deceisp) ? false : true,
+    "sm": isSettingFalse(extension_settings65[extensionName].sm) ? false : true,
+    "sm_dyn": isSettingFalse(extension_settings65[extensionName].dyn) || isSettingFalse(extension_settings65[extensionName].sm) ? false : true,
+    "dynamic_thresholding": isSettingFalse(extension_settings65[extensionName].nai3Deceisp) ? false : true,
     "controlnet_strength": 1,
     "legacy": false,
     "legacy_uc": false,
     "add_original_image": true,
-    "cfg_rescale": Number(extension_settings64[extensionName].cfg_rescale),
+    "cfg_rescale": Number(extension_settings65[extensionName].cfg_rescale),
     //关联性调整
-    "noise_schedule": extension_settings64[extensionName].Schedule,
-    "skip_cfg_above_sigma": isSettingFalse(extension_settings64[extensionName].nai3Variety) ? null : 19,
+    "noise_schedule": extension_settings65[extensionName].Schedule,
+    "skip_cfg_above_sigma": isSettingFalse(extension_settings65[extensionName].nai3Variety) ? null : 19,
     "legacy_v3_extend": false,
     "stream": "msgpack",
-    "params_version": extension_settings64[extensionName].novelaimode.includes("nai-diffusion-5") ? 4 : 3,
-    "seed": extension_settings64[extensionName].novelai_seed === "0" || extension_settings64[extensionName].novelai_seed === "" || extension_settings64[extensionName].novelai_seed === "-1" ? generateRandomSeed() : Number(extension_settings64[extensionName].novelai_seed),
+    "seed": extension_settings65[extensionName].novelai_seed === "0" || extension_settings65[extensionName].novelai_seed === "" || extension_settings65[extensionName].novelai_seed === "-1" ? generateRandomSeed() : Number(extension_settings65[extensionName].novelai_seed),
     //生成的种子，下面是固定的负面提示词
     "negative_prompt": negative_prompt,
     "reference_image_multiple": [],
     "reference_information_extracted_multiple": [],
     "reference_strength_multiple": [],
     "reference_image_multiple_cached": [],
-    "normalize_reference_strength_multiple": isSettingTrue3(extension_settings64[extensionName].normalizeRefStrength),
+    "normalize_reference_strength_multiple": isSettingTrue3(extension_settings65[extensionName].normalizeRefStrength),
     "use_coords": use_coords
   };
-  if (extension_settings64[extensionName].novelaimode !== "nai-diffusion-3") {
+  if (extension_settings65[extensionName].novelaimode !== "nai-diffusion-3") {
     if (Divide_roles) {
       const charIds = getSortedCharacterIds(prompt_data);
       for (const i of charIds) {
@@ -87827,25 +88944,25 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
           v4_prompt.caption.char_captions.push({ char_caption: prompt_data[`Character ${i} Prompt`], centers: [prompt_data[`Character ${i} coordinates`]] });
         }
       }
-      preset_data = { ...preset_data, characterPrompts, v4_prompt, v4_negative_prompt, add_original_image: true, skip_cfg_above_sigma: isSettingFalse(extension_settings64[extensionName].nai3Variety) ? null : 19.343056794463642 };
-      if (!isSettingFalse(extension_settings64[extensionName].nai3Variety) && extension_settings64[extensionName].novelaimode == "nai-diffusion-4-full") {
+      preset_data = { ...preset_data, characterPrompts, v4_prompt, v4_negative_prompt, add_original_image: true, skip_cfg_above_sigma: isSettingFalse(extension_settings65[extensionName].nai3Variety) ? null : 19.343056794463642 };
+      if (!isSettingFalse(extension_settings65[extensionName].nai3Variety) && extension_settings65[extensionName].novelaimode == "nai-diffusion-4-full") {
         preset_data["skip_cfg_above_sigma"] = 19;
       }
-      if (!isSettingFalse(extension_settings64[extensionName].nai3Variety) && (extension_settings64[extensionName].novelaimode == "nai-diffusion-4-5-curated" || extension_settings64[extensionName].novelaimode == "nai-diffusion-4-5-full")) {
+      if (!isSettingFalse(extension_settings65[extensionName].nai3Variety) && (extension_settings65[extensionName].novelaimode == "nai-diffusion-4-5-curated" || extension_settings65[extensionName].novelaimode == "nai-diffusion-4-5-full")) {
         preset_data["skip_cfg_above_sigma"] = 59.04722600415217;
       }
       preset_data = {
         "autoSmea": false,
-        "normalize_reference_strength_multiple": isSettingTrue3(extension_settings64[extensionName].normalizeRefStrength),
+        "normalize_reference_strength_multiple": isSettingTrue3(extension_settings65[extensionName].normalizeRefStrength),
         "inpaintImg2ImgStrength": 1,
-        "params_version": extension_settings64[extensionName].novelaimode.includes("nai-diffusion-5") ? 4 : 3,
-        "width": Number(Xwidth ? Xwidth : extension_settings64[extensionName].novelai_width),
-        "height": Number(Xheight ? Xheight : extension_settings64[extensionName].novelai_height),
-        "scale": Number(extension_settings64[extensionName].nai3Scale),
+        "params_version": extension_settings65[extensionName].novelaimode.includes("nai-diffusion-5") ? 4 : 3,
+        "width": Number(Xwidth ? Xwidth : extension_settings65[extensionName].novelai_width),
+        "height": Number(Xheight ? Xheight : extension_settings65[extensionName].novelai_height),
+        "scale": Number(extension_settings65[extensionName].nai3Scale),
         //提示词关联性
-        "sampler": extension_settings64[extensionName].novelai_sampler,
+        "sampler": extension_settings65[extensionName].novelai_sampler,
         //"k_euler",//使用的采样器   "k_dpm_2"   "k_dpmpp_2m"    "ddim_v3"  "k_dpmpp_2s_ancestral"
-        "steps": Number(extension_settings64[extensionName].novelai_steps),
+        "steps": Number(extension_settings65[extensionName].novelai_steps),
         //生成的步数
         "n_samples": 1,
         "ucPreset": 3,
@@ -87856,12 +88973,12 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
         "legacy": false,
         "legacy_uc": false,
         "add_original_image": true,
-        "cfg_rescale": Number(extension_settings64[extensionName].cfg_rescale),
+        "cfg_rescale": Number(extension_settings65[extensionName].cfg_rescale),
         //关联性调整
-        "noise_schedule": extension_settings64[extensionName].Schedule,
-        "skip_cfg_above_sigma": isSettingFalse(extension_settings64[extensionName].nai3Variety) ? null : 19.343056794463642,
+        "noise_schedule": extension_settings65[extensionName].Schedule,
+        "skip_cfg_above_sigma": isSettingFalse(extension_settings65[extensionName].nai3Variety) ? null : 19.343056794463642,
         "legacy_v3_extend": false,
-        "seed": extension_settings64[extensionName].novelai_seed === "0" || extension_settings64[extensionName].novelai_seed === "" || extension_settings64[extensionName].novelai_seed === "-1" ? generateRandomSeed() : Number(extension_settings64[extensionName].novelai_seed),
+        "seed": extension_settings65[extensionName].novelai_seed === "0" || extension_settings65[extensionName].novelai_seed === "" || extension_settings65[extensionName].novelai_seed === "-1" ? generateRandomSeed() : Number(extension_settings65[extensionName].novelai_seed),
         //生成的种子，下面是固定的负面提示词
         "negative_prompt": negative_prompt,
         "reference_image_multiple": [],
@@ -87877,16 +88994,16 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
     } else {
       preset_data = {
         "autoSmea": false,
-        "normalize_reference_strength_multiple": isSettingTrue3(extension_settings64[extensionName].normalizeRefStrength),
+        "normalize_reference_strength_multiple": isSettingTrue3(extension_settings65[extensionName].normalizeRefStrength),
         "inpaintImg2ImgStrength": 1,
-        "params_version": extension_settings64[extensionName].novelaimode.includes("nai-diffusion-5") ? 4 : 3,
-        "width": Number(Xwidth ? Xwidth : extension_settings64[extensionName].novelai_width),
-        "height": Number(Xheight ? Xheight : extension_settings64[extensionName].novelai_height),
-        "scale": Number(extension_settings64[extensionName].nai3Scale),
+        "params_version": extension_settings65[extensionName].novelaimode.includes("nai-diffusion-5") ? 4 : 3,
+        "width": Number(Xwidth ? Xwidth : extension_settings65[extensionName].novelai_width),
+        "height": Number(Xheight ? Xheight : extension_settings65[extensionName].novelai_height),
+        "scale": Number(extension_settings65[extensionName].nai3Scale),
         //提示词关联性
-        "sampler": extension_settings64[extensionName].novelai_sampler,
+        "sampler": extension_settings65[extensionName].novelai_sampler,
         //"k_euler",//使用的采样器   "k_dpm_2"   "k_dpmpp_2m"    "ddim_v3"  "k_dpmpp_2s_ancestral"
-        "steps": Number(extension_settings64[extensionName].novelai_steps),
+        "steps": Number(extension_settings65[extensionName].novelai_steps),
         //生成的步数
         "n_samples": 1,
         "ucPreset": 3,
@@ -87897,12 +89014,12 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
         "legacy": false,
         "legacy_uc": false,
         "add_original_image": true,
-        "cfg_rescale": Number(extension_settings64[extensionName].cfg_rescale),
+        "cfg_rescale": Number(extension_settings65[extensionName].cfg_rescale),
         //关联性调整
-        "noise_schedule": extension_settings64[extensionName].Schedule,
-        "skip_cfg_above_sigma": isSettingFalse(extension_settings64[extensionName].nai3Variety) ? null : 19.343056794463642,
+        "noise_schedule": extension_settings65[extensionName].Schedule,
+        "skip_cfg_above_sigma": isSettingFalse(extension_settings65[extensionName].nai3Variety) ? null : 19.343056794463642,
         "legacy_v3_extend": false,
-        "seed": extension_settings64[extensionName].novelai_seed === "0" || extension_settings64[extensionName].novelai_seed === "" || extension_settings64[extensionName].novelai_seed === "-1" ? generateRandomSeed() : Number(extension_settings64[extensionName].novelai_seed),
+        "seed": extension_settings65[extensionName].novelai_seed === "0" || extension_settings65[extensionName].novelai_seed === "" || extension_settings65[extensionName].novelai_seed === "-1" ? generateRandomSeed() : Number(extension_settings65[extensionName].novelai_seed),
         //生成的种子，下面是固定的负面提示词
         "negative_prompt": negative_prompt,
         "reference_image_multiple": [],
@@ -87930,29 +89047,29 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
       };
     }
   }
-  if (extension_settings64[extensionName].novelaimode.includes("nai-diffusion-5")) {
+  if (extension_settings65[extensionName].novelaimode.includes("nai-diffusion-5")) {
     let ucPresetInt = 0;
-    const ucpVal = String(extension_settings64[extensionName].UCP_novelai || "").toLowerCase().replace(/[\s_-]+/g, "");
+    const ucpVal = String(extension_settings65[extensionName].UCP_novelai || "").toLowerCase().replace(/[\s_-]+/g, "");
     if (ucpVal === "heavy") ucPresetInt = 1;
     else if (ucpVal === "furryfocus") ucPresetInt = 2;
     else if (ucpVal === "light") ucPresetInt = 3;
     else if (ucpVal === "humanfocus") ucPresetInt = 4;
     preset_data.tag_hint_uc_preset = ucPresetInt;
     preset_data.tag_hint_qt = 1;
-    preset_data.straight_alpha = extension_settings64[extensionName].novelai_straight_alpha === true;
-    if (extension_settings64[extensionName].novelai_straight_alpha === true) {
+    preset_data.straight_alpha = extension_settings65[extensionName].novelai_straight_alpha === true;
+    if (extension_settings65[extensionName].novelai_straight_alpha === true) {
       preset_data.tag_hint_transparent_background = true;
     }
   }
-  if (extension_settings64[extensionName].novelai_sampler == "k_euler_ancestral") {
+  if (extension_settings65[extensionName].novelai_sampler == "k_euler_ancestral") {
     preset_data["deliberate_euler_ancestral_bug"] = false;
     preset_data["prefer_brownian"] = true;
   }
-  if (!isSettingFalse(extension_settings64[extensionName].nai3Variety)) {
-    preset_data["skip_cfg_above_sigma"] = calculateSkipCfgAboveSigma(preset_data.width, preset_data.height, extension_settings64[extensionName].novelaimode);
+  if (!isSettingFalse(extension_settings65[extensionName].nai3Variety)) {
+    preset_data["skip_cfg_above_sigma"] = calculateSkipCfgAboveSigma(preset_data.width, preset_data.height, extension_settings65[extensionName].novelaimode);
   }
-  const baseModel = extension_settings64[extensionName].novelaimode;
-  const isMediumEffort = baseModel === "nai-diffusion-5-full" && extension_settings64[extensionName].novelai_v5_effort === "medium";
+  const baseModel = extension_settings65[extensionName].novelaimode;
+  const isMediumEffort = baseModel === "nai-diffusion-5-full" && extension_settings65[extensionName].novelai_v5_effort === "medium";
   const actualModel = isMediumEffort ? "nai-diffusion-5-full-medium" : baseModel;
   const isNAI3 = baseModel === "nai-diffusion-3";
   const isNAI45 = ["nai-diffusion-4-5-full", "nai-diffusion-4-5-curated"].includes(baseModel);
@@ -87963,8 +89080,8 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
     "nai-diffusion-4-5-full",
     "nai-diffusion-4-5-curated"
   ].includes(baseModel);
-  const isBrowserClient = extension_settings64[extensionName].client !== "jiuguan";
-  if (isSettingTrue3(extension_settings64[extensionName].nai5PreciseCharRef) && isNAI5 && !isMediumEffort && isBrowserClient) {
+  const isBrowserClient = extension_settings65[extensionName].client !== "jiuguan";
+  if (isSettingTrue3(extension_settings65[extensionName].nai5PreciseCharRef) && isNAI5 && !isMediumEffort && isBrowserClient) {
     try {
       await applyPreciseCharacterReferenceGroup(preset_data);
     } catch (error) {
@@ -87972,7 +89089,7 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
       addLog(`[PreciseCharRef] \u9519\u8BEF: \u7CBE\u51C6\u89D2\u8272\u53C2\u8003\u5E94\u7528\u5931\u8D25: ${error.message}`);
       toastr.error("\u7CBE\u51C6\u89D2\u8272\u53C2\u8003\u5E94\u7528\u5931\u8D25\uFF0C\u5C06\u7EE7\u7EED\u8FDB\u884C\u56FE\u50CF\u751F\u6210", "\u7CBE\u51C6\u89D2\u8272\u53C2\u8003");
     }
-  } else if (isSettingTrue3(extension_settings64[extensionName].nai5PreciseCharRef) && isNAI5) {
+  } else if (isSettingTrue3(extension_settings65[extensionName].nai5PreciseCharRef) && isNAI5) {
     if (isMediumEffort) {
       addLog("[PreciseCharRef] \u8DF3\u8FC7: V5 Full Medium (\u7701\u6D41) \u6863\u4F4D\u4E0D\u652F\u6301\u7CBE\u51C6\u89D2\u8272\u53C2\u8003");
       console.warn("[PreciseCharRef] Skipped: V5 Full Medium effort mode does not support Precise Character Reference");
@@ -87980,7 +89097,7 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
       addLog("[PreciseCharRef] \u8DF3\u8FC7: \u9152\u9986\u7AEF\u4E0D\u652F\u6301\u7CBE\u51C6\u89D2\u8272\u53C2\u8003");
       console.warn("[PreciseCharRef] Skipped: Tavern client does not support Precise Character Reference");
     }
-  } else if (isSettingTrue3(extension_settings64[extensionName].nai3CharRef) && isNAI45 && isBrowserClient) {
+  } else if (isSettingTrue3(extension_settings65[extensionName].nai3CharRef) && isNAI45 && isBrowserClient) {
     try {
       await applyCharacterReferenceGroup(preset_data);
     } catch (error) {
@@ -87988,7 +89105,7 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
       addLog(`[CharRef] \u9519\u8BEF: \u89D2\u8272\u53C2\u8003\u5E94\u7528\u5931\u8D25: ${error.message}`);
       toastr.error("\u89D2\u8272\u53C2\u8003\u5E94\u7528\u5931\u8D25\uFF0C\u5C06\u7EE7\u7EED\u8FDB\u884C\u56FE\u50CF\u751F\u6210", "\u89D2\u8272\u53C2\u8003");
     }
-  } else if (isSettingTrue3(extension_settings64[extensionName].nai3CharRef)) {
+  } else if (isSettingTrue3(extension_settings65[extensionName].nai3CharRef)) {
     if (!isNAI45) {
       addLog("[CharRef] \u8DF3\u8FC7: \u5F53\u524D\u6A21\u578B\u4E0D\u652F\u6301\u89D2\u8272\u53C2\u8003 (\u4EC5\u652F\u6301 NAI4.5)");
       console.warn("[CharRef] Skipped: Current model does not support Character Reference (NAI4.5 only)");
@@ -87997,7 +89114,7 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
       addLog("[CharRef] \u8DF3\u8FC7: \u9152\u9986\u7AEF\u4E0D\u652F\u6301\u89D2\u8272\u53C2\u8003");
       console.warn("[CharRef] Skipped: Tavern client does not support Character Reference");
     }
-  } else if (isSettingTrue3(extension_settings64[extensionName].enableVibeGroupTransfer) && isNAI4or45 && isBrowserClient) {
+  } else if (isSettingTrue3(extension_settings65[extensionName].enableVibeGroupTransfer) && isNAI4or45 && isBrowserClient) {
     try {
       _nai_vibe_group_name = await applyVibeGroupTransfer(preset_data);
     } catch (error) {
@@ -88005,7 +89122,7 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
       addLog(`[VibeGroup] \u9519\u8BEF: Vibe \u7EC4\u6C1B\u56F4\u8F6C\u79FB\u5931\u8D25: ${error.message}`);
       toastr.error("Vibe \u7EC4\u6C1B\u56F4\u8F6C\u79FB\u5931\u8D25\uFF0C\u5C06\u7EE7\u7EED\u8FDB\u884C\u56FE\u50CF\u751F\u6210", "Vibe \u7EC4\u6C1B\u56F4\u8F6C\u79FB");
     }
-  } else if (isSettingTrue3(extension_settings64[extensionName].enableVibeGroupTransfer)) {
+  } else if (isSettingTrue3(extension_settings65[extensionName].enableVibeGroupTransfer)) {
     if (!isNAI4or45) {
       addLog("[VibeGroup] \u8DF3\u8FC7: \u5F53\u524D\u6A21\u578B\u4E0D\u652F\u6301 Vibe \u7EC4\u6C1B\u56F4\u8F6C\u79FB (\u4EC5\u652F\u6301 NAI4/4.5)");
       console.warn("[VibeGroup] Skipped: Current model does not support Vibe Group Transfer (NAI4/4.5 only)");
@@ -88014,7 +89131,7 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
       addLog("[VibeGroup] \u8DF3\u8FC7: \u9152\u9986\u7AEF\u4E0D\u652F\u6301 Vibe \u7EC4\u6C1B\u56F4\u8F6C\u79FB");
       console.warn("[VibeGroup] Skipped: Tavern client does not support Vibe Group Transfer");
     }
-  } else if (isSettingTrue3(extension_settings64[extensionName].nai3VibeTransfer) && isNAI3) {
+  } else if (isSettingTrue3(extension_settings65[extensionName].nai3VibeTransfer) && isNAI3) {
     try {
       await applySingleVibeTransfer(preset_data);
     } catch (error) {
@@ -88022,7 +89139,7 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
       addLog(`[SingleVibe] \u9519\u8BEF: \u5355\u4E2A Vibe \u8F6C\u79FB\u5931\u8D25: ${error.message}`);
       toastr.error("Vibe \u8F6C\u79FB\u5931\u8D25\uFF0C\u5C06\u7EE7\u7EED\u8FDB\u884C\u56FE\u50CF\u751F\u6210", "Vibe \u8F6C\u79FB");
     }
-  } else if (isSettingTrue3(extension_settings64[extensionName].nai3VibeTransfer)) {
+  } else if (isSettingTrue3(extension_settings65[extensionName].nai3VibeTransfer)) {
     if (!isNAI3) {
       addLog("[SingleVibe] \u8DF3\u8FC7: \u5F53\u524D\u6A21\u578B\u4E0D\u652F\u6301\u5355\u4E2A Vibe \u8F6C\u79FB (\u4EC5\u652F\u6301 NAI3)");
       console.warn("[SingleVibe] Skipped: Current model does not support Single Vibe Transfer (NAI3 only)");
@@ -88047,12 +89164,13 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
     model: actualModel,
     effort: isMediumEffort ? "medium" : "high",
     yushe: _nai_yushe_id,
-    yusheRandom: isSettingTrue3(extension_settings64[extensionName].randomYushe),
-    promptReplaceId: extension_settings64[extensionName].prompt_replace_id,
+    yusheRandom: _nai_trigger_res.isRandomHit,
+    promptTriggers: _nai_trigger_res.triggerSummaryText,
+    promptReplaceId: extension_settings65[extensionName].prompt_replace_id,
     vibeGroup: _nai_vibe_group_name,
-    vibeGroupRandom: isSettingTrue3(extension_settings64[extensionName].randomVibeGroup),
-    charRefGroup: isSettingTrue3(extension_settings64[extensionName].nai3CharRef) && isNAI45 ? extension_settings64[extensionName].charRefGroupId : void 0,
-    preciseCharRefGroup: isSettingTrue3(extension_settings64[extensionName].nai5PreciseCharRef) && actualModel.includes("nai-diffusion-5") && !isMediumEffort ? extension_settings64[extensionName].preciseCharRefGroupId : void 0,
+    vibeGroupRandom: isSettingTrue3(extension_settings65[extensionName].randomVibeGroup),
+    charRefGroup: isSettingTrue3(extension_settings65[extensionName].nai3CharRef) && isNAI45 ? extension_settings65[extensionName].charRefGroupId : void 0,
+    preciseCharRefGroup: isSettingTrue3(extension_settings65[extensionName].nai5PreciseCharRef) && actualModel.includes("nai-diffusion-5") && !isMediumEffort ? extension_settings65[extensionName].preciseCharRefGroupId : void 0,
     resolvedPrompt: prompt2,
     negativePrompt: payload.negative_prompt,
     width: payload.width,
@@ -88064,15 +89182,15 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
     cfgScale: payload.scale
   });
   const loggablePayload = createLoggableNovelAIPayload(payload);
-  if (extension_settings64[extensionName].client != "jiuguan") {
+  if (extension_settings65[extensionName].client != "jiuguan") {
     addLog(`\u6700\u7EC8\u751F\u56FE\u53C2\u6570 (payload): ${JSON.stringify(loggablePayload, null, 2)}`);
   }
-  if (extension_settings64[extensionName].novelaisite != "\u5B98\u7F51") {
-    if (extension_settings64[extensionName].client == "jiuguan") {
+  if (extension_settings65[extensionName].novelaisite != "\u5B98\u7F51") {
+    if (extension_settings65[extensionName].client == "jiuguan") {
       taskQueue.completeTask(taskId, false);
       throw new Error("\u9152\u9986\u7AEF\u4E0D\u652F\u6301\u81EA\u5B9A\u4E49\u7AD9\u70B9\uFF01");
     }
-    let otherSite = normalizeNovelAIOtherSiteUrl(extension_settings64[extensionName].novelaiOtherSite);
+    let otherSite = normalizeNovelAIOtherSiteUrl(extension_settings65[extensionName].novelaiOtherSite);
     if (!otherSite) {
       taskQueue.completeTask(taskId, false);
       throw new Error("\u5DF2\u9009\u62E9\u7B2C\u4E09\u65B9\u7AD9\u70B9\uFF0C\u4F46\u672A\u586B\u5199 novelaiOtherSite \u5730\u5740");
@@ -88084,7 +89202,7 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
       addLog("\u6B63\u5F0F\u8BF7\u6C42\u524D\u68C0\u6D4B\u5230\u4EFB\u52A1\u5DF2\u88AB\u53D6\u6D88\u3002");
       throw new Error("\u4EFB\u52A1\u5DF2\u53D6\u6D88");
     }
-    if (isSettingTrue3(extension_settings64[extensionName].enableCloudQueue)) {
+    if (isSettingTrue3(extension_settings65[extensionName].enableCloudQueue)) {
       const keyHash = await hashKey(access_token);
       const userId = getUserId();
       try {
@@ -88101,24 +89219,24 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
       }
     }
     resetGenerationTimeout(NOVELAI_TIMEOUT_SECONDS);
-    if (extension_settings64[extensionName].client == "jiuguan") {
+    if (extension_settings65[extensionName].client == "jiuguan") {
       const read = await fetch("/api/secrets/read", {
         method: "POST",
         headers: getRequestHeaders(window.token),
         body: JSON.stringify({})
       });
       if (read.ok) {
-        if (extension_settings64[extensionName].novelaiApi_id != "") {
+        if (extension_settings65[extensionName].novelaiApi_id != "") {
           await fetch("/api/secrets/delete", {
             method: "POST",
             headers: getRequestHeaders(window.token),
-            body: JSON.stringify({ id: extension_settings64[extensionName].novelaiApi_id, key: "api_key_novel" })
+            body: JSON.stringify({ id: extension_settings65[extensionName].novelaiApi_id, key: "api_key_novel" })
           });
         }
         const reSecret = await fetch("/api/secrets/write", {
           method: "POST",
           headers: getRequestHeaders(window.token),
-          body: JSON.stringify({ key: "api_key_novel", value: extension_settings64[extensionName].novelaiApi, label: "\u63D2\u4EF6\u8BBE\u7F6E\u7684api_key_novel" })
+          body: JSON.stringify({ key: "api_key_novel", value: extension_settings65[extensionName].novelaiApi, label: "\u63D2\u4EF6\u8BBE\u7F6E\u7684api_key_novel" })
         });
         if (!reSecret.ok) {
           const errorText = await reSecret.text();
@@ -88128,7 +89246,7 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
         try {
           const novelid = JSON.parse(responseText);
           if (novelid && novelid.id) {
-            extension_settings64[extensionName].novelaiApi_id = novelid.id;
+            extension_settings65[extensionName].novelaiApi_id = novelid.id;
             saveSettingsDebounced38();
             await fetch("/api/secrets/rotate", {
               method: "POST",
@@ -88202,13 +89320,13 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
     if (!isPluginToastDisabled()) {
       toastr.success(`\u2705 NovelAI \u751F\u56FE\u5B8C\u6210\uFF0C\u8017\u65F6 ${duration} \u79D2`);
     }
-    if (String(extension_settings64[extensionName].convertToJpegStorage) === "true") {
+    if (String(extension_settings65[extensionName].convertToJpegStorage) === "true") {
       imageUrl = await convertImageToJpeg(imageUrl);
     }
     return { image: imageUrl, change: change_ || "", genParams: _nai_gen_params };
   } catch (error) {
-    if (extension_settings64[extensionName].novelaisite !== "\u5B98\u7F51") {
-      const otherSite = normalizeNovelAIOtherSiteUrl(extension_settings64[extensionName].novelaiOtherSite);
+    if (extension_settings65[extensionName].novelaisite !== "\u5B98\u7F51") {
+      const otherSite = normalizeNovelAIOtherSiteUrl(extension_settings65[extensionName].novelaiOtherSite);
       evictNovelAIUrlCache(otherSite, "/ai/generate-image");
     }
     isTaskAborted = error.name === "AbortError" || error.message === "\u4EFB\u52A1\u5DF2\u53D6\u6D88" || abortController.signal.aborted || error.message?.includes("\u8D85\u65F6");
@@ -88234,7 +89352,7 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
       currentCloudQueueInfo = null;
     }
     if (lockAcquired) {
-      const interval = Math.max(0, parseInt(extension_settings64[extensionName]?.imageGenInterval, 10) || 0);
+      const interval = Math.max(0, parseInt(extension_settings65[extensionName]?.imageGenInterval, 10) || 0);
       releaseSerialLock(taskId, interval);
     }
   }
@@ -88246,7 +89364,7 @@ async function generateNovelAIInpaint({ prompt: link, width: Xwidth, height: Xhe
   if (typeof link === "string") {
     const match = link.match(sizeRegex);
     if (match) {
-      if (String(extension_settings64[extensionName].aiAutonomousResolution) !== "false") {
+      if (String(extension_settings65[extensionName].aiAutonomousResolution) !== "false") {
         Xwidth = parseInt(match[1], 10);
         Xheight = parseInt(match[2], 10);
       }
@@ -88256,7 +89374,7 @@ async function generateNovelAIInpaint({ prompt: link, width: Xwidth, height: Xhe
   if (typeof change === "string") {
     const match = change.match(sizeRegex);
     if (match) {
-      if (String(extension_settings64[extensionName].aiAutonomousResolution) !== "false") {
+      if (String(extension_settings65[extensionName].aiAutonomousResolution) !== "false") {
         Xwidth = parseInt(match[1], 10);
         Xheight = parseInt(match[2], 10);
       }
@@ -88315,20 +89433,20 @@ async function generateNovelAIInpaint({ prompt: link, width: Xwidth, height: Xhe
     addLog(`[NovelAI Inpaint] \u63D0\u793A\u8BCD: ${inpaintPrompt}`);
     addLog(`[NovelAI Inpaint] \u8D1F\u9762\u63D0\u793A\u8BCD: ${negativePrompt}`);
     addLog(`[NovelAI Inpaint] \u5F3A\u5EA6: ${strength}`);
-    const access_token = (extension_settings64[extensionName].novelaiApi || "").trim();
+    const access_token = (extension_settings65[extensionName].novelaiApi || "").trim();
     if (!access_token || access_token === "000000") {
       throw new Error("\u8BF7\u586B\u5199 NovelAI API Key");
     }
-    const imgWidth = Number(window.novelaiInpaintWidth) || Number(Xwidth) || Number(extension_settings64[extensionName].novelai_width) || 1024;
-    const imgHeight = Number(window.novelaiInpaintHeight) || Number(Xheight) || Number(extension_settings64[extensionName].novelai_height) || 1024;
+    const imgWidth = Number(window.novelaiInpaintWidth) || Number(Xwidth) || Number(extension_settings65[extensionName].novelai_width) || 1024;
+    const imgHeight = Number(window.novelaiInpaintHeight) || Number(Xheight) || Number(extension_settings65[extensionName].novelai_height) || 1024;
     addLog(`[NovelAI Inpaint] \u56FE\u50CF\u5C3A\u5BF8: ${imgWidth}x${imgHeight}`);
-    const seed = extension_settings64[extensionName].novelai_seed === "0" || extension_settings64[extensionName].novelai_seed === "" || extension_settings64[extensionName].novelai_seed === "-1" ? generateRandomSeed() : Number(extension_settings64[extensionName].novelai_seed);
-    const baseMode = extension_settings64[extensionName].novelaimode || "";
+    const seed = extension_settings65[extensionName].novelai_seed === "0" || extension_settings65[extensionName].novelai_seed === "" || extension_settings65[extensionName].novelai_seed === "-1" ? generateRandomSeed() : Number(extension_settings65[extensionName].novelai_seed);
+    const baseMode = extension_settings65[extensionName].novelaimode || "";
     let inpaintModel = "nai-diffusion-4-5-curated-inpainting";
-    let inpaintSteps = Number(extension_settings64[extensionName].novelai_steps) || 28;
-    let inpaintSampler = extension_settings64[extensionName].novelai_sampler || "k_euler_ancestral";
+    let inpaintSteps = Number(extension_settings65[extensionName].novelai_steps) || 28;
+    let inpaintSampler = extension_settings65[extensionName].novelai_sampler || "k_euler_ancestral";
     if (baseMode === "nai-diffusion-5-full") {
-      if (extension_settings64[extensionName].novelai_v5_effort === "medium") {
+      if (extension_settings65[extensionName].novelai_v5_effort === "medium") {
         inpaintModel = "nai-diffusion-5-full-medium-inpainting";
         inpaintSteps = 14;
         inpaintSampler = "k_euler_ancestral";
@@ -88343,14 +89461,14 @@ async function generateNovelAIInpaint({ prompt: link, width: Xwidth, height: Xhe
       "parameters": {
         "width": imgWidth,
         "height": imgHeight,
-        "scale": Number(extension_settings64[extensionName].nai3Scale) || 5,
+        "scale": Number(extension_settings65[extensionName].nai3Scale) || 5,
         "sampler": inpaintSampler,
         "steps": inpaintSteps,
         "seed": seed,
         "n_samples": 1,
         "image": imageBase64,
         "mask": maskBase64,
-        "params_version": extension_settings64[extensionName].novelaimode.includes("nai-diffusion-5") ? 4 : 3,
+        "params_version": extension_settings65[extensionName].novelaimode.includes("nai-diffusion-5") ? 4 : 3,
         "prefer_brownian": true,
         "autoSmea": false,
         "strength": 0.7,
@@ -88365,8 +89483,8 @@ async function generateNovelAIInpaint({ prompt: link, width: Xwidth, height: Xhe
         "legacy": false,
         "legacy_uc": false,
         "legacy_v3_extend": false,
-        "normalize_reference_strength_multiple": isSettingTrue3(extension_settings64[extensionName].normalizeRefStrength),
-        "noise_schedule": extension_settings64[extensionName].Schedule || "karras",
+        "normalize_reference_strength_multiple": isSettingTrue3(extension_settings65[extensionName].normalizeRefStrength),
+        "noise_schedule": extension_settings65[extensionName].Schedule || "karras",
         "qualityToggle": true,
         "skip_cfg_above_sigma": 19,
         "ucPreset": 0,
@@ -88396,7 +89514,7 @@ async function generateNovelAIInpaint({ prompt: link, width: Xwidth, height: Xhe
       }
     };
     if (inpaintModel.includes("nai-diffusion-5")) {
-      const v5Schedule = extension_settings64[extensionName]?.novelai_v5_schedule;
+      const v5Schedule = extension_settings65[extensionName]?.novelai_v5_schedule;
       if (!v5Schedule || v5Schedule === "none") {
         delete payload.parameters.noise_schedule;
         addLog("[NovelAI Inpaint] NAI5 \u566A\u70B9\u8868\u8BBE\u4E3A\u4E0D\u53D1\u9001 (\u9ED8\u8BA4)\uFF0C\u5DF2\u6E05\u7406 noise_schedule");
@@ -88408,7 +89526,7 @@ async function generateNovelAIInpaint({ prompt: link, width: Xwidth, height: Xhe
     addLog(`[NovelAI Inpaint] \u8BF7\u6C42\u53C2\u6570\u5DF2\u6784\u5EFA\u5B8C\u6210`);
     _inpaint_gen_params = buildGenParams("NovelAI \u5C40\u90E8\u91CD\u7ED8", {
       model: payload.model,
-      promptReplaceId: extension_settings64[extensionName].prompt_replace_id,
+      promptReplaceId: extension_settings65[extensionName].prompt_replace_id,
       resolvedPrompt: inpaintPrompt,
       negativePrompt,
       width: payload.parameters.width,
@@ -88423,7 +89541,7 @@ async function generateNovelAIInpaint({ prompt: link, width: Xwidth, height: Xhe
       addLog("[NovelAI Inpaint] \u6B63\u5F0F\u5F00\u59CB\u524D\u4EFB\u52A1\u5DF2\u88AB\u53D6\u6D88");
       throw new Error("\u4EFB\u52A1\u5DF2\u53D6\u6D88");
     }
-    if (isSettingTrue3(extension_settings64[extensionName].enableCloudQueue)) {
+    if (isSettingTrue3(extension_settings65[extensionName].enableCloudQueue)) {
       const keyHash = await hashKey(access_token);
       const userId = getUserId();
       try {
@@ -88440,7 +89558,7 @@ async function generateNovelAIInpaint({ prompt: link, width: Xwidth, height: Xhe
       }
     }
     resetInpaintTimeout(NOVELAI_TIMEOUT_SECONDS);
-    if (extension_settings64[extensionName].novelaisite != "\u5B98\u7F51" && extension_settings64[extensionName].client == "jiuguan") {
+    if (extension_settings65[extensionName].novelaisite != "\u5B98\u7F51" && extension_settings65[extensionName].client == "jiuguan") {
       throw new Error("\u9152\u9986\u7AEF\u4E0D\u652F\u6301\u81EA\u5B9A\u4E49\u7AD9\u70B9\u7684\u5C40\u90E8\u91CD\u7ED8\uFF01");
     }
     const Authorization = "Bearer " + access_token;
@@ -88479,14 +89597,14 @@ async function generateNovelAIInpaint({ prompt: link, width: Xwidth, height: Xhe
     if (!isPluginToastDisabled()) {
       toastr.success(`\u2705 NovelAI \u5C40\u90E8\u91CD\u7ED8\u5B8C\u6210\uFF0C\u8017\u65F6 ${inpaintDuration} \u79D2`);
     }
-    if (String(extension_settings64[extensionName].convertToJpegStorage) === "true") {
+    if (String(extension_settings65[extensionName].convertToJpegStorage) === "true") {
       imageUrl = await convertImageToJpeg(imageUrl);
     }
     addLog(`[NovelAI Inpaint] \u5C40\u90E8\u91CD\u7ED8\u5B8C\u6210 (\u8017\u65F6 ${inpaintDuration} \u79D2)\uFF01`);
     return { image: imageUrl, change: change || "", genParams: _inpaint_gen_params };
   } catch (error) {
-    if (extension_settings64[extensionName].novelaisite !== "\u5B98\u7F51") {
-      const otherSite = normalizeNovelAIOtherSiteUrl(extension_settings64[extensionName].novelaiOtherSite);
+    if (extension_settings65[extensionName].novelaisite !== "\u5B98\u7F51") {
+      const otherSite = normalizeNovelAIOtherSiteUrl(extension_settings65[extensionName].novelaiOtherSite);
       evictNovelAIUrlCache(otherSite, "/ai/generate-image");
     }
     isTaskAborted = error.name === "AbortError" || error.message === "\u4EFB\u52A1\u5DF2\u53D6\u6D88" || abortController.signal.aborted || error.message?.includes("\u8D85\u65F6");
@@ -88512,7 +89630,7 @@ async function generateNovelAIInpaint({ prompt: link, width: Xwidth, height: Xhe
       currentCloudQueueInfo = null;
     }
     if (lockAcquired) {
-      const interval = Math.max(0, parseInt(extension_settings64[extensionName]?.imageGenInterval, 10) || 0);
+      const interval = Math.max(0, parseInt(extension_settings65[extensionName]?.imageGenInterval, 10) || 0);
       releaseSerialLock(taskId, interval);
     }
     delete window.novelaiInpaintImage;
@@ -88540,7 +89658,7 @@ async function novelaigenerate(requestData) {
       const { image: imageUrl, change: returnedChange, isVideo, format, genParams } = await generateComfyUIImage({ prompt: prompt2, width, height, change, extraNegativePrompt });
       const cleanedChange = returnedChange.replaceAll("{ComfyUI\u5C40\u90E8\u91CD\u7ED8}", "");
       try {
-        if (extension_settings64[extensionName].cache != "0") {
+        if (extension_settings65[extensionName].cache != "0") {
           await setItemImg(prompt2, imageUrl, {
             change: cleanedChange,
             isVideo,
@@ -88582,7 +89700,7 @@ async function novelaigenerate(requestData) {
       const { image: imageUrl, change: returnedChange, genParams } = await generateNovelAIInpaint({ prompt: prompt2, width, height, change });
       const cleanedChange = returnedChange.replaceAll("{NovelAI\u5C40\u90E8\u91CD\u7ED8}", "");
       try {
-        if (extension_settings64[extensionName].cache != "0") {
+        if (extension_settings65[extensionName].cache != "0") {
           await setItemImg(prompt2, imageUrl, {
             change: cleanedChange,
             genParams,
@@ -88642,7 +89760,7 @@ async function novelaigenerate(requestData) {
   try {
     const { image: imageUrl, change: returnedChange, genParams } = await generateNovelAIImage({ prompt: prompt2, width, height, change, extraNegativePrompt });
     try {
-      if (extension_settings64[extensionName].cache != "0") {
+      if (extension_settings65[extensionName].cache != "0") {
         await setItemImg(prompt2, imageUrl, {
           change: returnedChange,
           genParams,
@@ -88725,7 +89843,7 @@ function initializeNovelAIListener() {
   addLog("NovelAI \u751F\u56FE\u4E8B\u4EF6\u76D1\u542C\u5668\u5DF2\u521D\u59CB\u5316\u3002");
 }
 async function replaceWithnovelai() {
-  if (isPluginEnabled() && extension_settings64[extensionName].mode == "novelai") {
+  if (isPluginEnabled() && extension_settings65[extensionName].mode == "novelai") {
     if (!window.initializeNovelAIListener) {
       window.initializeNovelAIListener = true;
       initializeNovelAIListener();
@@ -88952,7 +90070,7 @@ async function diagnoseConfigStorage(options = {}) {
     out.serverFileCount = serverFiles.length;
     console.log("\u30101. \u670D\u52A1\u5668\u5B9E\u9645\u6587\u4EF6\u3011");
     console.log(`  \u603B\u6570: ${serverFiles.length}`, extCount(serverFiles));
-    const registry = extension_settings65[extensionName]?.configImageStorage || {};
+    const registry = extension_settings66[extensionName]?.configImageStorage || {};
     const registryKeys = Object.keys(registry);
     const kindCount = {};
     const referencedFiles = /* @__PURE__ */ new Set();
@@ -88977,7 +90095,7 @@ async function diagnoseConfigStorage(options = {}) {
     out.indexedDbCount = dbIds.length;
     console.log("\u30103. \u6D4F\u89C8\u5668 IndexedDB \u6761\u76EE\u3011");
     console.log(`  \u6761\u76EE\u6570: ${dbIds.length}`);
-    const activeRefs = collectActiveConfigReferences(extension_settings65[extensionName] || {});
+    const activeRefs = collectActiveConfigReferences(extension_settings66[extensionName] || {});
     out.activeRefCount = activeRefs.activeIds.size;
     console.log("\u30104. \u4E1A\u52A1\u6D3B\u8DC3\u5F15\u7528\u9006\u5411\u6BD4\u5BF9\u3011");
     console.log(`  \u771F\u6B63\u88AB\u89D2\u8272\u3001\u670D\u88C5\u3001\u9884\u8BBE\u5F15\u7528\u7684\u56FE\u7247/\u5A92\u4F53 ID: ${activeRefs.activeIds.size} \u4E2A`);
@@ -89031,7 +90149,7 @@ async function diagnoseConfigStorage(options = {}) {
     console.log(`  \u26A0 \u5931\u6548\u5F15\u7528\uFF08\u6CE8\u518C\u8868\u6709\u3001\u670D\u52A1\u5668\u5DF2\u65E0\u6587\u4EF6\uFF09: ${missing.length} \u4E2A\u6587\u4EF6\u540D / ${out.missingEntries.length} \u6761\u6CE8\u518C\u8868\u952E`);
     let settingsBlob = "";
     try {
-      settingsBlob = JSON.stringify(extension_settings65[extensionName] || {});
+      settingsBlob = JSON.stringify(extension_settings66[extensionName] || {});
     } catch (_) {
     }
     const orphanSafe = [];
@@ -89098,7 +90216,7 @@ async function diagnoseConfigStorage(options = {}) {
 async function cleanupConfigStorage(options = {}) {
   const { orphanFiles = [], deadKeys = [], unreferencedIds = [], onProgress = null } = options;
   const result = { deletedFiles: [], deletedKeys: [], deletedUnreferenced: [], skipped: [], errors: [] };
-  const latestSettings = extension_settings65[extensionName] || {};
+  const latestSettings = extension_settings66[extensionName] || {};
   const latestRefs = collectActiveConfigReferences(latestSettings);
   const total = orphanFiles.length + unreferencedIds.length;
   let step = 0;
@@ -89539,7 +90657,7 @@ init_ui_common();
 
 var generationTabs = ["sd", "novelai", "comfyui", "runninghub"];
 function syncAllPromptReplaceFields(force = false) {
-  const settings3 = extension_settings66[extensionName];
+  const settings3 = extension_settings67[extensionName];
   const presetName = settings3.prompt_replace_id;
   const currentPreset = settings3.prompt_replace[presetName] || {};
   generationTabs.forEach((mode) => {
@@ -89556,7 +90674,7 @@ function syncAllPromptReplaceFields(force = false) {
   });
 }
 function prompt_replace_change(mode) {
-  const settings3 = extension_settings66[extensionName];
+  const settings3 = extension_settings67[extensionName];
   const suffix = getSuffix(mode);
   const selectElement = document.getElementById("prompt_replace_id" + suffix);
   const newPresetId = selectElement.value;
@@ -89581,7 +90699,7 @@ function prompt_replace_change(mode) {
   }
 }
 function prompt_replace_new(mode) {
-  const settings3 = extension_settings66[extensionName];
+  const settings3 = extension_settings67[extensionName];
   stylInput("\u8BF7\u8F93\u5165\u65B0\u66FF\u6362\u89C4\u5219\u914D\u7F6E\u7684\u540D\u79F0").then((newName) => {
     if (newName && newName.trim() !== "") {
       if (settings3.prompt_replace[newName]) {
@@ -89602,7 +90720,7 @@ function prompt_replace_new(mode) {
   });
 }
 function prompt_replace_rename(mode) {
-  const settings3 = extension_settings66[extensionName];
+  const settings3 = extension_settings67[extensionName];
   const currentName = settings3.prompt_replace_id;
   if (currentName === "\u9ED8\u8BA4" || !settings3.prompt_replace[currentName]) {
     alert("\u9ED8\u8BA4\u914D\u7F6E\u6216\u4E0D\u5B58\u5728\u7684\u914D\u7F6E\u4E0D\u80FD\u91CD\u547D\u540D\u3002");
@@ -89629,7 +90747,7 @@ function prompt_replace_rename(mode) {
   });
 }
 function prompt_replace_save(mode) {
-  const settings3 = extension_settings66[extensionName];
+  const settings3 = extension_settings67[extensionName];
   const suffix = getSuffix(mode);
   stylInput("\u8BF7\u8F93\u5165\u65B0\u66FF\u6362\u89C4\u5219\u914D\u7F6E\u7684\u540D\u79F0").then((result) => {
     if (result && result.trim() !== "") {
@@ -89649,7 +90767,7 @@ function prompt_replace_save(mode) {
   });
 }
 function prompt_replace_update(mode) {
-  const settings3 = extension_settings66[extensionName];
+  const settings3 = extension_settings67[extensionName];
   const suffix = getSuffix(mode);
   const presetName = settings3.prompt_replace_id;
   if (!presetName || !settings3.prompt_replace[presetName]) {
@@ -89668,7 +90786,7 @@ function prompt_replace_update(mode) {
   });
 }
 function prompt_replace_delete(mode) {
-  const settings3 = extension_settings66[extensionName];
+  const settings3 = extension_settings67[extensionName];
   const suffix = getSuffix(mode);
   const selectElement = document.getElementById("prompt_replace_id" + suffix);
   const valueToDelete = selectElement.value;
@@ -89692,7 +90810,7 @@ function prompt_replace_delete(mode) {
   });
 }
 function prompt_replace_export_current() {
-  const settings3 = extension_settings66[extensionName];
+  const settings3 = extension_settings67[extensionName];
   const selectedId = settings3.prompt_replace_id;
   if (!selectedId || !settings3.prompt_replace[selectedId]) {
     alert("\u6CA1\u6709\u9009\u4E2D\u7684\u66FF\u6362\u89C4\u5219\u53EF\u5BFC\u51FA\u3002");
@@ -89711,7 +90829,7 @@ function prompt_replace_export_current() {
   URL.revokeObjectURL(url);
 }
 function prompt_replace_export_all() {
-  const settings3 = extension_settings66[extensionName];
+  const settings3 = extension_settings67[extensionName];
   if (!settings3.prompt_replace || Object.keys(settings3.prompt_replace).length === 0) {
     alert("\u6CA1\u6709\u66FF\u6362\u89C4\u5219\u53EF\u5BFC\u51FA\u3002");
     return;
@@ -89728,7 +90846,7 @@ function prompt_replace_export_all() {
   URL.revokeObjectURL(url);
 }
 function prompt_replace_import() {
-  const settings3 = extension_settings66[extensionName];
+  const settings3 = extension_settings67[extensionName];
   const input = document.createElement("input");
   input.type = "file";
   input.accept = ".json";
@@ -89779,7 +90897,7 @@ function initPromptReplaceControls(settingsModal) {
     settingsModal.find(`#prompt_replace_export_all${suffix}`).on("click", prompt_replace_export_all);
     settingsModal.find(`#prompt_replace_import${suffix}`).on("click", prompt_replace_import);
     $(`#prompt_replace_text${suffix}`).on("input", function() {
-      const settings3 = extension_settings66[extensionName];
+      const settings3 = extension_settings67[extensionName];
       const presetName = settings3.prompt_replace_id;
       const currentPreset = settings3.prompt_replace[presetName] || {};
       const isDirty = $(this).val() !== (currentPreset.text ?? "");
@@ -89792,6 +90910,2645 @@ function initPromptReplaceControls(settingsModal) {
     });
   });
 }
+
+// utils/settings/promptTriggerEditor.js
+init_config();
+init_ui_common();
+init_theme();
+init_presetGroupManager();
+
+
+
+// utils/settings/presetVisualSelector.js
+init_config();
+init_configDatabase();
+init_ui_common();
+init_bulkSelectControls();
+init_presetGroupManager();
+init_presetSearchMatcher();
+
+
+var GROUP_SCOPE = "yushe";
+async function showPresetVisualSelector(mode, settings3, onSelect, options = {}) {
+  const parent = document.getElementById("st-chatu8-settings") || document.body;
+  const backdrop = document.createElement("div");
+  backdrop.className = "st-chatu8-workflow-viz-backdrop";
+  if (options?.zIndex) {
+    backdrop.style.zIndex = String(options.zIndex);
+  }
+  const selectedForDelete = /* @__PURE__ */ new Set();
+  let isBulkDeleteMode = false;
+  let currentPage = 1;
+  let pageSize = settings3.presetVisualPageSize || 12;
+  let filteredPresets = [];
+  let gridColumns = settings3.presetVisualGridColumns || 6;
+  let currentGroupId = null;
+  let groupDropdown = null;
+  let groupManageBtn = null;
+  backdrop.innerHTML = `
+        <div class="st-chatu8-workflow-viz-dialog st-chatu8-preset-viz-dialog-wrapper">
+            <div class="st-chatu8-workflow-viz-header">
+                <h3>\u9009\u62E9\u63D0\u793A\u8BCD\u9884\u8BBE</h3>
+                <span class="st-chatu8-workflow-viz-close">&times;</span>
+            </div>
+            <div class="st-chatu8-workflow-viz-toolbar" style="justify-content: space-between; align-items: center; gap: 15px;">
+                <div class="st-chatu8-viz-search-container" style="position: relative; flex-grow: 1; max-width: 300px;">
+                    <i class="fa-solid fa-search" style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: #aaa; pointer-events: none;"></i>
+                    <input type="text" class="st-chatu8-viz-search-input" placeholder="\u641C\u7D22\u540D\u79F0\u6216\u63D0\u793A\u8BCD\u5185\u5BB9..." style="width: 100%; padding: 8px 12px 8px 36px; background: rgba(0,0,0,0.2); border: 1px solid rgba(255,255,255,0.1); border-radius: 20px; color: white; outline: none; transition: all 0.3s;">
+                </div>
+                <div style="display: flex; gap: 10px;">
+                    <div class="st-chatu8-viz-bulk-delete" style="cursor: pointer; padding: 6px 14px; background: rgba(255,255,255,0.1); border-radius: 20px; font-size: 0.9em; user-select: none; white-space: nowrap; display: flex; align-items: center; gap: 6px; transition: all 0.3s;">
+                        <i class="fa-solid fa-trash-can"></i> <span>\u6279\u91CF\u5220\u9664</span>
+                    </div>
+                     <div class="st-chatu8-viz-confirm-delete" style="display: none; cursor: pointer; padding: 6px 14px; background: var(--st-chatu8-danger-primary, #d9534f); border-radius: 20px; font-size: 0.9em; user-select: none; white-space: nowrap; align-items: center; gap: 6px; transition: all 0.3s; color: white;">
+                        <i class="fa-solid fa-check"></i> <span>\u786E\u8BA4\u5220\u9664 (0)</span>
+                    </div>
+                    <div class="st-chatu8-viz-mode-toggle" style="cursor: pointer; padding: 6px 14px; background: rgba(255,255,255,0.1); border-radius: 20px; font-size: 0.9em; user-select: none; white-space: nowrap; display: flex; align-items: center; gap: 6px; transition: all 0.3s;">
+                        <i class="fa-solid fa-pen-to-square"></i> <span>\u7BA1\u7406</span>
+                    </div>
+                </div>
+            </div>
+            <div class="st-chatu8-pagination-container" style="display: flex; justify-content: center; align-items: center; gap: 12px; padding: 12px 20px; background: rgba(30, 30, 46, 0.6); border-bottom: 1px solid rgba(255,255,255,0.05);">
+                <button class="st-chatu8-pagination-btn st-chatu8-pagination-prev" title="\u4E0A\u4E00\u9875" style="padding: 6px 12px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15); border-radius: 6px; color: #ccc; cursor: pointer; transition: all 0.2s;">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <div class="st-chatu8-pagination-info" style="display: flex; align-items: center; gap: 8px; color: #aaa; font-size: 0.9em;">
+                    <span class="st-chatu8-pagination-current">1</span>
+                    <span>/</span>
+                    <span class="st-chatu8-pagination-total">1</span>
+                    <span style="margin-left: 8px; color: #666;">|</span>
+                    <span style="margin-left: 8px;">\u5171 <span class="st-chatu8-pagination-count">0</span> \u4E2A</span>
+                </div>
+                <button class="st-chatu8-pagination-btn st-chatu8-pagination-next" title="\u4E0B\u4E00\u9875" style="padding: 6px 12px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15); border-radius: 6px; color: #ccc; cursor: pointer; transition: all 0.2s;">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+                <div style="margin-left: 16px; display: flex; align-items: center; gap: 6px;">
+                    <span style="color: #888; font-size: 0.85em;">\u6BCF\u9875</span>
+                    <select class="st-chatu8-pagination-size" style="padding: 4px 8px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15); border-radius: 6px; color: #ccc; cursor: pointer; font-size: 0.85em;">
+                        <option value="8" ${pageSize === 8 ? "selected" : ""}>8</option>
+                        <option value="12" ${pageSize === 12 ? "selected" : ""}>12</option>
+                        <option value="16" ${pageSize === 16 ? "selected" : ""}>16</option>
+                        <option value="24" ${pageSize === 24 ? "selected" : ""}>24</option>
+                        <option value="48" ${pageSize === 48 ? "selected" : ""}>48</option>
+                    </select>
+                </div>
+                <div style="margin-left: 16px; display: flex; align-items: center; gap: 6px;">
+                    <span style="color: #888; font-size: 0.85em;">\u6BCF\u884C</span>
+                    <select class="st-chatu8-grid-columns-select" style="padding: 4px 8px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15); border-radius: 6px; color: #ccc; cursor: pointer; font-size: 0.85em;">
+                        <option value="4" ${gridColumns === 4 ? "selected" : ""}>4</option>
+                        <option value="6" ${gridColumns === 6 ? "selected" : ""}>6</option>
+                        <option value="8" ${gridColumns === 8 ? "selected" : ""}>8</option>
+                    </select>
+                </div>
+            </div>
+            <div class="st-chatu8-workflow-viz-body">
+                <div class="st-chatu8-workflow-viz-container st-chatu8-preset-viz-container">
+                    <div class="st-chatu8-preset-grid"></div>
+                </div>
+            </div>
+        </div>
+    `;
+  function closeDialog() {
+    if (options?.closeOnEsc) {
+      document.removeEventListener("keydown", onEscClose);
+    }
+    if (groupDropdown) groupDropdown.destroy();
+    if (groupManageBtn) groupManageBtn.destroy();
+    window.removeEventListener("resize", handleResize);
+    if (backdrop.parentNode) backdrop.parentNode.removeChild(backdrop);
+    if (typeof options?.onClose === "function") {
+      try {
+        options.onClose();
+      } catch (err) {
+        console.warn("[PresetVisualSelector] onClose \u56DE\u8C03\u5F02\u5E38:", err);
+      }
+    }
+  }
+  const onEscClose = (e) => {
+    if (e.key === "Escape") {
+      if (document.querySelector(".st-chatu8-confirm-backdrop")) return;
+      closeDialog();
+    }
+  };
+  if (options?.closeOnEsc) {
+    document.addEventListener("keydown", onEscClose);
+  }
+  const closeBtn = backdrop.querySelector(".st-chatu8-workflow-viz-close");
+  closeBtn.onclick = () => closeDialog();
+  backdrop.onclick = (e) => {
+    if (e.target === backdrop) {
+      closeDialog();
+    }
+  };
+  const searchInput = backdrop.querySelector(".st-chatu8-viz-search-input");
+  let searchQuery = "";
+  searchInput.oninput = (e) => {
+    searchQuery = e.target.value.toLowerCase();
+    currentPage = 1;
+    updateFilteredPresets();
+    renderCurrentPage();
+  };
+  const wrapper = backdrop.querySelector(".st-chatu8-preset-viz-dialog-wrapper");
+  const bulkDeleteBtn = backdrop.querySelector(".st-chatu8-viz-bulk-delete");
+  const confirmDeleteBtn = backdrop.querySelector(".st-chatu8-viz-confirm-delete");
+  const toggleBtn = backdrop.querySelector(".st-chatu8-viz-mode-toggle");
+  const bulkControls = createBulkSelectControls({
+    container: toggleBtn.parentNode,
+    insertBefore: toggleBtn,
+    selected: selectedForDelete,
+    // "默认" 是删除后的兜底预设（settings.yusheid* 会重置到它），
+    // 不纳入全选/反选范围，避免一次全选把兜底也删掉
+    getSelectable: () => filteredPresets.filter((name) => name !== "\u9ED8\u8BA4"),
+    onChange: () => {
+      syncCardSelection();
+      updateConfirmButton();
+    }
+  });
+  toggleBtn.onclick = () => {
+    if (isBulkDeleteMode) {
+      exitBulkDeleteMode();
+    }
+    wrapper.classList.toggle("st-chatu8-mode-manage");
+    const isManage = wrapper.classList.contains("st-chatu8-mode-manage");
+    toggleBtn.style.background = isManage ? "var(--st-chatu8-accent-primary)" : "rgba(255,255,255,0.1)";
+    toggleBtn.style.color = isManage ? "white" : "inherit";
+  };
+  function exitBulkDeleteMode() {
+    isBulkDeleteMode = false;
+    selectedForDelete.clear();
+    wrapper.classList.remove("st-chatu8-mode-bulk-delete");
+    bulkDeleteBtn.style.background = "rgba(255,255,255,0.1)";
+    bulkDeleteBtn.style.color = "inherit";
+    bulkDeleteBtn.querySelector("span").textContent = "\u6279\u91CF\u5220\u9664";
+    confirmDeleteBtn.style.display = "none";
+    bulkControls.hide();
+    const cards = backdrop.querySelectorAll(".st-chatu8-preset-card");
+    cards.forEach((card) => card.classList.remove("selected-for-delete"));
+  }
+  function syncCardSelection() {
+    const cards = backdrop.querySelectorAll(".st-chatu8-preset-card");
+    cards.forEach((card) => {
+      const name = card.dataset.presetName;
+      const shouldSelect = isBulkDeleteMode && name && selectedForDelete.has(name);
+      card.classList.toggle("selected-for-delete", !!shouldSelect);
+    });
+  }
+  bulkDeleteBtn.onclick = () => {
+    if (wrapper.classList.contains("st-chatu8-mode-manage")) {
+      wrapper.classList.remove("st-chatu8-mode-manage");
+      toggleBtn.style.background = "rgba(255,255,255,0.1)";
+      toggleBtn.style.color = "inherit";
+    }
+    isBulkDeleteMode = !isBulkDeleteMode;
+    if (isBulkDeleteMode) {
+      wrapper.classList.add("st-chatu8-mode-bulk-delete");
+      bulkDeleteBtn.style.background = "var(--st-chatu8-danger-primary, #d9534f)";
+      bulkDeleteBtn.style.color = "white";
+      bulkDeleteBtn.querySelector("span").textContent = "\u53D6\u6D88\u5220\u9664";
+      confirmDeleteBtn.style.display = "flex";
+      bulkControls.show();
+      updateConfirmButton();
+    } else {
+      exitBulkDeleteMode();
+    }
+  };
+  function updateConfirmButton() {
+    confirmDeleteBtn.querySelector("span").textContent = `\u786E\u8BA4\u5220\u9664 (${selectedForDelete.size})`;
+  }
+  confirmDeleteBtn.onclick = async () => {
+    if (selectedForDelete.size === 0) return;
+    if (confirm(`\u786E\u5B9A\u8981\u5220\u9664\u9009\u4E2D\u7684 ${selectedForDelete.size} \u4E2A\u9884\u8BBE\u5417\uFF1F\u6B64\u64CD\u4F5C\u4E0D\u53EF\u6062\u590D\uFF01`)) {
+      let deletedCount = 0;
+      for (const presetName of selectedForDelete) {
+        const preset = settings3.yushe[presetName];
+        if (preset && preset.previewImageId) {
+          try {
+            await deleteConfigImage(preset.previewImageId);
+          } catch (e) {
+            console.warn(`Failed to delete image for ${presetName}`);
+          }
+        }
+        if (settings3.yushe[presetName]) {
+          delete settings3.yushe[presetName];
+          deletedCount++;
+        }
+        removeMember(settings3, GROUP_SCOPE, presetName);
+        const suffix2 = getSuffix(mode);
+        const yusheIdKey2 = `yusheid${mode === "sd" ? "_sd" : suffix2}`;
+        if (settings3[yusheIdKey2] === presetName) {
+          settings3[yusheIdKey2] = "\u9ED8\u8BA4";
+        }
+      }
+      await saveSettingsDebounced41();
+      alert(`\u6210\u529F\u5220\u9664 ${deletedCount} \u4E2A\u9884\u8BBE\u3002`);
+      exitBulkDeleteMode();
+      updateFilteredPresets();
+      const totalPages = Math.ceil(filteredPresets.length / pageSize) || 1;
+      if (currentPage > totalPages) {
+        currentPage = totalPages;
+      }
+      renderCurrentPage();
+      if (groupDropdown) groupDropdown.refresh();
+    }
+  };
+  const grid = backdrop.querySelector(".st-chatu8-preset-grid");
+  const suffix = getSuffix(mode);
+  const yusheIdKey = `yusheid${mode === "sd" ? "_sd" : suffix}`;
+  const currentPresetId = options?.currentPresetId !== void 0 ? options.currentPresetId : settings3[yusheIdKey];
+  const presets = settings3.yushe || {};
+  const getAllPresetNames = () => Object.keys(presets);
+  groupDropdown = createGroupDropdown({
+    container: toggleBtn.parentNode,
+    insertBefore: bulkDeleteBtn,
+    settings: settings3,
+    scope: GROUP_SCOPE,
+    getAllNames: getAllPresetNames,
+    onFilterChange: (groupId) => {
+      currentGroupId = groupId;
+      currentPage = 1;
+      updateFilteredPresets();
+      renderCurrentPage();
+    }
+  });
+  groupManageBtn = createGroupManageButton({
+    container: toggleBtn.parentNode,
+    insertBefore: bulkDeleteBtn,
+    settings: settings3,
+    scope: GROUP_SCOPE,
+    getAllNames: getAllPresetNames,
+    onChanged: () => {
+      if (groupDropdown) {
+        groupDropdown.syncAfterGroupChange();
+        currentGroupId = groupDropdown.getCurrentGroupId();
+      }
+      currentPage = 1;
+      updateFilteredPresets();
+      renderCurrentPage();
+    }
+  });
+  const paginationPrev = backdrop.querySelector(".st-chatu8-pagination-prev");
+  const paginationNext = backdrop.querySelector(".st-chatu8-pagination-next");
+  const paginationCurrent = backdrop.querySelector(".st-chatu8-pagination-current");
+  const paginationTotal = backdrop.querySelector(".st-chatu8-pagination-total");
+  const paginationCount = backdrop.querySelector(".st-chatu8-pagination-count");
+  const paginationSizeSelect = backdrop.querySelector(".st-chatu8-pagination-size");
+  const gridColumnsSelect = backdrop.querySelector(".st-chatu8-grid-columns-select");
+  function updateFilteredPresets() {
+    const names = filterByGroup(getAllPresetNames(), settings3, GROUP_SCOPE, currentGroupId);
+    filteredPresets = filterPresetsBySearch(names, presets, GROUP_SCOPE, searchQuery);
+  }
+  function updateGridLayout() {
+    if (window.innerWidth > 1400) {
+      grid.style.columnCount = gridColumns;
+    } else {
+      grid.style.columnCount = "";
+    }
+  }
+  function handleResize() {
+    updateGridLayout();
+  }
+  function updatePaginationUI() {
+    const totalPages = Math.ceil(filteredPresets.length / pageSize) || 1;
+    paginationCurrent.textContent = currentPage;
+    paginationTotal.textContent = totalPages;
+    paginationCount.textContent = filteredPresets.length;
+    paginationPrev.disabled = currentPage <= 1;
+    paginationPrev.style.opacity = currentPage <= 1 ? "0.5" : "1";
+    paginationPrev.style.cursor = currentPage <= 1 ? "not-allowed" : "pointer";
+    paginationNext.disabled = currentPage >= totalPages;
+    paginationNext.style.opacity = currentPage >= totalPages ? "0.5" : "1";
+    paginationNext.style.cursor = currentPage >= totalPages ? "not-allowed" : "pointer";
+  }
+  async function renderCurrentPage() {
+    grid.style.opacity = "0";
+    grid.style.transform = "translateY(10px)";
+    await new Promise((resolve) => setTimeout(resolve, 150));
+    grid.innerHTML = "";
+    const startIndex = (currentPage - 1) * pageSize;
+    const endIndex = startIndex + pageSize;
+    const pagePresets = filteredPresets.slice(startIndex, endIndex);
+    for (const presetName of pagePresets) {
+      const preset = presets[presetName];
+      const card = await createPresetCard2(presetName, preset, presetName === currentPresetId, settings3, mode, handleCardClick, {
+        // 归属变了只刷新下拉框计数，网格不动，免得卡片在用户脚下重排
+        onGroupChanged: () => {
+          if (groupDropdown) groupDropdown.refresh();
+          if (groupManageBtn) groupManageBtn.refresh();
+        },
+        onRefreshGrid: () => {
+          updateFilteredPresets();
+          renderCurrentPage();
+          if (groupDropdown) groupDropdown.refresh();
+        },
+        onCloseDialog: closeDialog
+      });
+      card.dataset.presetName = presetName;
+      grid.appendChild(card);
+    }
+    syncCardSelection();
+    bulkControls.refresh();
+    updatePaginationUI();
+    grid.style.transition = "opacity 0.3s ease, transform 0.3s ease";
+    grid.style.opacity = "1";
+    grid.style.transform = "translateY(0)";
+  }
+  const handleCardClick = (name, cardElement) => {
+    if (isBulkDeleteMode) {
+      if (selectedForDelete.has(name)) {
+        selectedForDelete.delete(name);
+        cardElement.classList.remove("selected-for-delete");
+      } else {
+        selectedForDelete.add(name);
+        cardElement.classList.add("selected-for-delete");
+      }
+      updateConfirmButton();
+      bulkControls.refresh();
+    } else {
+      onSelect(name);
+      closeDialog();
+    }
+  };
+  paginationPrev.onclick = () => {
+    if (currentPage > 1) {
+      currentPage--;
+      renderCurrentPage();
+    }
+  };
+  paginationNext.onclick = () => {
+    const totalPages = Math.ceil(filteredPresets.length / pageSize) || 1;
+    if (currentPage < totalPages) {
+      currentPage++;
+      renderCurrentPage();
+    }
+  };
+  paginationSizeSelect.onchange = (e) => {
+    pageSize = parseInt(e.target.value);
+    settings3.presetVisualPageSize = pageSize;
+    saveSettingsDebounced41();
+    currentPage = 1;
+    renderCurrentPage();
+  };
+  gridColumnsSelect.onchange = (e) => {
+    gridColumns = parseInt(e.target.value);
+    settings3.presetVisualGridColumns = gridColumns;
+    saveSettingsDebounced41();
+    updateGridLayout();
+  };
+  parent.appendChild(backdrop);
+  window.addEventListener("resize", handleResize);
+  updateFilteredPresets();
+  updateGridLayout();
+  renderCurrentPage();
+}
+async function createPresetCard2(presetName, preset, isSelected, settings3, mode, onClick, hooks = {}) {
+  const { onGroupChanged, onRefreshGrid, onCloseDialog } = hooks;
+  const card = document.createElement("div");
+  card.className = "st-chatu8-preset-card" + (isSelected ? " selected" : "");
+  const imageContainer = document.createElement("div");
+  imageContainer.className = "st-chatu8-preset-card-image";
+  const previewImageId = preset.previewImageId;
+  if (previewImageId) {
+    try {
+      const imageData = await getConfigImage(previewImageId);
+      if (imageData) {
+        const img = document.createElement("img");
+        img.src = imageData;
+        img.alt = presetName;
+        imageContainer.appendChild(img);
+      } else {
+        addPlaceholder2(imageContainer);
+      }
+    } catch (e) {
+      console.error("\u52A0\u8F7D\u9884\u8BBE\u9884\u89C8\u56FE\u5931\u8D25:", e);
+      addPlaceholder2(imageContainer);
+    }
+  } else {
+    addPlaceholder2(imageContainer);
+  }
+  const actions = document.createElement("div");
+  actions.className = "st-chatu8-preset-card-actions";
+  const uploadBtn = document.createElement("button");
+  uploadBtn.className = "st-chatu8-preset-action-btn";
+  uploadBtn.title = "\u4E0A\u4F20/\u4FEE\u6539\u9884\u89C8\u56FE (Upload Preview)";
+  uploadBtn.innerHTML = '<i class="fa-solid fa-image"></i>';
+  uploadBtn.onclick = (e) => {
+    e.stopPropagation();
+    handleImageUpload2(presetName, settings3, imageContainer);
+  };
+  actions.appendChild(uploadBtn);
+  if (previewImageId) {
+    const deleteImgBtn = document.createElement("button");
+    deleteImgBtn.className = "st-chatu8-preset-action-btn danger";
+    deleteImgBtn.title = "\u5220\u9664\u9884\u89C8\u56FE (Delete Preview)";
+    deleteImgBtn.innerHTML = '<i class="fa-solid fa-trash-can"></i>';
+    deleteImgBtn.onclick = async (e) => {
+      e.stopPropagation();
+      if (confirm(`\u786E\u5B9A\u8981\u5220\u9664\u9884\u8BBE "${presetName}" \u7684\u9884\u89C8\u56FE\u5417\uFF1F`)) {
+        await deleteConfigImage(previewImageId);
+        delete preset.previewImageId;
+        saveSettingsDebounced41();
+        refreshCardImage2(imageContainer, null);
+      }
+    };
+    actions.appendChild(deleteImgBtn);
+  }
+  actions.appendChild(createGroupTagButton({
+    settings: settings3,
+    scope: GROUP_SCOPE,
+    itemName: presetName,
+    onChanged: onGroupChanged
+  }));
+  const renameBtn = document.createElement("button");
+  renameBtn.className = "st-chatu8-preset-action-btn";
+  renameBtn.title = "\u91CD\u547D\u540D\u9884\u8BBE (Rename Preset)";
+  renameBtn.innerHTML = '<i class="fa-solid fa-pen-nib"></i>';
+  renameBtn.onclick = (e) => {
+    e.stopPropagation();
+    const newName = prompt(`\u8BF7\u8F93\u5165\u65B0\u7684\u9884\u8BBE\u540D\u79F0 (Current: ${presetName}):`, presetName);
+    if (newName && newName !== presetName) {
+      if (settings3.yushe[newName]) {
+        alert("\u8BE5\u540D\u79F0\u5DF2\u5B58\u5728\uFF0C\u8BF7\u4F7F\u7528\u5176\u4ED6\u540D\u79F0\u3002");
+        return;
+      }
+      settings3.yushe[newName] = settings3.yushe[presetName];
+      delete settings3.yushe[presetName];
+      const suffix = getSuffix(mode);
+      const yusheIdKey = `yusheid${mode === "sd" ? "_sd" : suffix}`;
+      if (settings3[yusheIdKey] === presetName) {
+        settings3[yusheIdKey] = newName;
+      }
+      renameMember(settings3, GROUP_SCOPE, presetName, newName);
+      saveSettingsDebounced41();
+      if (onRefreshGrid) onRefreshGrid();
+    }
+  };
+  actions.appendChild(renameBtn);
+  const deletePresetBtn = document.createElement("button");
+  deletePresetBtn.className = "st-chatu8-preset-action-btn danger";
+  deletePresetBtn.title = "\u5220\u9664\u6B64\u9884\u8BBE (Delete Preset)";
+  deletePresetBtn.innerHTML = '<i class="fa-solid fa-trash"></i>';
+  deletePresetBtn.onclick = (e) => {
+    e.stopPropagation();
+    if (confirm(`\u786E\u5B9A\u8981\u5F7B\u5E95\u5220\u9664\u9884\u8BBE "${presetName}" \u5417\uFF1F\u6B64\u64CD\u4F5C\u4E0D\u53EF\u6062\u590D\uFF01`)) {
+      if (preset.previewImageId) {
+        deleteConfigImage(preset.previewImageId);
+      }
+      delete settings3.yushe[presetName];
+      removeMember(settings3, GROUP_SCOPE, presetName);
+      const suffix = getSuffix(mode);
+      const yusheIdKey = `yusheid${mode === "sd" ? "_sd" : suffix}`;
+      const isDeletingCurrentPreset = settings3[yusheIdKey] === presetName;
+      if (isDeletingCurrentPreset) {
+        settings3[yusheIdKey] = "\u9ED8\u8BA4";
+      }
+      saveSettingsDebounced41();
+      if (isDeletingCurrentPreset) {
+        if (onCloseDialog) onCloseDialog();
+        if (typeof window.loadSilterTavernChatu8Settings === "function") {
+          window.loadSilterTavernChatu8Settings();
+        }
+      } else {
+        if (onRefreshGrid) onRefreshGrid();
+      }
+    }
+  };
+  actions.appendChild(deletePresetBtn);
+  imageContainer.appendChild(actions);
+  card.appendChild(imageContainer);
+  const nameLabel = document.createElement("div");
+  nameLabel.className = "st-chatu8-preset-card-name";
+  nameLabel.textContent = presetName;
+  card.appendChild(nameLabel);
+  card.onclick = () => onClick(presetName, card);
+  return card;
+}
+function addPlaceholder2(container) {
+  const placeholder = document.createElement("div");
+  placeholder.className = "st-chatu8-preset-card-placeholder";
+  placeholder.innerHTML = '<i class="fa-solid fa-image"></i>';
+  container.appendChild(placeholder);
+}
+async function refreshCardImage2(container, imageId) {
+  const actions = container.querySelector(".st-chatu8-preset-card-actions");
+  container.innerHTML = "";
+  if (imageId) {
+    try {
+      const imageData = await getConfigImage(imageId);
+      if (imageData) {
+        const img = document.createElement("img");
+        img.src = imageData;
+        container.appendChild(img);
+      } else {
+        addPlaceholder2(container);
+      }
+    } catch (e) {
+      addPlaceholder2(container);
+    }
+  } else {
+    addPlaceholder2(container);
+  }
+  if (actions) {
+    container.appendChild(actions);
+  }
+}
+function handleImageUpload2(presetName, settings3, container) {
+  const input = document.createElement("input");
+  input.type = "file";
+  input.accept = "image/*";
+  input.onchange = async (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    try {
+      const reader = new FileReader();
+      reader.onload = async (readerEvent) => {
+        const base64 = readerEvent.target.result;
+        const oldImageId = settings3.yushe[presetName]?.previewImageId;
+        if (oldImageId) {
+          try {
+            await deleteConfigImage(oldImageId);
+          } catch (e2) {
+            console.warn("\u5220\u9664\u65E7\u9884\u89C8\u56FE\u5931\u8D25:", e2);
+          }
+        }
+        const newImageId = await saveConfigImage(base64, {
+          format: file.type.split("/")[1] || "png",
+          filename: `preset_${presetName}_preview`
+        });
+        if (!settings3.yushe[presetName]) {
+          settings3.yushe[presetName] = {};
+        }
+        settings3.yushe[presetName].previewImageId = newImageId;
+        saveSettingsDebounced41();
+        refreshCardImage2(container, newImageId);
+      };
+      reader.readAsDataURL(file);
+    } catch (error) {
+      console.error("\u4E0A\u4F20\u9884\u89C8\u56FE\u5931\u8D25:", error);
+      alert("\u4E0A\u4F20\u9884\u89C8\u56FE\u5931\u8D25: " + error.message);
+    }
+  };
+  input.click();
+}
+
+// utils/settings/promptTriggerEditor.js
+init_characterprompt();
+init_novelaiTokenCalculator();
+init_utils();
+init_promptTrigger();
+function ensurePromptTriggerContainer(rawSettings) {
+  if (!rawSettings || typeof rawSettings !== "object") return null;
+  const profiles = rawSettings.promptTriggerProfiles;
+  const profileId = rawSettings.promptTriggerProfileId;
+  const hasValidProfiles = Boolean(
+    profiles && typeof profiles === "object" && !Array.isArray(profiles) && Object.keys(profiles).length > 0
+  );
+  const hasValidActiveProfile = Boolean(
+    hasValidProfiles && profileId && profiles[profileId] && typeof profiles[profileId] === "object" && Array.isArray(profiles[profileId].triggers)
+  );
+  if (!hasValidProfiles || !hasValidActiveProfile) {
+    return ensurePromptTriggerSettings(rawSettings);
+  }
+  return rawSettings;
+}
+function syncPromptTriggerEntryUI() {
+  const settings3 = ensurePromptTriggerContainer(extension_settings69[extensionName]);
+  if (!settings3) return;
+  const enabled = isPromptTriggersEnabled(settings3);
+  const profileId = settings3.promptTriggerProfileId || "\u9ED8\u8BA4";
+  const triggers = settings3.promptTriggerProfiles?.[profileId]?.triggers || [];
+  const activeCount = triggers.filter((t) => t && t.enabled !== false).length;
+  document.querySelectorAll(".st-chatu8-trigger-enabled-toggle").forEach((el) => {
+    el.checked = enabled;
+  });
+  document.querySelectorAll("[data-trigger-status]").forEach((badge) => {
+    badge.textContent = `${profileId} (${activeCount}/${triggers.length}\u6761)`;
+    badge.classList.toggle("is-active", enabled && activeCount > 0);
+  });
+}
+function populateGroupedPresetSelect(selectEl, settings3, currentValue) {
+  selectEl.innerHTML = "";
+  const yushe = settings3?.yushe && typeof settings3.yushe === "object" ? settings3.yushe : {};
+  const allNames = Object.keys(yushe).sort((a, b) => a.localeCompare(b, "zh-CN"));
+  const groups = getGroups(settings3, "yushe");
+  const assignedNames = /* @__PURE__ */ new Set();
+  const customOpt = new Option("\u270F\uFE0F \u81EA\u5B9A\u4E49\u5B57\u7B26\u4E32\uFF08\u73B0\u573A\u8F93\u5165\uFF09", CUSTOM_PRESET_SENTINEL);
+  selectEl.appendChild(customOpt);
+  if (currentValue && currentValue !== CUSTOM_PRESET_SENTINEL && !Object.prototype.hasOwnProperty.call(yushe, currentValue)) {
+    const missingOpt = new Option(`\u26A0 \u5DF2\u5931\u6548\u9884\u8BBE: ${currentValue}`, currentValue);
+    selectEl.appendChild(missingOpt);
+  }
+  if (groups.length === 0) {
+    for (const name of allNames) {
+      selectEl.appendChild(new Option(name, name));
+    }
+  } else {
+    for (const group of groups) {
+      const members = filterByGroup(allNames, settings3, "yushe", group.id);
+      if (members.length === 0) continue;
+      const optGroup = document.createElement("optgroup");
+      optGroup.label = `\u{1F4C1} ${group.name} (${members.length})`;
+      for (const name of members) {
+        assignedNames.add(name);
+        optGroup.appendChild(new Option(name, name));
+      }
+      selectEl.appendChild(optGroup);
+    }
+    const ungrouped = allNames.filter((name) => !assignedNames.has(name));
+    if (ungrouped.length > 0) {
+      const ungroupedOptGroup = document.createElement("optgroup");
+      ungroupedOptGroup.label = `\u{1F4C4} \u672A\u5206\u7EC4 (${ungrouped.length})`;
+      for (const name of ungrouped) {
+        ungroupedOptGroup.appendChild(new Option(name, name));
+      }
+      selectEl.appendChild(ungroupedOptGroup);
+    }
+  }
+  if (currentValue) {
+    selectEl.value = currentValue;
+  } else if (allNames.length > 0) {
+    selectEl.value = allNames[0];
+  } else if (selectEl.options.length > 0) {
+    selectEl.selectedIndex = 0;
+  }
+}
+function getConditionPatternPlaceholder(condType, scope = "all") {
+  const isRegex = condType === "regex" || condType === "not_regex";
+  if (scope === "scene") {
+    return isRegex ? "\u4EC5\u5728 Scene Composition \u5185\u5339\u914D\u6B63\u5219\uFF0C\u5982: /(ocean|beach)/i" : "\u4EC5\u68C0\u6D4B Scene Composition \u5185\u5B57\u7B26\uFF0C\u5982: beach \u6216 ocean waves";
+  }
+  if (scope === "character") {
+    return isRegex ? "\u5408\u5E76\u5339\u914D\u6240\u6709 Character Prompt \u7684\u6B63\u5219\uFF0C\u5982: /(white|blue)\\s+shirt/i" : "\u5408\u5E76\u68C0\u6D4B\u6240\u6709 Character Prompt\uFF0C\u5982: 1girl \u6216 barefoot";
+  }
+  if (scope === "character_uc") {
+    return isRegex ? "\u5408\u5E76\u5339\u914D\u6240\u6709 Character UC \u7684\u6B63\u5219\uFF0C\u5982: /extra\\s+arms/i" : "\u5408\u5E76\u68C0\u6D4B\u6240\u6709 Character UC\uFF0C\u5982: shoes \u6216 extra arms";
+  }
+  return isRegex ? "\u8F93\u5165\u6B63\u5219\u5982: /artist:\\s*([^;]+)/gi\uFF08\u652F\u6301 /.../flags\uFF0C\u9ED8\u8BA4\u4E0D\u52A0 g \u548C i\uFF09" : "\u8F93\u5165\u8981\u68C0\u6D4B\u7684\u5B57\u7B26\uFF0C\u5982: artist:\u98CE\u666F \u6216 1girl";
+}
+function buildFormattedSamplePrompt(startTag = "image###", endTag = "###") {
+  return [
+    `${startTag}`,
+    "size: 1216x832;",
+    "artist:\u4EE3\u79F01;",
+    "",
+    "Scene Composition:",
+    "  \uFF08\u753B\u9762\u603B\u666F\uFF1A\u7537\u5B69\u4E0E\u5973\u5B69\u5728\u6D77\u8FB9\u6C99\u6EE9\u624B\u7275\u624B\u6F2B\u6B65\uFF0C\u5305\u542B\u6D77\u6D0B\u3001\u6D77\u6D6A\u3001\u6D77\u9E25\u4E0E\u6E05\u6F88\u84DD\u5929\uFF09",
+    "  2people, 1boy, 1girl, couple, holding hands, walking together,",
+    "  beach, sandy beach, seaside, coastline, footprints in sand,",
+    "  ocean, ocean waves, sea foam, shimmering water,",
+    "  clear sky, blue sky, light white clouds, seagulls flying in the sky,",
+    "  bright sunlight, warm daylight, wide shot, scenic view;",
+    "",
+    "Character 1 Prompt:",
+    "  \uFF08\u89D2\u8272 1 \xB7 \u7537\u5B69\uFF1A\u504F\u5DE6\u7AD9\u4F4D\uFF0C\u77ED\u53D1\u84DD\u773C\u5FAE\u7B11\u770B\u5973\u5B69\uFF0C\u767D\u886C\u886B\u77ED\u88E4\u8D64\u811A\u7275\u624B\uFF09",
+    "  boy, 1boy, teenager, short messy brown hair, blue eyes, gentle smile, looking at girl,",
+    "  white linen shirt, rolled-up sleeves, beige shorts, barefoot,",
+    "  walking on beach, holding another's hand, side view | centers: 0.35, 0.55;",
+    "Character 1 UC:",
+    "  \uFF08\u89D2\u8272 1 \u4E13\u5C5E\u8D1F\u9762\uFF09",
+    "  girl attributes, skirt, dress, extra arms, fused fingers, shoes;",
+    "",
+    "Character 2 Prompt:",
+    "  \uFF08\u89D2\u8272 2 \xB7 \u5973\u5B69\uFF1A\u504F\u53F3\u7AD9\u4F4D\uFF0C\u98CE\u5439\u957F\u53D1\u8FDE\u8863\u88D9\u80CC\u8349\u5E3D\uFF0C\u8D64\u811A\u7275\u624B\u56DE\u5934\u6D45\u7B11\uFF09",
+    "  girl, 1girl, teenager, long flowing hair, windblown hair, happy smile, looking at boy,",
+    "  light summer sundress, straw hat on back, barefoot,",
+    "  walking on beach, holding another's hand, looking back slightly | centers: 0.65, 0.55;",
+    "Character 2 UC:",
+    "  \uFF08\u89D2\u8272 2 \u4E13\u5C5E\u8D1F\u9762\uFF09",
+    "  boy attributes, suit, pants, extra arms, fused fingers, shoes;",
+    `${endTag}`
+  ].join("\n");
+}
+function populateGroupSelect(selectEl, settings3, currentGroupId, currentGroupName) {
+  selectEl.innerHTML = "";
+  const yusheNames = Object.keys(settings3?.yushe || {});
+  const groups = getGroups(settings3, "yushe");
+  if (groups.length === 0) {
+    const emptyOpt = new Option("\uFF08\u6682\u65E0\u53EF\u89C6\u5316\u5206\u7EC4\uFF0C\u8BF7\u5148\u5728\u53EF\u89C6\u5316\u9009\u62E9\u5668\u4E2D\u521B\u5EFA\uFF09", "");
+    selectEl.appendChild(emptyOpt);
+    return;
+  }
+  let matchedId = "";
+  for (const group of groups) {
+    const count = filterByGroup(yusheNames, settings3, "yushe", group.id).length;
+    const opt = new Option(`${group.name} (${count}\u4E2A\u9884\u8BBE)`, group.id);
+    selectEl.appendChild(opt);
+    if (group.id === currentGroupId || !currentGroupId && group.name === currentGroupName) {
+      matchedId = group.id;
+    }
+  }
+  if (currentGroupId && !matchedId) {
+    const missingOpt = new Option(`\u26A0 \u5DF2\u5220\u9664\u5206\u7EC4: ${currentGroupName || currentGroupId}`, currentGroupId);
+    selectEl.insertBefore(missingOpt, selectEl.firstChild);
+    matchedId = currentGroupId;
+  }
+  if (matchedId) {
+    selectEl.value = matchedId;
+  } else if (selectEl.options.length > 0) {
+    selectEl.selectedIndex = 0;
+  }
+}
+var FORBIDDEN_PROFILE_KEYS = /* @__PURE__ */ new Set(["__proto__", "constructor", "prototype"]);
+function parseImportedTriggerProfiles(rawText, fallbackFileName = "\u5BFC\u5165\u65B9\u6848") {
+  const parsed = JSON.parse(rawText);
+  if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+    throw new Error("JSON \u7ED3\u6784\u4E0D\u7B26\u5408\u89E6\u53D1\u5668\u65B9\u6848\u683C\u5F0F");
+  }
+  let sourceMap = null;
+  if (Object.prototype.hasOwnProperty.call(parsed, "profiles")) {
+    if (!parsed.profiles || typeof parsed.profiles !== "object" || Array.isArray(parsed.profiles)) {
+      throw new Error("JSON \u4E2D\u7684 profiles \u5B57\u6BB5\u683C\u5F0F\u65E0\u6548");
+    }
+    sourceMap = parsed.profiles;
+  } else if (Array.isArray(parsed.triggers)) {
+    const cleanedFileName = String(fallbackFileName || "").replace(/\.json$/i, "").trim();
+    const singleName = typeof parsed.name === "string" && parsed.name.trim() ? parsed.name.trim() : cleanedFileName || "\u5BFC\u5165\u65B9\u6848";
+    sourceMap = { [singleName]: parsed };
+  } else {
+    sourceMap = parsed;
+  }
+  const validProfiles = {};
+  let lastName = "";
+  for (const [rawName, data] of Object.entries(sourceMap)) {
+    const name = String(rawName || "").trim();
+    if (!name || FORBIDDEN_PROFILE_KEYS.has(name)) continue;
+    if (!data || typeof data !== "object" || Array.isArray(data) || !Array.isArray(data.triggers)) continue;
+    validProfiles[name] = data;
+    lastName = name;
+  }
+  const count = Object.keys(validProfiles).length;
+  if (count === 0) {
+    throw new Error("\u6587\u4EF6\u4E2D\u672A\u627E\u5230\u6709\u6548\u7684\u89E6\u53D1\u5668\u65B9\u6848\uFF08\u9700\u5305\u542B triggers \u6570\u7EC4\uFF09");
+  }
+  return { profiles: validProfiles, count, lastName };
+}
+function getActiveBasePresetId(settings3) {
+  const mode = settings3?.mode || "novelai";
+  if (mode === "sd" || mode === "novelai" || mode === "comfyui" || mode === "runninghub") {
+    const suffix = getSuffix(mode);
+    const key = `yusheid${mode === "sd" ? "_sd" : suffix}`;
+    return settings3[key] || "\u9ED8\u8BA4";
+  }
+  return settings3.yusheid_novelai || "\u9ED8\u8BA4";
+}
+function resolveSandboxBasePreset(settings3) {
+  const mode = settings3?.mode || "novelai";
+  const isStandardMode = mode === "sd" || mode === "novelai" || mode === "comfyui" || mode === "runninghub";
+  const key = isStandardMode ? `yusheid${mode === "sd" ? "_sd" : getSuffix(mode)}` : "yusheid_novelai";
+  const randomEnabled = settings3?.randomYushe === "true" || settings3?.randomYushe === true;
+  const hasPresets = settings3?.yushe && typeof settings3.yushe === "object" && Object.keys(settings3.yushe).length > 0;
+  if (randomEnabled && hasPresets) {
+    const picked = getRandomYusheId(key, { silent: true, settings: settings3 });
+    if (picked) {
+      return { presetId: picked, isRandom: true };
+    }
+  }
+  return { presetId: getActiveBasePresetId(settings3), isRandom: false };
+}
+function openPromptTriggerEditor() {
+  const existing = document.getElementById("st-chatu8-trigger-editor-backdrop");
+  if (existing) existing.remove();
+  const settings3 = ensurePromptTriggerSettings(extension_settings69[extensionName]);
+  if (!settings3) return;
+  const activeTheme = settings3?.themes?.[settings3?.theme_id];
+  let isDarkTheme = false;
+  if (activeTheme && typeof activeTheme["--st-chatu8-bg-primary"] === "string" && activeTheme["--st-chatu8-bg-primary"].startsWith("#")) {
+    isDarkTheme = isThemeDark(activeTheme);
+  }
+  const themeModeClass = isDarkTheme ? "is-theme-dark" : "is-theme-light";
+  const host = document.getElementById("st-chatu8-settings") || document.body;
+  const backdrop = document.createElement("div");
+  backdrop.id = "st-chatu8-trigger-editor-backdrop";
+  backdrop.className = `st-chatu8-workflow-viz-backdrop ${themeModeClass}`;
+  const dialog = document.createElement("div");
+  dialog.className = `st-chatu8-workflow-viz-dialog st-chatu8-trigger-editor-dialog ${themeModeClass}`;
+  dialog.addEventListener("click", (e) => {
+    e.stopPropagation();
+    const target = e.target;
+    const clickedMoveBtn = typeof target?.closest === "function" && target.closest(".st-chatu8-trigger-move-btn");
+    if (activeMoveSourceId && !clickedMoveBtn) {
+      cancelMoveMode2();
+    }
+  });
+  const header = document.createElement("div");
+  header.className = "st-chatu8-workflow-viz-header st-chatu8-trigger-header";
+  const headerLeft = document.createElement("div");
+  headerLeft.className = "st-chatu8-trigger-header-left";
+  const titleEl = document.createElement("h3");
+  titleEl.textContent = "\u{1F9E9} \u63D0\u793A\u8BCD\u89E6\u53D1\u5668\u7F16\u8F91\u5668\uFF08\u4E2D\u6587\u79EF\u6728\uFF09";
+  const autoSaveBadge = document.createElement("span");
+  autoSaveBadge.className = "st-chatu8-trigger-autosave-tip";
+  autoSaveBadge.textContent = "\u2713 \u4FEE\u6539\u5B9E\u65F6\u81EA\u52A8\u4FDD\u5B58";
+  headerLeft.appendChild(titleEl);
+  headerLeft.appendChild(autoSaveBadge);
+  const closeBtn = document.createElement("button");
+  closeBtn.type = "button";
+  closeBtn.className = "st-chatu8-trigger-close-btn";
+  closeBtn.title = "\u5173\u95ED";
+  const closeIcon = document.createElement("i");
+  closeIcon.className = "fa-solid fa-xmark";
+  closeBtn.appendChild(closeIcon);
+  header.appendChild(headerLeft);
+  header.appendChild(closeBtn);
+  dialog.appendChild(header);
+  const toolbar = document.createElement("div");
+  toolbar.className = "st-chatu8-trigger-toolbar";
+  const leftTools = document.createElement("div");
+  leftTools.className = "st-chatu8-trigger-toolbar-group";
+  const masterLabel = document.createElement("label");
+  masterLabel.className = "st-chatu8-trigger-master-switch";
+  const masterCheckbox = document.createElement("input");
+  masterCheckbox.type = "checkbox";
+  masterCheckbox.checked = isPromptTriggersEnabled(settings3);
+  const masterText = document.createElement("span");
+  masterText.textContent = "\u542F\u7528\u63D0\u793A\u8BCD\u89E6\u53D1\u5668";
+  masterLabel.appendChild(masterCheckbox);
+  masterLabel.appendChild(masterText);
+  const profileLabel = document.createElement("span");
+  profileLabel.className = "st-chatu8-trigger-chip-label";
+  profileLabel.textContent = "\u5F53\u524D\u65B9\u6848:";
+  const profileSelect3 = document.createElement("select");
+  profileSelect3.className = "st-chatu8-trigger-select";
+  leftTools.appendChild(masterLabel);
+  leftTools.appendChild(profileLabel);
+  leftTools.appendChild(profileSelect3);
+  const rightTools = document.createElement("div");
+  rightTools.className = "st-chatu8-trigger-toolbar-group";
+  const createToolBtn = (iconClass, labelText, title, extraClass = "") => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = `st-chatu8-trigger-btn ${extraClass}`.trim();
+    btn.title = title || labelText;
+    const icon = document.createElement("i");
+    icon.className = iconClass;
+    const span = document.createElement("span");
+    span.textContent = labelText;
+    btn.appendChild(icon);
+    btn.appendChild(span);
+    return btn;
+  };
+  const btnNewProfile = createToolBtn("fa-solid fa-plus", "\u65B0\u5EFA\u65B9\u6848", "\u521B\u5EFA\u65B0\u7684\u89E6\u53D1\u5668\u65B9\u6848");
+  const btnSaveAsProfile = createToolBtn("fa-solid fa-copy", "\u53E6\u5B58\u4E3A", "\u590D\u5236\u5F53\u524D\u65B9\u6848\u4E3A\u65B0\u65B9\u6848");
+  const btnRenameProfile = createToolBtn("fa-solid fa-pen", "\u91CD\u547D\u540D", "\u91CD\u547D\u540D\u5F53\u524D\u65B9\u6848");
+  const btnImport = createToolBtn("fa-solid fa-download", "\u5BFC\u5165", "\u4ECE JSON \u6587\u4EF6\u5BFC\u5165\u89E6\u53D1\u5668\u65B9\u6848");
+  const btnExport = createToolBtn("fa-solid fa-upload", "\u5BFC\u51FA", "\u5BFC\u51FA\u5F53\u524D\u89E6\u53D1\u5668\u65B9\u6848\u4E3A JSON");
+  const btnDeleteProfile = createToolBtn("fa-solid fa-trash", "\u5220\u9664\u65B9\u6848", "\u5220\u9664\u5F53\u524D\u89E6\u53D1\u5668\u65B9\u6848", "danger");
+  const btnVisualPresets = createToolBtn("fa-solid fa-grip", "\u53EF\u89C6\u5316\u9884\u8BBE", "\u6253\u5F00\u63D0\u793A\u8BCD\u9884\u8BBE\u53EF\u89C6\u5316\u9009\u62E9\u5668\u4E0E\u5C01\u9762/\u6807\u7B7E\u7BA1\u7406");
+  const btnManageGroups = createToolBtn("fa-solid fa-folder-tree", "\u7BA1\u7406\u5206\u7EC4", "\u6253\u5F00\u53EF\u89C6\u5316\u5206\u7EC4\u7BA1\u7406\u9762\u677F\uFF08\u65B0\u5EFA/\u6539\u540D/\u6392\u5E8F\u5206\u7EC4\u53CA\u52FE\u9009\u9884\u8BBE\uFF09");
+  rightTools.appendChild(btnManageGroups);
+  rightTools.appendChild(btnVisualPresets);
+  rightTools.appendChild(btnNewProfile);
+  rightTools.appendChild(btnSaveAsProfile);
+  rightTools.appendChild(btnRenameProfile);
+  rightTools.appendChild(btnImport);
+  rightTools.appendChild(btnExport);
+  rightTools.appendChild(btnDeleteProfile);
+  toolbar.appendChild(leftTools);
+  toolbar.appendChild(rightTools);
+  dialog.appendChild(toolbar);
+  const workspace = document.createElement("div");
+  workspace.className = "st-chatu8-trigger-workspace";
+  const listPane = document.createElement("div");
+  listPane.className = "st-chatu8-trigger-list-pane";
+  const listHeader = document.createElement("div");
+  listHeader.className = "st-chatu8-trigger-pane-header";
+  const listTitle = document.createElement("span");
+  listTitle.textContent = "\u89E6\u53D1\u5668\u5217\u8868\uFF08\u6309\u987A\u5E8F\u53E0\u52A0\uFF09";
+  const btnAddTrigger = createToolBtn("fa-solid fa-plus", "\u65B0\u5EFA\u89E6\u53D1\u5668", "\u6DFB\u52A0\u4E00\u6761\u65B0\u89E6\u53D1\u5668", "primary sm");
+  listHeader.appendChild(listTitle);
+  listHeader.appendChild(btnAddTrigger);
+  const listContainer = document.createElement("div");
+  listContainer.className = "st-chatu8-trigger-list";
+  listPane.appendChild(listHeader);
+  listPane.appendChild(listContainer);
+  const detailPane = document.createElement("div");
+  detailPane.className = "st-chatu8-trigger-detail-pane";
+  workspace.appendChild(listPane);
+  workspace.appendChild(detailPane);
+  dialog.appendChild(workspace);
+  const sandbox = document.createElement("div");
+  sandbox.className = "st-chatu8-trigger-sandbox";
+  const sandboxHeader = document.createElement("div");
+  sandboxHeader.className = "st-chatu8-trigger-sandbox-header";
+  const sandboxTitleWrap = document.createElement("div");
+  sandboxTitleWrap.className = "st-chatu8-trigger-sandbox-title";
+  const sandboxIcon = document.createElement("i");
+  sandboxIcon.className = "fa-solid fa-flask";
+  const sandboxTitle = document.createElement("span");
+  sandboxTitle.textContent = "\u89E6\u53D1\u5668\u6548\u679C\u6D4B\u8BD5\uFF08\u6A21\u62DF\u5B8C\u6574\u751F\u56FE\u63D0\u793A\u8BCD\u62FC\u88C5\uFF09";
+  sandboxTitleWrap.appendChild(sandboxIcon);
+  sandboxTitleWrap.appendChild(sandboxTitle);
+  const btnToggleSandbox = createToolBtn("fa-solid fa-chevron-down", "\u6536\u8D77\u6D4B\u8BD5\u533A", "\u6536\u8D77\u6216\u5C55\u5F00\u6D4B\u8BD5\u533A", "sm");
+  const setSandboxCollapsed = (collapsed) => {
+    sandbox.classList.toggle("is-collapsed", collapsed);
+    const icon = btnToggleSandbox.querySelector("i");
+    const span = btnToggleSandbox.querySelector("span");
+    if (icon) icon.className = collapsed ? "fa-solid fa-chevron-up" : "fa-solid fa-chevron-down";
+    if (span) span.textContent = collapsed ? "\u5C55\u5F00\u6D4B\u8BD5\u533A" : "\u6536\u8D77\u6D4B\u8BD5\u533A";
+  };
+  btnToggleSandbox.onclick = () => {
+    setSandboxCollapsed(!sandbox.classList.contains("is-collapsed"));
+  };
+  sandboxHeader.appendChild(sandboxTitleWrap);
+  sandboxHeader.appendChild(btnToggleSandbox);
+  sandbox.appendChild(sandboxHeader);
+  const sandboxBody = document.createElement("div");
+  sandboxBody.className = "st-chatu8-trigger-sandbox-body";
+  const sandboxInputCol = document.createElement("div");
+  sandboxInputCol.className = "st-chatu8-trigger-sandbox-col";
+  const sandboxInputHead = document.createElement("div");
+  sandboxInputHead.className = "st-chatu8-trigger-sandbox-col-head";
+  const sandboxInputLabel = document.createElement("span");
+  sandboxInputLabel.textContent = "\u6D4B\u8BD5\u8F93\u5165\u63D0\u793A\u8BCD\uFF08\u652F\u6301\u76F4\u63A5\u7C98\u8D34 image###...### \u6216\u7EAF Tag\uFF09";
+  sandboxInputHead.appendChild(sandboxInputLabel);
+  const sandboxInput = document.createElement("textarea");
+  sandboxInput.className = "st-chatu8-trigger-sandbox-textarea";
+  sandboxInput.rows = 7;
+  sandboxInput.placeholder = "\u70B9\u51FB\u4E0B\u65B9\u201C\u586B\u5165\u793A\u4F8B\u201D\u53EF\u4E00\u952E\u586B\u5145\u683C\u5F0F\u5316\u6D77\u8FB9\u53CC\u4EBA\u6F2B\u6B65\uFF08\u591A\u89D2\u8272+\u5750\u6807\uFF09\u5B8C\u6574\u793A\u4F8B\uFF1B\n\u4E5F\u652F\u6301\u76F4\u63A5\u7C98\u8D34 image###...### \u6216\u7EAF Tag \u6587\u672C\u8FDB\u884C\u6D4B\u8BD5\u3002";
+  const sandboxActionsRow = document.createElement("div");
+  sandboxActionsRow.className = "st-chatu8-trigger-sandbox-actions";
+  const btnRunSandbox = createToolBtn("fa-solid fa-play", "\u6D4B\u8BD5\u89E6\u53D1\u5668", "\u8FD0\u884C\u6D4B\u8BD5\u5E76\u67E5\u770B\u6700\u7EC8\u6B63\u8D1F\u9762\u7ED3\u679C\uFF08\u652F\u6301\u591A\u6B21\u70B9\u51FB\u9A8C\u8BC1\u968F\u673A\u62BD\u4E32\uFF09", "primary sm");
+  const btnFillSample = createToolBtn("fa-solid fa-wand-magic-sparkles", "\u586B\u5165\u793A\u4F8B", "\u586B\u5165\u683C\u5F0F\u5316\u540E\u7684\u6D77\u8FB9\u53CC\u4EBA\u6F2B\u6B65\uFF08\u7537\u5B69\u5973\u5B69\u3001\u6D77\u6D0B\u3001\u6D77\u6D6A\u3001\u6D77\u9E25\u3001\u84DD\u5929\u4E0E\u53CC\u89D2\u8272\u5750\u6807\uFF09\u590D\u6742\u793A\u4F8B", "sm");
+  const btnClearSandbox = createToolBtn("fa-solid fa-eraser", "\u6E05\u7A7A", "\u6E05\u7A7A\u6D4B\u8BD5\u8F93\u5165\u4E0E\u8F93\u51FA\u7ED3\u679C", "sm");
+  sandboxActionsRow.appendChild(btnRunSandbox);
+  sandboxActionsRow.appendChild(btnFillSample);
+  sandboxActionsRow.appendChild(btnClearSandbox);
+  sandboxInputCol.appendChild(sandboxInputHead);
+  sandboxInputCol.appendChild(sandboxInput);
+  sandboxInputCol.appendChild(sandboxActionsRow);
+  const sandboxOutputCol = document.createElement("div");
+  sandboxOutputCol.className = "st-chatu8-trigger-sandbox-col";
+  const sandboxOutputHead = document.createElement("div");
+  sandboxOutputHead.className = "st-chatu8-trigger-sandbox-col-head";
+  const sandboxOutputLabel = document.createElement("span");
+  sandboxOutputLabel.textContent = "\u6D4B\u8BD5\u8F93\u51FA\u7ED3\u679C\uFF08\u53EA\u8BFB\uFF0C\u53EF\u5168\u9009\u590D\u5236\uFF09";
+  const btnCopySandboxResult = createToolBtn("fa-solid fa-copy", "\u590D\u5236\u7ED3\u679C", "\u590D\u5236\u6D4B\u8BD5\u8F93\u51FA\u7ED3\u679C\u5230\u526A\u8D34\u677F", "sm");
+  sandboxOutputHead.appendChild(sandboxOutputLabel);
+  sandboxOutputHead.appendChild(btnCopySandboxResult);
+  const sandboxResult = document.createElement("textarea");
+  sandboxResult.className = "st-chatu8-trigger-sandbox-output";
+  sandboxResult.readOnly = true;
+  sandboxResult.rows = 8;
+  sandboxResult.placeholder = "\u70B9\u51FB\u201C\u6D4B\u8BD5\u89E6\u53D1\u5668\u201D\u540E\uFF0C\u8FD9\u91CC\u5C06\u8F93\u51FA\uFF1A\n1. \u547D\u4E2D\u7684\u89E6\u53D1\u5668\u4E0E\u968F\u673A\u62BD\u4E2D\u7684\u9884\u8BBE\n2. \u5254\u9664\u89E6\u53D1\u5B57\u7B26\u540E\u7684 Tag\n3. \u7EC4\u5408\u540E\u7684\u56FA\u5B9A\u6B63\u9762 / \u540E\u7F6E\u56FA\u5B9A / \u56FA\u5B9A\u8D1F\u9762\n4. \u6700\u7EC8\u53D1\u9001\u7ED9\u751F\u56FE\u63A5\u53E3\u7684\u5B8C\u6574\u6B63\u9762\u4E0E\u8D1F\u9762\u63D0\u793A\u8BCD";
+  sandboxOutputCol.appendChild(sandboxOutputHead);
+  sandboxOutputCol.appendChild(sandboxResult);
+  sandboxBody.appendChild(sandboxInputCol);
+  sandboxBody.appendChild(sandboxOutputCol);
+  sandbox.appendChild(sandboxBody);
+  dialog.appendChild(sandbox);
+  backdrop.appendChild(dialog);
+  host.appendChild(backdrop);
+  let selectedTriggerId = null;
+  let mobileView = "list";
+  let activeMoveSourceId = null;
+  let draggedTriggerId = null;
+  let dragScrollInterval2 = null;
+  const DRAG_SCROLL_THRESHOLD = 50;
+  const DRAG_SCROLL_SPEED = 8;
+  function isMobileViewport() {
+    if (typeof window.matchMedia === "function") {
+      return window.matchMedia("(max-width: 820px)").matches;
+    }
+    return Number(window.innerWidth) > 0 && Number(window.innerWidth) <= 820;
+  }
+  function syncMobileViewClass() {
+    dialog.classList.toggle("is-mobile-detail", mobileView === "detail");
+  }
+  function enterDetailView(triggerId) {
+    if (triggerId) selectedTriggerId = triggerId;
+    if (isMobileViewport()) {
+      mobileView = "detail";
+      syncMobileViewClass();
+    }
+    renderWorkspace();
+    if (isMobileViewport()) {
+      detailPane.scrollTop = 0;
+    }
+  }
+  function backToListView() {
+    mobileView = "list";
+    syncMobileViewClass();
+  }
+  function stopDragAutoScroll() {
+    if (dragScrollInterval2) {
+      clearInterval(dragScrollInterval2);
+      dragScrollInterval2 = null;
+    }
+  }
+  function clearDragIndicators() {
+    listContainer.querySelectorAll(".st-chatu8-trigger-list-card").forEach((el) => {
+      el.classList.remove("drag-over-top", "drag-over-bottom");
+    });
+  }
+  function cancelMoveMode2() {
+    if (!activeMoveSourceId) return;
+    activeMoveSourceId = null;
+    listContainer.classList.remove("move-mode");
+    listContainer.querySelectorAll(".st-chatu8-trigger-list-card.moving-source").forEach((el) => {
+      el.classList.remove("moving-source");
+    });
+    listContainer.querySelectorAll(".st-chatu8-trigger-move-btn.active").forEach((el) => {
+      el.classList.remove("active");
+    });
+  }
+  listContainer.ondragover = (e) => {
+    e.preventDefault?.();
+    if (!draggedTriggerId) return;
+    const rect = typeof listContainer.getBoundingClientRect === "function" ? listContainer.getBoundingClientRect() : null;
+    if (!rect) return;
+    const mouseY = e.clientY;
+    const distanceFromTop = mouseY - rect.top;
+    const distanceFromBottom = rect.bottom - mouseY;
+    stopDragAutoScroll();
+    if (distanceFromTop < DRAG_SCROLL_THRESHOLD && listContainer.scrollTop > 0) {
+      dragScrollInterval2 = setInterval(() => {
+        listContainer.scrollTop -= DRAG_SCROLL_SPEED;
+        if (listContainer.scrollTop <= 0) stopDragAutoScroll();
+      }, 16);
+    } else if (distanceFromBottom < DRAG_SCROLL_THRESHOLD && listContainer.scrollTop < listContainer.scrollHeight - listContainer.clientHeight) {
+      dragScrollInterval2 = setInterval(() => {
+        listContainer.scrollTop += DRAG_SCROLL_SPEED;
+        if (listContainer.scrollTop >= listContainer.scrollHeight - listContainer.clientHeight) {
+          stopDragAutoScroll();
+        }
+      }, 16);
+    }
+  };
+  listContainer.ondragleave = (e) => {
+    const rect = typeof listContainer.getBoundingClientRect === "function" ? listContainer.getBoundingClientRect() : null;
+    if (!rect) {
+      stopDragAutoScroll();
+      return;
+    }
+    if (e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom) {
+      stopDragAutoScroll();
+    }
+  };
+  function getActiveProfile() {
+    ensurePromptTriggerContainer(settings3);
+    return settings3.promptTriggerProfiles[settings3.promptTriggerProfileId];
+  }
+  function persistAndSyncUI() {
+    saveSettingsDebounced42();
+    syncPromptTriggerEntryUI();
+  }
+  function refreshProfileSelect2() {
+    ensurePromptTriggerContainer(settings3);
+    profileSelect3.innerHTML = "";
+    const names = Object.keys(settings3.promptTriggerProfiles).sort((a, b) => {
+      if (a === "\u9ED8\u8BA4") return -1;
+      if (b === "\u9ED8\u8BA4") return 1;
+      return a.localeCompare(b, "zh-CN");
+    });
+    for (const name of names) {
+      profileSelect3.appendChild(new Option(name, name));
+    }
+    profileSelect3.value = settings3.promptTriggerProfileId;
+    btnDeleteProfile.disabled = settings3.promptTriggerProfileId === "\u9ED8\u8BA4";
+    btnRenameProfile.disabled = settings3.promptTriggerProfileId === "\u9ED8\u8BA4";
+  }
+  function addStarterTemplate(templateType) {
+    const profile = getActiveProfile();
+    const baseName2 = getActiveBasePresetId(settings3);
+    const groups = getGroups(settings3, "yushe");
+    const firstGroup = groups[0] || null;
+    const firstPreset = Object.keys(settings3.yushe || {})[0] || baseName2 || "\u9ED8\u8BA4";
+    let newTrigger;
+    if (templateType === "artist_alias") {
+      newTrigger = {
+        ...createEmptyTrigger(profile.triggers.length + 1, firstPreset),
+        name: "\u6309\u4EE3\u79F0\u5207\u6362\u753B\u5E08\u4E32",
+        logic: "and",
+        conditions: [{ type: "contains", pattern: "artist:\u4EE3\u79F01", removeOnMatch: true }],
+        actions: [{ mode: "override", sourceType: "preset", presetId: firstPreset, groupId: "", groupName: "", targetField: "all" }]
+      };
+    } else if (templateType === "no_human_scene") {
+      newTrigger = {
+        ...createEmptyTrigger(profile.triggers.length + 1, firstPreset),
+        name: "\u65E0\u4EBA\u573A\u666F\u5207\u6B63\u9762\u753B\u5E08\u4E32",
+        logic: "and",
+        conditions: [
+          { type: "not_contains", pattern: "1girl", removeOnMatch: false },
+          { type: "not_contains", pattern: "1boy", removeOnMatch: false }
+        ],
+        actions: [{ mode: "override", sourceType: "preset", presetId: firstPreset, groupId: "", groupName: "", targetField: "fixedPrompt" }]
+      };
+    } else {
+      newTrigger = {
+        ...createEmptyTrigger(profile.triggers.length + 1, firstPreset),
+        name: "\u6309\u5206\u7EC4\u968F\u673A\u5207\u6362\u9884\u8BBE",
+        logic: "and",
+        conditions: [{ type: "always", pattern: "", removeOnMatch: false }],
+        actions: [{
+          mode: "override",
+          sourceType: firstGroup ? "random_group" : "random_all",
+          presetId: firstPreset,
+          groupId: firstGroup ? firstGroup.id : "",
+          groupName: firstGroup ? firstGroup.name : "",
+          targetField: "all"
+        }]
+      };
+    }
+    profile.triggers.push(newTrigger);
+    cancelMoveMode2();
+    persistAndSyncUI();
+    enterDetailView(newTrigger.id);
+  }
+  function renderTriggerList() {
+    const profile = getActiveProfile();
+    const triggers = profile.triggers;
+    listContainer.innerHTML = "";
+    if (triggers.length <= 1 || activeMoveSourceId && !triggers.some((t) => t && t.id === activeMoveSourceId)) {
+      cancelMoveMode2();
+    }
+    listContainer.classList.toggle("move-mode", Boolean(activeMoveSourceId));
+    if (triggers.length === 0) {
+      const emptyBox = document.createElement("div");
+      emptyBox.className = "st-chatu8-trigger-empty-state";
+      const msg = document.createElement("div");
+      msg.textContent = "\u5F53\u524D\u65B9\u6848\u6682\u65E0\u89E6\u53D1\u5668\u3002\u70B9\u51FB\u4E0A\u65B9\u201C\u65B0\u5EFA\u89E6\u53D1\u5668\u201D\uFF0C\u6216\u76F4\u63A5\u9009\u7528\u4E0B\u65B9\u5E38\u7528\u6A21\u677F\u8D77\u6B65\uFF1A";
+      emptyBox.appendChild(msg);
+      const tplWrap = document.createElement("div");
+      tplWrap.className = "st-chatu8-trigger-template-list";
+      const t1 = createToolBtn("fa-solid fa-tag", "\u6A21\u677F\uFF1Aartist:\u4EE3\u79F0 \u5207\u4E32\uFF08\u81EA\u52A8\u5254\u9664\uFF09", "");
+      t1.onclick = () => addStarterTemplate("artist_alias");
+      const t2 = createToolBtn("fa-solid fa-mountain-sun", "\u6A21\u677F\uFF1A\u65E0\u4EBA\u7269\u65F6\u5207\u6362\u56FA\u5B9A\u6B63\u9762", "");
+      t2.onclick = () => addStarterTemplate("no_human_scene");
+      const t3 = createToolBtn("fa-solid fa-dice", "\u6A21\u677F\uFF1A\u4ECE\u5206\u7EC4\u968F\u673A\u62BD\u53D6\u753B\u5E08\u4E32", "");
+      t3.onclick = () => addStarterTemplate("random_group");
+      tplWrap.appendChild(t1);
+      tplWrap.appendChild(t2);
+      tplWrap.appendChild(t3);
+      emptyBox.appendChild(tplWrap);
+      listContainer.appendChild(emptyBox);
+      return;
+    }
+    if (!selectedTriggerId || !triggers.some((t) => t.id === selectedTriggerId)) {
+      selectedTriggerId = triggers[0].id;
+    }
+    triggers.forEach((trigger, index) => {
+      const triggerId = trigger.id;
+      const mutateLiveTriggers = (mutator) => {
+        const liveTriggers = getActiveProfile().triggers;
+        const curIdx = liveTriggers.findIndex((t) => t && t.id === triggerId);
+        if (curIdx < 0) return;
+        if (mutator(liveTriggers, curIdx, liveTriggers[curIdx]) === false) return;
+        persistAndSyncUI();
+        renderWorkspace();
+      };
+      const card = document.createElement("div");
+      card.className = "st-chatu8-trigger-list-card";
+      card.setAttribute("data-trigger-id", triggerId);
+      card.draggable = triggers.length > 1;
+      if (triggerId === selectedTriggerId) card.classList.add("is-selected");
+      if (trigger.enabled === false) card.classList.add("is-disabled");
+      if (triggerId === activeMoveSourceId) card.classList.add("moving-source");
+      card.onclick = () => {
+        if (activeMoveSourceId) {
+          cancelMoveMode2();
+          return;
+        }
+        enterDetailView(triggerId);
+      };
+      card.ondragstart = (e) => {
+        if (triggers.length <= 1) {
+          e.preventDefault?.();
+          return;
+        }
+        cancelMoveMode2();
+        draggedTriggerId = triggerId;
+        card.classList.add("dragging");
+        if (e.dataTransfer) {
+          e.dataTransfer.effectAllowed = "move";
+          try {
+            e.dataTransfer.setData("text/plain", triggerId);
+          } catch (_) {
+          }
+        }
+      };
+      card.ondragend = () => {
+        card.classList.remove("dragging");
+        clearDragIndicators();
+        draggedTriggerId = null;
+        stopDragAutoScroll();
+      };
+      card.ondragover = (e) => {
+        e.preventDefault?.();
+        if (e.dataTransfer) e.dataTransfer.dropEffect = "move";
+        if (!draggedTriggerId) return;
+        clearDragIndicators();
+        if (draggedTriggerId === triggerId) return;
+        const rect = typeof card.getBoundingClientRect === "function" ? card.getBoundingClientRect() : { top: 0, height: 100 };
+        const insertAfter = e.clientY > rect.top + rect.height / 2;
+        card.classList.add(insertAfter ? "drag-over-bottom" : "drag-over-top");
+      };
+      card.ondrop = (e) => {
+        e.preventDefault?.();
+        stopDragAutoScroll();
+        const sourceId = draggedTriggerId;
+        draggedTriggerId = null;
+        clearDragIndicators();
+        if (!sourceId || sourceId === triggerId) return;
+        const rect = typeof card.getBoundingClientRect === "function" ? card.getBoundingClientRect() : { top: 0, height: 100 };
+        const insertAfter = e.clientY > rect.top + rect.height / 2;
+        const liveTriggers = getActiveProfile().triggers;
+        const draggedIndex = liveTriggers.findIndex((t) => t && t.id === sourceId);
+        const targetIndex = liveTriggers.findIndex((t) => t && t.id === triggerId);
+        if (draggedIndex < 0 || targetIndex < 0 || draggedIndex === targetIndex) return;
+        const [movedItem] = liveTriggers.splice(draggedIndex, 1);
+        let newIndex = targetIndex;
+        if (draggedIndex < targetIndex) {
+          newIndex = insertAfter ? targetIndex : targetIndex - 1;
+        } else {
+          newIndex = insertAfter ? targetIndex + 1 : targetIndex;
+        }
+        liveTriggers.splice(newIndex, 0, movedItem);
+        persistAndSyncUI();
+        renderWorkspace();
+      };
+      const top = document.createElement("div");
+      top.className = "st-chatu8-trigger-card-top";
+      const titleWrap = document.createElement("div");
+      titleWrap.className = "st-chatu8-trigger-card-title-wrap";
+      const dragHandle = document.createElement("span");
+      dragHandle.className = "st-chatu8-trigger-drag-handle";
+      dragHandle.title = triggers.length > 1 ? "\u62D6\u62FD\u6392\u5E8F" : "\u4EC5\u6709\u4E00\u6761\u89E6\u53D1\u5668";
+      const dragIcon = document.createElement("i");
+      dragIcon.className = "fa-solid fa-grip-vertical";
+      dragHandle.appendChild(dragIcon);
+      dragHandle.onclick = (e) => e.stopPropagation();
+      const enableCb = document.createElement("input");
+      enableCb.type = "checkbox";
+      enableCb.checked = trigger.enabled !== false;
+      enableCb.title = "\u542F\u7528/\u7981\u7528\u6B64\u89E6\u53D1\u5668";
+      enableCb.onclick = (e) => e.stopPropagation();
+      enableCb.onchange = () => {
+        cancelMoveMode2();
+        mutateLiveTriggers((_list, _idx, liveTrigger) => {
+          liveTrigger.enabled = enableCb.checked;
+        });
+      };
+      const orderBadge = document.createElement("span");
+      orderBadge.className = "st-chatu8-trigger-order-badge";
+      orderBadge.textContent = `#${index + 1}`;
+      const nameSpan = document.createElement("span");
+      nameSpan.className = "st-chatu8-trigger-card-name";
+      nameSpan.textContent = trigger.name || `\u89E6\u53D1\u5668 ${index + 1}`;
+      nameSpan.title = nameSpan.textContent;
+      titleWrap.appendChild(dragHandle);
+      titleWrap.appendChild(enableCb);
+      titleWrap.appendChild(orderBadge);
+      titleWrap.appendChild(nameSpan);
+      top.appendChild(titleWrap);
+      if (trigger.enabled === false) {
+        const disabledBadge = document.createElement("span");
+        disabledBadge.className = "st-chatu8-trigger-disabled-badge";
+        disabledBadge.textContent = "\u5DF2\u7981\u7528";
+        top.appendChild(disabledBadge);
+      }
+      const summary = document.createElement("div");
+      summary.className = "st-chatu8-trigger-card-summary";
+      summary.textContent = formatTriggerSummary(trigger, settings3).fullText;
+      const cardFooter = document.createElement("div");
+      cardFooter.className = "st-chatu8-trigger-card-footer";
+      const editHint = document.createElement("span");
+      editHint.className = "st-chatu8-trigger-card-edit-hint";
+      const editHintText = document.createElement("span");
+      editHintText.textContent = "\u70B9\u51FB\u7F16\u8F91";
+      const editHintIcon = document.createElement("i");
+      editHintIcon.className = "fa-solid fa-chevron-right";
+      editHint.appendChild(editHintText);
+      editHint.appendChild(editHintIcon);
+      const actionsWrap = document.createElement("div");
+      actionsWrap.className = "st-chatu8-trigger-card-actions";
+      const makeMiniBtn = (iconCls, title, onClickFn, disabled = false, extraCls = "") => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = `st-chatu8-trigger-btn sm icon-only ${extraCls}`.trim();
+        b.title = title;
+        b.disabled = disabled;
+        const ic = document.createElement("i");
+        ic.className = iconCls;
+        b.appendChild(ic);
+        b.onclick = (e) => {
+          e.stopPropagation();
+          onClickFn();
+        };
+        return b;
+      };
+      const btnMove = makeMiniBtn("fa-solid fa-arrows-up-down", "\u70B9\u51FB\u79FB\u52A8\u6B64\u89E6\u53D1\u5668", () => {
+        const liveTriggers = getActiveProfile().triggers;
+        if (liveTriggers.length <= 1) return;
+        if (!activeMoveSourceId) {
+          activeMoveSourceId = triggerId;
+          card.classList.add("moving-source");
+          btnMove.classList.add("active");
+          listContainer.classList.add("move-mode");
+          showToast("\u8BF7\u70B9\u51FB\u8981\u79FB\u52A8\u5230\u7684\u76EE\u6807\u89E6\u53D1\u5668\u7684\u79FB\u52A8\u6309\u94AE", "info");
+          return;
+        }
+        if (activeMoveSourceId === triggerId) {
+          cancelMoveMode2();
+          return;
+        }
+        const sourceId = activeMoveSourceId;
+        const sourceIndex = liveTriggers.findIndex((t) => t && t.id === sourceId);
+        const targetIndex = liveTriggers.findIndex((t) => t && t.id === triggerId);
+        cancelMoveMode2();
+        if (sourceIndex < 0 || targetIndex < 0 || sourceIndex === targetIndex) return;
+        const [movedItem] = liveTriggers.splice(sourceIndex, 1);
+        const newIndex = sourceIndex < targetIndex ? targetIndex : targetIndex + 1;
+        liveTriggers.splice(newIndex, 0, movedItem);
+        persistAndSyncUI();
+        renderWorkspace();
+      }, triggers.length <= 1, triggerId === activeMoveSourceId ? "st-chatu8-trigger-move-btn active" : "st-chatu8-trigger-move-btn");
+      const btnDup = makeMiniBtn("fa-solid fa-clone", "\u590D\u5236\u89E6\u53D1\u5668", () => {
+        cancelMoveMode2();
+        let clonedId = null;
+        mutateLiveTriggers((liveTriggers, curIdx, liveTrigger) => {
+          const clone = JSON.parse(JSON.stringify(liveTrigger));
+          clone.id = generateTriggerId();
+          clone.name = `${liveTrigger.name || `\u89E6\u53D1\u5668 ${curIdx + 1}`} (\u526F\u672C)`;
+          liveTriggers.splice(curIdx + 1, 0, clone);
+          selectedTriggerId = clone.id;
+          clonedId = clone.id;
+        });
+        if (clonedId && isMobileViewport()) {
+          enterDetailView(clonedId);
+        }
+      });
+      const btnDel = makeMiniBtn("fa-solid fa-trash", "\u5220\u9664\u89E6\u53D1\u5668", () => {
+        cancelMoveMode2();
+        mutateLiveTriggers((liveTriggers, curIdx) => {
+          liveTriggers.splice(curIdx, 1);
+          if (selectedTriggerId === triggerId) {
+            selectedTriggerId = liveTriggers[curIdx]?.id || liveTriggers[curIdx - 1]?.id || null;
+          }
+        });
+      }, false, "danger");
+      actionsWrap.appendChild(btnMove);
+      actionsWrap.appendChild(btnDup);
+      actionsWrap.appendChild(btnDel);
+      cardFooter.appendChild(editHint);
+      cardFooter.appendChild(actionsWrap);
+      card.appendChild(top);
+      card.appendChild(summary);
+      card.appendChild(cardFooter);
+      listContainer.appendChild(card);
+    });
+  }
+  function renderSentencePreview(box, trigger) {
+    box.innerHTML = "";
+    const { conditionText, actionText } = formatTriggerSummary(trigger, settings3);
+    const kwWhen = document.createElement("span");
+    kwWhen.className = "st-chatu8-trigger-kw when";
+    kwWhen.textContent = "\u5F53";
+    const condSpan = document.createElement("span");
+    condSpan.textContent = ` ${conditionText} `;
+    const kwThen = document.createElement("span");
+    kwThen.className = "st-chatu8-trigger-kw then";
+    kwThen.textContent = "\u5219";
+    const actSpan = document.createElement("span");
+    actSpan.textContent = ` ${actionText}`;
+    box.appendChild(kwWhen);
+    box.appendChild(condSpan);
+    box.appendChild(kwThen);
+    box.appendChild(actSpan);
+  }
+  function renderDetailEditor() {
+    const profile = getActiveProfile();
+    const triggerIndex = profile.triggers.findIndex((t) => t && t.id === selectedTriggerId);
+    const trigger = triggerIndex >= 0 ? profile.triggers[triggerIndex] : null;
+    detailPane.innerHTML = "";
+    if (!trigger) {
+      if (mobileView === "detail") {
+        backToListView();
+      }
+      const hint = document.createElement("div");
+      hint.className = "st-chatu8-trigger-empty-state";
+      hint.textContent = "\u8BF7\u5728\u5DE6\u4FA7\u9009\u62E9\u6216\u65B0\u5EFA\u4E00\u6761\u89E6\u53D1\u5668\u4EE5\u5F00\u59CB\u7F16\u6392\u3002";
+      detailPane.appendChild(hint);
+      return;
+    }
+    const triggerId = trigger.id;
+    const getLiveTrigger = () => getActiveProfile().triggers.find((t) => t && t.id === triggerId) || trigger;
+    const mobileBackBar = document.createElement("div");
+    mobileBackBar.className = "st-chatu8-trigger-mobile-back-bar";
+    const btnBackToList = createToolBtn("fa-solid fa-arrow-left", "\u8FD4\u56DE\u89E6\u53D1\u5668\u5217\u8868", "\u8FD4\u56DE\u89E6\u53D1\u5668\u5217\u8868", "sm st-chatu8-trigger-back-btn");
+    btnBackToList.onclick = () => backToListView();
+    const mobileEditBadge = document.createElement("span");
+    mobileEditBadge.className = "st-chatu8-trigger-mobile-editing-badge";
+    mobileEditBadge.textContent = `\u6B63\u5728\u7F16\u8F91 #${triggerIndex + 1}`;
+    mobileBackBar.appendChild(btnBackToList);
+    mobileBackBar.appendChild(mobileEditBadge);
+    detailPane.appendChild(mobileBackBar);
+    const metaBar = document.createElement("div");
+    metaBar.className = "st-chatu8-trigger-meta-bar";
+    const nameLabel = document.createElement("span");
+    nameLabel.className = "st-chatu8-trigger-chip-label";
+    nameLabel.textContent = "\u89E6\u53D1\u5668\u540D\u79F0:";
+    const nameInput = document.createElement("input");
+    nameInput.type = "text";
+    nameInput.className = "st-chatu8-trigger-input";
+    nameInput.value = trigger.name || "";
+    nameInput.placeholder = "\u8F93\u5165\u89E6\u53D1\u5668\u540D\u79F0\uFF0C\u5982\uFF1A\u7EAF\u98CE\u666F\u5207\u6362\u753B\u5E08\u4E32";
+    const enableLabel = document.createElement("label");
+    enableLabel.className = "st-chatu8-trigger-master-switch";
+    const enableCb = document.createElement("input");
+    enableCb.type = "checkbox";
+    enableCb.checked = trigger.enabled !== false;
+    const enableTxt = document.createElement("span");
+    enableTxt.textContent = "\u542F\u7528\u6B64\u6761";
+    enableLabel.appendChild(enableCb);
+    enableLabel.appendChild(enableTxt);
+    metaBar.appendChild(nameLabel);
+    metaBar.appendChild(nameInput);
+    metaBar.appendChild(enableLabel);
+    detailPane.appendChild(metaBar);
+    const sentenceBox = document.createElement("div");
+    sentenceBox.className = "st-chatu8-trigger-sentence-box";
+    renderSentencePreview(sentenceBox, trigger);
+    detailPane.appendChild(sentenceBox);
+    const refreshPreviewAndCard = () => {
+      renderSentencePreview(sentenceBox, getLiveTrigger());
+      renderTriggerList();
+    };
+    const markerSelectorRefreshers = [];
+    const refreshAllMarkerSelectors = () => {
+      markerSelectorRefreshers.forEach((fn) => fn());
+    };
+    nameInput.oninput = () => {
+      getLiveTrigger().name = nameInput.value;
+      persistAndSyncUI();
+      renderTriggerList();
+    };
+    enableCb.onchange = () => {
+      getLiveTrigger().enabled = enableCb.checked;
+      persistAndSyncUI();
+      renderTriggerList();
+    };
+    const condSection = document.createElement("div");
+    condSection.className = "st-chatu8-trigger-block-section";
+    const condHeader = document.createElement("div");
+    condHeader.className = "st-chatu8-trigger-block-header";
+    const condTitleWrap = document.createElement("div");
+    condTitleWrap.className = "st-chatu8-trigger-block-title";
+    const kwWhen = document.createElement("span");
+    kwWhen.className = "st-chatu8-trigger-kw when";
+    kwWhen.textContent = "\u5F53";
+    const condTitleText = document.createElement("span");
+    condTitleText.textContent = "\u6761\u4EF6\u5224\u65AD";
+    const logicSelect = document.createElement("select");
+    logicSelect.className = "st-chatu8-trigger-select";
+    for (const opt of TRIGGER_LOGIC_OPTIONS) {
+      logicSelect.appendChild(new Option(opt.label, opt.value));
+    }
+    logicSelect.value = trigger.logic || "and";
+    logicSelect.onchange = () => {
+      const liveTrigger = getLiveTrigger();
+      liveTrigger.logic = logicSelect.value;
+      const joinWord = liveTrigger.logic === "or" ? "\u6216" : "\u4E14";
+      condRows.querySelectorAll(".st-chatu8-trigger-cond-join").forEach((el) => {
+        el.textContent = joinWord;
+      });
+      persistAndSyncUI();
+      refreshPreviewAndCard();
+    };
+    condTitleWrap.appendChild(kwWhen);
+    condTitleWrap.appendChild(condTitleText);
+    condTitleWrap.appendChild(logicSelect);
+    const btnAddCond = createToolBtn("fa-solid fa-plus", "\u6DFB\u52A0\u6761\u4EF6", "\u589E\u52A0\u4E00\u6761\u6761\u4EF6\u79EF\u6728", "sm");
+    btnAddCond.onclick = () => {
+      const liveTrigger = getLiveTrigger();
+      const nextSlotName = getNextDefaultSlotName(liveTrigger.conditions);
+      liveTrigger.conditions.push(createEmptyCondition(nextSlotName));
+      persistAndSyncUI();
+      renderWorkspace();
+    };
+    condHeader.appendChild(condTitleWrap);
+    condHeader.appendChild(btnAddCond);
+    condSection.appendChild(condHeader);
+    const condRows = document.createElement("div");
+    condRows.className = "st-chatu8-trigger-rows";
+    trigger.conditions.forEach((cond, cIdx) => {
+      const row = document.createElement("div");
+      row.className = "st-chatu8-trigger-row";
+      const joinLabel = document.createElement("span");
+      joinLabel.className = "st-chatu8-trigger-chip-label st-chatu8-trigger-cond-join";
+      joinLabel.textContent = trigger.logic === "or" ? "\u6216" : "\u4E14";
+      const scopeSelect = document.createElement("select");
+      scopeSelect.className = "st-chatu8-trigger-select st-chatu8-trigger-scope-select";
+      scopeSelect.title = "\u9009\u62E9\u6761\u4EF6\u68C0\u6D4B\u4E0E\u5C40\u90E8\u66FF\u6362\u7684\u4F5C\u7528\u57DF\uFF08Character / Character UC \u4F1A\u5408\u5E76\u5168\u90E8\u89D2\u8272\u6BB5\u7EDF\u4E00\u6C42\u503C\uFF09";
+      for (const opt of TRIGGER_CONDITION_SCOPES) {
+        scopeSelect.appendChild(new Option(opt.label, opt.value));
+      }
+      scopeSelect.value = cond.scope || "all";
+      const scopeSuffix = document.createElement("span");
+      scopeSuffix.className = "st-chatu8-trigger-chip-label";
+      scopeSuffix.textContent = "\u91CC";
+      const typeSelect = document.createElement("select");
+      typeSelect.className = "st-chatu8-trigger-select";
+      for (const opt of TRIGGER_CONDITION_TYPES) {
+        typeSelect.appendChild(new Option(opt.label, opt.value));
+      }
+      typeSelect.value = cond.type || "contains";
+      const patternInput = document.createElement("input");
+      patternInput.type = "text";
+      patternInput.className = "st-chatu8-trigger-input st-chatu8-trigger-pattern-input";
+      patternInput.value = cond.pattern || "";
+      patternInput.placeholder = getConditionPatternPlaceholder(cond.type, cond.scope);
+      const removeLabel = document.createElement("label");
+      removeLabel.className = "st-chatu8-trigger-remove-label";
+      removeLabel.title = "\u52FE\u9009\u540E\uFF0C\u8BE5\u6761\u89E6\u53D1\u5668\u547D\u4E2D\u65F6\u4F1A\u81EA\u52A8\u628A\u6B64\u5B57\u7B26\u4ECE\u751F\u56FE\u63D0\u793A\u8BCD\u4E2D\u5254\u9664\u6216\u66FF\u6362\u4E3A\u4E0B\u65B9\u5185\u5BB9";
+      const removeCb = document.createElement("input");
+      removeCb.type = "checkbox";
+      removeCb.checked = Boolean(cond.removeOnMatch);
+      const removeTxt = document.createElement("span");
+      removeTxt.textContent = "\u547D\u4E2D\u540E\u5254\u9664";
+      removeLabel.appendChild(removeCb);
+      removeLabel.appendChild(removeTxt);
+      const regexReplaceRow = document.createElement("div");
+      regexReplaceRow.className = "st-chatu8-trigger-regex-replace-row";
+      const replaceLabel = document.createElement("span");
+      replaceLabel.className = "st-chatu8-trigger-chip-label";
+      replaceLabel.textContent = "\u6B63\u5219\u66FF\u6362:";
+      const replaceInput = document.createElement("input");
+      replaceInput.type = "text";
+      replaceInput.className = "st-chatu8-trigger-input st-chatu8-trigger-replace-input";
+      replaceInput.value = cond.replaceValue || "";
+      const replaceHint = document.createElement("span");
+      replaceHint.className = "st-chatu8-trigger-replace-hint";
+      regexReplaceRow.appendChild(replaceLabel);
+      regexReplaceRow.appendChild(replaceInput);
+      regexReplaceRow.appendChild(replaceHint);
+      const markerWrap = document.createElement("div");
+      markerWrap.className = "st-chatu8-trigger-marker-wrap";
+      const markerLabel = document.createElement("span");
+      markerLabel.className = "st-chatu8-trigger-chip-label";
+      markerLabel.textContent = "\u4F4D\u7F6E\u6807\u8BB0:";
+      const markerInput = document.createElement("input");
+      markerInput.type = "text";
+      markerInput.className = "st-chatu8-trigger-input st-chatu8-trigger-marker-input";
+      markerInput.value = cond.markerName || "";
+      markerInput.placeholder = "\u53EF\u9009\u4F4D\u7F6E\u540D\uFF0C\u5982: \u69FD\u4F4D1";
+      markerInput.title = "\u4E3A\u8BE5\u201C\u5B58\u5728\u201D\u6761\u4EF6\u5339\u914D\u5230\u7684\u4F4D\u7F6E\u547D\u540D\uFF0C\u4EE5\u4FBF\u5728\u4E0B\u65B9\u201C\u4F4D\u7F6E\u6807\u8BB0\u586B\u5165\u201D\u4E2D\u9009\u62E9\u5E76\u5411\u8BE5\u4F4D\u7F6E\u5199\u5165\u5185\u5BB9";
+      markerWrap.appendChild(markerLabel);
+      markerWrap.appendChild(markerInput);
+      const getLiveCond = () => getLiveTrigger().conditions?.[cIdx] || cond;
+      const syncCondRowVisibility = () => {
+        const liveCond = getLiveCond();
+        const isAlways = liveCond.type === "always";
+        const isContains = liveCond.type === "contains";
+        const isRegexMatch = liveCond.type === "regex";
+        const canRemove = isContains || isRegexMatch;
+        scopeSelect.style.display = isAlways ? "none" : "";
+        scopeSuffix.style.display = isAlways ? "none" : "";
+        patternInput.style.display = isAlways ? "none" : "";
+        removeLabel.style.display = canRemove ? "" : "none";
+        markerWrap.style.display = isContains ? "" : "none";
+        if (!canRemove) {
+          liveCond.removeOnMatch = false;
+          removeCb.checked = false;
+        }
+        regexReplaceRow.style.display = isRegexMatch ? "" : "none";
+        if (isRegexMatch) {
+          const replaceEnabled = Boolean(liveCond.removeOnMatch);
+          replaceInput.disabled = !replaceEnabled;
+          regexReplaceRow.classList.toggle("is-disabled", !replaceEnabled);
+          replaceInput.placeholder = replaceEnabled ? "\u8F93\u5165\u66FF\u6362\u5185\u5BB9\uFF08\u652F\u6301 $1\u3001$2\u3001$& \u7B49\u6355\u83B7\u7EC4\u5F15\u7528\uFF1B\u7559\u7A7A\u5219\u76F4\u63A5\u5254\u9664\uFF09" : "\u9700\u5148\u52FE\u9009\u4E0A\u65B9\u201C\u547D\u4E2D\u540E\u5254\u9664\u201D\u624D\u53EF\u64CD\u4F5C\u6B64\u66FF\u6362\u6846";
+          replaceHint.textContent = replaceEnabled ? "\u652F\u6301 $1\u3001$&" : "\u672A\u52FE\u9009\u201C\u547D\u4E2D\u540E\u5254\u9664\u201D\uFF0C\u4E0D\u53EF\u64CD\u4F5C";
+        }
+      };
+      syncCondRowVisibility();
+      scopeSelect.onchange = () => {
+        const liveCond = getLiveCond();
+        liveCond.scope = scopeSelect.value;
+        patternInput.placeholder = getConditionPatternPlaceholder(liveCond.type, liveCond.scope);
+        persistAndSyncUI();
+        refreshPreviewAndCard();
+      };
+      typeSelect.onchange = () => {
+        const liveTrigger = getLiveTrigger();
+        const liveCond = getLiveCond();
+        liveCond.type = typeSelect.value;
+        if (liveCond.type === "contains") {
+          const curName = (liveCond.markerName || "").trim();
+          const hasConflict = Boolean(curName) && liveTrigger.conditions.some(
+            (other) => other && other !== liveCond && other.type === "contains" && (other.markerName || "").trim() === curName
+          );
+          if (!curName || hasConflict) {
+            liveCond.markerName = getNextDefaultSlotName(liveTrigger.conditions, liveCond);
+          }
+          markerInput.value = liveCond.markerName || "";
+        }
+        syncCondRowVisibility();
+        patternInput.placeholder = getConditionPatternPlaceholder(liveCond.type, liveCond.scope);
+        persistAndSyncUI();
+        refreshAllMarkerSelectors();
+        refreshPreviewAndCard();
+      };
+      patternInput.oninput = () => {
+        getLiveCond().pattern = patternInput.value;
+        persistAndSyncUI();
+        refreshPreviewAndCard();
+      };
+      markerInput.oninput = () => {
+        getLiveCond().markerName = markerInput.value;
+        persistAndSyncUI();
+        refreshAllMarkerSelectors();
+        refreshPreviewAndCard();
+      };
+      removeCb.onchange = () => {
+        getLiveCond().removeOnMatch = removeCb.checked;
+        syncCondRowVisibility();
+        persistAndSyncUI();
+        refreshPreviewAndCard();
+      };
+      replaceInput.oninput = () => {
+        getLiveCond().replaceValue = replaceInput.value;
+        persistAndSyncUI();
+        refreshPreviewAndCard();
+      };
+      const btnDelCond = createToolBtn("fa-solid fa-xmark", "", "\u79FB\u9664\u8BE5\u6761\u4EF6", "sm danger");
+      btnDelCond.disabled = trigger.conditions.length <= 1;
+      btnDelCond.onclick = () => {
+        const liveTrigger = getLiveTrigger();
+        if (liveTrigger.conditions.length <= 1) return;
+        liveTrigger.conditions.splice(cIdx, 1);
+        persistAndSyncUI();
+        renderWorkspace();
+      };
+      if (cIdx > 0) row.appendChild(joinLabel);
+      row.appendChild(scopeSelect);
+      row.appendChild(scopeSuffix);
+      row.appendChild(typeSelect);
+      row.appendChild(patternInput);
+      row.appendChild(markerWrap);
+      row.appendChild(removeLabel);
+      row.appendChild(btnDelCond);
+      condRows.appendChild(row);
+      condRows.appendChild(regexReplaceRow);
+    });
+    condSection.appendChild(condRows);
+    const condHint = document.createElement("div");
+    condHint.className = "st-chatu8-trigger-hint";
+    condHint.textContent = "\u63D0\u793A\uFF1A\u53EF\u6309\u201C\u5168\u90E8\u63D0\u793A\u8BCD / Scene Composition / Character / Character UC\u201D\u9650\u5B9A\u68C0\u6D4B\u8303\u56F4\uFF08Character \u4E0E Character UC \u4F1A\u5408\u5E76\u6240\u6709\u89D2\u8272\u7EDF\u4E00\u6C42\u503C\uFF0C\u4E14\u4F4D\u7F6E\u586B\u5165\u4E0E\u5254\u9664/\u66FF\u6362\u4EC5\u4F5C\u7528\u4E8E\u9009\u5B9A\u533A\u5757\uFF09\uFF1B\u591A\u6761\u89E6\u53D1\u5668\u6309\u5217\u8868\u81EA\u4E0A\u800C\u4E0B\u7EDD\u5BF9\u987A\u5E8F\u4F9D\u6B21\u6267\u884C\uFF0C\u540E\u6761\u89E6\u53D1\u5668\u7684\u6761\u4EF6\u5224\u65AD\u57FA\u4E8E\u524D\u6761\u4F4D\u7F6E\u586B\u5165\u3001\u5254\u9664\u6216\u6B63\u5219\u66FF\u6362\u540E\u7684\u6700\u65B0\u63D0\u793A\u8BCD\uFF08\u82E5\u591A\u6761\u89E6\u53D1\u5668\u4F9D\u8D56\u540C\u4E00\u4E2A\u5173\u952E\u8BCD\uFF0C\u8BF7\u628A\u52FE\u9009\u201C\u547D\u4E2D\u540E\u5254\u9664\u201D\u7684\u89C4\u5219\u653E\u5230\u6700\u540E\u6216\u53D6\u6D88\u524D\u6761\u5254\u9664\uFF09\uFF1B\u6B63\u5219\u6761\u4EF6\u652F\u6301 /\u6B63\u5219/\u6807\u5FD7 \u5199\u6CD5\uFF08\u5982 /1girl/gi\uFF09\uFF0C\u4E0D\u518D\u9ED8\u8BA4\u542F\u7528 g \u4E0E i\uFF08\u672A\u5E26 g \u65F6\u5254\u9664/\u66FF\u6362\u4EC5\u4F5C\u7528\u4E8E\u9996\u4E2A\u5339\u914D\u9879\uFF09\uFF1B\u5982\u5339\u914D\u5F00\u5934\u7684 artist:\u4EE3\u79F0; \u8BF7\u4F7F\u7528\u201C\u5168\u90E8\u63D0\u793A\u8BCD\u201D\u5E76\u52FE\u9009\u201C\u547D\u4E2D\u540E\u5254\u9664\u201D\u3002";
+    condSection.appendChild(condHint);
+    detailPane.appendChild(condSection);
+    const actSection = document.createElement("div");
+    actSection.className = "st-chatu8-trigger-block-section";
+    const actHeader = document.createElement("div");
+    actHeader.className = "st-chatu8-trigger-block-header";
+    const actTitleWrap = document.createElement("div");
+    actTitleWrap.className = "st-chatu8-trigger-block-title";
+    const kwThen = document.createElement("span");
+    kwThen.className = "st-chatu8-trigger-kw then";
+    kwThen.textContent = "\u5219";
+    const actTitleText = document.createElement("span");
+    actTitleText.textContent = "\u6267\u884C\u52A8\u4F5C\uFF08\u6309\u5B57\u6BB5\u7EC4\u5408\u9884\u8BBE\uFF09";
+    actTitleWrap.appendChild(kwThen);
+    actTitleWrap.appendChild(actTitleText);
+    const btnAddAct = createToolBtn("fa-solid fa-plus", "\u6DFB\u52A0\u52A8\u4F5C", "\u5728\u5F53\u524D\u89E6\u53D1\u5668\u5185\u8FFD\u52A0\u53E6\u4E00\u6761\u9884\u8BBE\u5B57\u6BB5\u64CD\u4F5C", "sm");
+    btnAddAct.onclick = () => {
+      const firstPreset = Object.keys(settings3.yushe || {})[0] || "\u9ED8\u8BA4";
+      getLiveTrigger().actions.push(createEmptyAction(firstPreset));
+      persistAndSyncUI();
+      renderWorkspace();
+    };
+    actHeader.appendChild(actTitleWrap);
+    actHeader.appendChild(btnAddAct);
+    actSection.appendChild(actHeader);
+    const actRows = document.createElement("div");
+    actRows.className = "st-chatu8-trigger-rows";
+    trigger.actions.forEach((act, aIdx) => {
+      const row = document.createElement("div");
+      row.className = "st-chatu8-trigger-row";
+      const modeSelect = document.createElement("select");
+      modeSelect.className = "st-chatu8-trigger-select";
+      for (const opt of TRIGGER_ACTION_MODES) {
+        modeSelect.appendChild(new Option(opt.label, opt.value));
+      }
+      modeSelect.value = act.mode || "override";
+      const sourceLabel = document.createElement("span");
+      sourceLabel.className = "st-chatu8-trigger-chip-label";
+      sourceLabel.textContent = "\u4F7F\u7528\u63D0\u793A\u8BCD\u9884\u8BBE";
+      const sourceTypeSelect = document.createElement("select");
+      sourceTypeSelect.className = "st-chatu8-trigger-select";
+      for (const opt of TRIGGER_SOURCE_TYPES) {
+        sourceTypeSelect.appendChild(new Option(opt.label, opt.value));
+      }
+      sourceTypeSelect.value = act.sourceType || "preset";
+      const presetSelect = document.createElement("select");
+      presetSelect.className = "st-chatu8-trigger-select";
+      presetSelect.style.maxWidth = "240px";
+      populateGroupedPresetSelect(presetSelect, settings3, act.presetId);
+      const getLiveAct = () => getLiveTrigger().actions?.[aIdx] || act;
+      const btnPickPresetVisual = createToolBtn("fa-solid fa-grip", "", "\u4ECE\u53EF\u89C6\u5316\u7F51\u683C\u4E2D\u70B9\u9009\u9884\u8BBE", "sm icon-only");
+      btnPickPresetVisual.onclick = () => {
+        const liveAct = getLiveAct();
+        openVisualPresetBridge({
+          currentPresetId: liveAct.presetId,
+          onPicked: (selectedName) => {
+            getLiveAct().presetId = selectedName;
+            persistAndSyncUI();
+            renderWorkspace();
+            showToast(`\u5DF2\u4E3A\u52A8\u4F5C\u9009\u62E9\u9884\u8BBE\u300C${selectedName}\u300D`, "success");
+          }
+        });
+      };
+      const groupSelect = document.createElement("select");
+      groupSelect.className = "st-chatu8-trigger-select";
+      groupSelect.style.maxWidth = "240px";
+      populateGroupSelect(groupSelect, settings3, act.groupId, act.groupName);
+      const btnEditGroupInline = createToolBtn("fa-solid fa-folder-tree", "", "\u6253\u5F00\u53EF\u89C6\u5316\u5206\u7EC4\u7BA1\u7406\uFF08\u65B0\u5EFA\u6216\u7F16\u8F91\u5206\u7EC4\uFF09", "sm icon-only");
+      btnEditGroupInline.onclick = () => {
+        openGroupManageBridge();
+      };
+      const ofSpan = document.createElement("span");
+      ofSpan.className = "st-chatu8-trigger-chip-label";
+      ofSpan.textContent = "\u7684";
+      const fieldSelect = document.createElement("select");
+      fieldSelect.className = "st-chatu8-trigger-select";
+      for (const opt of TRIGGER_TARGET_FIELDS) {
+        fieldSelect.appendChild(new Option(opt.label, opt.value));
+      }
+      fieldSelect.value = act.targetField || "all";
+      const customBox = document.createElement("div");
+      customBox.className = "st-chatu8-trigger-custom-box";
+      customBox.style.display = "none";
+      const renderCustomInputs = () => {
+        const liveAct = getLiveAct();
+        customBox.innerHTML = "";
+        const isCustomVisible = liveAct.mode !== "clear" && liveAct.mode !== "none" && liveAct.sourceType === "custom";
+        customBox.style.display = isCustomVisible ? "" : "none";
+        if (!isCustomVisible) return;
+        const makeCustomTextareaField = (labelText, value, placeholder, onInputFn) => {
+          const wrap = document.createElement("div");
+          wrap.className = "st-chatu8-trigger-custom-field";
+          const lbl = document.createElement("span");
+          lbl.className = "st-chatu8-trigger-custom-label";
+          lbl.textContent = labelText;
+          const ta = document.createElement("textarea");
+          ta.className = "st-chatu8-trigger-custom-textarea";
+          ta.rows = 2;
+          ta.value = value || "";
+          ta.placeholder = placeholder;
+          ta.oninput = () => {
+            onInputFn(ta.value);
+            persistAndSyncUI();
+            refreshPreviewAndCard();
+          };
+          wrap.appendChild(lbl);
+          wrap.appendChild(ta);
+          return { wrap, ta };
+        };
+        if (liveAct.targetField === "all") {
+          const grid = document.createElement("div");
+          grid.className = "st-chatu8-trigger-custom-grid";
+          grid.appendChild(makeCustomTextareaField(
+            "\u81EA\u5B9A\u4E49\u56FA\u5B9A\u6B63\u9762\u63D0\u793A\u8BCD",
+            liveAct.customFixedPrompt,
+            "\u8F93\u5165\u56FA\u5B9A\u6B63\u9762 Tag\uFF08\u7559\u7A7A\u8868\u793A\u8BBE\u4E3A\u7A7A\uFF09...",
+            (v) => {
+              getLiveAct().customFixedPrompt = v;
+            }
+          ).wrap);
+          grid.appendChild(makeCustomTextareaField(
+            "\u81EA\u5B9A\u4E49\u540E\u7F6E\u56FA\u5B9A\u6B63\u9762\u63D0\u793A\u8BCD",
+            liveAct.customFixedPromptEnd,
+            "\u8F93\u5165\u540E\u7F6E\u56FA\u5B9A\u6B63\u9762 Tag\uFF08\u7559\u7A7A\u8868\u793A\u8BBE\u4E3A\u7A7A\uFF09...",
+            (v) => {
+              getLiveAct().customFixedPromptEnd = v;
+            }
+          ).wrap);
+          grid.appendChild(makeCustomTextareaField(
+            "\u81EA\u5B9A\u4E49\u56FA\u5B9A\u8D1F\u9762\u63D0\u793A\u8BCD",
+            liveAct.customNegativePrompt,
+            "\u8F93\u5165\u56FA\u5B9A\u8D1F\u9762 Tag\uFF08\u7559\u7A7A\u8868\u793A\u8BBE\u4E3A\u7A7A\uFF09...",
+            (v) => {
+              getLiveAct().customNegativePrompt = v;
+            }
+          ).wrap);
+          customBox.appendChild(grid);
+        } else {
+          const fieldNameMap = {
+            fixedPrompt: "\u56FA\u5B9A\u6B63\u9762\u63D0\u793A\u8BCD",
+            fixedPrompt_end: "\u540E\u7F6E\u56FA\u5B9A\u6B63\u9762\u63D0\u793A\u8BCD",
+            negativePrompt: "\u56FA\u5B9A\u8D1F\u9762\u63D0\u793A\u8BCD"
+          };
+          const fieldLabel = fieldNameMap[liveAct.targetField] || "\u76EE\u6807\u63D0\u793A\u8BCD";
+          const opWord = liveAct.mode === "append" ? "\u8FFD\u52A0\u5230" : "\u8986\u76D6";
+          const { wrap } = makeCustomTextareaField(
+            `\u73B0\u573A\u8F93\u5165\u63D0\u793A\u8BCD\uFF08\u5C06${opWord}${fieldLabel}\uFF09`,
+            liveAct.customText,
+            "\u5728\u6B64\u76F4\u63A5\u8F93\u5165\u63D0\u793A\u8BCD\u5185\u5BB9\uFF0C\u4F8B\u5982: artist:wlop, dramatic lighting, best quality",
+            (v) => {
+              getLiveAct().customText = v;
+            }
+          );
+          customBox.appendChild(wrap);
+        }
+      };
+      const warningInline = document.createElement("div");
+      warningInline.className = "st-chatu8-trigger-warning-inline";
+      warningInline.style.display = "none";
+      const updateActionRowState = () => {
+        const liveAct = getLiveAct();
+        const isNone = liveAct.mode === "none";
+        const isClear = liveAct.mode === "clear";
+        const hideSource = isNone || isClear;
+        sourceLabel.textContent = liveAct.sourceType === "custom" ? "\u4F7F\u7528" : "\u4F7F\u7528\u63D0\u793A\u8BCD\u9884\u8BBE";
+        sourceLabel.style.display = hideSource ? "none" : "";
+        sourceTypeSelect.style.display = hideSource ? "none" : "";
+        ofSpan.style.display = hideSource ? "none" : "";
+        fieldSelect.style.display = isNone ? "none" : "";
+        presetSelect.style.display = !hideSource && liveAct.sourceType === "preset" ? "" : "none";
+        btnPickPresetVisual.style.display = !hideSource && liveAct.sourceType === "preset" ? "" : "none";
+        groupSelect.style.display = !hideSource && liveAct.sourceType === "random_group" ? "" : "none";
+        btnEditGroupInline.style.display = !hideSource && liveAct.sourceType === "random_group" ? "" : "none";
+        renderCustomInputs();
+        if (hideSource || liveAct.sourceType === "custom") {
+          warningInline.style.display = "none";
+          return;
+        }
+        const { candidates, sourceLabel: sLabel, groupMissing } = resolveActionCandidates(settings3, liveAct);
+        if (groupMissing) {
+          warningInline.style.display = "";
+          warningInline.textContent = `\u26A0 \u5206\u7EC4\u300C${sLabel}\u300D\u5DF2\u4E0D\u5B58\u5728\uFF0C\u8BF7\u91CD\u65B0\u9009\u62E9\u5206\u7EC4\u3002`;
+        } else if (candidates.length === 0) {
+          warningInline.style.display = "";
+          warningInline.textContent = `\u26A0 \u5F53\u524D\u6765\u6E90\u300C${sLabel}\u300D\u4E0B\u6CA1\u6709\u53EF\u7528\u9884\u8BBE\uFF0C\u6267\u884C\u65F6\u5C06\u81EA\u52A8\u8DF3\u8FC7\u6B64\u52A8\u4F5C\u3002`;
+        } else {
+          warningInline.style.display = "none";
+        }
+      };
+      modeSelect.onchange = () => {
+        getLiveAct().mode = modeSelect.value;
+        updateActionRowState();
+        persistAndSyncUI();
+        refreshPreviewAndCard();
+      };
+      sourceTypeSelect.onchange = () => {
+        const liveAct = getLiveAct();
+        liveAct.sourceType = sourceTypeSelect.value;
+        if (liveAct.sourceType === "random_group" && !liveAct.groupId) {
+          const groups = getGroups(settings3, "yushe");
+          if (groups.length > 0) {
+            liveAct.groupId = groups[0].id;
+            liveAct.groupName = groups[0].name;
+            groupSelect.value = groups[0].id;
+          }
+        }
+        updateActionRowState();
+        persistAndSyncUI();
+        refreshPreviewAndCard();
+        if (liveAct.sourceType === "custom") {
+          customBox.querySelector("textarea")?.focus();
+        }
+      };
+      presetSelect.onchange = () => {
+        const liveAct = getLiveAct();
+        if (presetSelect.value === CUSTOM_PRESET_SENTINEL) {
+          liveAct.sourceType = "custom";
+          sourceTypeSelect.value = "custom";
+          presetSelect.value = liveAct.presetId || "\u9ED8\u8BA4";
+          updateActionRowState();
+          persistAndSyncUI();
+          refreshPreviewAndCard();
+          customBox.querySelector("textarea")?.focus();
+          return;
+        }
+        liveAct.presetId = presetSelect.value;
+        updateActionRowState();
+        persistAndSyncUI();
+        refreshPreviewAndCard();
+      };
+      groupSelect.onchange = () => {
+        const liveAct = getLiveAct();
+        liveAct.groupId = groupSelect.value;
+        const groups = getGroups(settings3, "yushe");
+        const found = groups.find((g) => g.id === groupSelect.value);
+        liveAct.groupName = found ? found.name : "";
+        updateActionRowState();
+        persistAndSyncUI();
+        refreshPreviewAndCard();
+      };
+      fieldSelect.onchange = () => {
+        getLiveAct().targetField = fieldSelect.value;
+        updateActionRowState();
+        persistAndSyncUI();
+        refreshPreviewAndCard();
+      };
+      const btnDelAct = createToolBtn("fa-solid fa-xmark", "", "\u79FB\u9664\u8BE5\u52A8\u4F5C\uFF08\u79FB\u9664\u5168\u90E8\u540E\u5373\u4E3A\u7A7A\u52A8\u4F5C\uFF0C\u4E0D\u4FEE\u6539\u56FA\u5B9A\u9884\u8BBE\uFF09", "sm danger");
+      btnDelAct.onclick = () => {
+        const liveTrigger = getLiveTrigger();
+        liveTrigger.actions.splice(aIdx, 1);
+        persistAndSyncUI();
+        renderWorkspace();
+      };
+      row.appendChild(modeSelect);
+      row.appendChild(sourceLabel);
+      row.appendChild(sourceTypeSelect);
+      row.appendChild(presetSelect);
+      row.appendChild(btnPickPresetVisual);
+      row.appendChild(groupSelect);
+      row.appendChild(btnEditGroupInline);
+      row.appendChild(ofSpan);
+      row.appendChild(fieldSelect);
+      row.appendChild(btnDelAct);
+      actRows.appendChild(row);
+      actRows.appendChild(customBox);
+      actRows.appendChild(warningInline);
+      updateActionRowState();
+    });
+    if (trigger.actions.length === 0) {
+      const noPresetActHint = document.createElement("div");
+      noPresetActHint.className = "st-chatu8-trigger-hint";
+      noPresetActHint.textContent = (trigger.markerActions?.length || 0) > 0 ? "\u5F53\u524D\u672A\u914D\u7F6E\u56FA\u5B9A\u9884\u8BBE\u52A8\u4F5C\uFF08\u7A7A\u52A8\u4F5C\uFF09\uFF0C\u4EC5\u6267\u884C\u201C\u547D\u4E2D\u540E\u5254\u9664/\u66FF\u6362\u201D\u53CA\u4E0B\u65B9\u201C\u4F4D\u7F6E\u6807\u8BB0\u586B\u5165\u201D\uFF08\u5982\u9700\u6539\u52A8\u56FA\u5B9A\u9884\u8BBE\uFF0C\u53EF\u70B9\u51FB\u53F3\u4E0A\u89D2\u201C\u6DFB\u52A0\u52A8\u4F5C\u201D\uFF09\u3002" : "\u5F53\u524D\u4E3A\u7A7A\u52A8\u4F5C\uFF08\u4E0D\u4FEE\u6539\u56FA\u5B9A\u9884\u8BBE\uFF09\uFF0C\u4EC5\u6267\u884C\u6761\u4EF6\u91CC\u7684\u201C\u547D\u4E2D\u540E\u5254\u9664 / \u6B63\u5219\u66FF\u6362\u201D\u6216\u4E0B\u65B9\u201C\u4F4D\u7F6E\u6807\u8BB0\u586B\u5165\u201D\uFF1B\u5982\u9700\u4FEE\u6539\u9884\u8BBE\uFF0C\u53EF\u70B9\u51FB\u53F3\u4E0A\u89D2\u201C\u6DFB\u52A0\u52A8\u4F5C\u201D\u3002";
+      actRows.appendChild(noPresetActHint);
+    }
+    actSection.appendChild(actRows);
+    const actHint = document.createElement("div");
+    actHint.className = "st-chatu8-trigger-hint";
+    actHint.textContent = "\u63D0\u793A\uFF1A\u70B9\u51FB\u4E0A\u65B9\u201C\u7BA1\u7406\u5206\u7EC4 / \u53EF\u89C6\u5316\u9884\u8BBE\u201D\u6216\u52A8\u4F5C\u4E0B\u62C9\u6846\u65C1\u7684\u6309\u94AE\uFF0C\u53EF\u76F4\u63A5\u53EF\u89C6\u5316\u6311\u9009\u9884\u8BBE\u4E0E\u7F16\u8F91\u5206\u7EC4\uFF1B\u5F53\u52A8\u4F5C\u76EE\u6807\u4E3A\u201C\u5168\u90E8\u201D\u4E14\u542F\u7528\u968F\u673A\u65F6\uFF0C\u4F1A\u62BD\u53D6\u540C\u4E00\u5957\u9884\u8BBE\u7684\u6B63/\u540E\u7F6E/\u8D1F\u9762\u8BCD\u3002";
+    actSection.appendChild(actHint);
+    if (!Array.isArray(trigger.markerActions)) {
+      trigger.markerActions = [];
+    }
+    const markerSubBox = document.createElement("div");
+    markerSubBox.className = "st-chatu8-trigger-marker-actions-section";
+    const markerSubHeader = document.createElement("div");
+    markerSubHeader.className = "st-chatu8-trigger-block-header";
+    const markerSubTitle = document.createElement("div");
+    markerSubTitle.className = "st-chatu8-trigger-marker-subtitle";
+    const markerIcon = document.createElement("i");
+    markerIcon.className = "fa-solid fa-location-dot";
+    const markerTitleSpan = document.createElement("span");
+    markerTitleSpan.textContent = "\u4F4D\u7F6E\u6807\u8BB0\u586B\u5165\uFF08\u5728\u4E0A\u65B9\u201C\u5B58\u5728\u201D\u6761\u4EF6\u547D\u540D\u7684\u4F4D\u7F6E\u5199\u5165\u5185\u5BB9\uFF09";
+    markerSubTitle.appendChild(markerIcon);
+    markerSubTitle.appendChild(markerTitleSpan);
+    const btnAddMarkerAct = createToolBtn("fa-solid fa-plus", "\u6DFB\u52A0\u4F4D\u7F6E\u586B\u5165", "\u5411\u5DF2\u547D\u540D\u7684\u4F4D\u7F6E\u6807\u8BB0\u5199\u5165\u63D0\u793A\u8BCD\u6216\u9884\u8BBE\u5B57\u6BB5", "sm");
+    btnAddMarkerAct.onclick = () => {
+      const liveTrigger = getLiveTrigger();
+      if (!Array.isArray(liveTrigger.markerActions)) {
+        liveTrigger.markerActions = [];
+      }
+      const markerNames = getTriggerMarkerNames(liveTrigger);
+      const firstPreset = Object.keys(settings3.yushe || {})[0] || "\u9ED8\u8BA4";
+      liveTrigger.markerActions.push(createEmptyMarkerAction(markerNames[0] || "", firstPreset));
+      persistAndSyncUI();
+      renderWorkspace();
+    };
+    markerSubHeader.appendChild(markerSubTitle);
+    markerSubHeader.appendChild(btnAddMarkerAct);
+    markerSubBox.appendChild(markerSubHeader);
+    const markerActRows = document.createElement("div");
+    markerActRows.className = "st-chatu8-trigger-rows";
+    if (trigger.markerActions.length === 0) {
+      const emptyMarkerHint = document.createElement("div");
+      emptyMarkerHint.className = "st-chatu8-trigger-hint";
+      const currentMarkers = getTriggerMarkerNames(trigger);
+      emptyMarkerHint.textContent = currentMarkers.length > 0 ? `\u5DF2\u547D\u540D\u4F4D\u7F6E\u6807\u8BB0\uFF1A${currentMarkers.join("\u3001")}\u3002\u70B9\u51FB\u53F3\u4FA7\u201C\u6DFB\u52A0\u4F4D\u7F6E\u586B\u5165\u201D\u5373\u53EF\u5728\u8BE5\u4F4D\u7F6E\u5199\u5165\u5185\u5BB9\u3002` : "\u5728\u4E0A\u65B9\u201C\u5B58\u5728\u201D\u6761\u4EF6\u4E2D\u586B\u5199\u201C\u4F4D\u7F6E\u6807\u8BB0\u201D\u540D\u79F0\u540E\uFF0C\u53EF\u70B9\u51FB\u53F3\u4FA7\u201C\u6DFB\u52A0\u4F4D\u7F6E\u586B\u5165\u201D\u5411\u5BF9\u5E94\u4F4D\u7F6E\u63D2\u5165\u6216\u66FF\u6362\u5185\u5BB9\u3002";
+      markerActRows.appendChild(emptyMarkerHint);
+      markerSelectorRefreshers.push(() => {
+        const latestNames = getTriggerMarkerNames(getLiveTrigger());
+        emptyMarkerHint.textContent = latestNames.length > 0 ? `\u5DF2\u547D\u540D\u4F4D\u7F6E\u6807\u8BB0\uFF1A${latestNames.join("\u3001")}\u3002\u70B9\u51FB\u53F3\u4FA7\u201C\u6DFB\u52A0\u4F4D\u7F6E\u586B\u5165\u201D\u5373\u53EF\u5728\u8BE5\u4F4D\u7F6E\u5199\u5165\u5185\u5BB9\u3002` : "\u5728\u4E0A\u65B9\u201C\u5B58\u5728\u201D\u6761\u4EF6\u4E2D\u586B\u5199\u201C\u4F4D\u7F6E\u6807\u8BB0\u201D\u540D\u79F0\u540E\uFF0C\u53EF\u70B9\u51FB\u53F3\u4FA7\u201C\u6DFB\u52A0\u4F4D\u7F6E\u586B\u5165\u201D\u5411\u5BF9\u5E94\u4F4D\u7F6E\u63D2\u5165\u6216\u66FF\u6362\u5185\u5BB9\u3002";
+      });
+    } else {
+      trigger.markerActions.forEach((mAct, mIdx) => {
+        const getLiveMarkerAct = () => getLiveTrigger().markerActions?.[mIdx] || mAct;
+        const mRow = document.createElement("div");
+        mRow.className = "st-chatu8-trigger-row";
+        const posLabel = document.createElement("span");
+        posLabel.className = "st-chatu8-trigger-chip-label";
+        posLabel.textContent = "\u4F4D\u7F6E:";
+        const markerSelect = document.createElement("select");
+        markerSelect.className = "st-chatu8-trigger-select";
+        const posModeSelect = document.createElement("select");
+        posModeSelect.className = "st-chatu8-trigger-select";
+        for (const opt of MARKER_INSERT_POSITIONS) {
+          posModeSelect.appendChild(new Option(opt.label, opt.value));
+        }
+        posModeSelect.value = mAct.insertPosition || "replace";
+        const fillLabel = document.createElement("span");
+        fillLabel.className = "st-chatu8-trigger-chip-label";
+        fillLabel.textContent = "\u586B\u5165";
+        const mSourceTypeSelect = document.createElement("select");
+        mSourceTypeSelect.className = "st-chatu8-trigger-select";
+        for (const opt of TRIGGER_SOURCE_TYPES) {
+          mSourceTypeSelect.appendChild(new Option(opt.label, opt.value));
+        }
+        mSourceTypeSelect.value = mAct.sourceType || "custom";
+        const mPresetSelect = document.createElement("select");
+        mPresetSelect.className = "st-chatu8-trigger-select";
+        mPresetSelect.style.maxWidth = "220px";
+        populateGroupedPresetSelect(mPresetSelect, settings3, mAct.presetId);
+        const mBtnPickVisual = createToolBtn("fa-solid fa-grip", "", "\u4ECE\u53EF\u89C6\u5316\u7F51\u683C\u4E2D\u70B9\u9009\u9884\u8BBE", "sm icon-only");
+        mBtnPickVisual.onclick = () => {
+          const liveMAct = getLiveMarkerAct();
+          openVisualPresetBridge({
+            currentPresetId: liveMAct.presetId,
+            onPicked: (selectedName) => {
+              const updatedMAct = getLiveMarkerAct();
+              updatedMAct.presetId = selectedName;
+              persistAndSyncUI();
+              renderWorkspace();
+              showToast(`\u5DF2\u4E3A\u4F4D\u7F6E\u300C${updatedMAct.markerName || "\u6807\u8BB0"}\u300D\u9009\u62E9\u9884\u8BBE\u300C${selectedName}\u300D`, "success");
+            }
+          });
+        };
+        const mGroupSelect = document.createElement("select");
+        mGroupSelect.className = "st-chatu8-trigger-select";
+        mGroupSelect.style.maxWidth = "220px";
+        populateGroupSelect(mGroupSelect, settings3, mAct.groupId, mAct.groupName);
+        const mBtnEditGroup = createToolBtn("fa-solid fa-folder-tree", "", "\u6253\u5F00\u53EF\u89C6\u5316\u5206\u7EC4\u7BA1\u7406", "sm icon-only");
+        mBtnEditGroup.onclick = () => openGroupManageBridge();
+        const mOfSpan = document.createElement("span");
+        mOfSpan.className = "st-chatu8-trigger-chip-label";
+        mOfSpan.textContent = "\u7684";
+        const mFieldSelect = document.createElement("select");
+        mFieldSelect.className = "st-chatu8-trigger-select";
+        for (const opt of MARKER_PRESET_FIELDS) {
+          mFieldSelect.appendChild(new Option(opt.label, opt.value));
+        }
+        mFieldSelect.value = mAct.targetField || "fixedPrompt";
+        const mCustomBox = document.createElement("div");
+        mCustomBox.className = "st-chatu8-trigger-custom-box";
+        mCustomBox.style.display = "none";
+        const mCustomWrap = document.createElement("div");
+        mCustomWrap.className = "st-chatu8-trigger-custom-field";
+        const mCustomLabel = document.createElement("span");
+        mCustomLabel.className = "st-chatu8-trigger-custom-label";
+        const mCustomTextarea = document.createElement("textarea");
+        mCustomTextarea.className = "st-chatu8-trigger-custom-textarea";
+        mCustomTextarea.rows = 2;
+        mCustomTextarea.value = mAct.customText || "";
+        mCustomTextarea.placeholder = "\u8F93\u5165\u8981\u586B\u5165\u8BE5\u4F4D\u7F6E\u7684\u63D0\u793A\u8BCD\u5185\u5BB9\uFF0C\u4F8B\u5982: artist:wlop, dramatic lighting";
+        mCustomWrap.appendChild(mCustomLabel);
+        mCustomWrap.appendChild(mCustomTextarea);
+        mCustomBox.appendChild(mCustomWrap);
+        const mWarning = document.createElement("div");
+        mWarning.className = "st-chatu8-trigger-warning-inline";
+        mWarning.style.display = "none";
+        const refreshMarkerDropdownAndWarning = () => {
+          const liveTrigger = getLiveTrigger();
+          const liveMAct = getLiveMarkerAct();
+          const availableMarkers = getTriggerMarkerNames(liveTrigger);
+          const curName = (liveMAct.markerName || "").trim();
+          markerSelect.innerHTML = "";
+          if (availableMarkers.length === 0 && !curName) {
+            markerSelect.appendChild(new Option("\uFF08\u8BF7\u5148\u5728\u4E0A\u65B9\u201C\u5B58\u5728\u201D\u6761\u4EF6\u586B\u5199\u4F4D\u7F6E\u6807\u8BB0\uFF09", ""));
+          } else {
+            if (!curName) {
+              markerSelect.appendChild(new Option("\u8BF7\u9009\u62E9\u4F4D\u7F6E\u6807\u8BB0...", ""));
+            } else if (!availableMarkers.includes(curName)) {
+              markerSelect.appendChild(new Option(`\u26A0 \u672A\u627E\u5230\u4F4D\u7F6E: ${curName}`, curName));
+            }
+            for (const mName of availableMarkers) {
+              markerSelect.appendChild(new Option(mName, mName));
+            }
+          }
+          markerSelect.value = curName;
+          const warnings = [];
+          if (!curName) {
+            warnings.push("\u8BF7\u5148\u5728\u4E0A\u65B9\u201C\u5B58\u5728\u201D\u6761\u4EF6\u547D\u540D\u4F4D\u7F6E\u6807\u8BB0\u5E76\u5728\u6B64\u9009\u62E9\u76EE\u6807\u4F4D\u7F6E\u3002");
+          } else if (!availableMarkers.includes(curName)) {
+            warnings.push(`\u4F4D\u7F6E\u6807\u8BB0\u300C${curName}\u300D\u5728\u5F53\u524D\u6761\u4EF6\u4E2D\u4E0D\u5B58\u5728\uFF08\u6216\u6761\u4EF6\u4E0D\u662F\u201C\u5B58\u5728\u201D\uFF09\u3002`);
+          }
+          if (liveMAct.sourceType !== "custom") {
+            const { candidates, sourceLabel, groupMissing } = resolveActionCandidates(settings3, liveMAct);
+            if (groupMissing) {
+              warnings.push(`\u5206\u7EC4\u300C${sourceLabel}\u300D\u5DF2\u4E0D\u5B58\u5728\u3002`);
+            } else if (candidates.length === 0) {
+              warnings.push(`\u6765\u6E90\u300C${sourceLabel}\u300D\u4E0B\u6CA1\u6709\u53EF\u7528\u9884\u8BBE\u3002`);
+            }
+          }
+          if (warnings.length > 0) {
+            mWarning.style.display = "";
+            mWarning.textContent = `\u26A0 ${warnings.join(" ")}`;
+          } else {
+            mWarning.style.display = "none";
+          }
+        };
+        const updateMarkerRowState = () => {
+          const liveMAct = getLiveMarkerAct();
+          const isCustom = liveMAct.sourceType === "custom";
+          mPresetSelect.style.display = liveMAct.sourceType === "preset" ? "" : "none";
+          mBtnPickVisual.style.display = liveMAct.sourceType === "preset" ? "" : "none";
+          mGroupSelect.style.display = liveMAct.sourceType === "random_group" ? "" : "none";
+          mBtnEditGroup.style.display = liveMAct.sourceType === "random_group" ? "" : "none";
+          mOfSpan.style.display = isCustom ? "none" : "";
+          mFieldSelect.style.display = isCustom ? "none" : "";
+          mCustomBox.style.display = isCustom ? "" : "none";
+          if (isCustom) {
+            const posText = MARKER_INSERT_POSITIONS.find((p) => p.value === liveMAct.insertPosition)?.label || "\u66FF\u6362\u8BE5\u6807\u8BB0";
+            const mTitle = (liveMAct.markerName || "").trim() || "\u9009\u5B9A\u4F4D\u7F6E";
+            mCustomLabel.textContent = `\u73B0\u573A\u8F93\u5165\u8981\u5199\u5165\u4F4D\u7F6E\u300C${mTitle}\u300D\uFF08${posText}\uFF09\u7684\u63D0\u793A\u8BCD`;
+          }
+          refreshMarkerDropdownAndWarning();
+        };
+        markerSelectorRefreshers.push(updateMarkerRowState);
+        markerSelect.onchange = () => {
+          getLiveMarkerAct().markerName = markerSelect.value;
+          updateMarkerRowState();
+          persistAndSyncUI();
+          refreshPreviewAndCard();
+        };
+        posModeSelect.onchange = () => {
+          getLiveMarkerAct().insertPosition = posModeSelect.value;
+          updateMarkerRowState();
+          persistAndSyncUI();
+          refreshPreviewAndCard();
+        };
+        mSourceTypeSelect.onchange = () => {
+          const liveMAct = getLiveMarkerAct();
+          liveMAct.sourceType = mSourceTypeSelect.value;
+          if (liveMAct.sourceType === "random_group" && !liveMAct.groupId) {
+            const groups = getGroups(settings3, "yushe");
+            if (groups.length > 0) {
+              liveMAct.groupId = groups[0].id;
+              liveMAct.groupName = groups[0].name;
+              mGroupSelect.value = groups[0].id;
+            }
+          }
+          updateMarkerRowState();
+          persistAndSyncUI();
+          refreshPreviewAndCard();
+          if (liveMAct.sourceType === "custom") {
+            mCustomTextarea.focus();
+          }
+        };
+        mPresetSelect.onchange = () => {
+          const liveMAct = getLiveMarkerAct();
+          if (mPresetSelect.value === CUSTOM_PRESET_SENTINEL) {
+            liveMAct.sourceType = "custom";
+            mSourceTypeSelect.value = "custom";
+            mPresetSelect.value = liveMAct.presetId || "\u9ED8\u8BA4";
+            updateMarkerRowState();
+            persistAndSyncUI();
+            refreshPreviewAndCard();
+            mCustomTextarea.focus();
+            return;
+          }
+          liveMAct.presetId = mPresetSelect.value;
+          updateMarkerRowState();
+          persistAndSyncUI();
+          refreshPreviewAndCard();
+        };
+        mGroupSelect.onchange = () => {
+          const liveMAct = getLiveMarkerAct();
+          liveMAct.groupId = mGroupSelect.value;
+          const groups = getGroups(settings3, "yushe");
+          const found = groups.find((g) => g.id === mGroupSelect.value);
+          liveMAct.groupName = found ? found.name : "";
+          updateMarkerRowState();
+          persistAndSyncUI();
+          refreshPreviewAndCard();
+        };
+        mFieldSelect.onchange = () => {
+          getLiveMarkerAct().targetField = mFieldSelect.value;
+          updateMarkerRowState();
+          persistAndSyncUI();
+          refreshPreviewAndCard();
+        };
+        mCustomTextarea.oninput = () => {
+          getLiveMarkerAct().customText = mCustomTextarea.value;
+          persistAndSyncUI();
+          refreshPreviewAndCard();
+        };
+        const btnDelMarkerAct = createToolBtn("fa-solid fa-xmark", "", "\u79FB\u9664\u8BE5\u4F4D\u7F6E\u586B\u5165", "sm danger");
+        btnDelMarkerAct.onclick = () => {
+          const liveTrigger = getLiveTrigger();
+          liveTrigger.markerActions.splice(mIdx, 1);
+          persistAndSyncUI();
+          renderWorkspace();
+        };
+        mRow.appendChild(posLabel);
+        mRow.appendChild(markerSelect);
+        mRow.appendChild(posModeSelect);
+        mRow.appendChild(fillLabel);
+        mRow.appendChild(mSourceTypeSelect);
+        mRow.appendChild(mPresetSelect);
+        mRow.appendChild(mBtnPickVisual);
+        mRow.appendChild(mGroupSelect);
+        mRow.appendChild(mBtnEditGroup);
+        mRow.appendChild(mOfSpan);
+        mRow.appendChild(mFieldSelect);
+        mRow.appendChild(btnDelMarkerAct);
+        markerActRows.appendChild(mRow);
+        markerActRows.appendChild(mCustomBox);
+        markerActRows.appendChild(mWarning);
+        updateMarkerRowState();
+      });
+    }
+    markerSubBox.appendChild(markerActRows);
+    actSection.appendChild(markerSubBox);
+    detailPane.appendChild(actSection);
+  }
+  function syncExternalPresetUIAfterVisualEdit() {
+    renderWorkspace();
+    syncPromptTriggerEntryUI();
+    try {
+      if (typeof window.loadSilterTavernChatu8Settings === "function") {
+        window.loadSilterTavernChatu8Settings();
+      }
+    } catch (err) {
+      console.warn("[PromptTriggerEditor] \u540C\u6B65\u5916\u90E8\u9884\u8BBE\u5217\u8868\u5931\u8D25:", err);
+    }
+  }
+  function openGroupManageBridge() {
+    showGroupManagePanel({
+      settings: settings3,
+      scope: "yushe",
+      getAllNames: () => Object.keys(settings3.yushe || {}),
+      onChanged: () => {
+        syncExternalPresetUIAfterVisualEdit();
+      }
+    });
+  }
+  function openVisualPresetBridge({ currentPresetId = "", onPicked = null } = {}) {
+    const activeMode = ["sd", "novelai", "comfyui", "runninghub"].includes(settings3?.mode) ? settings3.mode : "novelai";
+    showPresetVisualSelector(
+      activeMode,
+      settings3,
+      (selectedName) => {
+        if (typeof onPicked === "function") {
+          onPicked(selectedName);
+        } else {
+          showToast(`\u5DF2\u67E5\u770B/\u9009\u4E2D\u9884\u8BBE\u300C${selectedName}\u300D\uFF08\u5982\u9700\u4E3A\u7279\u5B9A\u52A8\u4F5C\u9009\u5B9A\uFF0C\u8BF7\u70B9\u51FB\u52A8\u4F5C\u4E0B\u62C9\u65C1\u7684\u53EF\u89C6\u5316\u6309\u94AE\uFF09`, "info");
+        }
+      },
+      {
+        zIndex: 10050,
+        currentPresetId,
+        closeOnEsc: true,
+        onClose: () => {
+          syncExternalPresetUIAfterVisualEdit();
+        }
+      }
+    );
+  }
+  btnManageGroups.onclick = () => openGroupManageBridge();
+  btnVisualPresets.onclick = () => openVisualPresetBridge();
+  function renderWorkspace() {
+    renderTriggerList();
+    renderDetailEditor();
+  }
+  masterCheckbox.onchange = () => {
+    settings3.promptTriggersEnabled = masterCheckbox.checked ? "true" : "false";
+    persistAndSyncUI();
+  };
+  profileSelect3.onchange = () => {
+    settings3.promptTriggerProfileId = profileSelect3.value;
+    selectedTriggerId = null;
+    backToListView();
+    cancelMoveMode2();
+    persistAndSyncUI();
+    refreshProfileSelect2();
+    renderWorkspace();
+  };
+  btnNewProfile.onclick = async () => {
+    const newName = await stylInput("\u8BF7\u8F93\u5165\u65B0\u89E6\u53D1\u5668\u65B9\u6848\u540D\u79F0");
+    if (!newName || !newName.trim()) return;
+    const trimmed = newName.trim();
+    if (settings3.promptTriggerProfiles[trimmed]) {
+      showToast("\u8BE5\u65B9\u6848\u540D\u79F0\u5DF2\u5B58\u5728\uFF0C\u8BF7\u6362\u4E00\u4E2A\u540D\u79F0\u3002", "warning");
+      return;
+    }
+    settings3.promptTriggerProfiles[trimmed] = { triggers: [] };
+    settings3.promptTriggerProfileId = trimmed;
+    selectedTriggerId = null;
+    backToListView();
+    cancelMoveMode2();
+    persistAndSyncUI();
+    refreshProfileSelect2();
+    renderWorkspace();
+    showToast(`\u5DF2\u65B0\u5EFA\u89E6\u53D1\u5668\u65B9\u6848\u300C${trimmed}\u300D`, "success");
+  };
+  btnSaveAsProfile.onclick = async () => {
+    const newName = await stylInput("\u8BF7\u8F93\u5165\u53E6\u5B58\u4E3A\u7684\u65B9\u6848\u540D\u79F0");
+    if (!newName || !newName.trim()) return;
+    const trimmed = newName.trim();
+    if (settings3.promptTriggerProfiles[trimmed]) {
+      showToast("\u8BE5\u65B9\u6848\u540D\u79F0\u5DF2\u5B58\u5728\uFF0C\u8BF7\u6362\u4E00\u4E2A\u540D\u79F0\u3002", "warning");
+      return;
+    }
+    const currentProfile = getActiveProfile();
+    settings3.promptTriggerProfiles[trimmed] = JSON.parse(JSON.stringify(currentProfile));
+    settings3.promptTriggerProfileId = trimmed;
+    persistAndSyncUI();
+    refreshProfileSelect2();
+    renderWorkspace();
+    showToast(`\u5DF2\u53E6\u5B58\u4E3A\u300C${trimmed}\u300D`, "success");
+  };
+  btnRenameProfile.onclick = async () => {
+    const oldName = settings3.promptTriggerProfileId;
+    if (oldName === "\u9ED8\u8BA4") {
+      showToast("\u9ED8\u8BA4\u65B9\u6848\u4E0D\u80FD\u91CD\u547D\u540D\u3002", "warning");
+      return;
+    }
+    const newName = await stylInput("\u8BF7\u8F93\u5165\u65B0\u7684\u65B9\u6848\u540D\u79F0", oldName);
+    if (!newName || !newName.trim() || newName.trim() === oldName) return;
+    const trimmed = newName.trim();
+    if (settings3.promptTriggerProfiles[trimmed]) {
+      showToast("\u8BE5\u65B9\u6848\u540D\u79F0\u5DF2\u5B58\u5728\uFF0C\u8BF7\u6362\u4E00\u4E2A\u540D\u79F0\u3002", "warning");
+      return;
+    }
+    settings3.promptTriggerProfiles[trimmed] = settings3.promptTriggerProfiles[oldName];
+    delete settings3.promptTriggerProfiles[oldName];
+    settings3.promptTriggerProfileId = trimmed;
+    persistAndSyncUI();
+    refreshProfileSelect2();
+    renderWorkspace();
+    showToast(`\u5DF2\u91CD\u547D\u540D\u4E3A\u300C${trimmed}\u300D`, "success");
+  };
+  btnDeleteProfile.onclick = async () => {
+    const target = settings3.promptTriggerProfileId;
+    if (target === "\u9ED8\u8BA4") {
+      showToast("\u9ED8\u8BA4\u65B9\u6848\u4E0D\u80FD\u5220\u9664\u3002", "warning");
+      return;
+    }
+    const ok = await stylishConfirm(`\u786E\u5B9A\u8981\u5220\u9664\u89E6\u53D1\u5668\u65B9\u6848\u300C${target}\u300D\u5417\uFF1F`);
+    if (!ok) return;
+    delete settings3.promptTriggerProfiles[target];
+    const remainingNames = Object.keys(settings3.promptTriggerProfiles);
+    settings3.promptTriggerProfileId = settings3.promptTriggerProfiles["\u9ED8\u8BA4"] ? "\u9ED8\u8BA4" : remainingNames[0] || "\u9ED8\u8BA4";
+    ensurePromptTriggerSettings(settings3);
+    selectedTriggerId = null;
+    backToListView();
+    cancelMoveMode2();
+    persistAndSyncUI();
+    refreshProfileSelect2();
+    renderWorkspace();
+    showToast(`\u5DF2\u5220\u9664\u65B9\u6848\u300C${target}\u300D`, "success");
+  };
+  btnExport.onclick = () => {
+    const id = settings3.promptTriggerProfileId;
+    const payload = {
+      type: "st-chatu8-prompt-triggers",
+      version: 1,
+      profiles: { [id]: getActiveProfile() }
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `st-chatu8-prompt-triggers-${id}.json`;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+    showToast(`\u5DF2\u5BFC\u51FA\u65B9\u6848\u300C${id}\u300D`, "success");
+  };
+  btnImport.onclick = () => {
+    const input = document.createElement("input");
+    input.type = "file";
+    input.accept = ".json";
+    input.onchange = (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        try {
+          const { profiles: validProfiles, count, lastName } = parseImportedTriggerProfiles(
+            ev.target.result,
+            file.name
+          );
+          for (const [name, data] of Object.entries(validProfiles)) {
+            settings3.promptTriggerProfiles[name] = data;
+          }
+          if (lastName) settings3.promptTriggerProfileId = lastName;
+          ensurePromptTriggerSettings(settings3);
+          selectedTriggerId = null;
+          backToListView();
+          cancelMoveMode2();
+          persistAndSyncUI();
+          refreshProfileSelect2();
+          renderWorkspace();
+          showToast(`\u6210\u529F\u5BFC\u5165 ${count} \u4E2A\u89E6\u53D1\u5668\u65B9\u6848`, "success");
+        } catch (err) {
+          showToast(`\u5BFC\u5165\u5931\u8D25\uFF1A${err.message}`, "error");
+        }
+      };
+      reader.readAsText(file);
+    };
+    input.click();
+  };
+  btnAddTrigger.onclick = () => {
+    const profile = getActiveProfile();
+    const firstPreset = Object.keys(settings3.yushe || {})[0] || "\u9ED8\u8BA4";
+    const newTrigger = createEmptyTrigger(profile.triggers.length + 1, firstPreset);
+    profile.triggers.push(newTrigger);
+    cancelMoveMode2();
+    persistAndSyncUI();
+    enterDetailView(newTrigger.id);
+  };
+  btnFillSample.onclick = () => {
+    const startTag = settings3.startTag || "image###";
+    const endTag = settings3.endTag || "###";
+    sandboxInput.value = buildFormattedSamplePrompt(startTag, endTag);
+  };
+  btnClearSandbox.onclick = () => {
+    sandboxInput.value = "";
+    sandboxResult.value = "";
+  };
+  btnCopySandboxResult.onclick = async () => {
+    if (!sandboxResult.value) {
+      showToast("\u6682\u65E0\u53EF\u590D\u5236\u7684\u6D4B\u8BD5\u7ED3\u679C\u3002", "info");
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(sandboxResult.value);
+      showToast("\u6D4B\u8BD5\u7ED3\u679C\u5DF2\u590D\u5236\u5230\u526A\u8D34\u677F", "success");
+    } catch (_) {
+      sandboxResult.select();
+      document.execCommand("copy");
+      showToast("\u5DF2\u5168\u9009\u5E76\u5C1D\u8BD5\u590D\u5236\u6D4B\u8BD5\u7ED3\u679C", "success");
+    }
+  };
+  btnRunSandbox.onclick = async () => {
+    const rawInput = sandboxInput.value || "";
+    const { presetId: basePresetId, isRandom: baseIsRandom } = resolveSandboxBasePreset(settings3);
+    const currentMode2 = settings3?.mode || "novelai";
+    const simSettings = {
+      ...settings3,
+      promptTriggersEnabled: "true",
+      promptTriggerProfiles: JSON.parse(JSON.stringify(settings3.promptTriggerProfiles || {}))
+    };
+    const prevCharNegatives = window.collectedCharacterNegatives;
+    btnRunSandbox.disabled = true;
+    try {
+      let promptText = rawInput.trim();
+      const startTag = settings3.startTag || "image###";
+      const endTag = settings3.endTag || "###";
+      const escapeRegExp3 = (str) => str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      const wrappedMatch = promptText.match(new RegExp(`${escapeRegExp3(startTag)}([\\s\\S]*?)${escapeRegExp3(endTag)}`));
+      if (wrappedMatch) {
+        promptText = wrappedMatch[1].trim();
+      }
+      const sizeResult = extractAndStripPromptSize(promptText);
+      const detectedSize = sizeResult.matched ? `${sizeResult.width}x${sizeResult.height}` : "";
+      promptText = sizeResult.text;
+      promptText = processCharacterPrompt(promptText);
+      promptText = await stripChineseAnnotations(promptText);
+      promptText = promptText.replace(/^[ \t]+$/gm, "").replace(/\n{3,}/g, "\n\n").trim();
+      const charNegatives = (window.collectedCharacterNegatives || "").trim();
+      const res = resolvePromptTriggers(promptText, basePresetId, {
+        settings: simSettings,
+        previewStable: false,
+        notifyToast: false,
+        baseIsRandom
+      });
+      const cleanedPrompt = res.cleanedPrompt;
+      let isDivideRoles = cleanedPrompt.includes("Scene Composition");
+      if (currentMode2 === "novelai") {
+        const naiModel = settings3.novelaimode || "";
+        isDivideRoles = isDivideRoles && (naiModel.includes("nai-diffusion-4") || naiModel.includes("nai-diffusion-5"));
+      }
+      let mainPrompt = "";
+      let otherPrompt = "";
+      let promptData = {};
+      const charLines = [];
+      if (isDivideRoles) {
+        promptData = parsePromptStringWithCoordinates(cleanedPrompt);
+        mainPrompt = promptData["Scene Composition"] || "";
+        const charIds = getSortedCharacterIds(promptData);
+        for (const id of charIds) {
+          if (promptData[`Character ${id} Prompt`]) {
+            otherPrompt = otherPrompt ? `${otherPrompt}, ${promptData[`Character ${id} Prompt`]}` : promptData[`Character ${id} Prompt`];
+          }
+        }
+      } else {
+        mainPrompt = deduplicateTags(cleanedPrompt);
+      }
+      const { modifiedPrompt, insertions } = await prompt_replace(mainPrompt, otherPrompt);
+      if (isDivideRoles) {
+        const charIds = getSortedCharacterIds(promptData);
+        for (const id of charIds) {
+          const rawCharPrompt = promptData[`Character ${id} Prompt`];
+          if (rawCharPrompt) {
+            const replacedChar = prompt_replace_for_character(rawCharPrompt, `${mainPrompt} ${otherPrompt}`);
+            const rawCharUc = (promptData[`Character ${id} UC`] || "").replace(/\s*\n\s*/g, " ").trim();
+            const centersText = promptData[`Character ${id} centers`] || "";
+            const charHeader = centersText ? `  - \u89D2\u8272 ${id}\uFF08\u4F4D\u7F6E\u5750\u6807: ${centersText}\uFF09` : `  - \u89D2\u8272 ${id}`;
+            charLines.push(charHeader);
+            charLines.push(`    \u6B63\u9762: ${replacedChar}`);
+            if (rawCharUc) {
+              charLines.push(`    \u8D1F\u9762(UC): ${rawCharUc}`);
+            }
+          }
+        }
+      }
+      let aqt = "";
+      let ucp = "";
+      if (currentMode2 === "novelai") {
+        const naiQ = getNovelAIQualityPresetsText(settings3);
+        aqt = naiQ.aqt;
+        ucp = naiQ.ucp;
+      } else if (currentMode2 === "sd") {
+        aqt = settings3.AQT_sd || "";
+        ucp = settings3.UCP_sd || "";
+      } else if (currentMode2 === "comfyui") {
+        aqt = settings3.AQT_comfyui || "";
+        ucp = settings3.UCP_comfyui || "";
+      } else if (currentMode2 === "runninghub") {
+        aqt = settings3.AQT_runninghub || "";
+        ucp = settings3.UCP_runninghub || "";
+      }
+      const finalPositive = await zhengmian(res.fixedPrompt, modifiedPrompt, res.fixedPrompt_end, aqt, insertions);
+      let finalNegative = await fumian(res.negativePrompt, ucp);
+      if (!isDivideRoles && charNegatives) {
+        finalNegative = finalNegative ? `${finalNegative}, ${charNegatives}` : charNegatives;
+      }
+      const lines = [];
+      lines.push(`\u3010\u72B6\u6001\u3011\u603B\u5F00\u5173: ${isPromptTriggersEnabled(settings3) ? "\u2705 \u5DF2\u542F\u7528" : "\u26A0 \u672A\u542F\u7528\uFF08\u6309\u6A21\u62DF\u542F\u7528\u8FD0\u884C\uFF09"} | \u6A21\u5F0F: ${currentMode2} | \u5E95\u5EA7\u9884\u8BBE: ${basePresetId}${baseIsRandom ? "\uFF08\u968F\u673A\uFF09" : ""}${detectedSize ? ` | \u8BC6\u522B\u5C3A\u5BF8: ${detectedSize}` : ""}`);
+      lines.push(`\u3010\u547D\u4E2D\u89E6\u53D1\u5668\u3011${res.matchedTriggers.length > 0 ? res.matchedTriggers.map((t) => `${t.name} (${t.actions.length > 0 ? t.actions.join("\uFF1B") : "\u7A7A\u52A8\u4F5C\uFF08\u4E0D\u4FEE\u6539\u9884\u8BBE\uFF09"})`).join(" -> ") : "\u65E0\uFF08\u6CBF\u7528\u9ED8\u8BA4\u5E95\u5EA7\u9884\u8BBE\uFF09"}`);
+      if (res.pickedRandomPresets.length > 0) {
+        lines.push(`\u3010\u968F\u673A\u62BD\u4E2D\u9884\u8BBE\u3011${res.pickedRandomPresets.map((p) => `[${p.sourceLabel}] -> \u300C${p.presetName}\u300D`).join("\uFF0C")}`);
+      }
+      if (res.markerFills && res.markerFills.length > 0) {
+        lines.push(`\u3010\u4F4D\u7F6E\u6807\u8BB0\u586B\u5165\u3011${res.markerFills.map((m) => `\u4F4D\u7F6E\u300C${m.markerName}\u300D(${m.insertPosition}) -> ${m.contentDesc}`).join("\uFF1B")}`);
+      }
+      if (res.removedPatterns.length > 0) {
+        lines.push(`\u3010\u5DF2\u5254\u9664/\u66FF\u6362\u5B57\u7B26\u3011${res.removedPatterns.join(", ")}`);
+      }
+      lines.push("");
+      lines.push("--- \u5904\u7406\u540E AI Tag\uFF08\u5DF2\u6E05\u7406\u6CE8\u91CA\u4E0E\u89E6\u53D1\u5B57\u7B26\uFF09 ---");
+      lines.push(cleanedPrompt ? cleanedPrompt.replace(/^[ \t]+$/gm, "").replace(/\n{3,}/g, "\n\n").trim() : "\uFF08\u7A7A\uFF09");
+      lines.push("");
+      lines.push(`--- \u89E6\u53D1\u5668\u7EC4\u5408\u540E\u7684\u56FA\u5B9A\u8BCD (${res.effectivePresetLabel}) ---`);
+      lines.push(`  \u56FA\u5B9A\u6B63\u9762: ${res.fixedPrompt || "\uFF08\u7A7A\uFF09"}`);
+      lines.push(`  \u540E\u7F6E\u56FA\u5B9A\u6B63\u9762: ${res.fixedPrompt_end || "\uFF08\u7A7A\uFF09"}`);
+      lines.push(`  \u56FA\u5B9A\u8D1F\u9762: ${res.negativePrompt || "\uFF08\u7A7A\uFF09"}`);
+      lines.push("");
+      lines.push("--- \u6A21\u62DF\u6700\u7EC8\u53D1\u9001\u7ED9\u751F\u56FE\u63A5\u53E3\u7684\u63D0\u793A\u8BCD ---");
+      lines.push(`  \u6700\u7EC8\u6B63\u9762(\u4E3B\u573A\u666F): ${finalPositive || "\uFF08\u7A7A\uFF09"}`);
+      if (charLines.length > 0) {
+        lines.push("  \u5206\u89D2\u8272\u63D0\u793A\u8BCD:");
+        lines.push(...charLines);
+      }
+      lines.push(`  \u6700\u7EC8\u8D1F\u9762(\u5168\u5C40): ${finalNegative || "\uFF08\u7A7A\uFF09"}`);
+      sandboxResult.value = lines.join("\n");
+    } catch (err) {
+      sandboxResult.value = `\u6D4B\u8BD5\u6267\u884C\u5F02\u5E38\uFF1A${err?.message || err}`;
+    } finally {
+      window.collectedCharacterNegatives = prevCharNegatives;
+      btnRunSandbox.disabled = false;
+    }
+  };
+  const closeModal = () => {
+    cancelMoveMode2();
+    stopDragAutoScroll();
+    document.removeEventListener("keydown", onEscClose);
+    backdrop.remove();
+  };
+  const onEscClose = (e) => {
+    if (e.key === "Escape") {
+      if (document.querySelector(".st-chatu8-confirm-backdrop")) return;
+      if (document.querySelectorAll(".st-chatu8-workflow-viz-backdrop").length > 1) return;
+      if (activeMoveSourceId) {
+        cancelMoveMode2();
+        return;
+      }
+      if (isMobileViewport() && mobileView === "detail") {
+        backToListView();
+        return;
+      }
+      closeModal();
+    }
+  };
+  closeBtn.onclick = closeModal;
+  backdrop.onclick = (e) => {
+    e.stopPropagation();
+    if (activeMoveSourceId) {
+      cancelMoveMode2();
+    }
+  };
+  document.addEventListener("keydown", onEscClose);
+  if (isMobileViewport()) {
+    setSandboxCollapsed(true);
+  }
+  syncMobileViewClass();
+  refreshProfileSelect2();
+  renderWorkspace();
+}
+function initPromptTriggerControls(settingsModal) {
+  ensurePromptTriggerSettings(extension_settings69[extensionName]);
+  settingsModal.off("change.promptTriggerToggle").on("change.promptTriggerToggle", ".st-chatu8-trigger-enabled-toggle", function() {
+    const settings3 = ensurePromptTriggerSettings(extension_settings69[extensionName]);
+    const enabled = $(this).prop("checked");
+    settings3.promptTriggersEnabled = enabled ? "true" : "false";
+    saveSettingsDebounced42();
+    syncPromptTriggerEntryUI();
+    showToast(enabled ? "\u63D0\u793A\u8BCD\u89E6\u53D1\u5668\u5DF2\u542F\u7528" : "\u63D0\u793A\u8BCD\u89E6\u53D1\u5668\u5DF2\u7981\u7528", "info");
+  });
+  settingsModal.off("click.promptTriggerOpen").on("click.promptTriggerOpen", ".st-chatu8-open-trigger-editor-btn", function() {
+    openPromptTriggerEditor();
+  });
+  syncPromptTriggerEntryUI();
+}
+
+// utils/ui.js
+init_promptTrigger();
 
 // utils/settings/log.js
 init_config();
@@ -89909,7 +93666,7 @@ function handleCancelTask(taskId) {
     eventSource32.emit("st_chatu8_cancel_comfyui_task", { taskId });
     eventSource32.emit("st_chatu8_cancel_task", { taskId });
     console.log("[TaskManager] \u5DF2\u89E6\u53D1 ComfyUI \u53D6\u6D88\u4E8B\u4EF6");
-  } else if (extension_settings67[extensionName]?.client === "jiuguan") {
+  } else if (extension_settings70[extensionName]?.client === "jiuguan") {
     eventSource32.emit("sd_stop_generation");
     console.log("[TaskManager] \u5DF2\u901A\u77E5\u9152\u9986\u53D6\u6D88\u4EFB\u52A1");
   } else {
@@ -89937,7 +93694,7 @@ function handleCancelAll() {
   eventSource32.emit("st_chatu8_cancel_comfyui_task", {});
   eventSource32.emit("st_chatu8_cancel_llm_task", {});
   eventSource32.emit("st_chatu8_cancel_task", {});
-  if (extension_settings67[extensionName]?.client === "jiuguan") {
+  if (extension_settings70[extensionName]?.client === "jiuguan") {
     eventSource32.emit("sd_stop_generation");
   }
   clearAllGenerating();
@@ -90046,8 +93803,8 @@ async function handleExportLog() {
     alert("\u65E5\u5FD7\u4E3A\u7A7A\u3002");
     return;
   }
-  const { extension_settings: extension_settings118 } = await import("../../../extensions.js");
-  const settings3 = extension_settings118["st-chatu8"] || {};
+  const { extension_settings: extension_settings120 } = await import("../../../extensions.js");
+  const settings3 = extension_settings120["st-chatu8"] || {};
   let settingsInfo = "========== st-chatu8 \u63D2\u4EF6\u8BBE\u7F6E\u4FE1\u606F ==========\n";
   const extensionVersion = await getLocalExtensionVersion();
   settingsInfo += `1. \u667A\u7ED8\u59EC\u7684\u7248\u672C: ${extensionVersion} (\u6839\u636Emanifest.json)
@@ -90337,7 +94094,7 @@ function handleClearLog() {
   stylishConfirm("\u786E\u5B9A\u8981\u6E05\u7A7A\u6240\u6709\u65E5\u5FD7\u5417\uFF1F\u6B64\u64CD\u4F5C\u5C06\u5F7B\u5E95\u5220\u9664\u6240\u6709\u5386\u53F2\u65E5\u5FD7\uFF0C\u4E0D\u53EF\u64A4\u9500\u3002").then((confirmed) => {
     if (confirmed) {
       clearAllLogs();
-      saveSettingsDebounced41();
+      saveSettingsDebounced43();
       updateLogView();
       toastr.success("\u65E5\u5FD7\u5DF2\u5168\u90E8\u6E05\u7A7A\u3002");
     }
@@ -91099,557 +94856,6 @@ init_database();
 init_ai();
 
 
-
-// utils/settings/presetVisualSelector.js
-init_config();
-init_configDatabase();
-init_ui_common();
-init_bulkSelectControls();
-init_presetGroupManager();
-init_presetSearchMatcher();
-
-
-var GROUP_SCOPE = "yushe";
-async function showPresetVisualSelector(mode, settings3, onSelect) {
-  const parent = document.getElementById("st-chatu8-settings") || document.body;
-  const backdrop = document.createElement("div");
-  backdrop.className = "st-chatu8-workflow-viz-backdrop";
-  const selectedForDelete = /* @__PURE__ */ new Set();
-  let isBulkDeleteMode = false;
-  let currentPage = 1;
-  let pageSize = settings3.presetVisualPageSize || 12;
-  let filteredPresets = [];
-  let gridColumns = settings3.presetVisualGridColumns || 6;
-  let currentGroupId = null;
-  let groupDropdown = null;
-  let groupManageBtn = null;
-  backdrop.innerHTML = `
-        <div class="st-chatu8-workflow-viz-dialog st-chatu8-preset-viz-dialog-wrapper">
-            <div class="st-chatu8-workflow-viz-header">
-                <h3>\u9009\u62E9\u63D0\u793A\u8BCD\u9884\u8BBE</h3>
-                <span class="st-chatu8-workflow-viz-close">&times;</span>
-            </div>
-            <div class="st-chatu8-workflow-viz-toolbar" style="justify-content: space-between; align-items: center; gap: 15px;">
-                <div class="st-chatu8-viz-search-container" style="position: relative; flex-grow: 1; max-width: 300px;">
-                    <i class="fa-solid fa-search" style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: #aaa; pointer-events: none;"></i>
-                    <input type="text" class="st-chatu8-viz-search-input" placeholder="\u641C\u7D22\u540D\u79F0\u6216\u63D0\u793A\u8BCD\u5185\u5BB9..." style="width: 100%; padding: 8px 12px 8px 36px; background: rgba(0,0,0,0.2); border: 1px solid rgba(255,255,255,0.1); border-radius: 20px; color: white; outline: none; transition: all 0.3s;">
-                </div>
-                <div style="display: flex; gap: 10px;">
-                    <div class="st-chatu8-viz-bulk-delete" style="cursor: pointer; padding: 6px 14px; background: rgba(255,255,255,0.1); border-radius: 20px; font-size: 0.9em; user-select: none; white-space: nowrap; display: flex; align-items: center; gap: 6px; transition: all 0.3s;">
-                        <i class="fa-solid fa-trash-can"></i> <span>\u6279\u91CF\u5220\u9664</span>
-                    </div>
-                     <div class="st-chatu8-viz-confirm-delete" style="display: none; cursor: pointer; padding: 6px 14px; background: var(--st-chatu8-danger-primary, #d9534f); border-radius: 20px; font-size: 0.9em; user-select: none; white-space: nowrap; align-items: center; gap: 6px; transition: all 0.3s; color: white;">
-                        <i class="fa-solid fa-check"></i> <span>\u786E\u8BA4\u5220\u9664 (0)</span>
-                    </div>
-                    <div class="st-chatu8-viz-mode-toggle" style="cursor: pointer; padding: 6px 14px; background: rgba(255,255,255,0.1); border-radius: 20px; font-size: 0.9em; user-select: none; white-space: nowrap; display: flex; align-items: center; gap: 6px; transition: all 0.3s;">
-                        <i class="fa-solid fa-pen-to-square"></i> <span>\u7BA1\u7406</span>
-                    </div>
-                </div>
-            </div>
-            <div class="st-chatu8-pagination-container" style="display: flex; justify-content: center; align-items: center; gap: 12px; padding: 12px 20px; background: rgba(30, 30, 46, 0.6); border-bottom: 1px solid rgba(255,255,255,0.05);">
-                <button class="st-chatu8-pagination-btn st-chatu8-pagination-prev" title="\u4E0A\u4E00\u9875" style="padding: 6px 12px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15); border-radius: 6px; color: #ccc; cursor: pointer; transition: all 0.2s;">
-                    <i class="fa-solid fa-chevron-left"></i>
-                </button>
-                <div class="st-chatu8-pagination-info" style="display: flex; align-items: center; gap: 8px; color: #aaa; font-size: 0.9em;">
-                    <span class="st-chatu8-pagination-current">1</span>
-                    <span>/</span>
-                    <span class="st-chatu8-pagination-total">1</span>
-                    <span style="margin-left: 8px; color: #666;">|</span>
-                    <span style="margin-left: 8px;">\u5171 <span class="st-chatu8-pagination-count">0</span> \u4E2A</span>
-                </div>
-                <button class="st-chatu8-pagination-btn st-chatu8-pagination-next" title="\u4E0B\u4E00\u9875" style="padding: 6px 12px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15); border-radius: 6px; color: #ccc; cursor: pointer; transition: all 0.2s;">
-                    <i class="fa-solid fa-chevron-right"></i>
-                </button>
-                <div style="margin-left: 16px; display: flex; align-items: center; gap: 6px;">
-                    <span style="color: #888; font-size: 0.85em;">\u6BCF\u9875</span>
-                    <select class="st-chatu8-pagination-size" style="padding: 4px 8px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15); border-radius: 6px; color: #ccc; cursor: pointer; font-size: 0.85em;">
-                        <option value="8" ${pageSize === 8 ? "selected" : ""}>8</option>
-                        <option value="12" ${pageSize === 12 ? "selected" : ""}>12</option>
-                        <option value="16" ${pageSize === 16 ? "selected" : ""}>16</option>
-                        <option value="24" ${pageSize === 24 ? "selected" : ""}>24</option>
-                        <option value="48" ${pageSize === 48 ? "selected" : ""}>48</option>
-                    </select>
-                </div>
-                <div style="margin-left: 16px; display: flex; align-items: center; gap: 6px;">
-                    <span style="color: #888; font-size: 0.85em;">\u6BCF\u884C</span>
-                    <select class="st-chatu8-grid-columns-select" style="padding: 4px 8px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15); border-radius: 6px; color: #ccc; cursor: pointer; font-size: 0.85em;">
-                        <option value="4" ${gridColumns === 4 ? "selected" : ""}>4</option>
-                        <option value="6" ${gridColumns === 6 ? "selected" : ""}>6</option>
-                        <option value="8" ${gridColumns === 8 ? "selected" : ""}>8</option>
-                    </select>
-                </div>
-            </div>
-            <div class="st-chatu8-workflow-viz-body">
-                <div class="st-chatu8-workflow-viz-container st-chatu8-preset-viz-container">
-                    <div class="st-chatu8-preset-grid"></div>
-                </div>
-            </div>
-        </div>
-    `;
-  function closeDialog() {
-    if (groupDropdown) groupDropdown.destroy();
-    if (groupManageBtn) groupManageBtn.destroy();
-    window.removeEventListener("resize", handleResize);
-    if (backdrop.parentNode) backdrop.parentNode.removeChild(backdrop);
-  }
-  const closeBtn = backdrop.querySelector(".st-chatu8-workflow-viz-close");
-  closeBtn.onclick = () => closeDialog();
-  backdrop.onclick = (e) => {
-    if (e.target === backdrop) {
-      closeDialog();
-    }
-  };
-  const searchInput = backdrop.querySelector(".st-chatu8-viz-search-input");
-  let searchQuery = "";
-  searchInput.oninput = (e) => {
-    searchQuery = e.target.value.toLowerCase();
-    currentPage = 1;
-    updateFilteredPresets();
-    renderCurrentPage();
-  };
-  const wrapper = backdrop.querySelector(".st-chatu8-preset-viz-dialog-wrapper");
-  const bulkDeleteBtn = backdrop.querySelector(".st-chatu8-viz-bulk-delete");
-  const confirmDeleteBtn = backdrop.querySelector(".st-chatu8-viz-confirm-delete");
-  const toggleBtn = backdrop.querySelector(".st-chatu8-viz-mode-toggle");
-  const bulkControls = createBulkSelectControls({
-    container: toggleBtn.parentNode,
-    insertBefore: toggleBtn,
-    selected: selectedForDelete,
-    // "默认" 是删除后的兜底预设（settings.yusheid* 会重置到它），
-    // 不纳入全选/反选范围，避免一次全选把兜底也删掉
-    getSelectable: () => filteredPresets.filter((name) => name !== "\u9ED8\u8BA4"),
-    onChange: () => {
-      syncCardSelection();
-      updateConfirmButton();
-    }
-  });
-  toggleBtn.onclick = () => {
-    if (isBulkDeleteMode) {
-      exitBulkDeleteMode();
-    }
-    wrapper.classList.toggle("st-chatu8-mode-manage");
-    const isManage = wrapper.classList.contains("st-chatu8-mode-manage");
-    toggleBtn.style.background = isManage ? "var(--st-chatu8-accent-primary)" : "rgba(255,255,255,0.1)";
-    toggleBtn.style.color = isManage ? "white" : "inherit";
-  };
-  function exitBulkDeleteMode() {
-    isBulkDeleteMode = false;
-    selectedForDelete.clear();
-    wrapper.classList.remove("st-chatu8-mode-bulk-delete");
-    bulkDeleteBtn.style.background = "rgba(255,255,255,0.1)";
-    bulkDeleteBtn.style.color = "inherit";
-    bulkDeleteBtn.querySelector("span").textContent = "\u6279\u91CF\u5220\u9664";
-    confirmDeleteBtn.style.display = "none";
-    bulkControls.hide();
-    const cards = backdrop.querySelectorAll(".st-chatu8-preset-card");
-    cards.forEach((card) => card.classList.remove("selected-for-delete"));
-  }
-  function syncCardSelection() {
-    const cards = backdrop.querySelectorAll(".st-chatu8-preset-card");
-    cards.forEach((card) => {
-      const name = card.dataset.presetName;
-      const shouldSelect = isBulkDeleteMode && name && selectedForDelete.has(name);
-      card.classList.toggle("selected-for-delete", !!shouldSelect);
-    });
-  }
-  bulkDeleteBtn.onclick = () => {
-    if (wrapper.classList.contains("st-chatu8-mode-manage")) {
-      wrapper.classList.remove("st-chatu8-mode-manage");
-      toggleBtn.style.background = "rgba(255,255,255,0.1)";
-      toggleBtn.style.color = "inherit";
-    }
-    isBulkDeleteMode = !isBulkDeleteMode;
-    if (isBulkDeleteMode) {
-      wrapper.classList.add("st-chatu8-mode-bulk-delete");
-      bulkDeleteBtn.style.background = "var(--st-chatu8-danger-primary, #d9534f)";
-      bulkDeleteBtn.style.color = "white";
-      bulkDeleteBtn.querySelector("span").textContent = "\u53D6\u6D88\u5220\u9664";
-      confirmDeleteBtn.style.display = "flex";
-      bulkControls.show();
-      updateConfirmButton();
-    } else {
-      exitBulkDeleteMode();
-    }
-  };
-  function updateConfirmButton() {
-    confirmDeleteBtn.querySelector("span").textContent = `\u786E\u8BA4\u5220\u9664 (${selectedForDelete.size})`;
-  }
-  confirmDeleteBtn.onclick = async () => {
-    if (selectedForDelete.size === 0) return;
-    if (confirm(`\u786E\u5B9A\u8981\u5220\u9664\u9009\u4E2D\u7684 ${selectedForDelete.size} \u4E2A\u9884\u8BBE\u5417\uFF1F\u6B64\u64CD\u4F5C\u4E0D\u53EF\u6062\u590D\uFF01`)) {
-      let deletedCount = 0;
-      for (const presetName of selectedForDelete) {
-        const preset = settings3.yushe[presetName];
-        if (preset && preset.previewImageId) {
-          try {
-            await deleteConfigImage(preset.previewImageId);
-          } catch (e) {
-            console.warn(`Failed to delete image for ${presetName}`);
-          }
-        }
-        if (settings3.yushe[presetName]) {
-          delete settings3.yushe[presetName];
-          deletedCount++;
-        }
-        removeMember(settings3, GROUP_SCOPE, presetName);
-        const suffix2 = getSuffix(mode);
-        const yusheIdKey2 = `yusheid${mode === "sd" ? "_sd" : suffix2}`;
-        if (settings3[yusheIdKey2] === presetName) {
-          settings3[yusheIdKey2] = "\u9ED8\u8BA4";
-        }
-      }
-      await saveSettingsDebounced42();
-      alert(`\u6210\u529F\u5220\u9664 ${deletedCount} \u4E2A\u9884\u8BBE\u3002`);
-      exitBulkDeleteMode();
-      updateFilteredPresets();
-      const totalPages = Math.ceil(filteredPresets.length / pageSize) || 1;
-      if (currentPage > totalPages) {
-        currentPage = totalPages;
-      }
-      renderCurrentPage();
-      if (groupDropdown) groupDropdown.refresh();
-    }
-  };
-  const grid = backdrop.querySelector(".st-chatu8-preset-grid");
-  const suffix = getSuffix(mode);
-  const yusheIdKey = `yusheid${mode === "sd" ? "_sd" : suffix}`;
-  const currentPresetId = settings3[yusheIdKey];
-  const presets = settings3.yushe || {};
-  const getAllPresetNames = () => Object.keys(presets);
-  groupDropdown = createGroupDropdown({
-    container: toggleBtn.parentNode,
-    insertBefore: bulkDeleteBtn,
-    settings: settings3,
-    scope: GROUP_SCOPE,
-    getAllNames: getAllPresetNames,
-    onFilterChange: (groupId) => {
-      currentGroupId = groupId;
-      currentPage = 1;
-      updateFilteredPresets();
-      renderCurrentPage();
-    }
-  });
-  groupManageBtn = createGroupManageButton({
-    container: toggleBtn.parentNode,
-    insertBefore: bulkDeleteBtn,
-    settings: settings3,
-    scope: GROUP_SCOPE,
-    getAllNames: getAllPresetNames,
-    onChanged: () => {
-      if (groupDropdown) {
-        groupDropdown.syncAfterGroupChange();
-        currentGroupId = groupDropdown.getCurrentGroupId();
-      }
-      currentPage = 1;
-      updateFilteredPresets();
-      renderCurrentPage();
-    }
-  });
-  const paginationPrev = backdrop.querySelector(".st-chatu8-pagination-prev");
-  const paginationNext = backdrop.querySelector(".st-chatu8-pagination-next");
-  const paginationCurrent = backdrop.querySelector(".st-chatu8-pagination-current");
-  const paginationTotal = backdrop.querySelector(".st-chatu8-pagination-total");
-  const paginationCount = backdrop.querySelector(".st-chatu8-pagination-count");
-  const paginationSizeSelect = backdrop.querySelector(".st-chatu8-pagination-size");
-  const gridColumnsSelect = backdrop.querySelector(".st-chatu8-grid-columns-select");
-  function updateFilteredPresets() {
-    const names = filterByGroup(getAllPresetNames(), settings3, GROUP_SCOPE, currentGroupId);
-    filteredPresets = filterPresetsBySearch(names, presets, GROUP_SCOPE, searchQuery);
-  }
-  function updateGridLayout() {
-    if (window.innerWidth > 1400) {
-      grid.style.columnCount = gridColumns;
-    } else {
-      grid.style.columnCount = "";
-    }
-  }
-  function handleResize() {
-    updateGridLayout();
-  }
-  function updatePaginationUI() {
-    const totalPages = Math.ceil(filteredPresets.length / pageSize) || 1;
-    paginationCurrent.textContent = currentPage;
-    paginationTotal.textContent = totalPages;
-    paginationCount.textContent = filteredPresets.length;
-    paginationPrev.disabled = currentPage <= 1;
-    paginationPrev.style.opacity = currentPage <= 1 ? "0.5" : "1";
-    paginationPrev.style.cursor = currentPage <= 1 ? "not-allowed" : "pointer";
-    paginationNext.disabled = currentPage >= totalPages;
-    paginationNext.style.opacity = currentPage >= totalPages ? "0.5" : "1";
-    paginationNext.style.cursor = currentPage >= totalPages ? "not-allowed" : "pointer";
-  }
-  async function renderCurrentPage() {
-    grid.style.opacity = "0";
-    grid.style.transform = "translateY(10px)";
-    await new Promise((resolve) => setTimeout(resolve, 150));
-    grid.innerHTML = "";
-    const startIndex = (currentPage - 1) * pageSize;
-    const endIndex = startIndex + pageSize;
-    const pagePresets = filteredPresets.slice(startIndex, endIndex);
-    for (const presetName of pagePresets) {
-      const preset = presets[presetName];
-      const card = await createPresetCard2(presetName, preset, presetName === currentPresetId, settings3, mode, handleCardClick, {
-        // 归属变了只刷新下拉框计数，网格不动，免得卡片在用户脚下重排
-        onGroupChanged: () => {
-          if (groupDropdown) groupDropdown.refresh();
-          if (groupManageBtn) groupManageBtn.refresh();
-        },
-        onRefreshGrid: () => {
-          updateFilteredPresets();
-          renderCurrentPage();
-          if (groupDropdown) groupDropdown.refresh();
-        },
-        onCloseDialog: closeDialog
-      });
-      card.dataset.presetName = presetName;
-      grid.appendChild(card);
-    }
-    syncCardSelection();
-    bulkControls.refresh();
-    updatePaginationUI();
-    grid.style.transition = "opacity 0.3s ease, transform 0.3s ease";
-    grid.style.opacity = "1";
-    grid.style.transform = "translateY(0)";
-  }
-  const handleCardClick = (name, cardElement) => {
-    if (isBulkDeleteMode) {
-      if (selectedForDelete.has(name)) {
-        selectedForDelete.delete(name);
-        cardElement.classList.remove("selected-for-delete");
-      } else {
-        selectedForDelete.add(name);
-        cardElement.classList.add("selected-for-delete");
-      }
-      updateConfirmButton();
-      bulkControls.refresh();
-    } else {
-      onSelect(name);
-      closeDialog();
-    }
-  };
-  paginationPrev.onclick = () => {
-    if (currentPage > 1) {
-      currentPage--;
-      renderCurrentPage();
-    }
-  };
-  paginationNext.onclick = () => {
-    const totalPages = Math.ceil(filteredPresets.length / pageSize) || 1;
-    if (currentPage < totalPages) {
-      currentPage++;
-      renderCurrentPage();
-    }
-  };
-  paginationSizeSelect.onchange = (e) => {
-    pageSize = parseInt(e.target.value);
-    settings3.presetVisualPageSize = pageSize;
-    saveSettingsDebounced42();
-    currentPage = 1;
-    renderCurrentPage();
-  };
-  gridColumnsSelect.onchange = (e) => {
-    gridColumns = parseInt(e.target.value);
-    settings3.presetVisualGridColumns = gridColumns;
-    saveSettingsDebounced42();
-    updateGridLayout();
-  };
-  parent.appendChild(backdrop);
-  window.addEventListener("resize", handleResize);
-  updateFilteredPresets();
-  updateGridLayout();
-  renderCurrentPage();
-}
-async function createPresetCard2(presetName, preset, isSelected, settings3, mode, onClick, hooks = {}) {
-  const { onGroupChanged, onRefreshGrid, onCloseDialog } = hooks;
-  const card = document.createElement("div");
-  card.className = "st-chatu8-preset-card" + (isSelected ? " selected" : "");
-  const imageContainer = document.createElement("div");
-  imageContainer.className = "st-chatu8-preset-card-image";
-  const previewImageId = preset.previewImageId;
-  if (previewImageId) {
-    try {
-      const imageData = await getConfigImage(previewImageId);
-      if (imageData) {
-        const img = document.createElement("img");
-        img.src = imageData;
-        img.alt = presetName;
-        imageContainer.appendChild(img);
-      } else {
-        addPlaceholder2(imageContainer);
-      }
-    } catch (e) {
-      console.error("\u52A0\u8F7D\u9884\u8BBE\u9884\u89C8\u56FE\u5931\u8D25:", e);
-      addPlaceholder2(imageContainer);
-    }
-  } else {
-    addPlaceholder2(imageContainer);
-  }
-  const actions = document.createElement("div");
-  actions.className = "st-chatu8-preset-card-actions";
-  const uploadBtn = document.createElement("button");
-  uploadBtn.className = "st-chatu8-preset-action-btn";
-  uploadBtn.title = "\u4E0A\u4F20/\u4FEE\u6539\u9884\u89C8\u56FE (Upload Preview)";
-  uploadBtn.innerHTML = '<i class="fa-solid fa-image"></i>';
-  uploadBtn.onclick = (e) => {
-    e.stopPropagation();
-    handleImageUpload2(presetName, settings3, imageContainer);
-  };
-  actions.appendChild(uploadBtn);
-  if (previewImageId) {
-    const deleteImgBtn = document.createElement("button");
-    deleteImgBtn.className = "st-chatu8-preset-action-btn danger";
-    deleteImgBtn.title = "\u5220\u9664\u9884\u89C8\u56FE (Delete Preview)";
-    deleteImgBtn.innerHTML = '<i class="fa-solid fa-trash-can"></i>';
-    deleteImgBtn.onclick = async (e) => {
-      e.stopPropagation();
-      if (confirm(`\u786E\u5B9A\u8981\u5220\u9664\u9884\u8BBE "${presetName}" \u7684\u9884\u89C8\u56FE\u5417\uFF1F`)) {
-        await deleteConfigImage(previewImageId);
-        delete preset.previewImageId;
-        saveSettingsDebounced42();
-        refreshCardImage2(imageContainer, null);
-      }
-    };
-    actions.appendChild(deleteImgBtn);
-  }
-  actions.appendChild(createGroupTagButton({
-    settings: settings3,
-    scope: GROUP_SCOPE,
-    itemName: presetName,
-    onChanged: onGroupChanged
-  }));
-  const renameBtn = document.createElement("button");
-  renameBtn.className = "st-chatu8-preset-action-btn";
-  renameBtn.title = "\u91CD\u547D\u540D\u9884\u8BBE (Rename Preset)";
-  renameBtn.innerHTML = '<i class="fa-solid fa-pen-nib"></i>';
-  renameBtn.onclick = (e) => {
-    e.stopPropagation();
-    const newName = prompt(`\u8BF7\u8F93\u5165\u65B0\u7684\u9884\u8BBE\u540D\u79F0 (Current: ${presetName}):`, presetName);
-    if (newName && newName !== presetName) {
-      if (settings3.yushe[newName]) {
-        alert("\u8BE5\u540D\u79F0\u5DF2\u5B58\u5728\uFF0C\u8BF7\u4F7F\u7528\u5176\u4ED6\u540D\u79F0\u3002");
-        return;
-      }
-      settings3.yushe[newName] = settings3.yushe[presetName];
-      delete settings3.yushe[presetName];
-      const suffix = getSuffix(mode);
-      const yusheIdKey = `yusheid${mode === "sd" ? "_sd" : suffix}`;
-      if (settings3[yusheIdKey] === presetName) {
-        settings3[yusheIdKey] = newName;
-      }
-      renameMember(settings3, GROUP_SCOPE, presetName, newName);
-      saveSettingsDebounced42();
-      if (onRefreshGrid) onRefreshGrid();
-    }
-  };
-  actions.appendChild(renameBtn);
-  const deletePresetBtn = document.createElement("button");
-  deletePresetBtn.className = "st-chatu8-preset-action-btn danger";
-  deletePresetBtn.title = "\u5220\u9664\u6B64\u9884\u8BBE (Delete Preset)";
-  deletePresetBtn.innerHTML = '<i class="fa-solid fa-trash"></i>';
-  deletePresetBtn.onclick = (e) => {
-    e.stopPropagation();
-    if (confirm(`\u786E\u5B9A\u8981\u5F7B\u5E95\u5220\u9664\u9884\u8BBE "${presetName}" \u5417\uFF1F\u6B64\u64CD\u4F5C\u4E0D\u53EF\u6062\u590D\uFF01`)) {
-      if (preset.previewImageId) {
-        deleteConfigImage(preset.previewImageId);
-      }
-      delete settings3.yushe[presetName];
-      removeMember(settings3, GROUP_SCOPE, presetName);
-      const suffix = getSuffix(mode);
-      const yusheIdKey = `yusheid${mode === "sd" ? "_sd" : suffix}`;
-      const isDeletingCurrentPreset = settings3[yusheIdKey] === presetName;
-      if (isDeletingCurrentPreset) {
-        settings3[yusheIdKey] = "\u9ED8\u8BA4";
-      }
-      saveSettingsDebounced42();
-      if (isDeletingCurrentPreset) {
-        if (onCloseDialog) onCloseDialog();
-        if (typeof window.loadSilterTavernChatu8Settings === "function") {
-          window.loadSilterTavernChatu8Settings();
-        }
-      } else {
-        if (onRefreshGrid) onRefreshGrid();
-      }
-    }
-  };
-  actions.appendChild(deletePresetBtn);
-  imageContainer.appendChild(actions);
-  card.appendChild(imageContainer);
-  const nameLabel = document.createElement("div");
-  nameLabel.className = "st-chatu8-preset-card-name";
-  nameLabel.textContent = presetName;
-  card.appendChild(nameLabel);
-  card.onclick = () => onClick(presetName, card);
-  return card;
-}
-function addPlaceholder2(container) {
-  const placeholder = document.createElement("div");
-  placeholder.className = "st-chatu8-preset-card-placeholder";
-  placeholder.innerHTML = '<i class="fa-solid fa-image"></i>';
-  container.appendChild(placeholder);
-}
-async function refreshCardImage2(container, imageId) {
-  const actions = container.querySelector(".st-chatu8-preset-card-actions");
-  container.innerHTML = "";
-  if (imageId) {
-    try {
-      const imageData = await getConfigImage(imageId);
-      if (imageData) {
-        const img = document.createElement("img");
-        img.src = imageData;
-        container.appendChild(img);
-      } else {
-        addPlaceholder2(container);
-      }
-    } catch (e) {
-      addPlaceholder2(container);
-    }
-  } else {
-    addPlaceholder2(container);
-  }
-  if (actions) {
-    container.appendChild(actions);
-  }
-}
-function handleImageUpload2(presetName, settings3, container) {
-  const input = document.createElement("input");
-  input.type = "file";
-  input.accept = "image/*";
-  input.onchange = async (e) => {
-    const file = e.target.files[0];
-    if (!file) return;
-    try {
-      const reader = new FileReader();
-      reader.onload = async (readerEvent) => {
-        const base64 = readerEvent.target.result;
-        const oldImageId = settings3.yushe[presetName]?.previewImageId;
-        if (oldImageId) {
-          try {
-            await deleteConfigImage(oldImageId);
-          } catch (e2) {
-            console.warn("\u5220\u9664\u65E7\u9884\u89C8\u56FE\u5931\u8D25:", e2);
-          }
-        }
-        const newImageId = await saveConfigImage(base64, {
-          format: file.type.split("/")[1] || "png",
-          filename: `preset_${presetName}_preview`
-        });
-        if (!settings3.yushe[presetName]) {
-          settings3.yushe[presetName] = {};
-        }
-        settings3.yushe[presetName].previewImageId = newImageId;
-        saveSettingsDebounced42();
-        refreshCardImage2(container, newImageId);
-      };
-      reader.readAsDataURL(file);
-    } catch (error) {
-      console.error("\u4E0A\u4F20\u9884\u89C8\u56FE\u5931\u8D25:", error);
-      alert("\u4E0A\u4F20\u9884\u89C8\u56FE\u5931\u8D25: " + error.message);
-    }
-  };
-  input.click();
-}
-
-// utils/settings/prompt.js
 init_configDatabase();
 init_novelaiTokenCalculator();
 
@@ -91907,7 +95113,7 @@ async function handleAutocomplete3(inputEl, resultsEl) {
     return;
   }
   try {
-    const settings3 = extension_settings70[extensionName];
+    const settings3 = extension_settings72[extensionName];
     const startsWith = String(settings3.vocabulary_search_startswith) === "true";
     const limit = parseInt(settings3.vocabulary_search_limit, 10);
     const sortBy = settings3.vocabulary_search_sort;
@@ -91996,7 +95202,7 @@ function initPromptSettings(settingsModal, settings3) {
       $(warning).hide();
       if (presetName && settings3.yushe[presetName]) {
         settings3.yushe[presetName][field] = $(this).val();
-        saveSettingsDebounced43();
+        saveSettingsDebounced44();
       }
     });
     settingsModal.find(`#translate_fixedPrompt${suffix}`).on("click", () => translateAndAnnotateField("fixedPrompt", suffix));
@@ -92006,8 +95212,8 @@ function initPromptSettings(settingsModal, settings3) {
         const fixedPromptEl = document.getElementById(`fixedPrompt${suffix}`);
         const fixedPromptEndEl = document.getElementById(`fixedPrompt_end${suffix}`);
         const negativePromptEl = document.getElementById(`negativePrompt${suffix}`);
-        const presetsText = getNovelAIQualityPresetsText(extension_settings70[extensionName]);
-        const maxTokens = getNovelAIMaxTokens(extension_settings70[extensionName]);
+        const presetsText = getNovelAIQualityPresetsText(extension_settings72[extensionName]);
+        const maxTokens = getNovelAIMaxTokens(extension_settings72[extensionName]);
         if (fixedPromptEl && fixedPromptEndEl) {
           const t1 = await calculateNovelAITokens(fixedPromptEl.value);
           const t2 = await calculateNovelAITokens(fixedPromptEndEl.value);
@@ -92062,7 +95268,7 @@ function st_chatu8_tishici_change(mode, settings3) {
   const isDirty = fixedPrompt !== (currentPreset.fixedPrompt ?? "") || fixedPrompt_end !== (currentPreset.fixedPrompt_end ?? "") || negativePrompt !== (currentPreset.negativePrompt ?? "");
   const switchPreset = () => {
     settings3[yusheIdKey] = newPresetId;
-    saveSettingsDebounced43();
+    saveSettingsDebounced44();
     const newPreset = settings3.yushe[newPresetId] || {};
     document.getElementById("fixedPrompt" + suffix).value = newPreset.fixedPrompt ?? "";
     document.getElementById("fixedPrompt_end" + suffix).value = newPreset.fixedPrompt_end ?? "";
@@ -92100,7 +95306,7 @@ function st_chatu8_tishici_new(mode, settings3) {
       }
       settings3.yushe[newName] = { fixedPrompt: "", fixedPrompt_end: "", negativePrompt: "" };
       settings3[yusheIdKey] = newName;
-      saveSettingsDebounced43();
+      saveSettingsDebounced44();
       window.loadSilterTavernChatu8Settings();
       toastr.success(`\u5DF2\u521B\u5EFA\u7A7A\u9884\u8BBE "${newName}"`);
     }
@@ -92123,7 +95329,7 @@ function st_chatu8_tishici_rename(mode, settings3) {
       settings3.yushe[newName] = settings3.yushe[currentName];
       delete settings3.yushe[currentName];
       settings3[yusheIdKey] = newName;
-      saveSettingsDebounced43();
+      saveSettingsDebounced44();
       window.loadSilterTavernChatu8Settings();
       toastr.success(`\u9884\u8BBE\u5DF2\u91CD\u547D\u540D\u4E3A "${newName}"`);
     }
@@ -92139,7 +95345,7 @@ function st_chatu8_tishici_save(mode, settings3) {
       const yusheIdKey = `yusheid${mode === "sd" ? "_sd" : suffix}`;
       settings3.yushe[result] = { ...settings3.yushe[result] || {}, "fixedPrompt": fixedPrompt, "fixedPrompt_end": fixedPrompt_end, "negativePrompt": negativePrompt };
       settings3[yusheIdKey] = result;
-      saveSettingsDebounced43();
+      saveSettingsDebounced44();
       window.loadSilterTavernChatu8Settings();
       alert(`\u9884\u8BBE "${result}" \u5DF2\u4FDD\u5B58\u3002`);
     }
@@ -92159,7 +95365,7 @@ function st_chatu8_tishici_update(mode, settings3) {
       const fixedPrompt_end = document.getElementById("fixedPrompt_end" + suffix).value;
       const negativePrompt = document.getElementById("negativePrompt" + suffix).value;
       settings3.yushe[presetName] = { ...settings3.yushe[presetName], "fixedPrompt": fixedPrompt, "fixedPrompt_end": fixedPrompt_end, "negativePrompt": negativePrompt };
-      saveSettingsDebounced43();
+      saveSettingsDebounced44();
       const fields = ["fixedPrompt", "fixedPrompt_end", "negativePrompt"];
       fields.forEach((field) => {
         const textarea = document.getElementById(field + suffix);
@@ -92201,7 +95407,7 @@ function st_chatu8_tishici_delete(mode, settings3) {
     if (result) {
       Reflect.deleteProperty(settings3.yushe, valueToDelete);
       settings3[yusheIdKey] = "\u9ED8\u8BA4";
-      saveSettingsDebounced43();
+      saveSettingsDebounced44();
       window.loadSilterTavernChatu8Settings();
     }
   });
@@ -92212,7 +95418,7 @@ async function st_chatu8_tishici_export_current(mode, settings3) {
     mode = null;
   }
   if (!settings3) {
-    settings3 = extension_settings70[extensionName];
+    settings3 = extension_settings72[extensionName];
   }
   if (!mode) {
     const activeTabEl = document.querySelector(".st-chatu8-tab-content.active") || document.querySelector(".st-chatu8-nav-link.active");
@@ -92346,7 +95552,7 @@ function st_chatu8_tishici_import(settings3) {
             settings3.yushe[key] = presetsToImport[key];
           }
         }
-        saveSettingsDebounced43();
+        saveSettingsDebounced44();
         window.loadSilterTavernChatu8Settings();
         let message = `\u6210\u529F\u5BFC\u5165 ${Object.keys(presetsToImport).length} \u4E2A\u9884\u8BBE\uFF0C\u5176\u4E2D ${newPresetsCount} \u4E2A\u662F\u5168\u65B0\u7684\u3002`;
         if (importedImagesCount > 0) {
@@ -92536,7 +95742,7 @@ function removeComfyUIImage() {
   dbs.storeDelete(COMFYUI_REF_CACHE_KEY);
 }
 async function handleImageUpload22(event) {
-  const settings3 = extension_settings71[extensionName];
+  const settings3 = extension_settings73[extensionName];
   const file = event.target.files[0];
   if (!file) return;
   try {
@@ -92667,14 +95873,14 @@ var PING_TIMEOUT = 5e3;
 var consecutiveErrors = 0;
 var keepAliveSuspended = false;
 function shouldKeepAlive() {
-  const settings3 = extension_settings72[extensionName];
+  const settings3 = extension_settings74[extensionName];
   if (!settings3) return false;
   const isEnabled = settings3.scriptEnabled === true || settings3.scriptEnabled === "true";
   const isComfyUIMode = settings3.mode === "comfyui";
   return isEnabled && isComfyUIMode && !keepAliveSuspended;
 }
 function pingViaSillyTavern() {
-  const comfyUrl = extension_settings72[extensionName]?.comfyuiUrl?.trim();
+  const comfyUrl = extension_settings74[extensionName]?.comfyuiUrl?.trim();
   if (!comfyUrl) {
     return;
   }
@@ -92699,7 +95905,7 @@ function pingViaSillyTavern() {
   });
 }
 function pingDirect() {
-  const comfyUrl = extension_settings72[extensionName]?.comfyuiUrl?.trim();
+  const comfyUrl = extension_settings74[extensionName]?.comfyuiUrl?.trim();
   if (!comfyUrl) {
     return;
   }
@@ -92733,7 +95939,7 @@ function doPing() {
   if (!shouldKeepAlive()) {
     return;
   }
-  const client = extension_settings72[extensionName]?.client;
+  const client = extension_settings74[extensionName]?.client;
   if (client === "jiuguan") {
     pingViaSillyTavern();
   } else {
@@ -92780,7 +95986,7 @@ function resetKeepAliveState() {
 // utils/settings/api_connections.js
 init_configDatabase();
 async function testComfyui() {
-  const settings3 = extension_settings73[extensionName];
+  const settings3 = extension_settings75[extensionName];
   let el = document.getElementById("comfyuiUrl");
   let testurl1 = removeTrailingSlash(el.value);
   let testurl = testurl1 + "/object_info";
@@ -92856,7 +96062,7 @@ async function testComfyui() {
   }
 }
 async function testSd() {
-  const settings3 = extension_settings73[extensionName];
+  const settings3 = extension_settings75[extensionName];
   const el = document.getElementById("sdUrl");
   const baseUrl = removeTrailingSlash(el.value);
   if (!isValidUrl(baseUrl)) {
@@ -92958,7 +96164,7 @@ function ComfyuiaddLORA() {
   const fixedPrompt = activeTab.find("#fixedPrompt_comfyui");
   const loraSelect = document.getElementById("ComfyuiLORA");
   if (!loraSelect.value || loraSelect.value.trim() === "" || loraSelect.disabled) {
-    if (extension_settings74[extensionName].client == "jiuguan") {
+    if (extension_settings76[extensionName].client == "jiuguan") {
       alert("\u62B1\u6B49\u9152\u9986\u5BA2\u6237\u7AEF\u65E0\u6CD5\u652F\u6301lora\u83B7\u53D6,\u8BF7\u53C2\u8003\u6587\u6863\u5C1D\u8BD5\u4F7F\u7528\u6D4F\u89C8\u5668\u5BA2\u6237\u7AEF");
     } else {
       alert("\u8BF7\u5148\u8FDE\u63A5ComfyUI\u83B7\u53D6lora");
@@ -92975,7 +96181,7 @@ function sd_add_lora() {
   const fixedPrompt = activeTab.find("#fixedPrompt");
   const loraSelect = document.getElementById("sd_cchatu_8_lora");
   if (!loraSelect.value || loraSelect.value.trim() === "" || loraSelect.disabled) {
-    if (extension_settings74[extensionName].client == "jiuguan") {
+    if (extension_settings76[extensionName].client == "jiuguan") {
       alert("\u62B1\u6B49\u9152\u9986\u5BA2\u6237\u7AEF\u65E0\u6CD5\u652F\u6301lora\u83B7\u53D6,\u8BF7\u53C2\u8003\u6587\u6863\u5C1D\u8BD5\u4F7F\u7528\u6D4F\u89C8\u5668\u5BA2\u6237\u7AEF");
     } else {
       alert("\u8BF7\u5148\u8FDE\u63A5SD\u83B7\u53D6lora");
@@ -93004,12 +96210,12 @@ function onRestoreDefaultSettingsClick() {
       stylishConfirm("\u4F60\u771F\u7684\u786E\u5B9A\u5417\uFF1F").then(async (result2) => {
         if (result2) {
           const defaults = JSON.parse(JSON.stringify(defaultSettings));
-          const settings3 = extension_settings75[extensionName];
+          const settings3 = extension_settings77[extensionName];
           Object.keys(settings3).forEach((key) => {
             delete settings3[key];
           });
           Object.assign(settings3, defaults);
-          saveSettingsDebounced47();
+          saveSettingsDebounced48();
           try {
             await initJiuguanStorage();
             console.log("[Settings] \u5DF2\u4ECE\u9690\u5199\u56FE\u7247\u91CD\u65B0\u52A0\u8F7D\u56FE\u7247\u7F13\u5B58");
@@ -93024,7 +96230,7 @@ function onRestoreDefaultSettingsClick() {
   });
 }
 function onExportSettingsClick() {
-  const settingsString = JSON.stringify(extension_settings75[extensionName], null, 4);
+  const settingsString = JSON.stringify(extension_settings77[extensionName], null, 4);
   const blob = new Blob([settingsString], { type: "application/json" });
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
@@ -93047,8 +96253,8 @@ function onImportSettingsClick() {
       reader.onload = async (e) => {
         try {
           const importedSettings = JSON.parse(e.target.result);
-          Object.assign(extension_settings75[extensionName], importedSettings);
-          saveSettingsDebounced47();
+          Object.assign(extension_settings77[extensionName], importedSettings);
+          saveSettingsDebounced48();
           try {
             await initJiuguanStorage();
             console.log("[Settings] \u5DF2\u4ECE\u9690\u5199\u56FE\u7247\u91CD\u65B0\u52A0\u8F7D\u56FE\u7247\u7F13\u5B58");
@@ -93797,7 +97003,7 @@ async function loadImageCache(options = {}) {
   }
 }
 async function clearCache() {
-  const settings3 = extension_settings76[extensionName];
+  const settings3 = extension_settings78[extensionName];
   stylishConfirm(`\u4F60\u786E\u5B9A\u8981\u6E05\u9664\u6240\u6709\u8FC7\u671F\u7684\u56FE\u7247\u7F13\u5B58\u5417\uFF1F (\u8FC7\u671F\u65F6\u95F4: ${settings3.cache} \u5929)`).then(async (confirmed) => {
     if (confirmed) {
       try {
@@ -94354,7 +97560,7 @@ var NOVELAI_MODEL_PARAM_KEYS = [
 ];
 var lastSelectedNovelaiModel = null;
 function getEffectiveModelConfig(modelName) {
-  const settings3 = extension_settings77[extensionName] || {};
+  const settings3 = extension_settings79[extensionName] || {};
   const modelConfigs = settings3.novelai_model_configs || {};
   const officialDefault = OFFICIAL_NOVELAI_MODEL_DEFAULTS[modelName] || OFFICIAL_NOVELAI_MODEL_DEFAULTS["nai-diffusion-4-5-full"] || {};
   const userModelConfig = modelConfigs[modelName] || {};
@@ -94372,7 +97578,7 @@ function getEffectiveModelConfig(modelName) {
 }
 function saveModelConfigFromUI(modelName) {
   if (!modelName) return;
-  const settings3 = extension_settings77[extensionName];
+  const settings3 = extension_settings79[extensionName];
   if (!settings3) return;
   settings3.novelai_model_configs = settings3.novelai_model_configs || {};
   const currentConfig = settings3.novelai_model_configs[modelName] || {};
@@ -94395,7 +97601,7 @@ function saveModelConfigFromUI(modelName) {
 }
 function loadModelConfigIntoUI(modelName) {
   if (!modelName) return;
-  const settings3 = extension_settings77[extensionName];
+  const settings3 = extension_settings79[extensionName];
   if (!settings3) return;
   const config = getEffectiveModelConfig(modelName);
   NOVELAI_MODEL_PARAM_KEYS.forEach((key) => {
@@ -94504,19 +97710,19 @@ function resetCurrentModelToOfficialDefault() {
     }
     return;
   }
-  const settings3 = extension_settings77[extensionName];
+  const settings3 = extension_settings79[extensionName];
   if (!settings3) return;
   settings3.novelai_model_configs = settings3.novelai_model_configs || {};
   settings3.novelai_model_configs[currentModel] = JSON.parse(JSON.stringify(officialDefault));
   loadModelConfigIntoUI(currentModel);
   updateNovelaiModelSchedule();
-  saveSettingsDebounced49();
+  saveSettingsDebounced50();
   if (typeof toastr !== "undefined") {
     toastr.success(`\u5DF2\u5C06\u6A21\u578B\u3010${currentModel}\u3011\u7684\u5168\u90E8\u53C2\u6570\u91CD\u7F6E\u4E3A\u5B98\u7F51\u9ED8\u8BA4\u503C`, "NovelAI \u53C2\u6570\u91CD\u7F6E");
   }
 }
 function updateNovelaiModelUIState(targetModel = null) {
-  const settings3 = extension_settings77[extensionName] || {};
+  const settings3 = extension_settings79[extensionName] || {};
   const novelaiModeSelect = document.getElementById("novelaimode");
   const selectedModel = targetModel || (novelaiModeSelect ? novelaiModeSelect.value : null) || settings3.novelaimode || "nai-diffusion-4-5-full";
   if (!selectedModel) return;
@@ -94541,7 +97747,7 @@ function updateNovelaiModelUIState(targetModel = null) {
   updateNovelaiReferenceSectionsVisibility(selectedModel);
 }
 function updateNovelaiReferenceSectionsVisibility(targetModel = null) {
-  const settings3 = extension_settings77[extensionName] || {};
+  const settings3 = extension_settings79[extensionName] || {};
   const novelaiModeSelect = document.getElementById("novelaimode");
   const vibeSection = document.getElementById("nai-vibe-transfer-section");
   const charRefSection = document.getElementById("nai-char-ref-section");
@@ -94583,7 +97789,7 @@ function updateNovelaiReferenceSectionsVisibility(targetModel = null) {
   }
 }
 function updateNovelaiUcpOptions() {
-  const settings3 = extension_settings77[extensionName];
+  const settings3 = extension_settings79[extensionName];
   const novelaiModeSelect = document.getElementById("novelaimode");
   const ucpSelect = document.getElementById("UCP_novelai");
   if (!novelaiModeSelect || !ucpSelect) return;
@@ -94634,11 +97840,11 @@ function updateNovelaiUcpOptions() {
     const defaultVal = isV5Model ? "heavy" : "Heavy";
     ucpSelect.value = defaultVal;
     settings3.UCP_novelai = defaultVal;
-    saveSettingsDebounced49();
+    saveSettingsDebounced50();
   }
 }
 function updateNovelaiModelSchedule(isInitial = false) {
-  const settings3 = extension_settings77[extensionName];
+  const settings3 = extension_settings79[extensionName];
   const novelaiModeSelect = document.getElementById("novelaimode");
   const scheduleSelect = document.getElementById("Schedule");
   const samplerSelect = document.getElementById("novelai_sampler");
@@ -94681,14 +97887,14 @@ function updateNovelaiModelSchedule(isInitial = false) {
     }
   }
   updateNovelaiScheduleVisibility();
-  saveSettingsDebounced49();
+  saveSettingsDebounced50();
   const fixedPromptEl = document.getElementById("fixedPrompt_novelai");
   if (fixedPromptEl) {
     $(fixedPromptEl).trigger("input");
   }
 }
 function refreshNovelaiUIFromSettings(targetModel = null) {
-  const settings3 = extension_settings77[extensionName] || {};
+  const settings3 = extension_settings79[extensionName] || {};
   const novelaiModeSelect = document.getElementById("novelaimode");
   const model = targetModel || settings3.novelaimode || (novelaiModeSelect ? novelaiModeSelect.value : "nai-diffusion-4-5-full");
   if (novelaiModeSelect && novelaiModeSelect.value !== model) {
@@ -94839,7 +98045,7 @@ async function queryNovelaiQuota(settingsModal) {
   }
 }
 function initNovelaiUI(settingsModal) {
-  const settings3 = extension_settings77[extensionName];
+  const settings3 = extension_settings79[extensionName];
   const novelaiModeSelect = document.getElementById("novelaimode");
   if (novelaiModeSelect) {
     lastSelectedNovelaiModel = novelaiModeSelect.value;
@@ -94853,7 +98059,7 @@ function initNovelaiUI(settingsModal) {
       const currentModel = modeSelect ? modeSelect.value : null;
       if (currentModel) {
         saveModelConfigFromUI(currentModel);
-        saveSettingsDebounced49();
+        saveSettingsDebounced50();
       }
     });
   });
@@ -94882,7 +98088,7 @@ function initNovelaiUI(settingsModal) {
         if (typeof toastr !== "undefined") {
           toastr.info("\u5DF2\u81EA\u52A8\u4E3A\u60A8\u5207\u6362\u5BA2\u6237\u7AEF\u4E3A\uFF1A\u6D4F\u89C8\u5668\uFF08\u7B2C\u4E09\u65B9 NovelAI \u7AD9\u70B9\u4EC5\u652F\u6301\u6D4F\u89C8\u5668\u7AEF\u8BF7\u6C42\uFF09");
         }
-        saveSettingsDebounced49();
+        saveSettingsDebounced50();
       }
     }
     clearNovelAIUrlCache();
@@ -94930,7 +98136,7 @@ function initNovelaiUI(settingsModal) {
     const currentModel = modeSelect ? modeSelect.value : null;
     if (currentModel) {
       saveModelConfigFromUI(currentModel);
-      saveSettingsDebounced49();
+      saveSettingsDebounced50();
     }
   });
   updateNovelaiModelSchedule(true);
@@ -95044,7 +98250,7 @@ async function buildVibeJson(imageBase64, vibeBase64, model, extractVal, strengt
   };
 }
 function ensureVibePresets() {
-  const settings3 = extension_settings78[extensionName];
+  const settings3 = extension_settings80[extensionName];
   if (!settings3.vibePresets) {
     settings3.vibePresets = {
       "\u9ED8\u8BA4": {
@@ -95063,7 +98269,7 @@ function ensureVibePresets() {
 }
 function showVibeGeneratorDialog() {
   const parent = document.getElementById("st-chatu8-settings") || document.body;
-  const settings3 = extension_settings78[extensionName];
+  const settings3 = extension_settings80[extensionName];
   ensureVibePresets();
   const backdrop = document.createElement("div");
   backdrop.className = "st-chatu8-workflow-viz-backdrop";
@@ -95273,7 +98479,7 @@ function showVibeGeneratorDialog() {
   loadCurrentPreset();
   presetSelect.onchange = () => {
     settings3.vibePresetId = presetSelect.value;
-    saveSettingsDebounced50();
+    saveSettingsDebounced51();
     loadCurrentPreset();
   };
   strengthRange.oninput = (e) => {
@@ -95313,7 +98519,7 @@ function showVibeGeneratorDialog() {
       selectedFile = null;
       settings3.vibePresets[presetId].imageId = newImageId;
       settings3.vibePresets[presetId].thumbnail = null;
-      saveSettingsDebounced50();
+      saveSettingsDebounced51();
       previewImage.src = imageData;
       previewImage.style.display = "block";
       previewContainer.querySelector(".st-chatu8-image-placeholder").style.display = "none";
@@ -95330,7 +98536,7 @@ function showVibeGeneratorDialog() {
         await deleteConfigImage(currentImageId);
         const presetId = presetSelect.value;
         settings3.vibePresets[presetId].imageId = null;
-        saveSettingsDebounced50();
+        saveSettingsDebounced51();
       } catch (error) {
         console.error("[Vibe] \u5220\u9664\u56FE\u7247\u5931\u8D25:", error);
       }
@@ -95352,7 +98558,7 @@ function showVibeGeneratorDialog() {
         vibeDataId: currentVibeDataId,
         thumbnail: settings3.vibePresets[presetId]?.thumbnail || null
       };
-      saveSettingsDebounced50();
+      saveSettingsDebounced51();
       showStatus3("\u9884\u8BBE\u5DF2\u4FDD\u5B58\uFF01", "success");
     } catch (error) {
       console.error("[Vibe] \u4FDD\u5B58\u9884\u8BBE\u5931\u8D25:", error);
@@ -95376,7 +98582,7 @@ function showVibeGeneratorDialog() {
         thumbnail: null
       };
       settings3.vibePresetId = newName;
-      saveSettingsDebounced50();
+      saveSettingsDebounced51();
       loadPresetList();
       loadCurrentPreset();
       showStatus3("\u65B0\u9884\u8BBE\u5DF2\u521B\u5EFA\uFF01", "success");
@@ -95400,7 +98606,7 @@ function showVibeGeneratorDialog() {
       }
       delete settings3.vibePresets[presetId];
       settings3.vibePresetId = "\u9ED8\u8BA4";
-      saveSettingsDebounced50();
+      saveSettingsDebounced51();
       loadPresetList();
       loadCurrentPreset();
       showStatus3("\u9884\u8BBE\u5DF2\u5220\u9664\uFF01", "success");
@@ -95556,7 +98762,7 @@ function showVibeGeneratorDialog() {
             settings3.vibePresets[key] = presetData;
             importedCount++;
           }
-          saveSettingsDebounced50();
+          saveSettingsDebounced51();
           loadPresetList();
           loadCurrentPreset();
           showStatus3(`\u6210\u529F\u5BFC\u5165 ${importedCount} \u4E2A\u9884\u8BBE${skippedCount > 0 ? `\uFF0C\u8DF3\u8FC7 ${skippedCount} \u4E2A` : ""}\uFF01`, "success");
@@ -95647,7 +98853,7 @@ function showVibeGeneratorDialog() {
             vibeDataId,
             thumbnail: thumbnailDataUrl
           };
-          saveSettingsDebounced50();
+          saveSettingsDebounced51();
           updateDownloadButtonState();
           if (warnings.length > 0) {
             showStatus3(`\u26A0\uFE0F Vibe \u6587\u4EF6\u5DF2\u4FDD\u5B58\uFF0C\u4F46\u5B58\u5728\u4EE5\u4E0B\u95EE\u9898\uFF1A<br>${warnings.map((w) => "\u2022 " + w).join("<br>")}`, "success");
@@ -95782,7 +98988,7 @@ function showVibeGeneratorDialog() {
         vibeDataId,
         thumbnail: finalJson.thumbnail || null
       };
-      saveSettingsDebounced50();
+      saveSettingsDebounced51();
       updateDownloadButtonState();
       const filename = `${finalJson.name}.naiv4vibe`;
       showStatus3(`\u2705 \u5B8C\u6210\uFF01Vibe \u6570\u636E\u5DF2\u81EA\u52A8\u4FDD\u5B58\u5230\u9884\u8BBE "${presetId}"<br>\u70B9\u51FB"\u4E0B\u8F7D Vibe \u6587\u4EF6"\u53EF\u5BFC\u51FA ${filename}`, "success");
@@ -96562,7 +99768,7 @@ var updateImageUI = (role, index, imageData) => {
   }
 };
 function initBananaUI(settingsModal) {
-  const getBananaSettings = () => extension_settings80[extensionName].banana;
+  const getBananaSettings = () => extension_settings82[extensionName].banana;
   const presetSelect = document.getElementById("st-chatu8-banana-conversation-preset-id");
   const saveButton = document.getElementById("st-chatu8-banana-conversation-save");
   const saveAsButton = document.getElementById("st-chatu8-banana-conversation-save-as");
@@ -96653,7 +99859,7 @@ function initBananaUI(settingsModal) {
     if (!preset) return;
     const migrated = await migratePresetIfNeeded(preset);
     if (migrated) {
-      saveSettingsDebounced52();
+      saveSettingsDebounced53();
       console.log("[BananaUI] \u9884\u8BBE\u5DF2\u8FC1\u79FB\u5230\u65B0\u683C\u5F0F");
     }
     fixedPromptInput.value = preset.fixedPrompt || "";
@@ -96723,7 +99929,7 @@ function initBananaUI(settingsModal) {
       postfixPrompt: postfixPromptInput.value,
       conversation
     };
-    saveSettingsDebounced52();
+    saveSettingsDebounced53();
     toastr.success(`\u9884\u8BBE "${presetId}" \u5DF2\u4FDD\u5B58!`);
   });
   saveAsButton.addEventListener("click", async () => {
@@ -96767,7 +99973,7 @@ function initBananaUI(settingsModal) {
     populateDropdown();
     populateEditPresetDropdown();
     populateVideoPresetDropdown();
-    saveSettingsDebounced52();
+    saveSettingsDebounced53();
     toastr.success(`\u65B0\u9884\u8BBE "${newPresetName}" \u5DF2\u521B\u5EFA\u5E76\u52A0\u8F7D!`);
   });
   newButton.addEventListener("click", async () => {
@@ -96788,7 +99994,7 @@ function initBananaUI(settingsModal) {
     populateEditPresetDropdown();
     populateVideoPresetDropdown();
     await loadPreset(newPresetName);
-    saveSettingsDebounced52();
+    saveSettingsDebounced53();
     toastr.success(`\u7A7A\u9884\u8BBE "${newPresetName}" \u5DF2\u521B\u5EFA!`);
   });
   renameButton.addEventListener("click", async () => {
@@ -96815,7 +100021,7 @@ function initBananaUI(settingsModal) {
     populateDropdown();
     populateEditPresetDropdown();
     populateVideoPresetDropdown();
-    saveSettingsDebounced52();
+    saveSettingsDebounced53();
     toastr.success(`\u9884\u8BBE\u5DF2\u91CD\u547D\u540D\u4E3A "${newName}"`);
   });
   deleteButton.addEventListener("click", async () => {
@@ -96838,7 +100044,7 @@ function initBananaUI(settingsModal) {
     populateEditPresetDropdown();
     populateVideoPresetDropdown();
     await loadPreset(newPresetId);
-    saveSettingsDebounced52();
+    saveSettingsDebounced53();
     toastr.success(`\u9884\u8BBE "${presetId}" \u5DF2\u5220\u9664\u3002`);
   });
   exportButton.addEventListener("click", async () => {
@@ -96938,7 +100144,7 @@ function initBananaUI(settingsModal) {
           populateEditPresetDropdown();
           populateVideoPresetDropdown();
           await loadPreset(presetName);
-          saveSettingsDebounced52();
+          saveSettingsDebounced53();
           toastr.success(`\u9884\u8BBE "${presetName}" \u5DF2\u6210\u529F\u5BFC\u5165\u5E76\u52A0\u8F7D\uFF01`);
         } catch (error) {
           toastr.error(`\u5BFC\u5165\u5931\u8D25: ${error.message}`);
@@ -96953,7 +100159,7 @@ function initBananaUI(settingsModal) {
   const triggerBananaApiAutoSave = () => {
     if (bananaApiAutoSaveTimer) clearTimeout(bananaApiAutoSaveTimer);
     bananaApiAutoSaveTimer = setTimeout(() => {
-      saveSettingsDebounced52();
+      saveSettingsDebounced53();
     }, 1e3);
   };
   apiUrlInput2.addEventListener("input", () => {
@@ -96979,24 +100185,24 @@ function initBananaUI(settingsModal) {
   }
   modelSelect2.addEventListener("change", () => {
     getBananaSettings().model = modelSelect2.value;
-    saveSettingsDebounced52();
+    saveSettingsDebounced53();
     updateVisibility();
   });
   if (editModelSelect) {
     editModelSelect.addEventListener("change", () => {
       getBananaSettings().editModel = editModelSelect.value;
-      saveSettingsDebounced52();
+      saveSettingsDebounced53();
     });
   }
   if (videoModelSelect) {
     videoModelSelect.addEventListener("change", () => {
       getBananaSettings().videoModel = videoModelSelect.value;
-      saveSettingsDebounced52();
+      saveSettingsDebounced53();
     });
   }
   aspectRatioSelect.addEventListener("change", () => {
     getBananaSettings().aspectRatio = aspectRatioSelect.value;
-    saveSettingsDebounced52();
+    saveSettingsDebounced53();
   });
   if (imageSizeSelect && imageSizeInput) {
     imageSizeSelect.addEventListener("change", () => {
@@ -97006,64 +100212,64 @@ function initBananaUI(settingsModal) {
       }
       imageSizeInput.value = imageSizeSelect.value;
       getBananaSettings().imageSize = imageSizeSelect.value;
-      saveSettingsDebounced52();
+      saveSettingsDebounced53();
     });
     imageSizeInput.addEventListener("input", () => {
       const val = imageSizeInput.value.trim();
       getBananaSettings().imageSize = val;
       const matched = Array.from(imageSizeSelect.options).some((opt) => opt.value === val);
       imageSizeSelect.value = matched ? val : "__custom__";
-      saveSettingsDebounced52();
+      saveSettingsDebounced53();
     });
   }
   if (useGrokFormatCheckbox) {
     useGrokFormatCheckbox.addEventListener("change", () => {
       getBananaSettings().useGrokFormat = useGrokFormatCheckbox.checked ? "true" : "false";
       updateGrokOptionsVisibility();
-      saveSettingsDebounced52();
+      saveSettingsDebounced53();
     });
   }
   if (grokRefImageParamSelect) {
     grokRefImageParamSelect.addEventListener("change", () => {
       getBananaSettings().grokRefImageParam = grokRefImageParamSelect.value;
-      saveSettingsDebounced52();
+      saveSettingsDebounced53();
     });
   }
   if (grokEditsFormatSelect) {
     grokEditsFormatSelect.addEventListener("change", () => {
       getBananaSettings().grokEditsFormat = grokEditsFormatSelect.value;
-      saveSettingsDebounced52();
+      saveSettingsDebounced53();
     });
   }
   if (grokResponseFormatSelect) {
     grokResponseFormatSelect.addEventListener("change", () => {
       getBananaSettings().grokResponseFormat = grokResponseFormatSelect.value;
-      saveSettingsDebounced52();
+      saveSettingsDebounced53();
     });
   }
   if (grokGenerationsEndpointInput) {
     grokGenerationsEndpointInput.addEventListener("input", () => {
       getBananaSettings().grokGenerationsEndpoint = grokGenerationsEndpointInput.value.trim();
-      saveSettingsDebounced52();
+      saveSettingsDebounced53();
     });
   }
   if (grokEditsEndpointInput) {
     grokEditsEndpointInput.addEventListener("input", () => {
       getBananaSettings().grokEditsEndpoint = grokEditsEndpointInput.value.trim();
-      saveSettingsDebounced52();
+      saveSettingsDebounced53();
     });
   }
   if (editPresetSelect) {
     editPresetSelect.addEventListener("change", () => {
       getBananaSettings().editPresetId = editPresetSelect.value;
-      saveSettingsDebounced52();
+      saveSettingsDebounced53();
       toastr.success(`\u4FEE\u56FE\u9884\u8BBE\u5DF2\u8BBE\u7F6E\u4E3A: "${editPresetSelect.value}"`);
     });
   }
   if (videoPresetSelect) {
     videoPresetSelect.addEventListener("change", () => {
       getBananaSettings().videoPresetId = videoPresetSelect.value;
-      saveSettingsDebounced52();
+      saveSettingsDebounced53();
       toastr.success(`\u89C6\u9891\u9884\u8BBE\u5DF2\u8BBE\u7F6E\u4E3A: "${videoPresetSelect.value}"`);
     });
   }
@@ -97082,7 +100288,7 @@ function initBananaUI(settingsModal) {
         fetchModelsButton2.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i>';
         let baseUrl = apiUrl.replace(/\/$/, "");
         let directModelsUrl = baseUrl + "/models";
-        const client = extension_settings80[extensionName].client;
+        const client = extension_settings82[extensionName].client;
         let response;
         if (client === "jiuguan") {
           let proxyBaseUrl = baseUrl;
@@ -97169,7 +100375,7 @@ function initBananaUI(settingsModal) {
         } else {
           modelSelect2.value = models[0].id;
           getBananaSettings().model = models[0].id;
-          saveSettingsDebounced52();
+          saveSettingsDebounced53();
         }
         if (editModelSelect) {
           if (models.some((m) => m.id === currentEditModel)) {
@@ -97177,7 +100383,7 @@ function initBananaUI(settingsModal) {
           } else {
             editModelSelect.value = models[0].id;
             getBananaSettings().editModel = models[0].id;
-            saveSettingsDebounced52();
+            saveSettingsDebounced53();
           }
         }
         if (videoModelSelect) {
@@ -97186,7 +100392,7 @@ function initBananaUI(settingsModal) {
           } else {
             videoModelSelect.value = models[0].id;
             getBananaSettings().videoModel = models[0].id;
-            saveSettingsDebounced52();
+            saveSettingsDebounced53();
           }
         }
         toastr.success(`\u6210\u529F\u83B7\u53D6 ${models.length} \u4E2A\u6A21\u578B`);
@@ -97274,7 +100480,7 @@ function initBananaUI(settingsModal) {
   initBananaPromptReplace();
 }
 function initBananaPromptReplace() {
-  const getBananaSettings = () => extension_settings80[extensionName].banana;
+  const getBananaSettings = () => extension_settings82[extensionName].banana;
   const presetSelect = document.getElementById("st-chatu8-banana-prompt-replace-id");
   const textarea = document.getElementById("st-chatu8-banana-prompt-replace-text");
   const saveBtn = document.getElementById("st-chatu8-banana-prompt-replace-save");
@@ -97331,7 +100537,7 @@ function initBananaPromptReplace() {
       }
     }
     loadReplacePreset(presetSelect.value);
-    saveSettingsDebounced52();
+    saveSettingsDebounced53();
     toastr.success(`\u5DF2\u52A0\u8F7D\u66FF\u6362\u89C4\u5219: "${presetSelect.value}"`);
   });
   textarea.addEventListener("input", checkUnsaved);
@@ -97344,7 +100550,7 @@ function initBananaPromptReplace() {
     const confirmed = await stylishConfirm(`\u786E\u5B9A\u8981\u8986\u76D6\u5F53\u524D\u66FF\u6362\u89C4\u5219 "${presetId}" \u5417\uFF1F`);
     if (!confirmed) return;
     bananaSettings.prompt_replace[presetId] = { text: textarea.value };
-    saveSettingsDebounced52();
+    saveSettingsDebounced53();
     if (unsavedWarning) unsavedWarning.style.display = "none";
     toastr.success(`\u66FF\u6362\u89C4\u5219 "${presetId}" \u5DF2\u4FDD\u5B58!`);
   });
@@ -97361,7 +100567,7 @@ function initBananaPromptReplace() {
     bananaSettings.prompt_replace[newName] = { text: textarea.value };
     bananaSettings.prompt_replace_id = newName;
     populateReplaceDropdown();
-    saveSettingsDebounced52();
+    saveSettingsDebounced53();
     if (unsavedWarning) unsavedWarning.style.display = "none";
     toastr.success(`\u66FF\u6362\u89C4\u5219 "${newName}" \u5DF2\u4FDD\u5B58!`);
   });
@@ -97376,7 +100582,7 @@ function initBananaPromptReplace() {
     bananaSettings.prompt_replace_id = newName;
     populateReplaceDropdown();
     loadReplacePreset(newName);
-    saveSettingsDebounced52();
+    saveSettingsDebounced53();
     if (unsavedWarning) unsavedWarning.style.display = "none";
     toastr.success(`\u7A7A\u66FF\u6362\u89C4\u5219 "${newName}" \u5DF2\u521B\u5EFA!`);
   });
@@ -97400,7 +100606,7 @@ function initBananaPromptReplace() {
     delete bananaSettings.prompt_replace[currentName];
     bananaSettings.prompt_replace_id = newName;
     populateReplaceDropdown();
-    saveSettingsDebounced52();
+    saveSettingsDebounced53();
     toastr.success(`\u66FF\u6362\u89C4\u5219\u5DF2\u91CD\u547D\u540D\u4E3A "${newName}"`);
   });
   deleteBtn.addEventListener("click", async () => {
@@ -97415,7 +100621,7 @@ function initBananaPromptReplace() {
     bananaSettings.prompt_replace_id = "\u9ED8\u8BA4";
     populateReplaceDropdown();
     loadReplacePreset("\u9ED8\u8BA4");
-    saveSettingsDebounced52();
+    saveSettingsDebounced53();
     toastr.success(`\u66FF\u6362\u89C4\u5219 "${presetId}" \u5DF2\u5220\u9664\u3002`);
   });
   exportBtn.addEventListener("click", () => {
@@ -97459,7 +100665,7 @@ function initBananaPromptReplace() {
             }
           }
           populateReplaceDropdown();
-          saveSettingsDebounced52();
+          saveSettingsDebounced53();
           toastr.success(`\u6210\u529F\u5BFC\u5165 ${Object.keys(importedData).length} \u4E2A\u66FF\u6362\u89C4\u5219\uFF0C\u5176\u4E2D ${newCount} \u4E2A\u662F\u5168\u65B0\u7684\u3002`);
         } catch (err) {
           toastr.error("\u5BFC\u5165\u5931\u8D25\uFF0C\u8BF7\u786E\u4FDD\u6587\u4EF6\u662F\u6B63\u786E\u7684 JSON \u683C\u5F0F\u3002");
@@ -97646,7 +100852,7 @@ function showInheritWorkflowSelectModal(candidateNames, currentName) {
   });
 }
 async function inheritRunningHubWork(targetTextareaId = "runninghub_worker", targetWorkeridKey = "runninghub_workerid", targetWorkerKey = "runninghub_worker") {
-  const settings3 = extension_settings81[extensionName];
+  const settings3 = extension_settings83[extensionName];
   const el = document.getElementById(targetTextareaId);
   if (!el) return;
   let currentWf;
@@ -97715,7 +100921,7 @@ async function inheritRunningHubWork(targetTextareaId = "runninghub_worker", tar
       settings3.runninghub_workers[currentName] = newJsonStr;
     }
     settings3[targetWorkerKey] = newJsonStr;
-    saveSettingsDebounced53();
+    saveSettingsDebounced54();
     let tip = `\u5DF2\u4ECE\u7236\u5DE5\u4F5C\u6D41\u3010${selectedParentName}\u3011\u6210\u529F\u7EE7\u627F ${updatedNodes.size} \u4E2A\u8282\u70B9\u7684 ${updatedCount} \u5904\u5360\u4F4D\u7B26\u4FEE\u6539\uFF01`;
     if (skippedTypeMismatchNodes.size > 0) {
       tip += ` (\u5DF2\u5B89\u5168\u8DF3\u8FC7 ${skippedTypeMismatchNodes.size} \u4E2A\u7C7B\u578B\u4E0D\u5339\u914D\u7684\u8282\u70B9)`;
@@ -97869,7 +101075,7 @@ function renderRunningHubNodeProperties(panel, node, workflow, onUpdate) {
   }
 }
 async function visualizeRunningHubWorkflow(targetTextareaId = "runninghub_worker", targetWorkeridKey = "runninghub_workerid", targetWorkerKey = "runninghub_worker") {
-  const settings3 = extension_settings81[extensionName];
+  const settings3 = extension_settings83[extensionName];
   const workerEl = document.getElementById(targetTextareaId);
   const rawJson = (workerEl ? workerEl.value : settings3[targetWorkerKey]) || settings3.runninghub_workers?.[settings3[targetWorkeridKey]] || "";
   let workflow;
@@ -98198,13 +101404,13 @@ async function visualizeRunningHubWorkflow(targetTextareaId = "runninghub_worker
           settings3.runninghub_workers[name] = workflowJson;
           settings3[targetWorkeridKey] = name;
           settings3[targetWorkerKey] = workflowJson;
-          saveSettingsDebounced53();
+          saveSettingsDebounced54();
           toastr.success(`\u5DE5\u4F5C\u6D41\u5DF2\u4FDD\u5B58\u4E3A "${name}"`);
         }
       } else {
         settings3.runninghub_workers[presetName] = workflowJson;
         settings3[targetWorkerKey] = workflowJson;
-        saveSettingsDebounced53();
+        saveSettingsDebounced54();
         toastr.success(`\u5DE5\u4F5C\u6D41 "${presetName}" \u5DF2\u4FDD\u5B58\uFF01`);
       }
     } catch (e) {
@@ -98273,7 +101479,7 @@ async function uploadRunningHubMedia(file, type, index, apiKey) {
       console.warn("[RunningHubUI] \u56FE\u7247\u9884\u5904\u7406\u5931\u8D25\uFF0C\u4F7F\u7528\u539F\u59CB\u6587\u4EF6:", procErr);
     }
   }
-  const settings3 = extension_settings82[extensionName] || {};
+  const settings3 = extension_settings84[extensionName] || {};
   if (!settings3.runninghub_upload_cache) {
     settings3.runninghub_upload_cache = {};
   }
@@ -98305,7 +101511,7 @@ async function uploadRunningHubMedia(file, type, index, apiKey) {
       fileName,
       timestamp: now
     };
-    saveSettingsDebounced54();
+    saveSettingsDebounced55();
     if (index !== void 0 && sessionUploadedMedia[type]) {
       sessionUploadedMedia[type][index] = fileName;
     }
@@ -98315,7 +101521,7 @@ async function uploadRunningHubMedia(file, type, index, apiKey) {
   }
 }
 function openRunningHubSelectOptionsEditor({ title, settingKey, optionsKey, defaultOptions = [], selectEl }) {
-  const settings3 = extension_settings82[extensionName] || {};
+  const settings3 = extension_settings84[extensionName] || {};
   let currentOptions = Array.isArray(settings3[optionsKey]) ? [...settings3[optionsKey]] : [...defaultOptions];
   const currentVal = settings3[settingKey] || (selectEl ? selectEl.value : "");
   if (currentVal && !currentOptions.includes(currentVal)) {
@@ -98508,14 +101714,14 @@ function openRunningHubSelectOptionsEditor({ title, settingKey, optionsKey, defa
         settings3[settingKey] = "";
       }
     }
-    saveSettingsDebounced54();
+    saveSettingsDebounced55();
     if (window.toastr) toastr.success("\u5DF2\u4FDD\u5B58\u9009\u9879\u5217\u8868");
     $modal2.remove();
   });
   $modal2.find(".rh-modal-close").on("click", () => $modal2.remove());
 }
 function initRunningHubUI(settingsModal) {
-  const settings3 = extension_settings82[extensionName];
+  const settings3 = extension_settings84[extensionName];
   if (!settings3.runninghub_uploadedMedia) {
     settings3.runninghub_uploadedMedia = { img: {}, aud: {} };
   }
@@ -98542,7 +101748,7 @@ function initRunningHubUI(settingsModal) {
       else delete sessionUploadedMedia.imgFiles[idxA];
       if (fileA !== void 0) sessionUploadedMedia.imgFiles[idxB] = fileA;
       else delete sessionUploadedMedia.imgFiles[idxB];
-      saveSettingsDebounced54();
+      saveSettingsDebounced55();
       renderRunningHubImageCards();
       toastr.success(`\u5DF2\u6210\u529F\u4EA4\u6362 <Picture ${idxA}> \u4E0E <Picture ${idxB}> \u7684\u4F4D\u7F6E\u4E0E\u914D\u7F6E\uFF01`);
     } else if (type === "aud") {
@@ -98565,7 +101771,7 @@ function initRunningHubUI(settingsModal) {
       else delete sessionUploadedMedia.audFiles[idxA];
       if (fileA !== void 0) sessionUploadedMedia.audFiles[idxB] = fileA;
       else delete sessionUploadedMedia.audFiles[idxB];
-      saveSettingsDebounced54();
+      saveSettingsDebounced55();
       renderRunningHubAudioCards();
       toastr.success(`\u5DF2\u6210\u529F\u4EA4\u6362 <Audio ${idxA}> \u4E0E <Audio ${idxB}> \u7684\u4F4D\u7F6E\u4E0E\u914D\u7F6E\uFF01`);
     }
@@ -98658,7 +101864,7 @@ function initRunningHubUI(settingsModal) {
       $(`#runninghub_img_ctrl_${i}`).on("change", (e) => {
         const val = e.target.value;
         settings3[`runninghub_img_ctrl_${i}`] = val;
-        saveSettingsDebounced54();
+        saveSettingsDebounced55();
         const hasMedia = Boolean(sessionUploadedMedia.img?.[i] || sessionUploadedMedia.imgFiles?.[i]);
         const $overlay = $(`#runninghub_img_mute_overlay_${i}`);
         const $img = $(`#runninghub_preview_img_${i}`);
@@ -98672,7 +101878,7 @@ function initRunningHubUI(settingsModal) {
       });
       $(`#runninghub_img_desc_${i}`).on("input", (e) => {
         settings3[`runninghub_img_desc_${i}`] = e.target.value;
-        saveSettingsDebounced54();
+        saveSettingsDebounced55();
       });
       $(`#runninghub_upload_btn_img_${i}`).on("click", () => {
         $(`#runninghub_file_img_${i}`).click();
@@ -98717,7 +101923,7 @@ function initRunningHubUI(settingsModal) {
                 $(`#runninghub_img_desc_${i}`).val(newDesc);
                 settings3[`runninghub_img_desc_${i}`] = newDesc;
               }
-              saveSettingsDebounced54();
+              saveSettingsDebounced55();
               if (window.toastr) toastr.success(`\u56FE\u7247 ${i} \u5DF2\u4ECE\u89C6\u9891\u8D44\u4EA7\u8F7D\u5165\uFF01`);
             } catch (err) {
               if (stat) {
@@ -98870,7 +102076,7 @@ function initRunningHubUI(settingsModal) {
       $(`#runninghub_aud_ctrl_${i}`).on("change", (e) => {
         const val = e.target.value;
         settings3[`runninghub_aud_ctrl_${i}`] = val;
-        saveSettingsDebounced54();
+        saveSettingsDebounced55();
         const hasMedia = Boolean(sessionUploadedMedia.aud?.[i] || sessionUploadedMedia.audFiles?.[i]);
         const $overlay = $(`#runninghub_aud_mute_overlay_${i}`);
         const $aud = $(`#runninghub_preview_aud_${i}`);
@@ -98884,7 +102090,7 @@ function initRunningHubUI(settingsModal) {
       });
       $(`#runninghub_aud_desc_${i}`).on("input", (e) => {
         settings3[`runninghub_aud_desc_${i}`] = e.target.value;
-        saveSettingsDebounced54();
+        saveSettingsDebounced55();
       });
       $(`#runninghub_upload_btn_aud_${i}`).on("click", () => {
         $(`#runninghub_file_aud_${i}`).click();
@@ -98929,7 +102135,7 @@ function initRunningHubUI(settingsModal) {
                 $(`#runninghub_aud_desc_${i}`).val(newDesc);
                 settings3[`runninghub_aud_desc_${i}`] = newDesc;
               }
-              saveSettingsDebounced54();
+              saveSettingsDebounced55();
               if (window.toastr) toastr.success(`\u97F3\u9891 ${i} \u5DF2\u4ECE\u89C6\u9891\u8D44\u4EA7\u8F7D\u5165\uFF01`);
             } catch (err) {
               if (stat) {
@@ -99083,7 +102289,7 @@ function initRunningHubUI(settingsModal) {
         const boundWfId = settings3.runninghub_workflow_ids?.[selected] || "";
         if (wfInputEl) wfInputEl.value = boundWfId;
         settings3[cat.workflowIdKey] = boundWfId;
-        saveSettingsDebounced54();
+        saveSettingsDebounced55();
       });
     }
     if (textareaEl) {
@@ -99092,7 +102298,7 @@ function initRunningHubUI(settingsModal) {
         if (currentId) {
           settings3.runninghub_workers[currentId] = textareaEl.value;
           settings3[cat.workerKey] = textareaEl.value;
-          saveSettingsDebounced54();
+          saveSettingsDebounced55();
         }
       });
     }
@@ -99104,7 +102310,7 @@ function initRunningHubUI(settingsModal) {
           if (!settings3.runninghub_workflow_ids) settings3.runninghub_workflow_ids = {};
           settings3.runninghub_workflow_ids[currentId] = val;
           settings3[cat.workflowIdKey] = val;
-          saveSettingsDebounced54();
+          saveSettingsDebounced55();
         }
       });
     }
@@ -99123,7 +102329,7 @@ function initRunningHubUI(settingsModal) {
         settings3[cat.workerKey] = settings3.runninghub_workers[trimmed];
         settings3[cat.workflowIdKey] = settings3.runninghub_workflow_ids[trimmed];
         refreshAllWorkerSelects();
-        saveSettingsDebounced54();
+        saveSettingsDebounced55();
         toastr.success(`\u5DF2\u521B\u5EFA\u5DE5\u4F5C\u6D41\u9884\u8BBE "${trimmed}"`);
       }
     });
@@ -99135,7 +102341,7 @@ function initRunningHubUI(settingsModal) {
         if (!settings3.runninghub_workflow_ids) settings3.runninghub_workflow_ids = {};
         settings3.runninghub_workflow_ids[currentId] = wfInputEl?.value?.trim() || "";
         settings3[cat.workflowIdKey] = wfInputEl?.value?.trim() || "";
-        saveSettingsDebounced54();
+        saveSettingsDebounced55();
         toastr.success(`\u3010${cat.name}\u3011\u9884\u8BBE "${currentId}" \u53CA\u7ED1\u5B9A\u7684\u5DE5\u4F5C\u6D41 ID \u5DF2\u4FDD\u5B58`);
       }
     });
@@ -99150,7 +102356,7 @@ function initRunningHubUI(settingsModal) {
         settings3[cat.workerKey] = settings3.runninghub_workers[trimmed];
         settings3[cat.workflowIdKey] = settings3.runninghub_workflow_ids[trimmed];
         refreshAllWorkerSelects();
-        saveSettingsDebounced54();
+        saveSettingsDebounced55();
         toastr.success(`\u5DF2\u53E6\u5B58\u4E3A "${trimmed}"`);
       }
     });
@@ -99171,7 +102377,7 @@ function initRunningHubUI(settingsModal) {
           }
         });
         refreshAllWorkerSelects();
-        saveSettingsDebounced54();
+        saveSettingsDebounced55();
         toastr.success(`\u5DF2\u91CD\u547D\u540D\u4E3A "${trimmed}"`);
       }
     });
@@ -99230,7 +102436,7 @@ function initRunningHubUI(settingsModal) {
                 settings3[cat.workeridKey] = name;
                 settings3[cat.workerKey] = workflowData;
                 refreshAllWorkerSelects();
-                saveSettingsDebounced54();
+                saveSettingsDebounced55();
                 toastr.success(`\u5DE5\u4F5C\u6D41\u9884\u8BBE\u3010${name}\u3011\u5BFC\u5165\u6210\u529F\uFF01`);
               }
               return;
@@ -99245,7 +102451,7 @@ function initRunningHubUI(settingsModal) {
                 }
               }
               refreshAllWorkerSelects();
-              saveSettingsDebounced54();
+              saveSettingsDebounced55();
               toastr.success("\u5DE5\u4F5C\u6D41\u914D\u7F6E\u5305\u5BFC\u5165\u6210\u529F\uFF01");
               return;
             }
@@ -99258,7 +102464,7 @@ function initRunningHubUI(settingsModal) {
               settings3[cat.workeridKey] = name;
               settings3[cat.workerKey] = settings3.runninghub_workers[name];
               refreshAllWorkerSelects();
-              saveSettingsDebounced54();
+              saveSettingsDebounced55();
               toastr.success(`\u5DE5\u4F5C\u6D41\u9884\u8BBE\u3010${name}\u3011\u5BFC\u5165\u6210\u529F\uFF01`);
               return;
             }
@@ -99267,7 +102473,7 @@ function initRunningHubUI(settingsModal) {
                 settings3.runninghub_workers[k] = typeof imported[k] === "string" ? imported[k] : JSON.stringify(imported[k], null, 2);
               }
               refreshAllWorkerSelects();
-              saveSettingsDebounced54();
+              saveSettingsDebounced55();
               toastr.success("\u5DE5\u4F5C\u6D41\u9884\u8BBE\u5B57\u5178\u5BFC\u5165\u6210\u529F\uFF01");
               return;
             }
@@ -99298,7 +102504,7 @@ function initRunningHubUI(settingsModal) {
           }
         });
         refreshAllWorkerSelects();
-        saveSettingsDebounced54();
+        saveSettingsDebounced55();
         toastr.success(`\u5DF2\u5220\u9664\u9884\u8BBE "${current}"`);
       }
     });
@@ -99410,7 +102616,7 @@ function initRunningHubUI(settingsModal) {
     }
     $(selectEl).off("change.rh_other").on("change.rh_other", (e) => {
       settings3[cfg.id] = e.target.value;
-      saveSettingsDebounced54();
+      saveSettingsDebounced55();
     });
     $(cfg.editBtnId).off("click.rh_edit").on("click.rh_edit", () => {
       openRunningHubSelectOptionsEditor({
@@ -99435,7 +102641,7 @@ function initRunningHubUI(settingsModal) {
       el.value = settings3[id] !== void 0 ? settings3[id] : defVal;
       $(el).off("input change.rh_gen").on("input change.rh_gen", (e) => {
         settings3[id] = e.target.value;
-        saveSettingsDebounced54();
+        saveSettingsDebounced55();
       });
     }
   });
@@ -99456,7 +102662,7 @@ function initRunningHubUI(settingsModal) {
         if (wEl) wEl.value = w;
         if (hEl) hEl.value = h;
       }
-      saveSettingsDebounced54();
+      saveSettingsDebounced55();
     });
   }
   const videoParamKeys = [
@@ -99473,7 +102679,7 @@ function initRunningHubUI(settingsModal) {
       el.value = settings3[id] !== void 0 ? settings3[id] : defVal;
       $(el).off("input change.rh_vid").on("input change.rh_vid", (e) => {
         settings3[id] = e.target.value;
-        saveSettingsDebounced54();
+        saveSettingsDebounced55();
       });
     }
   });
@@ -99482,7 +102688,7 @@ function initRunningHubUI(settingsModal) {
     apiKeyEl.value = settings3.runninghub_apiKey || "";
     $(apiKeyEl).off("input change.rh_api").on("input change.rh_api", (e) => {
       settings3.runninghub_apiKey = e.target.value;
-      saveSettingsDebounced54();
+      saveSettingsDebounced55();
       invalidateBalanceCache();
       renderRunningHubKeyConsumptionSummary();
     });
@@ -99504,12 +102710,12 @@ function initRunningHubUI(settingsModal) {
     if (!validTypes.includes(curType)) {
       curType = "default";
       settings3.runninghub_instance_type = "default";
-      saveSettingsDebounced54();
+      saveSettingsDebounced55();
     }
     instanceTypeEl.value = curType;
     $(instanceTypeEl).off("change.rh_inst").on("change.rh_inst", (e) => {
       settings3.runninghub_instance_type = e.target.value;
-      saveSettingsDebounced54();
+      saveSettingsDebounced55();
     });
   }
   const retainSecEl = document.getElementById("runninghub_retain_seconds");
@@ -99517,7 +102723,7 @@ function initRunningHubUI(settingsModal) {
     retainSecEl.value = settings3.runninghub_retain_seconds ?? "";
     $(retainSecEl).off("input change.rh_retain").on("input change.rh_retain", (e) => {
       settings3.runninghub_retain_seconds = e.target.value;
-      saveSettingsDebounced54();
+      saveSettingsDebounced55();
     });
   }
   function renderRunningHubKeyConsumptionSummary() {
@@ -99801,7 +103007,7 @@ function initRunningHubUI(settingsModal) {
     testDemandEl.value = settings3.runninghub_video_test_demand || "";
     $(testDemandEl).off("input change.rh_demand").on("input change.rh_demand", (e) => {
       settings3.runninghub_video_test_demand = e.target.value;
-      saveSettingsDebounced54();
+      saveSettingsDebounced55();
     });
   }
   const testPromptEl = document.getElementById("runninghub_video_test_prompt");
@@ -99809,7 +103015,7 @@ function initRunningHubUI(settingsModal) {
     testPromptEl.value = settings3.runninghub_video_test_prompt || "";
     $(testPromptEl).off("input change.rh_test").on("input change.rh_test", (e) => {
       settings3.runninghub_video_test_prompt = e.target.value;
-      saveSettingsDebounced54();
+      saveSettingsDebounced55();
     });
   }
   let currentTestAbortController = null;
@@ -100318,7 +103524,7 @@ ${imgName}` : `
         $(promptEl).trigger("input");
       }
       settings3.runninghub_video_test_prompt = finalPrompt;
-      saveSettingsDebounced54();
+      saveSettingsDebounced55();
       toastr.success("\u{1F3AC} \u56FE\u751F\u89C6\u9891\u63D0\u793A\u8BCD\u751F\u6210\u6210\u529F\u5E76\u5DF2\u586B\u5165\u6D4B\u8BD5\u6846\uFF01");
     } catch (err) {
       console.error("[RunningHubVideoTest] \u56FE\u751F\u89C6\u9891\u63D0\u793A\u8BCD\u751F\u6210\u5931\u8D25:", err);
@@ -100461,7 +103667,7 @@ ${audioDescLines}
         $(promptEl).trigger("input");
       }
       settings3.runninghub_video_test_prompt = finalPrompt;
-      saveSettingsDebounced54();
+      saveSettingsDebounced55();
       toastr.success("\u{1F3AC} \u89C6\u6750\u51C6\u5907\u63D0\u793A\u8BCD\u751F\u6210\u6210\u529F\u5E76\u5DF2\u586B\u5165\u6D4B\u8BD5\u6846\uFF01");
     } catch (err) {
       console.error("[RunningHubVideoTest] \u53C2\u8003\u751F\u89C6\u9891\u63D0\u793A\u8BCD\u751F\u6210\u5931\u8D25:", err);
@@ -100499,7 +103705,7 @@ function escapeHtml7(str) {
   return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;");
 }
 async function uploadComfyUIImageDirect(imageBlob, fileName) {
-  const settings3 = extension_settings83[extensionName];
+  const settings3 = extension_settings85[extensionName];
   const url = (settings3?.comfyuiUrl || "http://localhost:8188").trim();
   if (!url) {
     throw new Error("\u8BF7\u5148\u5728 ComfyUI \u8BBE\u7F6E\u4E2D\u914D\u7F6E API \u5730\u5740");
@@ -100530,7 +103736,7 @@ async function uploadComfyUIImageDirect(imageBlob, fileName) {
   return result.name;
 }
 function initComfyUIVideoUI() {
-  const settings3 = extension_settings83[extensionName];
+  const settings3 = extension_settings85[extensionName];
   if (!settings3) return;
   if (!settings3.comfyui_video_workers) {
     settings3.comfyui_video_workers = { ...defaultSettings.comfyui_video_workers };
@@ -100594,7 +103800,7 @@ function initComfyUIVideoUI() {
         const jsonStr = settings3.comfyui_video_workers[selected] || "";
         settings3[cat.workerKey] = jsonStr;
         if (textareaEl) textareaEl.value = jsonStr;
-        saveSettingsDebounced55();
+        saveSettingsDebounced56();
       });
     }
     if (textareaEl) {
@@ -100603,7 +103809,7 @@ function initComfyUIVideoUI() {
         if (currentId) {
           settings3.comfyui_video_workers[currentId] = textareaEl.value;
           settings3[cat.workerKey] = textareaEl.value;
-          saveSettingsDebounced55();
+          saveSettingsDebounced56();
         }
       });
     }
@@ -100619,7 +103825,7 @@ function initComfyUIVideoUI() {
         settings3[cat.workeridKey] = trimmed;
         settings3[cat.workerKey] = settings3.comfyui_video_workers[trimmed];
         refreshAllWorkerSelects();
-        saveSettingsDebounced55();
+        saveSettingsDebounced56();
         toastr.success(`\u5DF2\u521B\u5EFA\u5DE5\u4F5C\u6D41\u9884\u8BBE "${trimmed}"`);
       }
     });
@@ -100628,7 +103834,7 @@ function initComfyUIVideoUI() {
       if (currentId) {
         settings3.comfyui_video_workers[currentId] = textareaEl?.value || "";
         settings3[cat.workerKey] = textareaEl?.value || "";
-        saveSettingsDebounced55();
+        saveSettingsDebounced56();
         toastr.success(`\u3010${cat.name}\u3011\u9884\u8BBE "${currentId}" \u5DF2\u4FDD\u5B58`);
       }
     });
@@ -100644,7 +103850,7 @@ function initComfyUIVideoUI() {
         settings3[cat.workeridKey] = trimmed;
         settings3[cat.workerKey] = settings3.comfyui_video_workers[trimmed];
         refreshAllWorkerSelects();
-        saveSettingsDebounced55();
+        saveSettingsDebounced56();
         toastr.success(`\u5DF2\u53E6\u5B58\u4E3A\u5DE5\u4F5C\u6D41\u9884\u8BBE "${trimmed}"`);
       }
     });
@@ -100667,7 +103873,7 @@ function initComfyUIVideoUI() {
           }
         });
         refreshAllWorkerSelects();
-        saveSettingsDebounced55();
+        saveSettingsDebounced56();
         toastr.success(`\u5DF2\u91CD\u547D\u540D\u4E3A "${trimmed}"`);
       }
     });
@@ -100711,7 +103917,7 @@ function initComfyUIVideoUI() {
             if (confirm(`\u5373\u5C06\u5BFC\u5165\u5168\u90E8 ${count} \u4E2A\u5DE5\u4F5C\u6D41\u9884\u8BBE\uFF0C\u662F\u5426\u5408\u5E76\uFF1F`)) {
               Object.assign(settings3.comfyui_video_workers, parsed.workers);
               refreshAllWorkerSelects();
-              saveSettingsDebounced55();
+              saveSettingsDebounced56();
               toastr.success(`\u6210\u529F\u5BFC\u5165 ${count} \u4E2A\u5DE5\u4F5C\u6D41\u9884\u8BBE`);
             }
           } else {
@@ -100723,7 +103929,7 @@ function initComfyUIVideoUI() {
               settings3[cat.workeridKey] = trimmed;
               settings3[cat.workerKey] = text;
               refreshAllWorkerSelects();
-              saveSettingsDebounced55();
+              saveSettingsDebounced56();
               toastr.success(`\u5DF2\u5BFC\u5165\u5DE5\u4F5C\u6D41\u9884\u8BBE "${trimmed}"`);
             }
           }
@@ -100751,7 +103957,7 @@ function initComfyUIVideoUI() {
           }
         });
         refreshAllWorkerSelects();
-        saveSettingsDebounced55();
+        saveSettingsDebounced56();
         toastr.success(`\u5DF2\u5220\u9664\u9884\u8BBE "${currentId}"`);
       }
     });
@@ -100776,7 +103982,7 @@ function initComfyUIVideoUI() {
       el.value = settings3[id] !== void 0 ? settings3[id] : defVal;
       $(el).off("input change.comfy_vid").on("input change.comfy_vid", (e) => {
         settings3[id] = e.target.value;
-        saveSettingsDebounced55();
+        saveSettingsDebounced56();
       });
     }
   });
@@ -100811,7 +104017,7 @@ function initComfyUIVideoUI() {
       else delete sessionUploadedMedia2.imgFiles[idxA];
       if (fileA !== void 0) sessionUploadedMedia2.imgFiles[idxB] = fileA;
       else delete sessionUploadedMedia2.imgFiles[idxB];
-      saveSettingsDebounced55();
+      saveSettingsDebounced56();
       renderComfyUIImageCards();
       toastr.success(`\u5DF2\u6210\u529F\u4EA4\u6362 <Picture ${idxA}> \u4E0E <Picture ${idxB}> \u7684\u4F4D\u7F6E\u4E0E\u914D\u7F6E\uFF01`);
     } else if (type === "aud") {
@@ -100842,7 +104048,7 @@ function initComfyUIVideoUI() {
       else delete sessionUploadedMedia2.audFiles[idxA];
       if (fileA !== void 0) sessionUploadedMedia2.audFiles[idxB] = fileA;
       else delete sessionUploadedMedia2.audFiles[idxB];
-      saveSettingsDebounced55();
+      saveSettingsDebounced56();
       renderComfyUIAudioCards();
       toastr.success(`\u5DF2\u6210\u529F\u4EA4\u6362 <Audio ${idxA}> \u4E0E <Audio ${idxB}> \u7684\u4F4D\u7F6E\u4E0E\u914D\u7F6E\uFF01`);
     }
@@ -100931,7 +104137,7 @@ function initComfyUIVideoUI() {
       $(`#${ctrlKey}`).on("change", (e) => {
         const val = e.target.value;
         settings3[ctrlKey] = val;
-        saveSettingsDebounced55();
+        saveSettingsDebounced56();
         const hasMedia = Boolean(settings3.runninghub_uploadedMedia?.img?.[i] || sessionUploadedMedia2.imgFiles?.[i]);
         const $overlay = $(`#comfyui_img_mute_overlay_${i}`);
         const $img = $(`#comfyui_preview_img_${i}`);
@@ -100945,7 +104151,7 @@ function initComfyUIVideoUI() {
       });
       $(`#${descKey}`).on("input", (e) => {
         settings3[descKey] = e.target.value;
-        saveSettingsDebounced55();
+        saveSettingsDebounced56();
       });
       $(`#comfyui_img_upload_btn_${i}`).on("click", () => {
         $(`#comfyui_img_file_${i}`).click();
@@ -100985,7 +104191,7 @@ function initComfyUIVideoUI() {
                 $(`#${descKey}`).val(newDesc);
                 settings3[descKey] = newDesc;
               }
-              saveSettingsDebounced55();
+              saveSettingsDebounced56();
               toastr.success(`\u56FE\u7247 ${i} \u5DF2\u4ECE\u89C6\u9891\u8D44\u4EA7\u8F7D\u5165: ${serverFileName}`);
             } catch (err) {
               alert("\u4ECE\u89C6\u9891\u8D44\u4EA7\u8F7D\u5165\u5931\u8D25: " + err.message);
@@ -101019,7 +104225,7 @@ function initComfyUIVideoUI() {
           sessionUploadedMedia2.img[i] = serverFileName;
           $(`#comfyui_img_status_${i}`).html(`<i class="fa-solid fa-check-circle"></i> \u5DF2\u4E0A\u4F20: ${serverFileName}`).css("color", "#4caf50");
           $(`#comfyui_img_clear_btn_${i}`).show();
-          saveSettingsDebounced55();
+          saveSettingsDebounced56();
           toastr.success(`\u56FE\u7247 ${i} \u4E0A\u4F20\u6210\u529F: ${serverFileName}`);
         } catch (err) {
           alert("\u4E0A\u4F20\u5931\u8D25: " + err.message);
@@ -101038,7 +104244,7 @@ function initComfyUIVideoUI() {
         $(`#comfyui_img_mute_overlay_${i}`).hide();
         $(`#comfyui_img_status_${i}`).text("\u672A\u6307\u5B9A\u672C\u5730\u56FE\u7247\uFF08\u81EA\u52A8\u4F7F\u7528\u9ED8\u8BA4\u6216\u63D0\u793A\u8BCD\u89C6\u6750\uFF09").css("color", "var(--st-chatu8-text-secondary, #888)");
         $(`#comfyui_img_clear_btn_${i}`).hide();
-        saveSettingsDebounced55();
+        saveSettingsDebounced56();
         toastr.info(`\u5DF2\u6E05\u9664\u56FE\u7247 ${i}`);
       });
     }
@@ -101128,7 +104334,7 @@ function initComfyUIVideoUI() {
       $(`#${ctrlKey}`).on("change", (e) => {
         const val = e.target.value;
         settings3[ctrlKey] = val;
-        saveSettingsDebounced55();
+        saveSettingsDebounced56();
         const hasMedia = Boolean(settings3.runninghub_uploadedMedia?.aud?.[i] || sessionUploadedMedia2.audFiles?.[i]);
         const $overlay = $(`#comfyui_aud_mute_overlay_${i}`);
         const $aud = $(`#comfyui_preview_aud_${i}`);
@@ -101142,7 +104348,7 @@ function initComfyUIVideoUI() {
       });
       $(`#${descKey}`).on("input", (e) => {
         settings3[descKey] = e.target.value;
-        saveSettingsDebounced55();
+        saveSettingsDebounced56();
       });
       $(`#comfyui_aud_upload_btn_${i}`).on("click", () => {
         $(`#comfyui_aud_file_${i}`).click();
@@ -101182,7 +104388,7 @@ function initComfyUIVideoUI() {
                 $(`#${descKey}`).val(newDesc);
                 settings3[descKey] = newDesc;
               }
-              saveSettingsDebounced55();
+              saveSettingsDebounced56();
               toastr.success(`\u97F3\u9891 ${i} \u5DF2\u4ECE\u89C6\u9891\u8D44\u4EA7\u8F7D\u5165: ${serverFileName}`);
             } catch (err) {
               alert("\u97F3\u9891\u8F7D\u5165\u5931\u8D25: " + err.message);
@@ -101216,7 +104422,7 @@ function initComfyUIVideoUI() {
           sessionUploadedMedia2.aud[i] = serverFileName;
           $(`#comfyui_aud_status_${i}`).html(`<i class="fa-solid fa-check-circle"></i> \u5DF2\u4E0A\u4F20: ${serverFileName}`).css("color", "#4caf50");
           $(`#comfyui_aud_clear_btn_${i}`).show();
-          saveSettingsDebounced55();
+          saveSettingsDebounced56();
           toastr.success(`\u97F3\u9891 ${i} \u4E0A\u4F20\u6210\u529F: ${serverFileName}`);
         } catch (err) {
           alert("\u97F3\u9891\u4E0A\u4F20\u5931\u8D25: " + err.message);
@@ -101235,7 +104441,7 @@ function initComfyUIVideoUI() {
         $(`#comfyui_aud_mute_overlay_${i}`).hide();
         $(`#comfyui_aud_status_${i}`).text("\u672A\u6307\u5B9A\u672C\u5730\u97F3\u9891\uFF08\u81EA\u52A8\u4F7F\u7528\u9ED8\u8BA4\u6216\u63D0\u793A\u8BCD\u89C6\u6750\uFF09").css("color", "var(--st-chatu8-text-secondary, #888)");
         $(`#comfyui_aud_clear_btn_${i}`).hide();
-        saveSettingsDebounced55();
+        saveSettingsDebounced56();
         toastr.info(`\u5DF2\u6E05\u9664\u97F3\u9891 ${i}`);
       });
     }
@@ -101246,7 +104452,7 @@ function initComfyUIVideoUI() {
     testDemandEl.value = settings3.comfyui_video_test_demand || "";
     $(testDemandEl).off("input change.comfy_demand").on("input change.comfy_demand", (e) => {
       settings3.comfyui_video_test_demand = e.target.value;
-      saveSettingsDebounced55();
+      saveSettingsDebounced56();
     });
   }
   const testPromptEl = document.getElementById("comfyui_video_test_prompt");
@@ -101254,7 +104460,7 @@ function initComfyUIVideoUI() {
     testPromptEl.value = settings3.comfyui_video_test_prompt || "";
     $(testPromptEl).off("input change.comfy_test").on("input change.comfy_test", (e) => {
       settings3.comfyui_video_test_prompt = e.target.value;
-      saveSettingsDebounced55();
+      saveSettingsDebounced56();
     });
   }
   let currentTestAbortController = null;
@@ -101447,7 +104653,7 @@ function initComfyUIVideoUI() {
       if (currentTestAbortController) {
         currentTestAbortController.abort();
       }
-      const settings4 = extension_settings83[extensionName];
+      const settings4 = extension_settings85[extensionName];
       const url = (settings4?.comfyuiUrl || "http://localhost:8188").trim();
       if (url) {
         try {
@@ -101765,7 +104971,7 @@ ${imgName}` : `
         $(promptEl).trigger("input");
       }
       settings3.comfyui_video_test_prompt = finalPrompt;
-      saveSettingsDebounced55();
+      saveSettingsDebounced56();
       toastr.success("\u{1F3AC} \u56FE\u751F\u89C6\u9891\u63D0\u793A\u8BCD\u751F\u6210\u6210\u529F\u5E76\u5DF2\u586B\u5165\u6D4B\u8BD5\u6846\uFF01");
     } catch (err) {
       console.error("[ComfyUIVideoTest] \u56FE\u751F\u89C6\u9891\u63D0\u793A\u8BCD\u751F\u6210\u5931\u8D25:", err);
@@ -101908,7 +105114,7 @@ ${audioDescLines}
         $(promptEl).trigger("input");
       }
       settings3.comfyui_video_test_prompt = finalPrompt;
-      saveSettingsDebounced55();
+      saveSettingsDebounced56();
       toastr.success("\u{1F3AC} \u89C6\u6750\u51C6\u5907\u63D0\u793A\u8BCD\u751F\u6210\u6210\u529F\u5E76\u5DF2\u586B\u5165\u6D4B\u8BD5\u6846\uFF01");
     } catch (err) {
       console.error("[ComfyUIVideoTest] \u53C2\u8003\u751F\u89C6\u9891\u63D0\u793A\u8BCD\u751F\u6210\u5931\u8D25:", err);
@@ -104772,7 +107978,7 @@ function updateImg2ImgUI() {
     $name.text("");
     $badge.text("\u7EAF\u6587\u751F\u56FE").css({ background: "", color: "" });
   }
-  const currentMode2 = extension_settings84[extensionName]?.mode;
+  const currentMode2 = extension_settings86[extensionName]?.mode;
   if (currentImg2ImgRefImage && currentMode2 !== "banana") {
     $channelHint.show();
   } else {
@@ -104784,7 +107990,7 @@ function escapeHtml10(str) {
   return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;");
 }
 function getSettings2() {
-  return extension_settings84[extensionName] || {};
+  return extension_settings86[extensionName] || {};
 }
 function findUserDemandMessageIndex(messages) {
   if (!Array.isArray(messages)) return -1;
@@ -104917,7 +108123,7 @@ function renderAttachmentsList() {
     $item.find(".vag-attachment-desc-input").on("input", function() {
       const val = $(this).val();
       att.description = val;
-      saveSettingsDebounced56();
+      saveSettingsDebounced57();
     });
     $item.find(".vag-btn-move-up").on("click", (e) => {
       e.stopPropagation();
@@ -104925,7 +108131,7 @@ function renderAttachmentsList() {
         const temp = attachments[index - 1];
         attachments[index - 1] = attachments[index];
         attachments[index] = temp;
-        saveSettingsDebounced56();
+        saveSettingsDebounced57();
         renderAttachmentsList();
       }
     });
@@ -104935,14 +108141,14 @@ function renderAttachmentsList() {
         const temp = attachments[index + 1];
         attachments[index + 1] = attachments[index];
         attachments[index] = temp;
-        saveSettingsDebounced56();
+        saveSettingsDebounced57();
         renderAttachmentsList();
       }
     });
     $item.find(".vag-btn-remove").on("click", (e) => {
       e.stopPropagation();
       attachments.splice(index, 1);
-      saveSettingsDebounced56();
+      saveSettingsDebounced57();
       renderAttachmentsList();
       toastr.info(`\u5DF2\u79FB\u9664\u9644\u4EF6 #${index + 1}`);
     });
@@ -104965,7 +108171,7 @@ function addAttachmentItem(item) {
     settings3.video_asset_gen_attachments = [];
   }
   settings3.video_asset_gen_attachments.push(item);
-  saveSettingsDebounced56();
+  saveSettingsDebounced57();
   renderAttachmentsList();
 }
 async function getCurrentCharWorldSafe() {
@@ -105164,7 +108370,7 @@ async function renderWorldListUI() {
       }
       settings3.video_asset_gen_world_selections = selections;
       settings3.video_asset_gen_world_entries = entriesMap;
-      saveSettingsDebounced56();
+      saveSettingsDebounced57();
       renderWorldListUI();
       if (activeInspectingWorldName === worldName) {
         renderEntryListUI(worldName);
@@ -105272,7 +108478,7 @@ async function renderEntryListUI(worldName) {
   if (!Array.isArray(entriesMap[worldName])) {
     entriesMap[worldName] = entries.filter((entry) => entry && !entry.disable).map((entry) => String(entry.uid));
     settings3.video_asset_gen_world_entries = entriesMap;
-    saveSettingsDebounced56();
+    saveSettingsDebounced57();
   }
   const selectedUids = new Set((entriesMap[worldName] || []).map(String));
   const totalEntriesCount = entries.length;
@@ -105360,7 +108566,7 @@ async function renderEntryListUI(worldName) {
       }
       entriesMap[worldName] = Array.from(selectedUids);
       settings3.video_asset_gen_world_entries = entriesMap;
-      saveSettingsDebounced56();
+      saveSettingsDebounced57();
       updateWorldBookBadgeAndCount();
       renderWorldListUI();
       const curChecked = selectedUids.size;
@@ -105416,7 +108622,7 @@ async function selectAllWorlds() {
       settings3.video_asset_gen_world_entries[worldName] = entries.filter((e) => e && !e.disable).map((e) => String(e.uid));
     }
   }
-  saveSettingsDebounced56();
+  saveSettingsDebounced57();
   renderWorldListUI();
   if (activeInspectingWorldName) {
     renderEntryListUI(activeInspectingWorldName);
@@ -105427,7 +108633,7 @@ async function selectAllWorlds() {
 function deselectAllWorlds() {
   const settings3 = getSettings2();
   settings3.video_asset_gen_world_selections = {};
-  saveSettingsDebounced56();
+  saveSettingsDebounced57();
   renderWorldListUI();
   if (activeInspectingWorldName) {
     renderEntryListUI(activeInspectingWorldName);
@@ -105441,7 +108647,7 @@ async function selectAllCurrentWorldEntries() {
   const settings3 = getSettings2();
   if (!settings3.video_asset_gen_world_entries) settings3.video_asset_gen_world_entries = {};
   settings3.video_asset_gen_world_entries[activeInspectingWorldName] = entries.map((e) => String(e.uid));
-  saveSettingsDebounced56();
+  saveSettingsDebounced57();
   renderEntryListUI(activeInspectingWorldName);
   renderWorldListUI();
   updateWorldBookBadgeAndCount();
@@ -105452,7 +108658,7 @@ function deselectAllCurrentWorldEntries() {
   const settings3 = getSettings2();
   if (!settings3.video_asset_gen_world_entries) settings3.video_asset_gen_world_entries = {};
   settings3.video_asset_gen_world_entries[activeInspectingWorldName] = [];
-  saveSettingsDebounced56();
+  saveSettingsDebounced57();
   renderEntryListUI(activeInspectingWorldName);
   renderWorldListUI();
   updateWorldBookBadgeAndCount();
@@ -105465,7 +108671,7 @@ async function selectConstantCurrentWorldEntries() {
   if (!settings3.video_asset_gen_world_entries) settings3.video_asset_gen_world_entries = {};
   const constantUids = entries.filter((e) => e && e.constant === true).map((e) => String(e.uid));
   settings3.video_asset_gen_world_entries[activeInspectingWorldName] = constantUids;
-  saveSettingsDebounced56();
+  saveSettingsDebounced57();
   renderEntryListUI(activeInspectingWorldName);
   renderWorldListUI();
   updateWorldBookBadgeAndCount();
@@ -105558,7 +108764,7 @@ ${single.text}` : single.text;
 ${m.text}`).join("\n\n");
   }
   settings3.video_asset_gen_body_text = finalText;
-  saveSettingsDebounced56();
+  saveSettingsDebounced57();
   const $input = $("#vag-body-text-input");
   if ($input.length) {
     $input.val(finalText);
@@ -105783,7 +108989,7 @@ async function executeVideoAssetGeneration() {
     const cleanedResult = extractVideoAssetGenPrompt(resultText2) || resultText2.trim();
     $("#vag-reply-output").val(cleanedResult).trigger("input");
     settings3.video_asset_gen_reply = cleanedResult;
-    saveSettingsDebounced56();
+    saveSettingsDebounced57();
     $("#vag-status-text").text(`\u751F\u6210\u6210\u529F (\u8017\u65F6 ${durationSec}s)`);
     toastr.success(`\u{1F389} \u89C6\u9891\u8D44\u4EA7\u751F\u6210\u5B8C\u6210\uFF01(\u8017\u65F6 ${durationSec}s)`);
   } catch (err) {
@@ -105997,7 +109203,7 @@ async function executeImageGeneration() {
     promptToUse = rawReply || rawDemand;
   }
   const hasImg2ImgRef = !!currentImg2ImgRefImage;
-  const currentMode2 = extension_settings84[extensionName]?.mode;
+  const currentMode2 = extension_settings86[extensionName]?.mode;
   if (hasImg2ImgRef && currentMode2 !== "banana") {
     toastr.warning("\u26A0\uFE0F \u5F53\u524D\u63D2\u4EF6\u751F\u56FE\u6E20\u9053\u975E OpenAI (Banana)\uFF0C\u56FE\u751F\u56FE\u53C2\u8003\u56FE\u4EC5\u5728 OpenAI / Grok \u6E20\u9053\u4E0B\u652F\u6301\uFF0C\u8BF7\u5148\u5728\u63D2\u4EF6\u751F\u56FE\u8BBE\u7F6E\u4E2D\u5207\u6362\u751F\u56FE\u6E20\u9053\uFF01");
     return;
@@ -106096,7 +109302,7 @@ function sendReplyToVideoTestPrompt() {
   const settings3 = getSettings2();
   settings3.comfyui_video_test_prompt = replyText;
   settings3.runninghub_video_test_prompt = replyText;
-  saveSettingsDebounced56();
+  saveSettingsDebounced57();
   const $comfyInput = $("#comfyui_video_test_prompt");
   if ($comfyInput.length) {
     $comfyInput.val(replyText).trigger("input");
@@ -106157,14 +109363,14 @@ function initVideoAssetGenUI($modal2) {
     const val = $(this).val();
     settings3.video_asset_gen_demand = val;
     $("#vag-demand-count").text(`${val.length} \u5B57`);
-    saveSettingsDebounced56();
+    saveSettingsDebounced57();
   });
   const $replyOutput = $("#vag-reply-output");
   $replyOutput.val(settings3.video_asset_gen_reply || "");
   $replyOutput.on("input", function() {
     const val = $(this).val();
     settings3.video_asset_gen_reply = val;
-    saveSettingsDebounced56();
+    saveSettingsDebounced57();
   });
   $("#vag-btn-clear-demand").on("click", () => {
     $demandInput.val("").trigger("input");
@@ -106177,7 +109383,7 @@ function initVideoAssetGenUI($modal2) {
     const val = $(this).val();
     settings3.video_asset_gen_body_text = val;
     $("#vag-body-text-count").text(`${val.length} \u5B57`);
-    saveSettingsDebounced56();
+    saveSettingsDebounced57();
   });
   const $depthInput = $("#vag-floor-depth");
   $depthInput.val(settings3.video_asset_gen_floor_depth || 1);
@@ -106187,7 +109393,7 @@ function initVideoAssetGenUI($modal2) {
     if (depth > 50) depth = 50;
     $(this).val(depth);
     settings3.video_asset_gen_floor_depth = depth;
-    saveSettingsDebounced56();
+    saveSettingsDebounced57();
   });
   $("#vag-btn-clear-body-text").on("click", () => {
     $bodyInput.val("").trigger("input");
@@ -106294,7 +109500,7 @@ function initVideoAssetGenUI($modal2) {
     }
     if (confirm(`\u786E\u5B9A\u8981\u6E05\u7A7A\u5168\u90E8 ${curAtts.length} \u4E2A\u9644\u4EF6\u7D20\u6750\u5417\uFF1F`)) {
       settings3.video_asset_gen_attachments = [];
-      saveSettingsDebounced56();
+      saveSettingsDebounced57();
       renderAttachmentsList();
       toastr.success("\u5DF2\u6E05\u7A7A\u6240\u6709\u9644\u4EF6\u7D20\u6750");
     }
@@ -106433,7 +109639,7 @@ function initVideoAssetGenUI($modal2) {
     const currentCollapsed = !!settings4.video_asset_gen_worldbook_collapsed;
     const nextCollapsed = !currentCollapsed;
     settings4.video_asset_gen_worldbook_collapsed = nextCollapsed;
-    saveSettingsDebounced56();
+    saveSettingsDebounced57();
     setWorldBookPanelCollapsed(nextCollapsed, true);
   });
   $("#vag-world-search-input").on("input", function() {
@@ -106489,7 +109695,7 @@ function initVideoAssetGenUI($modal2) {
       setWorldBookPanelCollapsed(true, false);
       $("#vag-image-result-card").hide().empty();
       updateImageUIState(false, "\u5C31\u7EEA");
-      saveSettingsDebounced56();
+      saveSettingsDebounced57();
       renderAttachmentsList();
       toastr.success("\u5DF2\u91CD\u7F6E\u5168\u90E8\u5185\u5BB9");
     }
@@ -106547,7 +109753,7 @@ function parseTemplate(pattern) {
   return pattern.map((row) => row.split("").map((c) => c === "1" ? 1 : 0));
 }
 function createGestureCanvas(doc) {
-  if (isMobile() && !extension_settings85[extensionName].gestureShowTrail) return;
+  if (isMobile() && !extension_settings87[extensionName].gestureShowTrail) return;
   const existing = doc.getElementById("gesture-canvas");
   if (existing) existing.remove();
   gestureCanvas = doc.createElement("canvas");
@@ -106569,7 +109775,7 @@ function createGestureCanvas(doc) {
   gestureCtx = gestureCanvas.getContext("2d");
 }
 function removeGestureCanvas() {
-  if (isMobile() && !extension_settings85[extensionName].gestureShowTrail) return;
+  if (isMobile() && !extension_settings87[extensionName].gestureShowTrail) return;
   if (gestureCanvas && gestureCanvas.parentNode) {
     gestureCanvas.remove();
   }
@@ -106577,15 +109783,15 @@ function removeGestureCanvas() {
   gestureCtx = null;
 }
 function drawGestureTrail() {
-  if (isMobile() && !extension_settings85[extensionName].gestureShowTrail) return;
-  if (!gestureCtx || gesturePoints.length < 2 || !extension_settings85[extensionName].gestureShowTrail) return;
+  if (isMobile() && !extension_settings87[extensionName].gestureShowTrail) return;
+  if (!gestureCtx || gesturePoints.length < 2 || !extension_settings87[extensionName].gestureShowTrail) return;
   gestureCtx.clearRect(0, 0, gestureCanvas.width, gestureCanvas.height);
   gestureCtx.beginPath();
   gestureCtx.moveTo(gesturePoints[0].x, gesturePoints[0].y);
   for (let i = 1; i < gesturePoints.length; i++) {
     gestureCtx.lineTo(gesturePoints[i].x, gesturePoints[i].y);
   }
-  const trailColor = extension_settings85[extensionName].gestureTrailColor ?? "#00ff00";
+  const trailColor = extension_settings87[extensionName].gestureTrailColor ?? "#00ff00";
   gestureCtx.strokeStyle = trailColor;
   gestureCtx.lineWidth = 4;
   gestureCtx.lineCap = "round";
@@ -106705,11 +109911,11 @@ function matchGesture(points) {
   const gestureTemplates = {
     "gesture1": {
       name: "\u624B\u52BF\u4E00",
-      pattern: extension_settings85[extensionName].gesture1
+      pattern: extension_settings87[extensionName].gesture1
     },
     "gesture2": {
       name: "\u624B\u52BF\u4E8C",
-      pattern: extension_settings85[extensionName].gesture2
+      pattern: extension_settings87[extensionName].gesture2
     }
   };
   const results = [];
@@ -106736,7 +109942,7 @@ function matchGesture(points) {
   results.sort((a, b) => b.score - a.score);
   const best = results[0];
   best.allResults = results.slice(0, 5);
-  const threshold = (extension_settings85[extensionName].gestureMatchThreshold ?? 60) / 100;
+  const threshold = (extension_settings87[extensionName].gestureMatchThreshold ?? 60) / 100;
   if (best.score < threshold) {
     return {
       key: "unknown",
@@ -106759,8 +109965,8 @@ function getGestureEmoji(key) {
   return emojis[key] || "\u2753";
 }
 function showGestureResult(doc, result, userGrid, targetElement) {
-  if (isMobile() && !extension_settings85[extensionName].gestureShowTrail) return;
-  if (!extension_settings85[extensionName].gestureShowRecognition) {
+  if (isMobile() && !extension_settings87[extensionName].gestureShowTrail) return;
+  if (!extension_settings87[extensionName].gestureShowRecognition) {
     console.log("[\u624B\u52BF] \u5DF2\u7981\u7528\u8BC6\u522B\u7ED3\u679C\u5C55\u793A\u3002");
     return;
   }
@@ -106803,8 +110009,8 @@ function showGestureResult(doc, result, userGrid, targetElement) {
     (r, i) => `<span style="color: ${i === 0 ? "#0f0" : "#666"}">${i + 1}. ${r.name} (${Math.round(r.score * 100)}%)</span>`
   ).join("<br>");
   const gestureTemplates = {
-    "gesture1": { pattern: extension_settings85[extensionName].gesture1 },
-    "gesture2": { pattern: extension_settings85[extensionName].gesture2 }
+    "gesture1": { pattern: extension_settings87[extensionName].gesture1 },
+    "gesture2": { pattern: extension_settings87[extensionName].gesture2 }
   };
   resultDiv.innerHTML = `
         <div style="font-size: 40px; margin-bottom: 10px;">
@@ -106849,8 +110055,8 @@ function showGestureResult(doc, result, userGrid, targetElement) {
   }, 3500);
 }
 function showGestureHint(doc, text = "\u{1F3AF} \u7ED8\u5236\u624B\u52BF...") {
-  if (isMobile() && !extension_settings85[extensionName].gestureShowTrail) return;
-  if (!extension_settings85[extensionName].gestureShowTrail) return;
+  if (isMobile() && !extension_settings87[extensionName].gestureShowTrail) return;
+  if (!extension_settings87[extensionName].gestureShowTrail) return;
   const existing = doc.getElementById("gesture-hint");
   if (existing) existing.remove();
   const hint = doc.createElement("div");
@@ -107002,7 +110208,7 @@ function initDocumentGestureEvents(doc = document) {
   doc._gestureEventsInitialized = true;
   const handlers = {
     mousedown: (e) => {
-      if (!extension_settings85[extensionName].gestureEnabled) return;
+      if (!extension_settings87[extensionName].gestureEnabled) return;
       if (isMobile() || !isRecording && e.button !== 2) return;
       const mesText = e.target.closest('.mes_text[data-gesture-bindied="true"]');
       let targetEl = mesText;
@@ -107066,7 +110272,7 @@ function initDocumentGestureEvents(doc = document) {
       }
     },
     touchstart: (e) => {
-      if (!extension_settings85[extensionName].gestureEnabled) return;
+      if (!extension_settings87[extensionName].gestureEnabled) return;
       if (!isMobile() || e.touches.length !== 1) return;
       const mesText = e.target.closest('.mes_text[data-gesture-bindied="true"]');
       let targetEl = mesText;
@@ -107688,7 +110894,7 @@ function handleDoubleClick(e, targetElement, clickPoint) {
     timer.end("\u5DF2\u5FFD\u7565 - \u5F39\u7A97\u5DF2\u5B58\u5728");
     return;
   }
-  const clickTriggerEnabled = extension_settings90[extensionName]?.clickTriggerEnabled;
+  const clickTriggerEnabled = extension_settings92[extensionName]?.clickTriggerEnabled;
   if (!clickTriggerEnabled) {
     debugBranch("handleDoubleClick", "\u70B9\u51FB\u89E6\u53D1\u529F\u80FD\u672A\u542F\u7528", true, {
       \u6761\u4EF6: "clickTriggerEnabled",
@@ -108661,17 +111867,17 @@ function collectRegexEntriesFromUI() {
 function saveRegexEntriesToProfile() {
   const profileName = profileSelect2.val();
   if (!profileName) return;
-  const profiles = extension_settings91[extensionName].regex_profiles;
+  const profiles = extension_settings93[extensionName].regex_profiles;
   if (!profiles[profileName]) {
     profiles[profileName] = {};
   }
   profiles[profileName].regexEntries = collectRegexEntriesFromUI();
-  saveSettingsDebounced60();
+  saveSettingsDebounced61();
 }
 function loadRegexEntriesFromProfile() {
   const profileName = profileSelect2.val();
   if (!profileName) return;
-  const profiles = extension_settings91[extensionName].regex_profiles;
+  const profiles = extension_settings93[extensionName].regex_profiles;
   const profile = profiles[profileName];
   console.log("[st-chatu8] \u52A0\u8F7D\u6B63\u5219\u914D\u7F6E:", {
     \u914D\u7F6E\u540D\u79F0: profileName,
@@ -108813,8 +112019,8 @@ function bindRegexEntryEvents() {
   });
 }
 function loadRegexProfiles() {
-  const profiles = extension_settings91[extensionName].regex_profiles || {};
-  const currentProfileName = extension_settings91[extensionName].current_regex_profile;
+  const profiles = extension_settings93[extensionName].regex_profiles || {};
+  const currentProfileName = extension_settings93[extensionName].current_regex_profile;
   profileSelect2.empty();
   Object.keys(profiles).forEach((name) => {
     const option = new Option(name, name, name === currentProfileName, name === currentProfileName);
@@ -108827,13 +112033,13 @@ function loadRegexProfiles() {
 function onProfileSelectChange2() {
   const profileName = $(this).val();
   if (!profileName) return;
-  const profiles = extension_settings91[extensionName].regex_profiles;
+  const profiles = extension_settings93[extensionName].regex_profiles;
   const profile = profiles[profileName];
   if (profile) {
     beforeAfterEditor.val(profile.beforeAfterRegex || "");
     textEditor.val(profile.textRegex || "");
-    extension_settings91[extensionName].current_regex_profile = profileName;
-    saveSettingsDebounced60();
+    extension_settings93[extensionName].current_regex_profile = profileName;
+    saveSettingsDebounced61();
     loadRegexEntriesFromProfile();
   }
 }
@@ -108843,20 +112049,20 @@ function onSaveProfileClick2() {
     toastr.warning("\u6CA1\u6709\u9009\u4E2D\u7684\u914D\u7F6E\u3002");
     return;
   }
-  const profiles = extension_settings91[extensionName].regex_profiles;
+  const profiles = extension_settings93[extensionName].regex_profiles;
   const existingEntries = profiles[profileName]?.regexEntries || [];
   profiles[profileName] = {
     beforeAfterRegex: beforeAfterEditor.val(),
     textRegex: textEditor.val(),
     regexEntries: existingEntries
   };
-  saveSettingsDebounced60();
+  saveSettingsDebounced61();
   toastr.success(`\u914D\u7F6E "${profileName}" \u5DF2\u4FDD\u5B58\u3002`);
 }
 function onNewProfileClick2() {
   stylInput("\u8BF7\u8F93\u5165\u65B0\u7684\u6B63\u5219\u914D\u7F6E\u540D\u79F0").then((newName) => {
     if (!newName || newName.trim() === "") return;
-    const profiles = extension_settings91[extensionName].regex_profiles;
+    const profiles = extension_settings93[extensionName].regex_profiles;
     if (profiles[newName]) {
       toastr.error(`\u914D\u7F6E "${newName}" \u5DF2\u5B58\u5728\u3002`);
       return;
@@ -108866,8 +112072,8 @@ function onNewProfileClick2() {
       textRegex: "",
       regexEntries: []
     };
-    extension_settings91[extensionName].current_regex_profile = newName;
-    saveSettingsDebounced60();
+    extension_settings93[extensionName].current_regex_profile = newName;
+    saveSettingsDebounced61();
     loadRegexProfiles();
     toastr.success(`\u7A7A\u914D\u7F6E "${newName}" \u5DF2\u521B\u5EFA\u5E76\u9009\u4E2D\u3002`);
   });
@@ -108875,7 +112081,7 @@ function onNewProfileClick2() {
 function onSaveAsProfileClick() {
   stylInput("\u8BF7\u8F93\u5165\u53E6\u5B58\u4E3A\u7684\u914D\u7F6E\u540D\u79F0").then((newName) => {
     if (!newName || newName.trim() === "") return;
-    const profiles = extension_settings91[extensionName].regex_profiles;
+    const profiles = extension_settings93[extensionName].regex_profiles;
     if (profiles[newName]) {
       toastr.error(`\u914D\u7F6E "${newName}" \u5DF2\u5B58\u5728\u3002`);
       return;
@@ -108887,8 +112093,8 @@ function onSaveAsProfileClick() {
       textRegex: currentProfile.textRegex || "",
       regexEntries: JSON.parse(JSON.stringify(currentProfile.regexEntries || []))
     };
-    extension_settings91[extensionName].current_regex_profile = newName;
-    saveSettingsDebounced60();
+    extension_settings93[extensionName].current_regex_profile = newName;
+    saveSettingsDebounced61();
     loadRegexProfiles();
     toastr.success(`\u914D\u7F6E\u5DF2\u53E6\u5B58\u4E3A "${newName}"\u3002`);
   });
@@ -108905,15 +112111,15 @@ function onRenameProfileClick() {
   }
   stylInput("\u8BF7\u8F93\u5165\u65B0\u7684\u914D\u7F6E\u540D\u79F0", currentName).then((newName) => {
     if (newName && newName.trim() !== "" && newName !== currentName) {
-      const profiles = extension_settings91[extensionName].regex_profiles;
+      const profiles = extension_settings93[extensionName].regex_profiles;
       if (profiles[newName]) {
         toastr.error(`\u914D\u7F6E "${newName}" \u5DF2\u5B58\u5728\uFF0C\u8BF7\u6362\u4E00\u4E2A\u540D\u79F0\u3002`);
         return;
       }
       profiles[newName] = profiles[currentName];
       delete profiles[currentName];
-      extension_settings91[extensionName].current_regex_profile = newName;
-      saveSettingsDebounced60();
+      extension_settings93[extensionName].current_regex_profile = newName;
+      saveSettingsDebounced61();
       loadRegexProfiles();
       toastr.success(`\u914D\u7F6E\u5DF2\u91CD\u547D\u540D\u4E3A "${newName}"`);
     }
@@ -108925,14 +112131,14 @@ function onDeleteProfileClick2() {
     toastr.warning("\u6CA1\u6709\u9009\u4E2D\u7684\u914D\u7F6E\u3002");
     return;
   }
-  if (Object.keys(extension_settings91[extensionName].regex_profiles).length <= 1) {
+  if (Object.keys(extension_settings93[extensionName].regex_profiles).length <= 1) {
     toastr.error("\u4E0D\u80FD\u5220\u9664\u6700\u540E\u4E00\u4E2A\u914D\u7F6E\u3002");
     return;
   }
   if (confirm(`\u4F60\u786E\u5B9A\u8981\u5220\u9664\u914D\u7F6E "${profileName}" \u5417\uFF1F`)) {
-    delete extension_settings91[extensionName].regex_profiles[profileName];
-    extension_settings91[extensionName].current_regex_profile = Object.keys(extension_settings91[extensionName].regex_profiles)[0];
-    saveSettingsDebounced60();
+    delete extension_settings93[extensionName].regex_profiles[profileName];
+    extension_settings93[extensionName].current_regex_profile = Object.keys(extension_settings93[extensionName].regex_profiles)[0];
+    saveSettingsDebounced61();
     loadRegexProfiles();
     toastr.success(`\u914D\u7F6E "${profileName}" \u5DF2\u5220\u9664\u3002`);
   }
@@ -108943,7 +112149,7 @@ function onExportProfileClick2() {
     toastr.warning("\u6CA1\u6709\u9009\u4E2D\u7684\u914D\u7F6E\u53EF\u5BFC\u51FA\u3002");
     return;
   }
-  const profile = extension_settings91[extensionName].regex_profiles[profileName];
+  const profile = extension_settings93[extensionName].regex_profiles[profileName];
   const exportData = { [profileName]: profile };
   const blob = new Blob([JSON.stringify(exportData, null, 4)], { type: "application/json" });
   const url = URL.createObjectURL(blob);
@@ -108969,11 +112175,11 @@ function onImportProfileClick2() {
           let importedCount = 0;
           for (const name in importedProfiles) {
             if (Object.prototype.hasOwnProperty.call(importedProfiles, name)) {
-              extension_settings91[extensionName].regex_profiles[name] = importedProfiles[name];
+              extension_settings93[extensionName].regex_profiles[name] = importedProfiles[name];
               importedCount++;
             }
           }
-          saveSettingsDebounced60();
+          saveSettingsDebounced61();
           loadRegexProfiles();
           toastr.success(`\u6210\u529F\u5BFC\u5165 ${importedCount} \u4E2A\u914D\u7F6E\u3002`);
         } catch (error) {
@@ -109331,7 +112537,7 @@ async function onTestRegexClick(requestId, options = {}) {
     } else {
       debugBranch("onTestRegexClick", "\u524D\u540E\u6B63\u5219\u4E3A\u7A7A\uFF0C\u8DF3\u8FC7", true);
     }
-    const settings3 = extension_settings91[extensionName];
+    const settings3 = extension_settings93[extensionName];
     const startTag = settings3?.startTag || "image###";
     const endTag = settings3?.endTag || "###";
     const escapedStart = startTag.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -109440,7 +112646,7 @@ async function onTestRegexClick(requestId, options = {}) {
     addLog(`[Regex \u5904\u7406\u540E\u6587\u672C]
 ${final_text}`);
     const isAutomatedCall = !!requestId;
-    const isTestMode = extension_settings91[extensionName].regexTestMode;
+    const isTestMode = extension_settings93[extensionName].regexTestMode;
     if (isAutomatedCall || !isTestMode) {
       debugBranch("onTestRegexClick", "\u53D1\u9001\u6B63\u5219\u5904\u7406\u7ED3\u679C", true, {
         \u662F\u81EA\u52A8\u8C03\u7528: isAutomatedCall,
@@ -109464,13 +112670,13 @@ ${final_text}`);
   }
 }
 function onRegexTestModeChange() {
-  extension_settings91[extensionName].regexTestMode = $(this).is(":checked");
-  saveSettingsDebounced60();
+  extension_settings93[extensionName].regexTestMode = $(this).is(":checked");
+  saveSettingsDebounced61();
 }
 function onGestureEnabledChange() {
   const enabled = $(this).is(":checked");
-  extension_settings91[extensionName].gestureEnabled = enabled;
-  saveSettingsDebounced60();
+  extension_settings93[extensionName].gestureEnabled = enabled;
+  saveSettingsDebounced61();
   if (enabled) {
     initGestureMonitor();
   } else {
@@ -109479,8 +112685,8 @@ function onGestureEnabledChange() {
 }
 function onClickTriggerEnabledChange() {
   const enabled = $(this).is(":checked");
-  extension_settings91[extensionName].clickTriggerEnabled = enabled;
-  saveSettingsDebounced60();
+  extension_settings93[extensionName].clickTriggerEnabled = enabled;
+  saveSettingsDebounced61();
   if (enabled) {
     initClickTriggerMonitor();
   } else {
@@ -109488,33 +112694,33 @@ function onClickTriggerEnabledChange() {
   }
 }
 function onGestureShowRecognitionChange() {
-  extension_settings91[extensionName].gestureShowRecognition = $(this).is(":checked");
-  saveSettingsDebounced60();
+  extension_settings93[extensionName].gestureShowRecognition = $(this).is(":checked");
+  saveSettingsDebounced61();
 }
 function onGestureShowTrailChange() {
-  extension_settings91[extensionName].gestureShowTrail = $(this).is(":checked");
-  saveSettingsDebounced60();
+  extension_settings93[extensionName].gestureShowTrail = $(this).is(":checked");
+  saveSettingsDebounced61();
 }
 function onGestureTrailColorChange() {
-  extension_settings91[extensionName].gestureTrailColor = $(this).val();
-  saveSettingsDebounced60();
+  extension_settings93[extensionName].gestureTrailColor = $(this).val();
+  saveSettingsDebounced61();
 }
 function onImageGenDemandEnabledChange() {
-  extension_settings91[extensionName].imageGenDemandEnabled = $(this).is(":checked");
-  saveSettingsDebounced60();
+  extension_settings93[extensionName].imageGenDemandEnabled = $(this).is(":checked");
+  saveSettingsDebounced61();
 }
 function onVisualPrepDemandEnabledChange() {
-  extension_settings91[extensionName].visualPrepDemandEnabled = $(this).is(":checked");
-  saveSettingsDebounced60();
+  extension_settings93[extensionName].visualPrepDemandEnabled = $(this).is(":checked");
+  saveSettingsDebounced61();
 }
 function onGestureMatchThresholdChange() {
   const value = $(this).val();
   gestureMatchThresholdValue.text(`${value}%`);
-  extension_settings91[extensionName].gestureMatchThreshold = parseInt(value, 10);
-  saveSettingsDebounced60();
+  extension_settings93[extensionName].gestureMatchThreshold = parseInt(value, 10);
+  saveSettingsDebounced61();
 }
 function ensureDemandProfiles() {
-  const settings3 = extension_settings91[extensionName];
+  const settings3 = extension_settings93[extensionName];
   if (!settings3.demand_profiles || typeof settings3.demand_profiles !== "object") {
     settings3.demand_profiles = {
       "\u9ED8\u8BA4": {
@@ -109538,7 +112744,7 @@ function ensureDemandProfiles() {
 }
 function applyCurrentDemandProfileToUI() {
   ensureDemandProfiles();
-  const settings3 = extension_settings91[extensionName];
+  const settings3 = extension_settings93[extensionName];
   const currentName = settings3.current_demand_profile;
   const profile = settings3.demand_profiles[currentName] || {
     defaultCharDemand: "",
@@ -109554,7 +112760,7 @@ function applyCurrentDemandProfileToUI() {
 }
 function loadDemandProfiles(selectTargetProfile = null) {
   ensureDemandProfiles();
-  const settings3 = extension_settings91[extensionName];
+  const settings3 = extension_settings93[extensionName];
   const profiles = settings3.demand_profiles;
   let currentName = selectTargetProfile || settings3.current_demand_profile;
   if (!profiles[currentName]) {
@@ -109573,11 +112779,11 @@ function loadDemandProfiles(selectTargetProfile = null) {
 function onDemandProfileSelectChange() {
   const profileName = $(this).val();
   if (!profileName) return;
-  const settings3 = extension_settings91[extensionName];
+  const settings3 = extension_settings93[extensionName];
   if (settings3.demand_profiles?.[profileName]) {
     settings3.current_demand_profile = profileName;
     applyCurrentDemandProfileToUI();
-    saveSettingsDebounced60();
+    saveSettingsDebounced61();
   }
 }
 function onNewDemandProfileClick() {
@@ -109585,7 +112791,7 @@ function onNewDemandProfileClick() {
     if (!newName || !newName.trim()) return;
     const name = newName.trim();
     ensureDemandProfiles();
-    const settings3 = extension_settings91[extensionName];
+    const settings3 = extension_settings93[extensionName];
     if (settings3.demand_profiles[name]) {
       toastr.error(`\u9884\u8BBE "${name}" \u5DF2\u5B58\u5728\u3002`);
       return;
@@ -109596,14 +112802,14 @@ function onNewDemandProfileClick() {
       defaultVisualPrepDemand: defaultVisualPrepDemandTextarea?.val() ?? ""
     };
     settings3.current_demand_profile = name;
-    saveSettingsDebounced60();
+    saveSettingsDebounced61();
     loadDemandProfiles(name);
     toastr.success(`\u9700\u6C42\u9884\u8BBE "${name}" \u5DF2\u521B\u5EFA\u5E76\u9009\u4E2D\u3002`);
   });
 }
 function onRenameDemandProfileClick() {
   ensureDemandProfiles();
-  const settings3 = extension_settings91[extensionName];
+  const settings3 = extension_settings93[extensionName];
   const currentName = settings3.current_demand_profile;
   stylInput(`\u8BF7\u8F93\u5165\u65B0\u7684\u9884\u8BBE\u540D\u79F0\uFF08\u539F\u540D\u79F0\uFF1A${currentName}\uFF09`, currentName).then((newName) => {
     if (!newName || !newName.trim()) return;
@@ -109616,14 +112822,14 @@ function onRenameDemandProfileClick() {
     settings3.demand_profiles[name] = settings3.demand_profiles[currentName];
     delete settings3.demand_profiles[currentName];
     settings3.current_demand_profile = name;
-    saveSettingsDebounced60();
+    saveSettingsDebounced61();
     loadDemandProfiles(name);
     toastr.success(`\u9884\u8BBE "${currentName}" \u5DF2\u91CD\u547D\u540D\u4E3A "${name}"\u3002`);
   });
 }
 function onSaveDemandProfileClick() {
   ensureDemandProfiles();
-  const settings3 = extension_settings91[extensionName];
+  const settings3 = extension_settings93[extensionName];
   const currentName = settings3.current_demand_profile;
   settings3.demand_profiles[currentName] = {
     defaultCharDemand: defaultCharDemandTextarea?.val() ?? "",
@@ -109633,12 +112839,12 @@ function onSaveDemandProfileClick() {
   settings3.defaultCharDemand = settings3.demand_profiles[currentName].defaultCharDemand;
   settings3.defaultImageDemand = settings3.demand_profiles[currentName].defaultImageDemand;
   settings3.defaultVisualPrepDemand = settings3.demand_profiles[currentName].defaultVisualPrepDemand;
-  saveSettingsDebounced60();
+  saveSettingsDebounced61();
   toastr.success(`\u9700\u6C42\u9884\u8BBE "${currentName}" \u5DF2\u4FDD\u5B58\u3002`);
 }
 function onDeleteDemandProfileClick() {
   ensureDemandProfiles();
-  const settings3 = extension_settings91[extensionName];
+  const settings3 = extension_settings93[extensionName];
   const currentName = settings3.current_demand_profile;
   const profileNames = Object.keys(settings3.demand_profiles);
   if (profileNames.length <= 1) {
@@ -109652,42 +112858,42 @@ function onDeleteDemandProfileClick() {
   const remainingProfiles = Object.keys(settings3.demand_profiles);
   const nextProfile = remainingProfiles[0];
   settings3.current_demand_profile = nextProfile;
-  saveSettingsDebounced60();
+  saveSettingsDebounced61();
   loadDemandProfiles(nextProfile);
   toastr.success(`\u9700\u6C42\u9884\u8BBE "${currentName}" \u5DF2\u5220\u9664\uFF0C\u5DF2\u5207\u6362\u81F3 "${nextProfile}"\u3002`);
 }
 function onDefaultCharDemandChange() {
   const val = $(this).val();
-  const settings3 = extension_settings91[extensionName];
+  const settings3 = extension_settings93[extensionName];
   settings3.defaultCharDemand = val;
   ensureDemandProfiles();
   const currentName = settings3.current_demand_profile;
   if (settings3.demand_profiles?.[currentName]) {
     settings3.demand_profiles[currentName].defaultCharDemand = val;
   }
-  saveSettingsDebounced60();
+  saveSettingsDebounced61();
 }
 function onDefaultImageDemandChange() {
   const val = $(this).val();
-  const settings3 = extension_settings91[extensionName];
+  const settings3 = extension_settings93[extensionName];
   settings3.defaultImageDemand = val;
   ensureDemandProfiles();
   const currentName = settings3.current_demand_profile;
   if (settings3.demand_profiles?.[currentName]) {
     settings3.demand_profiles[currentName].defaultImageDemand = val;
   }
-  saveSettingsDebounced60();
+  saveSettingsDebounced61();
 }
 function onDefaultVisualPrepDemandChange() {
   const val = $(this).val();
-  const settings3 = extension_settings91[extensionName];
+  const settings3 = extension_settings93[extensionName];
   settings3.defaultVisualPrepDemand = val;
   ensureDemandProfiles();
   const currentName = settings3.current_demand_profile;
   if (settings3.demand_profiles?.[currentName]) {
     settings3.demand_profiles[currentName].defaultVisualPrepDemand = val;
   }
-  saveSettingsDebounced60();
+  saveSettingsDebounced61();
 }
 function initRegexSettings() {
   profileSelect2 = $("#ch-regex-profile-select");
@@ -109709,20 +112915,20 @@ function initRegexSettings() {
   defaultCharDemandTextarea = $("#ch-default-char-demand");
   defaultImageDemandTextarea = $("#ch-default-image-demand");
   defaultVisualPrepDemandTextarea = $("#ch-default-visual-prep-demand");
-  regexTestModeSwitch.prop("checked", extension_settings91[extensionName].regexTestMode ?? false);
-  gestureEnabledSwitch.prop("checked", extension_settings91[extensionName].gestureEnabled ?? false);
-  clickTriggerEnabledSwitch.prop("checked", extension_settings91[extensionName].clickTriggerEnabled ?? true);
-  gestureShowRecognitionSwitch.prop("checked", extension_settings91[extensionName].gestureShowRecognition ?? true);
-  gestureShowTrailSwitch.prop("checked", extension_settings91[extensionName].gestureShowTrail ?? true);
-  gestureTrailColorPicker.val(extension_settings91[extensionName].gestureTrailColor ?? "#00ff00");
-  const threshold = extension_settings91[extensionName].gestureMatchThreshold ?? 60;
+  regexTestModeSwitch.prop("checked", extension_settings93[extensionName].regexTestMode ?? false);
+  gestureEnabledSwitch.prop("checked", extension_settings93[extensionName].gestureEnabled ?? false);
+  clickTriggerEnabledSwitch.prop("checked", extension_settings93[extensionName].clickTriggerEnabled ?? true);
+  gestureShowRecognitionSwitch.prop("checked", extension_settings93[extensionName].gestureShowRecognition ?? true);
+  gestureShowTrailSwitch.prop("checked", extension_settings93[extensionName].gestureShowTrail ?? true);
+  gestureTrailColorPicker.val(extension_settings93[extensionName].gestureTrailColor ?? "#00ff00");
+  const threshold = extension_settings93[extensionName].gestureMatchThreshold ?? 60;
   gestureMatchThresholdSlider.val(threshold);
   gestureMatchThresholdValue.text(`${threshold}%`);
-  imageGenDemandEnabledSwitch.prop("checked", extension_settings91[extensionName].imageGenDemandEnabled ?? false);
-  visualPrepDemandEnabledSwitch.prop("checked", extension_settings91[extensionName].visualPrepDemandEnabled ?? false);
-  defaultCharDemandTextarea.val(extension_settings91[extensionName].defaultCharDemand ?? "");
-  defaultImageDemandTextarea.val(extension_settings91[extensionName].defaultImageDemand ?? "");
-  defaultVisualPrepDemandTextarea.val(extension_settings91[extensionName].defaultVisualPrepDemand ?? "");
+  imageGenDemandEnabledSwitch.prop("checked", extension_settings93[extensionName].imageGenDemandEnabled ?? false);
+  visualPrepDemandEnabledSwitch.prop("checked", extension_settings93[extensionName].visualPrepDemandEnabled ?? false);
+  defaultCharDemandTextarea.val(extension_settings93[extensionName].defaultCharDemand ?? "");
+  defaultImageDemandTextarea.val(extension_settings93[extensionName].defaultImageDemand ?? "");
+  defaultVisualPrepDemandTextarea.val(extension_settings93[extensionName].defaultVisualPrepDemand ?? "");
   $("#ch-new-regex-profile-button").on("click", onNewProfileClick2);
   $("#ch-rename-regex-profile-button").on("click", onRenameProfileClick);
   $("#ch-save-regex-profile-button").on("click", onSaveProfileClick2);
@@ -109775,8 +112981,8 @@ async function onRecordGestureClick(gestureKey) {
   try {
     const newPattern = await recordGesture();
     if (newPattern) {
-      extension_settings91[extensionName][gestureKey] = newPattern;
-      saveSettingsDebounced60();
+      extension_settings93[extensionName][gestureKey] = newPattern;
+      saveSettingsDebounced61();
       toastr.success(`\u624B\u52BF "${gestureKey === "gesture1" ? "\u4E00" : "\u4E8C"}" \u5DF2\u66F4\u65B0\u3002`);
     }
   } catch (error) {
@@ -109785,7 +112991,7 @@ async function onRecordGestureClick(gestureKey) {
   }
 }
 function getRegexTestStatus() {
-  const testMode = extension_settings91[extensionName].regexTestMode ?? false;
+  const testMode = extension_settings93[extensionName].regexTestMode ?? false;
   const live = (cached, selector) => {
     if (cached && cached.length && cached[0] && $.contains(document, cached[0])) {
       return cached;
@@ -109810,8 +113016,8 @@ function getRegexTestStatus() {
     findRegex: (e.findRegex || "").substring(0, 60),
     replaceString: (e.replaceString || "").substring(0, 60)
   }));
-  const gestureEnabled = extension_settings91[extensionName].gestureEnabled ?? false;
-  const clickTriggerEnabled = extension_settings91[extensionName].clickTriggerEnabled ?? false;
+  const gestureEnabled = extension_settings93[extensionName].gestureEnabled ?? false;
+  const clickTriggerEnabled = extension_settings93[extensionName].clickTriggerEnabled ?? false;
   return {
     testMode,
     currentProfile,
@@ -109960,7 +113166,7 @@ init_worldEntrySelection();
 
 
 function getKBConfig() {
-  const settings3 = extension_settings96[extensionName];
+  const settings3 = extension_settings98[extensionName];
   if (!settings3.knowledgeBaseConfig) {
     settings3.knowledgeBaseConfig = {
       enabled: false,
@@ -109975,7 +113181,7 @@ function getKBConfig() {
   return settings3.knowledgeBaseConfig;
 }
 function saveKBConfig() {
-  saveSettingsDebounced63();
+  saveSettingsDebounced64();
 }
 var kbWorldList = [];
 var kbActiveWorld = null;
@@ -110966,6 +114172,7 @@ function initAboutProtection(container) {
 // utils/settings/profile.js
 init_config();
 init_ui_common();
+init_errorCollector();
 
 
 var NOVELAI_PROFILE_KEYS = [
@@ -111125,57 +114332,82 @@ var RUNNINGHUB_PROFILE_KEYS = [
   "UCP_runninghub"
 ];
 function getSettings3() {
-  return extension_settings97[extensionName];
+  return extension_settings99[extensionName];
+}
+function ensureProfilesMap(settings3, cfg) {
+  if (!isPlainObject(settings3[cfg.profilesKey])) {
+    settings3[cfg.profilesKey] = cfg.defaultProfiles();
+  }
+  const profiles = settings3[cfg.profilesKey];
+  if (Object.keys(profiles).length === 0) {
+    Object.assign(profiles, cfg.defaultProfiles());
+  }
+  if (!settings3[cfg.profileIdKey] || !Object.prototype.hasOwnProperty.call(profiles, settings3[cfg.profileIdKey])) {
+    settings3[cfg.profileIdKey] = Object.prototype.hasOwnProperty.call(profiles, "\u9ED8\u8BA4") ? "\u9ED8\u8BA4" : Object.keys(profiles)[0];
+  }
+  return profiles;
+}
+function refreshProfileSelect(cfg) {
+  const settings3 = getSettings3();
+  const select = document.getElementById(cfg.selectId);
+  if (!select) return;
+  const profiles = ensureProfilesMap(settings3, cfg);
+  if (cfg.backendKey === "novelai") {
+    for (const profileId in profiles) {
+      const profile = profiles[profileId];
+      if (!isPlainObject(profile)) continue;
+      if (profile.enableVibeGroupTransfer === void 0) {
+        profile.enableVibeGroupTransfer = "false";
+      }
+      if (profile.normalizeRefStrength === void 0) {
+        profile.normalizeRefStrength = "false";
+      }
+      if (profile.randomVibeGroup === void 0) {
+        profile.randomVibeGroup = "false";
+      }
+    }
+  }
+  select.innerHTML = "";
+  const sortedKeys = Object.keys(profiles).sort((a, b) => a.localeCompare(b, "zh-CN"));
+  for (const key of sortedKeys) {
+    const option = new Option(key, key);
+    option.title = key;
+    select.add(option);
+  }
+  select.value = settings3[cfg.profileIdKey];
 }
 function refreshNovelaiProfileSelect() {
-  const settings3 = getSettings3();
-  const select = document.getElementById("novelai_profile_id");
-  if (!select) return;
-  if (!settings3.novelai_profiles) {
-    settings3.novelai_profiles = JSON.parse(JSON.stringify(defaultSettings.novelai_profiles));
-  }
-  if (!settings3.novelai_profile_id) {
-    settings3.novelai_profile_id = "\u9ED8\u8BA4";
-  }
-  for (const profileId in settings3.novelai_profiles) {
-    const profile = settings3.novelai_profiles[profileId];
-    if (profile.enableVibeGroupTransfer === void 0) {
-      profile.enableVibeGroupTransfer = "false";
-    }
-    if (profile.normalizeRefStrength === void 0) {
-      profile.normalizeRefStrength = "false";
-    }
-    if (profile.randomVibeGroup === void 0) {
-      profile.randomVibeGroup = "false";
-    }
-  }
-  select.innerHTML = "";
-  const sortedKeys = Object.keys(settings3.novelai_profiles).sort((a, b) => a.localeCompare(b, "zh-CN"));
-  for (const key of sortedKeys) {
-    const option = new Option(key, key);
-    option.title = key;
-    select.add(option);
-  }
-  select.value = settings3.novelai_profile_id;
+  refreshProfileSelect(PROFILE_BACKENDS.novelai);
 }
 function refreshComfyuiProfileSelect() {
-  const settings3 = getSettings3();
-  const select = document.getElementById("comfyui_profile_id");
-  if (!select) return;
-  if (!settings3.comfyui_profiles) {
-    settings3.comfyui_profiles = JSON.parse(JSON.stringify(defaultSettings.comfyui_profiles));
+  refreshProfileSelect(PROFILE_BACKENDS.comfyui);
+}
+function collectKeysFromSettingsAndDOM(settings3, keys, trimKeys = []) {
+  const profile = {};
+  const trimSet = new Set(trimKeys);
+  for (const key of keys) {
+    let val = settings3[key];
+    const el = document.getElementById(key);
+    if (el) {
+      if (el.tagName === "SELECT") {
+        if (el.options && el.options.length > 0 && el.selectedIndex >= 0) {
+          val = el.value;
+        }
+      } else if (el.type === "checkbox") {
+        val = typeof settings3[key] === "boolean" ? Boolean(el.checked) : el.checked ? "true" : "false";
+      } else if (el.type === "number") {
+        val = typeof settings3[key] === "number" && el.value !== "" ? Number(el.value) : el.value;
+      } else if (typeof el.value !== "undefined") {
+        val = el.value;
+      }
+    }
+    if (trimSet.has(key) && typeof val === "string") {
+      val = val.trim();
+    }
+    profile[key] = val;
+    settings3[key] = val;
   }
-  if (!settings3.comfyui_profile_id) {
-    settings3.comfyui_profile_id = "\u9ED8\u8BA4";
-  }
-  select.innerHTML = "";
-  const sortedKeys = Object.keys(settings3.comfyui_profiles).sort((a, b) => a.localeCompare(b, "zh-CN"));
-  for (const key of sortedKeys) {
-    const option = new Option(key, key);
-    option.title = key;
-    select.add(option);
-  }
-  select.value = settings3.comfyui_profile_id;
+  return profile;
 }
 function collectNovelaiProfile() {
   const settings3 = getSettings3();
@@ -111184,14 +114416,11 @@ function collectNovelaiProfile() {
   if (currentModel) {
     saveModelConfigFromUI(currentModel);
   }
-  const profile = {};
-  for (const key of NOVELAI_PROFILE_KEYS) {
-    let val = settings3[key];
-    if (key === "novelaiApi" && typeof val === "string") {
-      val = val.trim();
-    }
-    profile[key] = val;
-  }
+  const profile = collectKeysFromSettingsAndDOM(settings3, NOVELAI_PROFILE_KEYS, [
+    "novelaiApi",
+    "novelaiOtherSite",
+    "cloudQueueUrl"
+  ]);
   if (settings3.novelai_model_configs) {
     profile.novelai_model_configs = JSON.parse(JSON.stringify(settings3.novelai_model_configs));
   } else {
@@ -111201,11 +114430,7 @@ function collectNovelaiProfile() {
 }
 function collectComfyuiProfile() {
   const settings3 = getSettings3();
-  const profile = {};
-  for (const key of COMFYUI_PROFILE_KEYS) {
-    profile[key] = settings3[key];
-  }
-  return profile;
+  return collectKeysFromSettingsAndDOM(settings3, COMFYUI_PROFILE_KEYS, ["comfyuiUrl"]);
 }
 function applyNovelaiProfile(profile) {
   const settings3 = getSettings3();
@@ -111266,8 +114491,61 @@ function applyNovelaiProfile(profile) {
     }
   }
 }
+function ensureSelectOption(selectId, value) {
+  const selectEl = document.getElementById(selectId);
+  if (!selectEl || !value) return;
+  const exists = Array.from(selectEl.options).some((opt) => opt.value === value);
+  if (!exists) {
+    const option = new Option(value, value);
+    option.title = value;
+    selectEl.add(option);
+  }
+  selectEl.value = value;
+}
+function syncProfileWorkflowSlot(profile, settings3, {
+  idField,
+  contentField,
+  dictKey,
+  selectIds,
+  textareaId,
+  workflowIdField = null,
+  workflowIdDictKey = null,
+  workflowIdInputId = null
+}) {
+  const presetName = profile[idField];
+  const rawContent = profile[contentField];
+  const contentStr = rawContent !== void 0 && rawContent !== null ? typeof rawContent === "string" ? rawContent : JSON.stringify(rawContent, null, 2) : "";
+  if (presetName) {
+    settings3[dictKey] = settings3[dictKey] || {};
+    if (contentStr && !Object.prototype.hasOwnProperty.call(settings3[dictKey], presetName)) {
+      settings3[dictKey][presetName] = contentStr;
+    }
+    if (workflowIdField && workflowIdDictKey && profile[workflowIdField] !== void 0) {
+      settings3[workflowIdDictKey] = settings3[workflowIdDictKey] || {};
+      if (!Object.prototype.hasOwnProperty.call(settings3[workflowIdDictKey], presetName)) {
+        settings3[workflowIdDictKey][presetName] = profile[workflowIdField];
+      }
+    }
+    selectIds.forEach((selId) => ensureSelectOption(selId, presetName));
+  }
+  const textareaEl = document.getElementById(textareaId);
+  if (textareaEl) {
+    if (contentStr) {
+      textareaEl.value = contentStr;
+    } else if (presetName && settings3[dictKey]?.[presetName]) {
+      textareaEl.value = settings3[dictKey][presetName];
+    }
+  }
+  if (workflowIdInputId && workflowIdField && profile[workflowIdField] !== void 0) {
+    const wfInput = document.getElementById(workflowIdInputId);
+    if (wfInput) {
+      wfInput.value = profile[workflowIdField];
+    }
+  }
+}
 function applyComfyuiProfile(profile) {
   const settings3 = getSettings3();
+  if (!profile) return;
   for (const key of COMFYUI_PROFILE_KEYS) {
     if (profile[key] !== void 0) {
       settings3[key] = profile[key];
@@ -111281,56 +114559,53 @@ function applyComfyuiProfile(profile) {
       }
     }
   }
-  const workerSelect = document.getElementById("workerid");
-  if (workerSelect && profile.workerid) {
-    workerSelect.value = profile.workerid;
-  }
-  const workerTextarea = document.getElementById("worker");
-  if (workerTextarea && profile.worker) {
-    workerTextarea.value = typeof profile.worker === "string" ? profile.worker : JSON.stringify(profile.worker, null, 2);
-  }
-  const editWorkerSelect = document.getElementById("editWorkerid");
-  if (editWorkerSelect && profile.editWorkerid) {
-    editWorkerSelect.value = profile.editWorkerid;
-  }
-  const editWorkerTextarea = document.getElementById("editWorker");
-  if (editWorkerTextarea) {
-    if (profile.editWorker) {
-      editWorkerTextarea.value = typeof profile.editWorker === "string" ? profile.editWorker : JSON.stringify(profile.editWorker, null, 2);
-    } else if (profile.editWorkerid && settings3.workers[profile.editWorkerid]) {
-      editWorkerTextarea.value = settings3.workers[profile.editWorkerid];
-    }
-  }
+  syncProfileWorkflowSlot(profile, settings3, {
+    idField: "workerid",
+    contentField: "worker",
+    dictKey: "workers",
+    selectIds: ["workerid", "editWorkerid"],
+    textareaId: "worker"
+  });
+  syncProfileWorkflowSlot(profile, settings3, {
+    idField: "editWorkerid",
+    contentField: "editWorker",
+    dictKey: "workers",
+    selectIds: ["editWorkerid", "workerid"],
+    textareaId: "editWorker"
+  });
+  if (profile.workerid) ensureSelectOption("workerid", profile.workerid);
+  if (profile.editWorkerid) ensureSelectOption("editWorkerid", profile.editWorkerid);
+  syncProfileWorkflowSlot(profile, settings3, {
+    idField: "comfyui_img2vid_workerid",
+    contentField: "comfyui_img2vid_worker",
+    dictKey: "comfyui_video_workers",
+    selectIds: ["comfyui_img2vid_workerid", "comfyui_ref2vid_workerid"],
+    textareaId: "comfyui_img2vid_worker"
+  });
+  syncProfileWorkflowSlot(profile, settings3, {
+    idField: "comfyui_ref2vid_workerid",
+    contentField: "comfyui_ref2vid_worker",
+    dictKey: "comfyui_video_workers",
+    selectIds: ["comfyui_ref2vid_workerid", "comfyui_img2vid_workerid"],
+    textareaId: "comfyui_ref2vid_worker"
+  });
+  if (profile.comfyui_img2vid_workerid) ensureSelectOption("comfyui_img2vid_workerid", profile.comfyui_img2vid_workerid);
+  if (profile.comfyui_ref2vid_workerid) ensureSelectOption("comfyui_ref2vid_workerid", profile.comfyui_ref2vid_workerid);
 }
 function refreshRunninghubProfileSelect() {
-  const settings3 = getSettings3();
-  const select = document.getElementById("runninghub_profile_id");
-  if (!select) return;
-  if (!settings3.runninghub_profiles) {
-    settings3.runninghub_profiles = JSON.parse(JSON.stringify(defaultSettings.runninghub_profiles || { "\u9ED8\u8BA4": {} }));
-  }
-  if (!settings3.runninghub_profile_id) {
-    settings3.runninghub_profile_id = "\u9ED8\u8BA4";
-  }
-  select.innerHTML = "";
-  const sortedKeys = Object.keys(settings3.runninghub_profiles).sort((a, b) => a.localeCompare(b, "zh-CN"));
-  for (const key of sortedKeys) {
-    const option = new Option(key, key);
-    option.title = key;
-    select.add(option);
-  }
-  select.value = settings3.runninghub_profile_id;
+  refreshProfileSelect(PROFILE_BACKENDS.runninghub);
 }
 function collectRunninghubProfile() {
   const settings3 = getSettings3();
-  const profile = {};
-  for (const key of RUNNINGHUB_PROFILE_KEYS) {
-    profile[key] = settings3[key];
-  }
-  return profile;
+  return collectKeysFromSettingsAndDOM(settings3, RUNNINGHUB_PROFILE_KEYS, [
+    "runninghub_workflowId",
+    "runninghub_img2vid_workflowId",
+    "runninghub_ref2vid_workflowId"
+  ]);
 }
 function applyRunninghubProfile(profile) {
   const settings3 = getSettings3();
+  if (!profile) return;
   for (const key of RUNNINGHUB_PROFILE_KEYS) {
     if (profile[key] !== void 0) {
       settings3[key] = profile[key];
@@ -111344,42 +114619,40 @@ function applyRunninghubProfile(profile) {
       }
     }
   }
-  const workerSelect = document.getElementById("runninghub_workerid");
-  if (workerSelect && profile.runninghub_workerid) {
-    workerSelect.value = profile.runninghub_workerid;
-  }
-  const workerTextarea = document.getElementById("runninghub_worker");
-  if (workerTextarea && profile.runninghub_worker) {
-    workerTextarea.value = typeof profile.runninghub_worker === "string" ? profile.runninghub_worker : JSON.stringify(profile.runninghub_worker, null, 2);
-  }
-  const wfIdInput = document.getElementById("runninghub_workflowId");
-  if (wfIdInput && profile.runninghub_workflowId !== void 0) {
-    wfIdInput.value = profile.runninghub_workflowId;
-  }
-  const img2vidSelect = document.getElementById("runninghub_img2vid_workerid");
-  if (img2vidSelect && profile.runninghub_img2vid_workerid) {
-    img2vidSelect.value = profile.runninghub_img2vid_workerid;
-  }
-  const img2vidTextarea = document.getElementById("runninghub_img2vid_worker");
-  if (img2vidTextarea && profile.runninghub_img2vid_worker) {
-    img2vidTextarea.value = typeof profile.runninghub_img2vid_worker === "string" ? profile.runninghub_img2vid_worker : JSON.stringify(profile.runninghub_img2vid_worker, null, 2);
-  }
-  const img2vidWfIdInput = document.getElementById("runninghub_img2vid_workflowId");
-  if (img2vidWfIdInput && profile.runninghub_img2vid_workflowId !== void 0) {
-    img2vidWfIdInput.value = profile.runninghub_img2vid_workflowId;
-  }
-  const ref2vidSelect = document.getElementById("runninghub_ref2vid_workerid");
-  if (ref2vidSelect && profile.runninghub_ref2vid_workerid) {
-    ref2vidSelect.value = profile.runninghub_ref2vid_workerid;
-  }
-  const ref2vidTextarea = document.getElementById("runninghub_ref2vid_worker");
-  if (ref2vidTextarea && profile.runninghub_ref2vid_worker) {
-    ref2vidTextarea.value = typeof profile.runninghub_ref2vid_worker === "string" ? profile.runninghub_ref2vid_worker : JSON.stringify(profile.runninghub_ref2vid_worker, null, 2);
-  }
-  const ref2vidWfIdInput = document.getElementById("runninghub_ref2vid_workflowId");
-  if (ref2vidWfIdInput && profile.runninghub_ref2vid_workflowId !== void 0) {
-    ref2vidWfIdInput.value = profile.runninghub_ref2vid_workflowId;
-  }
+  const rhSelectIds = ["runninghub_workerid", "runninghub_img2vid_workerid", "runninghub_ref2vid_workerid"];
+  syncProfileWorkflowSlot(profile, settings3, {
+    idField: "runninghub_workerid",
+    contentField: "runninghub_worker",
+    dictKey: "runninghub_workers",
+    selectIds: rhSelectIds,
+    textareaId: "runninghub_worker",
+    workflowIdField: "runninghub_workflowId",
+    workflowIdDictKey: "runninghub_workflow_ids",
+    workflowIdInputId: "runninghub_workflowId"
+  });
+  syncProfileWorkflowSlot(profile, settings3, {
+    idField: "runninghub_img2vid_workerid",
+    contentField: "runninghub_img2vid_worker",
+    dictKey: "runninghub_workers",
+    selectIds: rhSelectIds,
+    textareaId: "runninghub_img2vid_worker",
+    workflowIdField: "runninghub_img2vid_workflowId",
+    workflowIdDictKey: "runninghub_workflow_ids",
+    workflowIdInputId: "runninghub_img2vid_workflowId"
+  });
+  syncProfileWorkflowSlot(profile, settings3, {
+    idField: "runninghub_ref2vid_workerid",
+    contentField: "runninghub_ref2vid_worker",
+    dictKey: "runninghub_workers",
+    selectIds: rhSelectIds,
+    textareaId: "runninghub_ref2vid_worker",
+    workflowIdField: "runninghub_ref2vid_workflowId",
+    workflowIdDictKey: "runninghub_workflow_ids",
+    workflowIdInputId: "runninghub_ref2vid_workflowId"
+  });
+  if (profile.runninghub_workerid) ensureSelectOption("runninghub_workerid", profile.runninghub_workerid);
+  if (profile.runninghub_img2vid_workerid) ensureSelectOption("runninghub_img2vid_workerid", profile.runninghub_img2vid_workerid);
+  if (profile.runninghub_ref2vid_workerid) ensureSelectOption("runninghub_ref2vid_workerid", profile.runninghub_ref2vid_workerid);
   const otherSelectMappings = [
     { id: "runninghub_model", optionsKey: "runninghub_custom_models" },
     { id: "runninghub_sampler_name", optionsKey: "runninghub_custom_samplers" },
@@ -111418,205 +114691,419 @@ function syncSliders() {
     }
   }
 }
+var PROFILE_EXPORT_TYPE = "st_chatu8_profile";
+var PROFILE_BACKENDS = {
+  novelai: {
+    backendKey: "novelai",
+    label: "NovelAI",
+    selectId: "novelai_profile_id",
+    profilesKey: "novelai_profiles",
+    profileIdKey: "novelai_profile_id",
+    btnPrefix: "novelai_profile",
+    keys: NOVELAI_PROFILE_KEYS,
+    defaultProfiles: () => JSON.parse(JSON.stringify(defaultSettings.novelai_profiles)),
+    collect: collectNovelaiProfile,
+    apply: applyNovelaiProfile,
+    refresh: refreshNovelaiProfileSelect
+  },
+  comfyui: {
+    backendKey: "comfyui",
+    label: "ComfyUI",
+    selectId: "comfyui_profile_id",
+    profilesKey: "comfyui_profiles",
+    profileIdKey: "comfyui_profile_id",
+    btnPrefix: "comfyui_profile",
+    keys: COMFYUI_PROFILE_KEYS,
+    defaultProfiles: () => JSON.parse(JSON.stringify(defaultSettings.comfyui_profiles)),
+    collect: collectComfyuiProfile,
+    apply: applyComfyuiProfile,
+    refresh: refreshComfyuiProfileSelect
+  },
+  runninghub: {
+    backendKey: "runninghub",
+    label: "RunningHub",
+    selectId: "runninghub_profile_id",
+    profilesKey: "runninghub_profiles",
+    profileIdKey: "runninghub_profile_id",
+    btnPrefix: "runninghub_profile",
+    keys: RUNNINGHUB_PROFILE_KEYS,
+    defaultProfiles: () => JSON.parse(JSON.stringify(defaultSettings.runninghub_profiles || { "\u9ED8\u8BA4": {} })),
+    collect: collectRunninghubProfile,
+    apply: applyRunninghubProfile,
+    refresh: refreshRunninghubProfileSelect
+  }
+};
+function isPlainObject(val) {
+  return val !== null && typeof val === "object" && !Array.isArray(val);
+}
+function sanitizeFilename(name) {
+  return String(name || "profile").replace(/[\\/:*?"<>|]/g, "_").trim() || "profile";
+}
+function hasRealNovelaiApiKey(profilesMap) {
+  return Object.values(profilesMap).some((profile) => {
+    const key = typeof profile?.novelaiApi === "string" ? profile.novelaiApi.trim() : "";
+    return key !== "" && key !== "000000";
+  });
+}
+function promptNovelaiApiKeyExportOption() {
+  return new Promise((resolve) => {
+    const parent = document.getElementById("st-chatu8-settings") || document.body;
+    const backdrop = document.createElement("div");
+    backdrop.className = "st-chatu8-confirm-backdrop";
+    backdrop.style.zIndex = "99999";
+    const box = document.createElement("div");
+    box.className = "st-chatu8-confirm-box";
+    const msg = document.createElement("p");
+    msg.className = "st-chatu8-confirm-message";
+    msg.textContent = "\u68C0\u6D4B\u5230\u914D\u7F6E\u6863\u6848\u4E2D\u5305\u542B NovelAI API Key\u3002\u5206\u4EAB\u7ED9\u4ED6\u4EBA\u5EFA\u8BAE\u9009\u62E9\u8131\u654F\u5BFC\u51FA\uFF0C\u4E2A\u4EBA\u8DE8\u8BBE\u5907\u8FC1\u79FB\u53EF\u9009\u62E9\u5B8C\u6574\u5BFC\u51FA\uFF1A";
+    box.appendChild(msg);
+    const btnContainer = document.createElement("div");
+    btnContainer.className = "st-chatu8-confirm-buttons";
+    btnContainer.style.flexWrap = "wrap";
+    box.appendChild(btnContainer);
+    let closed = false;
+    const close = (choice) => {
+      if (closed) return;
+      closed = true;
+      document.removeEventListener("keydown", onKeyDown);
+      if (backdrop.parentNode === parent) {
+        parent.removeChild(backdrop);
+      }
+      resolve(choice);
+    };
+    const onKeyDown = (e) => {
+      if (e.key === "Escape") {
+        e.preventDefault();
+        close("cancel");
+      }
+    };
+    const addButton = (label, choice) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "st-chatu8-btn";
+      btn.textContent = label;
+      btn.addEventListener("click", () => close(choice));
+      btnContainer.appendChild(btn);
+      return btn;
+    };
+    addButton("\u53D6\u6D88", "cancel");
+    const stripBtn = addButton("\u8131\u654F\u5BFC\u51FA\uFF08\u4E0D\u542B\u5BC6\u94A5\uFF09", "strip");
+    addButton("\u5B8C\u6574\u5BFC\u51FA\uFF08\u4FDD\u7559\u5BC6\u94A5\uFF09", "keep");
+    document.addEventListener("keydown", onKeyDown);
+    backdrop.appendChild(box);
+    parent.appendChild(backdrop);
+    stripBtn.focus();
+  });
+}
+function downloadJsonFile(data, filename) {
+  const jsonString = JSON.stringify(data, null, 4);
+  const blob = new Blob([jsonString], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+async function handleExportProfiles(cfg, exportAll) {
+  const settings3 = getSettings3();
+  const profiles = ensureProfilesMap(settings3, cfg);
+  const select = document.getElementById(cfg.selectId);
+  const activeId = select && select.value || settings3[cfg.profileIdKey];
+  const profilesToExport = {};
+  if (exportAll) {
+    for (const [name, saved] of Object.entries(profiles)) {
+      if (!isPlainObject(saved)) continue;
+      const source = Object.keys(saved).length === 0 && name === activeId ? cfg.collect() : saved;
+      profilesToExport[name] = JSON.parse(JSON.stringify(source));
+    }
+  } else {
+    if (!activeId || !Object.prototype.hasOwnProperty.call(profiles, activeId)) {
+      toastr.warning("\u6CA1\u6709\u9009\u4E2D\u7684\u914D\u7F6E\u6863\u6848\u53EF\u5BFC\u51FA\u3002");
+      return;
+    }
+    const saved = profiles[activeId];
+    const source = !isPlainObject(saved) || Object.keys(saved).length === 0 && activeId === settings3[cfg.profileIdKey] ? cfg.collect() : saved;
+    profilesToExport[activeId] = JSON.parse(JSON.stringify(source));
+  }
+  const exportCount = Object.keys(profilesToExport).length;
+  if (exportCount === 0) {
+    toastr.warning("\u6CA1\u6709\u53EF\u5BFC\u51FA\u7684\u914D\u7F6E\u6863\u6848\u3002");
+    return;
+  }
+  let strippedApiKey = false;
+  if (cfg.backendKey === "novelai" && hasRealNovelaiApiKey(profilesToExport)) {
+    const option = await promptNovelaiApiKeyExportOption();
+    if (option === "cancel") return;
+    if (option === "strip") {
+      for (const profile of Object.values(profilesToExport)) {
+        delete profile.novelaiApi;
+      }
+      strippedApiKey = true;
+    }
+  }
+  const payload = {
+    version: 1,
+    type: PROFILE_EXPORT_TYPE,
+    backend: cfg.backendKey,
+    exportedAt: (/* @__PURE__ */ new Date()).toISOString(),
+    profiles: profilesToExport
+  };
+  const filename = exportAll ? `st-chatu8-${cfg.backendKey}-profiles-all.json` : `st-chatu8-${cfg.backendKey}-profile-${sanitizeFilename(activeId)}.json`;
+  downloadJsonFile(payload, filename);
+  const stripNote = strippedApiKey ? "\uFF08\u5DF2\u8131\u654F\u6E05\u9664 API Key\uFF09" : "";
+  toastr.success(`\u5DF2\u5BFC\u51FA ${exportCount} \u4E2A ${cfg.label} \u914D\u7F6E\u6863\u6848${stripNote}\u3002`);
+}
+function sanitizeImportedProfile(rawProfile, cfg) {
+  const allowedKeys = new Set(cfg.keys);
+  const cleaned = {};
+  for (const key of Object.keys(rawProfile)) {
+    if (!allowedKeys.has(key)) continue;
+    const val = rawProfile[key];
+    if (val === void 0) continue;
+    cleaned[key] = val !== null && typeof val === "object" ? JSON.parse(JSON.stringify(val)) : val;
+  }
+  if (cfg.backendKey === "novelai") {
+    if (isPlainObject(rawProfile.novelai_model_configs)) {
+      cleaned.novelai_model_configs = JSON.parse(JSON.stringify(rawProfile.novelai_model_configs));
+    }
+    if (typeof cleaned.novelaiApi === "string") {
+      const trimmedApi = cleaned.novelaiApi.trim();
+      if (trimmedApi === "" || trimmedApi === "000000") {
+        delete cleaned.novelaiApi;
+      } else {
+        cleaned.novelaiApi = trimmedApi;
+      }
+    }
+  }
+  return cleaned;
+}
+function parseImportedProfileData(rawData, cfg, fileName) {
+  if (!isPlainObject(rawData)) {
+    throw new Error("JSON \u9876\u5C42\u7ED3\u6784\u5FC5\u987B\u662F\u5BF9\u8C61\u3002");
+  }
+  if (rawData.type === PROFILE_EXPORT_TYPE) {
+    if (rawData.backend !== cfg.backendKey) {
+      const otherLabel = PROFILE_BACKENDS[rawData.backend]?.label || rawData.backend || "\u5176\u4ED6";
+      throw new Error(`\u8BE5\u6587\u4EF6\u5C5E\u4E8E ${otherLabel} \u914D\u7F6E\u6863\u6848\uFF0C\u8BF7\u5207\u6362\u5230\u5BF9\u5E94\u7684\u8BBE\u7F6E\u9875\u5BFC\u5165\u3002`);
+    }
+    if (!isPlainObject(rawData.profiles)) {
+      throw new Error("\u6863\u6848\u6570\u636E\u5305\u7F3A\u5C11\u6709\u6548\u7684 profiles \u5B57\u6BB5\u3002");
+    }
+    const result2 = {};
+    for (const [name, pData] of Object.entries(rawData.profiles)) {
+      const trimmedName = String(name || "").trim();
+      if (!trimmedName || !isPlainObject(pData)) continue;
+      result2[trimmedName] = sanitizeImportedProfile(pData, cfg);
+    }
+    if (Object.keys(result2).length === 0) {
+      throw new Error("\u6587\u4EF6\u4E2D\u672A\u5305\u542B\u6709\u6548\u7684\u914D\u7F6E\u6863\u6848\u3002");
+    }
+    return result2;
+  }
+  const looksLikeFullSettings = isPlainObject(rawData.novelai_profiles) || isPlainObject(rawData.comfyui_profiles) || isPlainObject(rawData.runninghub_profiles) || isPlainObject(rawData.llm_profiles);
+  if (looksLikeFullSettings) {
+    if (!isPlainObject(rawData[cfg.profilesKey])) {
+      throw new Error(`\u8BE5\u63D2\u4EF6\u8BBE\u7F6E\u6587\u4EF6\u4E2D\u4E0D\u5305\u542B ${cfg.label} \u914D\u7F6E\u6863\u6848\u3002`);
+    }
+    const result2 = {};
+    for (const [name, pData] of Object.entries(rawData[cfg.profilesKey])) {
+      const trimmedName = String(name || "").trim();
+      if (!trimmedName || !isPlainObject(pData)) continue;
+      result2[trimmedName] = sanitizeImportedProfile(pData, cfg);
+    }
+    if (Object.keys(result2).length === 0) {
+      throw new Error(`\u8BE5\u63D2\u4EF6\u8BBE\u7F6E\u6587\u4EF6\u4E2D\u7684 ${cfg.label} \u914D\u7F6E\u6863\u6848\u4E3A\u7A7A\u3002`);
+    }
+    return result2;
+  }
+  for (const [otherKey, otherCfg] of Object.entries(PROFILE_BACKENDS)) {
+    if (otherKey === cfg.backendKey) continue;
+    const otherExclusive = otherCfg.keys.filter((k) => !cfg.keys.includes(k));
+    const hasOtherTopKey = otherExclusive.some((k) => Object.prototype.hasOwnProperty.call(rawData, k));
+    if (hasOtherTopKey) {
+      throw new Error(`\u8BE5\u6587\u4EF6\u7591\u4F3C ${otherCfg.label} \u914D\u7F6E\u6570\u636E\uFF0C\u8BF7\u5207\u6362\u5230\u5BF9\u5E94\u8BBE\u7F6E\u9875\u5BFC\u5165\u3002`);
+    }
+  }
+  const validKeySet = new Set(cfg.keys);
+  if (cfg.backendKey === "novelai") {
+    validKeySet.add("novelai_model_configs");
+  }
+  const topMatches = Object.keys(rawData).filter((k) => validKeySet.has(k));
+  if (topMatches.length >= 2) {
+    const baseName2 = fileName.replace(/\.json$/i, "").replace(new RegExp(`^st[-_]chatu8[-_]${cfg.backendKey}[-_]profile[-_]?`, "i"), "").trim() || "\u5BFC\u5165\u7684\u914D\u7F6E";
+    return { [baseName2]: sanitizeImportedProfile(rawData, cfg) };
+  }
+  const result = {};
+  for (const [name, pData] of Object.entries(rawData)) {
+    const trimmedName = String(name || "").trim();
+    if (!trimmedName || !isPlainObject(pData)) continue;
+    const matchedKeys = Object.keys(pData).filter((k) => validKeySet.has(k));
+    if (matchedKeys.length > 0) {
+      result[trimmedName] = sanitizeImportedProfile(pData, cfg);
+    }
+  }
+  if (Object.keys(result).length === 0) {
+    throw new Error(`\u672A\u8BC6\u522B\u5230\u6709\u6548\u7684 ${cfg.label} \u914D\u7F6E\u6863\u6848\u5B57\u6BB5\u3002`);
+  }
+  return result;
+}
+function handleImportProfiles(cfg) {
+  const input = document.createElement("input");
+  input.type = "file";
+  input.accept = ".json";
+  input.onchange = (event) => {
+    const file = event.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = async (e) => {
+      try {
+        const rawData = JSON.parse(e.target.result);
+        const parsedProfiles = parseImportedProfileData(rawData, cfg, file.name);
+        const settings3 = getSettings3();
+        const profiles = ensureProfilesMap(settings3, cfg);
+        const entries = Object.entries(parsedProfiles);
+        const conflicts = entries.filter(([name]) => Object.prototype.hasOwnProperty.call(profiles, name));
+        let entriesToSave = entries;
+        if (conflicts.length > 0) {
+          const msg = conflicts.length === 1 ? `\u914D\u7F6E\u6863\u6848 "${conflicts[0][0]}" \u5DF2\u5B58\u5728\uFF0C\u662F\u5426\u8986\u76D6\uFF1F` : `\u68C0\u6D4B\u5230 ${conflicts.length} \u4E2A\u540C\u540D\u914D\u7F6E\u6863\u6848\uFF08${conflicts.slice(0, 5).map(([n]) => n).join("\u3001")}${conflicts.length > 5 ? " \u7B49" : ""}\uFF09\u3002
+\u70B9\u51FB\u201C\u786E\u5B9A\u201D\u8986\u76D6\u540C\u540D\u6863\u6848\uFF0C\u70B9\u51FB\u201C\u53D6\u6D88\u201D\u4EC5\u5BFC\u5165\u672A\u91CD\u540D\u7684\u65B0\u6863\u6848\u3002`;
+          const allowOverwrite = await stylishConfirm(msg);
+          if (!allowOverwrite) {
+            entriesToSave = entries.filter(([name]) => !Object.prototype.hasOwnProperty.call(profiles, name));
+          }
+        }
+        if (entriesToSave.length === 0) {
+          toastr.info("\u5DF2\u8DF3\u8FC7\u540C\u540D\u914D\u7F6E\u6863\u6848\uFF0C\u672A\u5BFC\u5165\u65B0\u6863\u6848\u3002");
+          return;
+        }
+        for (const [name, data] of entriesToSave) {
+          profiles[name] = data;
+        }
+        if (entriesToSave.length === 1) {
+          const [targetName, targetData] = entriesToSave[0];
+          settings3[cfg.profileIdKey] = targetName;
+          cfg.apply(targetData);
+        } else {
+          const activeName = settings3[cfg.profileIdKey];
+          const updatedActive = entriesToSave.find(([name]) => name === activeName);
+          if (updatedActive) {
+            cfg.apply(updatedActive[1]);
+          }
+        }
+        cfg.refresh();
+        saveSettingsDebounced65();
+        const skippedCount = entries.length - entriesToSave.length;
+        const skipText = skippedCount > 0 ? `\uFF08\u8DF3\u8FC7 ${skippedCount} \u4E2A\u91CD\u540D\u6863\u6848\uFF09` : "";
+        toastr.success(`\u6210\u529F\u5BFC\u5165 ${entriesToSave.length} \u4E2A ${cfg.label} \u914D\u7F6E\u6863\u6848${skipText}\u3002`);
+      } catch (error) {
+        collectValidationError(`${cfg.backendKey}_profile_import`, error?.message || String(error));
+        toastr.error(`\u5BFC\u5165\u5931\u8D25\uFF1A${error?.message || "\u6587\u4EF6\u683C\u5F0F\u65E0\u6548\u3002"}`);
+      }
+    };
+    reader.readAsText(file);
+  };
+  input.click();
+}
+function bindProfileBackendEvents(settingsModal, cfg) {
+  const settings3 = getSettings3();
+  const prefix = `#${cfg.btnPrefix}`;
+  settingsModal.find(`${prefix}_load`).on("click", function() {
+    const select = document.getElementById(cfg.selectId);
+    if (!select) return;
+    const profileId = select.value;
+    const profiles = ensureProfilesMap(settings3, cfg);
+    const profile = profiles[profileId];
+    if (profile) {
+      cfg.apply(profile);
+      settings3[cfg.profileIdKey] = profileId;
+      saveSettingsDebounced65();
+      toastr.success(`\u5DF2\u52A0\u8F7D\u914D\u7F6E: ${profileId}`);
+    }
+  });
+  settingsModal.find(`${prefix}_new`).on("click", async function() {
+    const name = await stylInput("\u8BF7\u8F93\u5165\u65B0\u914D\u7F6E\u540D\u79F0:");
+    if (typeof name !== "string" || name.trim() === "") return;
+    const trimmedName = name.trim();
+    const profiles = ensureProfilesMap(settings3, cfg);
+    if (Object.prototype.hasOwnProperty.call(profiles, trimmedName)) {
+      const overwrite = await stylishConfirm(`\u914D\u7F6E "${trimmedName}" \u5DF2\u5B58\u5728\uFF0C\u662F\u5426\u8986\u76D6\uFF1F`);
+      if (!overwrite) return;
+    }
+    profiles[trimmedName] = cfg.collect();
+    settings3[cfg.profileIdKey] = trimmedName;
+    cfg.refresh();
+    saveSettingsDebounced65();
+    toastr.success(`\u5DF2\u521B\u5EFA\u914D\u7F6E: ${trimmedName}`);
+  });
+  settingsModal.find(`${prefix}_save`).on("click", async function() {
+    const select = document.getElementById(cfg.selectId);
+    if (!select) return;
+    const profileId = select.value;
+    if (!profileId) return;
+    const confirmed = await stylishConfirm(`\u786E\u5B9A\u8981\u5C06\u5F53\u524D\u6240\u6709\u8BBE\u7F6E\u4FDD\u5B58\u5E76\u8986\u76D6\u5230\u914D\u7F6E "${profileId}" \u4E2D\u5417\uFF1F`);
+    if (!confirmed) return;
+    const profiles = ensureProfilesMap(settings3, cfg);
+    profiles[profileId] = cfg.collect();
+    saveSettingsDebounced65();
+    toastr.success(`\u5DF2\u4FDD\u5B58\u5F53\u524D\u914D\u7F6E: ${profileId}`);
+  });
+  settingsModal.find(`${prefix}_delete`).on("click", async function() {
+    const select = document.getElementById(cfg.selectId);
+    if (!select) return;
+    const profileId = select.value;
+    if (profileId === "\u9ED8\u8BA4") {
+      toastr.warning("\u4E0D\u80FD\u5220\u9664\u9ED8\u8BA4\u914D\u7F6E");
+      return;
+    }
+    const confirmed = await stylishConfirm(`\u786E\u5B9A\u8981\u5220\u9664\u914D\u7F6E "${profileId}" \u5417\uFF1F`);
+    if (!confirmed) return;
+    const profiles = ensureProfilesMap(settings3, cfg);
+    delete profiles[profileId];
+    if (Object.prototype.hasOwnProperty.call(profiles, "\u9ED8\u8BA4")) {
+      settings3[cfg.profileIdKey] = "\u9ED8\u8BA4";
+    } else {
+      const remainingKeys = Object.keys(profiles);
+      if (remainingKeys.length > 0) {
+        settings3[cfg.profileIdKey] = remainingKeys[0];
+      } else {
+        Object.assign(profiles, cfg.defaultProfiles());
+        settings3[cfg.profileIdKey] = Object.keys(profiles)[0] || "\u9ED8\u8BA4";
+      }
+    }
+    cfg.refresh();
+    saveSettingsDebounced65();
+    toastr.success(`\u5DF2\u5220\u9664\u914D\u7F6E: ${profileId}`);
+  });
+  settingsModal.find(`${prefix}_export_current`).on("click", function() {
+    handleExportProfiles(cfg, false);
+  });
+  settingsModal.find(`${prefix}_export_all`).on("click", function() {
+    handleExportProfiles(cfg, true);
+  });
+  settingsModal.find(`${prefix}_import`).on("click", function() {
+    handleImportProfiles(cfg);
+  });
+  settingsModal.find(`#${cfg.selectId}`).on("change", function() {
+    const profileId = this.value;
+    const profiles = ensureProfilesMap(settings3, cfg);
+    const profile = profiles[profileId];
+    if (profile) {
+      cfg.apply(profile);
+      settings3[cfg.profileIdKey] = profileId;
+      saveSettingsDebounced65();
+    }
+  });
+}
 function initProfileControls(settingsModal) {
   const settings3 = getSettings3();
-  if (!settings3.novelai_profiles) {
-    settings3.novelai_profiles = JSON.parse(JSON.stringify(defaultSettings.novelai_profiles));
-  }
-  if (!settings3.comfyui_profiles) {
-    settings3.comfyui_profiles = JSON.parse(JSON.stringify(defaultSettings.comfyui_profiles));
-  }
-  settingsModal.find("#novelai_profile_load").on("click", function() {
-    const select = document.getElementById("novelai_profile_id");
-    if (!select) return;
-    const profileId = select.value;
-    const profile = settings3.novelai_profiles[profileId];
-    if (profile) {
-      applyNovelaiProfile(profile);
-      settings3.novelai_profile_id = profileId;
-      saveSettingsDebounced64();
-      toastr.success(`\u5DF2\u52A0\u8F7D\u914D\u7F6E: ${profileId}`);
-    }
+  Object.values(PROFILE_BACKENDS).forEach((cfg) => {
+    ensureProfilesMap(settings3, cfg);
+    bindProfileBackendEvents(settingsModal, cfg);
+    cfg.refresh();
   });
-  settingsModal.find("#novelai_profile_new").on("click", async function() {
-    const name = prompt("\u8BF7\u8F93\u5165\u65B0\u914D\u7F6E\u540D\u79F0:");
-    if (!name || name.trim() === "") return;
-    const trimmedName = name.trim();
-    if (settings3.novelai_profiles[trimmedName]) {
-      const overwrite = await stylishConfirm("\u786E\u8BA4\u8986\u76D6", `\u914D\u7F6E "${trimmedName}" \u5DF2\u5B58\u5728\uFF0C\u662F\u5426\u8986\u76D6\uFF1F`);
-      if (!overwrite) return;
-    }
-    settings3.novelai_profiles[trimmedName] = collectNovelaiProfile();
-    settings3.novelai_profile_id = trimmedName;
-    refreshNovelaiProfileSelect();
-    saveSettingsDebounced64();
-    toastr.success(`\u5DF2\u521B\u5EFA\u914D\u7F6E: ${trimmedName}`);
-  });
-  settingsModal.find("#novelai_profile_save").on("click", async function() {
-    const select = document.getElementById("novelai_profile_id");
-    if (!select) return;
-    const profileId = select.value;
-    if (!profileId) return;
-    const confirmed = await stylishConfirm("\u786E\u8BA4\u4FDD\u5B58", `\u786E\u5B9A\u8981\u5C06\u5F53\u524D\u6240\u6709\u8BBE\u7F6E\u4FDD\u5B58\u5E76\u8986\u76D6\u5230\u914D\u7F6E "${profileId}" \u4E2D\u5417\uFF1F`);
-    if (!confirmed) return;
-    settings3.novelai_profiles[profileId] = collectNovelaiProfile();
-    saveSettingsDebounced64();
-    toastr.success(`\u5DF2\u4FDD\u5B58\u5F53\u524D\u914D\u7F6E: ${profileId}`);
-  });
-  settingsModal.find("#novelai_profile_delete").on("click", async function() {
-    const select = document.getElementById("novelai_profile_id");
-    if (!select) return;
-    const profileId = select.value;
-    if (profileId === "\u9ED8\u8BA4") {
-      toastr.warning("\u4E0D\u80FD\u5220\u9664\u9ED8\u8BA4\u914D\u7F6E");
-      return;
-    }
-    const confirmed = await stylishConfirm("\u786E\u8BA4\u5220\u9664", `\u786E\u5B9A\u8981\u5220\u9664\u914D\u7F6E "${profileId}" \u5417\uFF1F`);
-    if (!confirmed) return;
-    delete settings3.novelai_profiles[profileId];
-    settings3.novelai_profile_id = "\u9ED8\u8BA4";
-    refreshNovelaiProfileSelect();
-    saveSettingsDebounced64();
-    toastr.success(`\u5DF2\u5220\u9664\u914D\u7F6E: ${profileId}`);
-  });
-  settingsModal.find("#novelai_profile_id").on("change", function() {
-    const profileId = this.value;
-    const profile = settings3.novelai_profiles[profileId];
-    if (profile) {
-      applyNovelaiProfile(profile);
-      settings3.novelai_profile_id = profileId;
-      saveSettingsDebounced64();
-    }
-  });
-  settingsModal.find("#comfyui_profile_load").on("click", function() {
-    const select = document.getElementById("comfyui_profile_id");
-    if (!select) return;
-    const profileId = select.value;
-    const profile = settings3.comfyui_profiles[profileId];
-    if (profile) {
-      applyComfyuiProfile(profile);
-      settings3.comfyui_profile_id = profileId;
-      saveSettingsDebounced64();
-      toastr.success(`\u5DF2\u52A0\u8F7D\u914D\u7F6E: ${profileId}`);
-    }
-  });
-  settingsModal.find("#comfyui_profile_new").on("click", async function() {
-    const name = prompt("\u8BF7\u8F93\u5165\u65B0\u914D\u7F6E\u540D\u79F0:");
-    if (!name || name.trim() === "") return;
-    const trimmedName = name.trim();
-    if (settings3.comfyui_profiles[trimmedName]) {
-      const overwrite = await stylishConfirm("\u786E\u8BA4\u8986\u76D6", `\u914D\u7F6E "${trimmedName}" \u5DF2\u5B58\u5728\uFF0C\u662F\u5426\u8986\u76D6\uFF1F`);
-      if (!overwrite) return;
-    }
-    settings3.comfyui_profiles[trimmedName] = collectComfyuiProfile();
-    settings3.comfyui_profile_id = trimmedName;
-    refreshComfyuiProfileSelect();
-    saveSettingsDebounced64();
-    toastr.success(`\u5DF2\u521B\u5EFA\u914D\u7F6E: ${trimmedName}`);
-  });
-  settingsModal.find("#comfyui_profile_save").on("click", async function() {
-    const select = document.getElementById("comfyui_profile_id");
-    if (!select) return;
-    const profileId = select.value;
-    if (!profileId) return;
-    const confirmed = await stylishConfirm("\u786E\u8BA4\u4FDD\u5B58", `\u786E\u5B9A\u8981\u5C06\u5F53\u524D\u6240\u6709\u8BBE\u7F6E\u4FDD\u5B58\u5E76\u8986\u76D6\u5230\u914D\u7F6E "${profileId}" \u4E2D\u5417\uFF1F`);
-    if (!confirmed) return;
-    settings3.comfyui_profiles[profileId] = collectComfyuiProfile();
-    saveSettingsDebounced64();
-    toastr.success(`\u5DF2\u4FDD\u5B58\u5F53\u524D\u914D\u7F6E: ${profileId}`);
-  });
-  settingsModal.find("#comfyui_profile_delete").on("click", async function() {
-    const select = document.getElementById("comfyui_profile_id");
-    if (!select) return;
-    const profileId = select.value;
-    if (profileId === "\u9ED8\u8BA4") {
-      toastr.warning("\u4E0D\u80FD\u5220\u9664\u9ED8\u8BA4\u914D\u7F6E");
-      return;
-    }
-    const confirmed = await stylishConfirm("\u786E\u8BA4\u5220\u9664", `\u786E\u5B9A\u8981\u5220\u9664\u914D\u7F6E "${profileId}" \u5417\uFF1F`);
-    if (!confirmed) return;
-    delete settings3.comfyui_profiles[profileId];
-    settings3.comfyui_profile_id = "\u9ED8\u8BA4";
-    refreshComfyuiProfileSelect();
-    saveSettingsDebounced64();
-    toastr.success(`\u5DF2\u5220\u9664\u914D\u7F6E: ${profileId}`);
-  });
-  settingsModal.find("#comfyui_profile_id").on("change", function() {
-    const profileId = this.value;
-    const profile = settings3.comfyui_profiles[profileId];
-    if (profile) {
-      applyComfyuiProfile(profile);
-      settings3.comfyui_profile_id = profileId;
-      saveSettingsDebounced64();
-    }
-  });
-  settingsModal.find("#runninghub_profile_load").on("click", function() {
-    const select = document.getElementById("runninghub_profile_id");
-    if (!select) return;
-    const profileId = select.value;
-    const profile = settings3.runninghub_profiles?.[profileId];
-    if (profile) {
-      applyRunninghubProfile(profile);
-      settings3.runninghub_profile_id = profileId;
-      saveSettingsDebounced64();
-      toastr.success(`\u5DF2\u52A0\u8F7D\u914D\u7F6E: ${profileId}`);
-    }
-  });
-  settingsModal.find("#runninghub_profile_new").on("click", async function() {
-    const name = prompt("\u8BF7\u8F93\u5165\u65B0\u914D\u7F6E\u540D\u79F0:");
-    if (!name || name.trim() === "") return;
-    const trimmedName = name.trim();
-    if (!settings3.runninghub_profiles) settings3.runninghub_profiles = {};
-    if (settings3.runninghub_profiles[trimmedName]) {
-      const overwrite = await stylishConfirm("\u786E\u8BA4\u8986\u76D6", `\u914D\u7F6E "${trimmedName}" \u5DF2\u5B58\u5728\uFF0C\u662F\u5426\u8986\u76D6\uFF1F`);
-      if (!overwrite) return;
-    }
-    settings3.runninghub_profiles[trimmedName] = collectRunninghubProfile();
-    settings3.runninghub_profile_id = trimmedName;
-    refreshRunninghubProfileSelect();
-    saveSettingsDebounced64();
-    toastr.success(`\u5DF2\u521B\u5EFA\u914D\u7F6E: ${trimmedName}`);
-  });
-  settingsModal.find("#runninghub_profile_save").on("click", async function() {
-    const select = document.getElementById("runninghub_profile_id");
-    if (!select) return;
-    const profileId = select.value;
-    if (!profileId) return;
-    const confirmed = await stylishConfirm("\u786E\u8BA4\u4FDD\u5B58", `\u786E\u5B9A\u8981\u5C06\u5F53\u524D\u6240\u6709\u8BBE\u7F6E\u4FDD\u5B58\u5E76\u8986\u76D6\u5230\u914D\u7F6E "${profileId}" \u4E2D\u5417\uFF1F`);
-    if (!confirmed) return;
-    if (!settings3.runninghub_profiles) settings3.runninghub_profiles = {};
-    settings3.runninghub_profiles[profileId] = collectRunninghubProfile();
-    saveSettingsDebounced64();
-    toastr.success(`\u5DF2\u4FDD\u5B58\u5F53\u524D\u914D\u7F6E: ${profileId}`);
-  });
-  settingsModal.find("#runninghub_profile_delete").on("click", async function() {
-    const select = document.getElementById("runninghub_profile_id");
-    if (!select) return;
-    const profileId = select.value;
-    if (profileId === "\u9ED8\u8BA4") {
-      toastr.warning("\u4E0D\u80FD\u5220\u9664\u9ED8\u8BA4\u914D\u7F6E");
-      return;
-    }
-    const confirmed = await stylishConfirm("\u786E\u8BA4\u5220\u9664", `\u786E\u5B9A\u8981\u5220\u9664\u914D\u7F6E "${profileId}" \u5417\uFF1F`);
-    if (!confirmed) return;
-    delete settings3.runninghub_profiles[profileId];
-    settings3.runninghub_profile_id = "\u9ED8\u8BA4";
-    refreshRunninghubProfileSelect();
-    saveSettingsDebounced64();
-    toastr.success(`\u5DF2\u5220\u9664\u914D\u7F6E: ${profileId}`);
-  });
-  settingsModal.find("#runninghub_profile_id").on("change", function() {
-    const profileId = this.value;
-    const profile = settings3.runninghub_profiles?.[profileId];
-    if (profile) {
-      applyRunninghubProfile(profile);
-      settings3.runninghub_profile_id = profileId;
-      saveSettingsDebounced64();
-    }
-  });
-  refreshNovelaiProfileSelect();
-  refreshComfyuiProfileSelect();
-  refreshRunninghubProfileSelect();
 }
 
 // utils/ui.js
@@ -111732,11 +115219,11 @@ function showCodeGenerationAnimation() {
       rollCount++;
       if (rollCount >= maxRolls) {
         clearInterval(rollInterval);
-        const settings3 = extension_settings111[extensionName];
+        const settings3 = extension_settings113[extensionName];
         const finalCode = settings3 && settings3.chatu8_code || generateRandomCode();
         if (settings3 && !settings3.chatu8_code) {
           settings3.chatu8_code = finalCode;
-          saveSettingsDebounced71();
+          saveSettingsDebounced72();
           addLog(`[OpeningVideo] \u667A\u7ED8\u59EC\u7F16\u53F7\u515C\u5E95\u4FDD\u5B58: ${finalCode}`);
         }
         codeDisplay.textContent = finalCode;
@@ -112047,7 +115534,7 @@ function createVideoContainer() {
   return videoContainer;
 }
 function playOpeningVideo() {
-  const settings3 = extension_settings111[extensionName];
+  const settings3 = extension_settings113[extensionName];
   if (settings3 && settings3.chatu8_code) {
     addLog(`[OpeningVideo] \u5DF2\u6709\u667A\u7ED8\u59EC\u7F16\u53F7 ${settings3.chatu8_code}\uFF0C\u8DF3\u8FC7\u5F00\u573A\u89C6\u9891`);
     return;
@@ -112059,7 +115546,7 @@ function playOpeningVideo() {
   if (settings3 && !settings3.chatu8_code) {
     const preGeneratedCode = generateRandomCode();
     settings3.chatu8_code = preGeneratedCode;
-    saveSettingsDebounced71();
+    saveSettingsDebounced72();
     addLog(`[OpeningVideo] \u7F16\u53F7\u524D\u7F6E\u751F\u6210\u5E76\u4FDD\u5B58: ${preGeneratedCode}`);
   }
   try {
@@ -112170,6 +115657,17 @@ function closeVideo() {
 }
 
 // utils/configHelper/settingsHelpText.js
+var PROMPT_TRIGGER_HELP_TIP = {
+  short: "\u9B54\u517D\u89E6\u53D1\u5668\u5F0F\u4E2D\u6587\u79EF\u6728\uFF1A\u6309\u6761\u4EF6/\u4EE3\u79F0/\u53EF\u89C6\u5316\u5206\u7EC4\u968F\u673A\u5207\u6362\u56FA\u5B9A\u63D0\u793A\u8BCD\u9884\u8BBE\u7684\u6307\u5B9A\u5B57\u6BB5",
+  long: `### \u63D0\u793A\u8BCD\u89E6\u53D1\u5668
+
+\u901A\u8FC7\u53EF\u89C6\u5316\u4E2D\u6587\u79EF\u6728\u89C4\u5219\uFF0C\u5728\u751F\u56FE\u524D\u52A8\u6001\u7EC4\u5408\u6216\u5207\u6362 **\u56FA\u5B9A\u63D0\u793A\u8BCD\u9884\u8BBE\uFF08yushe\uFF09**\uFF1A
+
+- **\u6761\u4EF6\u7EC4\u5408**\uFF1A\u652F\u6301 \`\u5B58\u5728\` / \`\u4E0D\u5B58\u5728\` / \`\u6B63\u5219\u5339\u914D\` / \`\u6B63\u5219\u4E0D\u5339\u914D\` / \`\u59CB\u7EC8\u6EE1\u8DB3\`\uFF0C\u652F\u6301 \`\u4E14\` / \`\u6216\`
+- **\u547D\u4E2D\u540E\u5254\u9664**\uFF1A\u52FE\u9009\u540E\u4F1A\u5728\u751F\u56FE\u524D\u81EA\u52A8\u4ECE\u63D0\u793A\u8BCD\u4E2D\u5220\u9664\u6307\u4EE4\u5B57\u7B26\uFF08\u5982 \`artist:\u98CE\u666F;\`\uFF09\uFF0C\u907F\u514D\u6C61\u67D3\u753B\u98CE
+- **\u6309\u5B57\u6BB5\u6DF7\u642D**\uFF1A\u53EF\u5206\u522B\u8986\u76D6\u3001\u8FFD\u52A0\u6216\u6E05\u7A7A\u9884\u8BBE\u7684 \`\u5168\u90E8\`\u3001\`\u56FA\u5B9A\u6B63\u9762\u63D0\u793A\u8BCD\`\u3001\`\u540E\u7F6E\u56FA\u5B9A\u6B63\u9762\u63D0\u793A\u8BCD\`\u3001\`\u56FA\u5B9A\u8D1F\u9762\u63D0\u793A\u8BCD\`
+- **\u53EF\u89C6\u5316\u5206\u7EC4\u968F\u673A**\uFF1A\u53EF\u76F4\u63A5\u4ECE\u201C\u53EF\u89C6\u5316\u9009\u62E9\u201D\u91CC\u5EFA\u597D\u7684\u5206\u7EC4\u6216\u672A\u5206\u7EC4/\u5168\u90E8\u9884\u8BBE\u4E2D\u968F\u673A\u62BD\u53D6`
+};
 var SettingsHelpText = {
   // ===== 主要设置（main.html） =====
   scriptEnabled: {
@@ -112353,6 +115851,11 @@ image### 1girl, solo, blue hair ###
   helpTipsEnabled: "\u5F00\u542F\u540E\uFF0C\u8BBE\u7F6E\u9879\u65C1\u8FB9\u4F1A\u663E\u793A **?** \u5E2E\u52A9\u6C14\u6CE1\uFF08\u9ED8\u8BA4\u5F00\u542F\uFF09",
   disablePluginToast: "\u5F00\u542F\u540E\uFF0C\u5C06**\u5173\u95ED\u751F\u56FE\u53D1\u8D77\u4E0E\u751F\u56FE\u5B8C\u6210**\u7B49\u6D6E\u52A8\u63D0\u793A\u5F39\u7A97\uFF0C\u770B\u6587\u9605\u8BFB\u514D\u53D7\u6253\u6270\uFF08\u751F\u56FE\u5F02\u5E38\u4E0E\u9519\u8BEF\u63D0\u793A\u4ECD\u4F1A\u6B63\u5E38\u4FDD\u7559\uFF09\u3002",
   randomYushe: "\u5F00\u542F\u540E\uFF0C\u6BCF\u6B21\u751F\u56FE\u65F6\u5C06\u4ECE\u6240\u6709\u63D0\u793A\u8BCD\u9884\u8BBE\u4E2D**\u968F\u673A\u9009\u62E9**\u4E00\u4E2A\u4F7F\u7528\uFF0C\u800C\u975E\u4F7F\u7528\u5F53\u524D\u56FA\u5B9A\u7684\u9884\u8BBE\u3002\u9002\u5408\u5E0C\u671B\u6BCF\u6B21\u751F\u56FE\u98CE\u683C\u591A\u53D8\u7684\u573A\u666F\u3002",
+  promptTriggersEnabled_main: PROMPT_TRIGGER_HELP_TIP,
+  promptTriggersEnabled_sd: PROMPT_TRIGGER_HELP_TIP,
+  promptTriggersEnabled_novelai: PROMPT_TRIGGER_HELP_TIP,
+  promptTriggersEnabled_comfyui: PROMPT_TRIGGER_HELP_TIP,
+  promptTriggersEnabled_runninghub: PROMPT_TRIGGER_HELP_TIP,
   // ===== Stable Diffusion 页（sd.html） =====
   yusheid: "\u63D0\u793A\u8BCD\u9884\u8BBE\u6863\u4F4D\uFF0C\u53EF\u4FDD\u5B58\u591A\u7EC4\u56FA\u5B9A\u6B63/\u8D1F\u9762\u8BCD\u7EC4\u5408\u5207\u6362\u4F7F\u7528",
   fixedPrompt: "\u4F1A\u88AB**\u524D\u7F6E**\u6DFB\u52A0\u5230\u6BCF\u6B21\u751F\u56FE\u63D0\u793A\u8BCD\u6700\u524D\u9762\uFF08\u56FA\u5B9A\u6B63\u9762\u8BCD\uFF09",
@@ -112668,7 +116171,7 @@ var INJECTED_FLAG = "chatu8HelpTipInjected";
 var globalsInitialized = false;
 var markedLoadingTriggered = false;
 function isHelpTipsEnabled() {
-  const v = extension_settings112?.[extensionName]?.helpTipsEnabled;
+  const v = extension_settings114?.[extensionName]?.helpTipsEnabled;
   if (v === void 0 || v === null) return true;
   if (typeof v === "boolean") return v;
   return String(v).toLowerCase() !== "false";
@@ -112883,7 +116386,7 @@ var processedAutoLLMMessageIds = /* @__PURE__ */ new Set();
 var generationStartChatLength = 0;
 var generationStartSwipesLength = 0;
 function isPluginEnabled2() {
-  const scriptEnabled = extension_settings113[extensionName]?.scriptEnabled;
+  const scriptEnabled = extension_settings115[extensionName]?.scriptEnabled;
   const enabled = scriptEnabled === true || scriptEnabled === "true";
   debugLog("autoLLMClick.isPluginEnabled", "\u68C0\u67E5\u63D2\u4EF6\u662F\u5426\u542F\u7528", {
     scriptEnabled,
@@ -112898,7 +116401,7 @@ function isAutoLLMEnabled() {
     });
     return false;
   }
-  const autoLLMImageGen = extension_settings113[extensionName]?.autoLLMImageGen;
+  const autoLLMImageGen = extension_settings115[extensionName]?.autoLLMImageGen;
   const enabled = autoLLMImageGen === true || autoLLMImageGen === "true";
   debugLog("autoLLMClick.isAutoLLMEnabled", "\u68C0\u67E5\u81EA\u52A8LLM\u751F\u56FE\u662F\u5426\u542F\u7528", {
     autoLLMImageGen,
@@ -113042,8 +116545,8 @@ eventSource45.on(event_types6.GENERATION_ENDED, async (data) => {
       debugBranch("autoLLMClick.GENERATION_ENDED", "\u6D88\u606F\u957F\u5EA6\u68C0\u67E5\u901A\u8FC7", true, {
         \u6D88\u606F\u957F\u5EA6: messageContent.length
       });
-      if (extension_settings113[extensionName]?.insertOriginalText !== "true") {
-        extension_settings113[extensionName].insertOriginalText = "true";
+      if (extension_settings115[extensionName]?.insertOriginalText !== "true") {
+        extension_settings115[extensionName].insertOriginalText = "true";
         console.log("[st-chatu8] Auto-enabled insertOriginalText due to message length > 500");
         debugLog("autoLLMClick.GENERATION_ENDED", "\u81EA\u52A8\u542F\u7528 insertOriginalText", {
           \u539F\u56E0: "\u6D88\u606F\u957F\u5EA6 > 500"
@@ -113053,8 +116556,8 @@ eventSource45.on(event_types6.GENERATION_ENDED, async (data) => {
           insertTextSwitch.checked = true;
         }
         try {
-          const { saveSettingsDebounced: saveSettingsDebounced74 } = await import("../../../../script.js");
-          saveSettingsDebounced74();
+          const { saveSettingsDebounced: saveSettingsDebounced75 } = await import("../../../../script.js");
+          saveSettingsDebounced75();
         } catch (e) {
           console.warn("[st-chatu8] Failed to save settings:", e);
         }
@@ -113232,7 +116735,7 @@ async function handleFabIconUpload(event) {
       forceServer: true
     });
     settings2.chatu8_fab_icon_image_id = imageId;
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
     await refreshFabIconPreview(iconData);
     applyFabSettings();
     if (oldImageId && oldImageId !== imageId) {
@@ -113262,7 +116765,7 @@ async function removeFabIconImage() {
     console.warn("[st-chatu8] \u5220\u9664\u60AC\u6D6E\u7403\u56FE\u6807\u5931\u8D25:", error);
   }
   settings2.chatu8_fab_icon_image_id = "";
-  saveSettingsDebounced72();
+  saveSettingsDebounced73();
   await refreshFabIconPreview("");
   applyFabSettings();
   toastr.success("\u5DF2\u6062\u590D\u9ED8\u8BA4\u60AC\u6D6E\u7403\u56FE\u6807\u3002");
@@ -113381,14 +116884,14 @@ function updateGenerationModeHandlers() {
   replaceWithcomfyui();
   replaceWithBanana();
   replaceWithRunningHub();
-  addLog("[UI] Generation mode handlers updated for mode: " + extension_settings114[extensionName].mode);
+  addLog("[UI] Generation mode handlers updated for mode: " + extension_settings116[extensionName].mode);
 }
 async function initUI({ check_update: check_update2 }) {
   const existingPanel = document.getElementById("st-chatu8-settings");
   if (existingPanel) {
     existingPanel.remove();
   }
-  settings2 = extension_settings114[extensionName];
+  settings2 = extension_settings116[extensionName];
   try {
     await initJiuguanStorage();
   } catch (error) {
@@ -113413,10 +116916,10 @@ async function initUI({ check_update: check_update2 }) {
     return;
   }
   async function loadSettingsIntoUI() {
-    settings2 = extension_settings114[extensionName];
+    settings2 = extension_settings116[extensionName];
     if (settings2.vibeJiuguanchucun === void 0) {
       settings2.vibeJiuguanchucun = defaultSettings.vibeJiuguanchucun;
-      saveSettingsDebounced72();
+      saveSettingsDebounced73();
     }
     if (!settings2.cacheStorageMigrated) {
       console.log("[UI] \u68C0\u6D4B\u5230\u672A\u8FC1\u79FB\u7684 cache \u6570\u636E\uFF0C\u5F00\u59CB\u8FC1\u79FB...");
@@ -113433,14 +116936,14 @@ async function initUI({ check_update: check_update2 }) {
       addLog("[CharRef] Conflict resolved on load: Character Reference takes priority over Vibe Transfer");
       console.warn("[CharRef] Conflict detected: Both Character Reference and Vibe Transfer were enabled. Disabling Vibe Transfer (Character Reference takes priority).");
       toastr.warning("\u68C0\u6D4B\u5230\u51B2\u7A81\uFF1A\u89D2\u8272\u53C2\u8003\u4F18\u5148\uFF0CVibe Transfer \u5DF2\u7981\u7528", "\u529F\u80FD\u51B2\u7A81");
-      saveSettingsDebounced72();
+      saveSettingsDebounced73();
     }
     if (String(settings2.enablePregen) === "true" && (String(settings2.zidongdianji) === "true" || String(settings2.zidongdianji2) === "true")) {
       settings2.enablePregen = "false";
       addLog("[Pregen] \u68C0\u6D4B\u5230\u5386\u53F2\u914D\u7F6E\u53CC\u5F00\u51B2\u7A81\uFF0C\u5DF2\u81EA\u52A8\u5173\u95ED\u6D41\u5F0F\u9884\u751F\u6210\uFF08\u4FDD\u7559\u81EA\u52A8\u70B9\u51FB\uFF09");
       console.warn("[Pregen] \u5386\u53F2\u914D\u7F6E\u51B2\u7A81\uFF1A\u6D41\u5F0F\u9884\u751F\u6210\u4E0E\u81EA\u52A8\u70B9\u51FB\u540C\u65F6\u5F00\u542F\uFF0C\u5DF2\u81EA\u52A8\u5173\u95ED\u6D41\u5F0F\u9884\u751F\u6210\u3002");
       toastr.info("\u68C0\u6D4B\u5230\u5386\u53F2\u914D\u7F6E\u51B2\u7A81\uFF1A\u5DF2\u81EA\u52A8\u5173\u95ED\u300C\u542F\u7528\u6D41\u5F0F\u9884\u751F\u6210\u300D\uFF0C\u4FDD\u7559\u300C\u81EA\u52A8\u70B9\u51FB\u751F\u6210\u300D", "\u529F\u80FD\u4E92\u65A5\u63D0\u793A");
-      saveSettingsDebounced72();
+      saveSettingsDebounced73();
     }
     if (!settings2.themes) {
       settings2.themes = JSON.parse(JSON.stringify(defaultThemes));
@@ -113721,21 +117224,23 @@ async function initUI({ check_update: check_update2 }) {
         if (warning) $(warning).hide();
       }
     });
+    ensurePromptTriggerSettings(settings2);
+    syncPromptTriggerEntryUI();
     if (!settings2.workers) {
       settings2.workers = {};
     }
     if (!settings2.workers["\u56FE\u50CF\u7F16\u8F91"]) {
       settings2.workers["\u56FE\u50CF\u7F16\u8F91"] = editwk;
       console.log('[Chatu8] \u5DF2\u81EA\u52A8\u6DFB\u52A0 "\u56FE\u50CF\u7F16\u8F91" \u5DE5\u4F5C\u6D41\u9884\u8BBE');
-      saveSettingsDebounced72();
+      saveSettingsDebounced73();
     }
     if (!settings2.editWorkerid) {
       settings2.editWorkerid = "\u56FE\u50CF\u7F16\u8F91";
-      saveSettingsDebounced72();
+      saveSettingsDebounced73();
     }
     if (!settings2.editWorker && settings2.workers[settings2.editWorkerid]) {
       settings2.editWorker = settings2.workers[settings2.editWorkerid];
-      saveSettingsDebounced72();
+      saveSettingsDebounced73();
     }
     if (!settings2.worldBookList) {
       settings2.worldBookList = { "\u9ED8\u8BA4": { "content": "" } };
@@ -113906,7 +117411,7 @@ async function initUI({ check_update: check_update2 }) {
     const content = settingsModal.find(".st-chatu8-content");
     content.animate({ scrollTop: content[0].scrollHeight }, 300);
   });
-  if (extension_settings114[extensionName].gestureEnabled == true || extension_settings114[extensionName].gestureEnabled === "true") {
+  if (extension_settings116[extensionName].gestureEnabled == true || extension_settings116[extensionName].gestureEnabled === "true") {
     initGestureMonitor();
   }
   initAutoLLMClick();
@@ -113977,6 +117482,7 @@ async function initUI({ check_update: check_update2 }) {
     settingsModal.find(`#st-chatu8-tab-${firstTabId}`).addClass("active");
   }
   initPromptReplaceControls(settingsModal);
+  initPromptTriggerControls(settingsModal);
   setupWorldBookEventListener();
   initCharacterSettings(settingsModal);
   initWorkerControls(settingsModal);
@@ -114124,20 +117630,20 @@ async function initUI({ check_update: check_update2 }) {
   settingsModal.find("#novelai_size").on("change", () => size_change("novelai"));
   settingsModal.find("#comfyui_size").on("change", () => size_change("comfyui"));
   const allIDs = Object.keys(defaultSettings);
-  const ignoreIDs = ["yushe", "yusheid", "fixedPrompt", "fixedPrompt_end", "negativePrompt", "workers", "workerid", "worker", "themes", "theme_id", "prompt_replace", "prompt_replace_id", "prompt_replace_text", "UCP", "AQT", "nai3CharRef", "nai5PreciseCharRef", "worldBookList", "worldBookList_id", "worldbook_content", "insertOriginalText", "convertToJpegStorage", "randomYushe", "randomVibeGroup", "enablePregen", "zidongdianji", "zidongdianji2"];
+  const ignoreIDs = ["yushe", "yusheid", "fixedPrompt", "fixedPrompt_end", "negativePrompt", "workers", "workerid", "worker", "themes", "theme_id", "prompt_replace", "prompt_replace_id", "prompt_replace_text", "promptTriggersEnabled", "promptTriggerProfileId", "promptTriggerProfiles", "UCP", "AQT", "nai3CharRef", "nai5PreciseCharRef", "worldBookList", "worldBookList_id", "worldbook_content", "insertOriginalText", "convertToJpegStorage", "randomYushe", "randomVibeGroup", "enablePregen", "zidongdianji", "zidongdianji2"];
   $("#InformationExtracted, #InformationExtracted_range").on("input", (event) => {
     const value = $(event.target).val();
     $("#InformationExtracted").val(value);
     $("#InformationExtracted_range").val(value);
     settings2.InformationExtracted = value;
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
   });
   $("#ReferenceStrength, #ReferenceStrength_range").on("input", (event) => {
     const value = $(event.target).val();
     $("#ReferenceStrength").val(value);
     $("#ReferenceStrength_range").val(value);
     settings2.ReferenceStrength = value;
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
   });
   const CHATU8_IMAGE_REGEX_SCRIPT_NAME = "st-chatu8-\u4E0D\u53D1\u9001image\u6807\u7B7E";
   const CHATU8_IMAGE_REGEX_SCRIPT = {
@@ -114251,7 +117757,7 @@ async function initUI({ check_update: check_update2 }) {
   settingsModal.on("change", "#helpTipsEnabled", function() {
     const isEnabled = $(this).prop("checked");
     settings2.helpTipsEnabled = isEnabled ? "true" : "false";
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
     const container = settingsModal[0]?.querySelector(".st-chatu8-content");
     if (!container) return;
     if (isEnabled) {
@@ -114263,13 +117769,13 @@ async function initUI({ check_update: check_update2 }) {
   settingsModal.find("#insertOriginalText").on("change", async function() {
     const isEnabled = $(this).prop("checked");
     settings2.insertOriginalText = isEnabled.toString();
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
     await handleInsertOriginalTextRegex(isEnabled);
   });
   settingsModal.find("#convertToJpegStorage").on("change", function() {
     const isEnabled = $(this).prop("checked");
     settings2.convertToJpegStorage = isEnabled.toString();
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
     if (isEnabled) {
       toastr.info("\u65B0\u56FE\u7247\u5C06\u4EE5JPEG\u683C\u5F0F\u50A8\u5B58\uFF0C\u53EF\u8282\u7701\u7EA670%\u7A7A\u95F4", "JPEG\u50A8\u5B58\u5DF2\u542F\u7528");
       addLog("[\u7F13\u5B58] JPEG\u50A8\u5B58\u5DF2\u542F\u7528\uFF0C\u8D28\u91CF: 0.78");
@@ -114280,14 +117786,14 @@ async function initUI({ check_update: check_update2 }) {
   settingsModal.find("#autoLLMImageGen").on("change", async function() {
     const isEnabled = $(this).prop("checked");
     settings2.autoLLMImageGen = isEnabled.toString();
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
     if (isEnabled) {
       const changes = [];
       const insertTextSwitch = settingsModal.find("#insertOriginalText");
       if (insertTextSwitch.length && !insertTextSwitch.prop("checked")) {
         insertTextSwitch.prop("checked", true);
         settings2.insertOriginalText = "true";
-        saveSettingsDebounced72();
+        saveSettingsDebounced73();
         await handleInsertOriginalTextRegex(true);
         changes.push('\u5DF2\u5F00\u542F"\u63D2\u5165\u539F\u6587(\u975E\u540C\u5C42)"');
       }
@@ -114299,7 +117805,7 @@ async function initUI({ check_update: check_update2 }) {
   settingsModal.find("#randomYushe").on("change", function() {
     const isEnabled = $(this).prop("checked");
     settings2.randomYushe = isEnabled.toString();
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
     if (isEnabled) {
       const yusheKeys = Object.keys(settings2.yushe || {});
       toastr.info(`\u5F53\u524D\u5171\u6709 ${yusheKeys.length} \u4E2A\u63D0\u793A\u8BCD\u9884\u8BBE\uFF0C\u6BCF\u6B21\u751F\u56FE\u5C06\u968F\u673A\u9009\u62E9`, "\u968F\u673A\u9884\u8BBE\u5DF2\u542F\u7528");
@@ -114311,7 +117817,7 @@ async function initUI({ check_update: check_update2 }) {
   settingsModal.find("#enablePregen").on("change", function() {
     const isEnabled = $(this).prop("checked");
     settings2.enablePregen = isEnabled.toString();
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
     if (isEnabled) {
       let hasAutoClickTurnedOff = false;
       if (String(settings2.zidongdianji) === "true" || String(settings2.zidongdianji2) === "true") {
@@ -114322,7 +117828,7 @@ async function initUI({ check_update: check_update2 }) {
         if ($zd1.length) $zd1.prop("checked", false);
         if ($zd2.length) $zd2.prop("checked", false);
         hasAutoClickTurnedOff = true;
-        saveSettingsDebounced72();
+        saveSettingsDebounced73();
       }
       if (hasAutoClickTurnedOff) {
         toastr.info("\u5DF2\u5F00\u542F\u300C\u542F\u7528\u6D41\u5F0F\u9884\u751F\u6210\u300D\uFF0C\u5DF2\u81EA\u52A8\u5173\u95ED\u300C\u81EA\u52A8\u70B9\u51FB\u751F\u6210\u300D\u4EE5\u907F\u514D\u529F\u80FD\u91CD\u590D", "\u529F\u80FD\u4E92\u65A5\u63D0\u793A");
@@ -114337,7 +117843,7 @@ async function initUI({ check_update: check_update2 }) {
   settingsModal.find("#zidongdianji").on("change", function() {
     const isEnabled = $(this).prop("checked");
     settings2.zidongdianji = isEnabled.toString();
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
     if (isEnabled) {
       let hasPregenTurnedOff = false;
       if (String(settings2.enablePregen) === "true") {
@@ -114345,7 +117851,7 @@ async function initUI({ check_update: check_update2 }) {
         const $pregen = settingsModal.find("#enablePregen");
         if ($pregen.length) $pregen.prop("checked", false);
         hasPregenTurnedOff = true;
-        saveSettingsDebounced72();
+        saveSettingsDebounced73();
       }
       if (hasPregenTurnedOff) {
         toastr.info("\u5DF2\u5F00\u542F\u300C\u81EA\u52A8\u70B9\u51FB\u751F\u6210\u300D\uFF0C\u5DF2\u81EA\u52A8\u5173\u95ED\u300C\u542F\u7528\u6D41\u5F0F\u9884\u751F\u6210\u300D\u4EE5\u907F\u514D\u529F\u80FD\u91CD\u590D", "\u529F\u80FD\u4E92\u65A5\u63D0\u793A");
@@ -114360,7 +117866,7 @@ async function initUI({ check_update: check_update2 }) {
   settingsModal.find("#zidongdianji2").on("change", function() {
     const isEnabled = $(this).prop("checked");
     settings2.zidongdianji2 = isEnabled.toString();
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
     if (isEnabled) {
       let hasPregenTurnedOff = false;
       if (String(settings2.enablePregen) === "true") {
@@ -114368,7 +117874,7 @@ async function initUI({ check_update: check_update2 }) {
         const $pregen = settingsModal.find("#enablePregen");
         if ($pregen.length) $pregen.prop("checked", false);
         hasPregenTurnedOff = true;
-        saveSettingsDebounced72();
+        saveSettingsDebounced73();
       }
       if (hasPregenTurnedOff) {
         toastr.info("\u5DF2\u5F00\u542F\u300C\u81EA\u52A8\u70B9\u51FB(\u6CA1\u4E8B\u522B\u5F00)\u300D\uFF0C\u5DF2\u81EA\u52A8\u5173\u95ED\u300C\u542F\u7528\u6D41\u5F0F\u9884\u751F\u6210\u300D\u4EE5\u907F\u514D\u529F\u80FD\u91CD\u590D", "\u529F\u80FD\u4E92\u65A5\u63D0\u793A");
@@ -114382,12 +117888,12 @@ async function initUI({ check_update: check_update2 }) {
   });
   $("#enable_chatu8_fab").on("change", (event) => {
     settings2.enable_chatu8_fab = $(event.target).prop("checked").toString();
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
     applyFabSettings();
   });
   $("#enable_chatu8_fab_video").on("change", (event) => {
     settings2.enable_chatu8_fab_video = $(event.target).prop("checked");
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
     toggleTraditionalFabSettings();
     applyFabSettings();
   });
@@ -114395,7 +117901,7 @@ async function initUI({ check_update: check_update2 }) {
   $("#enable_chatu8_desktop_pet").on("change", async (event) => {
     const checked = $(event.target).prop("checked");
     settings2.enable_chatu8_desktop_pet = checked;
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
     if (checked) {
       try {
         const videoPlayer = getGlobalVideoPlayer();
@@ -114403,7 +117909,7 @@ async function initUI({ check_update: check_update2 }) {
           toastr.error("\u672A\u627E\u5230\u89C6\u9891\u64AD\u653E\u5668\uFF0C\u8BF7\u5148\u542F\u7528\u89C6\u9891\u5F62\u8C61", "\u72EC\u7ACB\u7A97\u53E3");
           $(event.target).prop("checked", false);
           settings2.enable_chatu8_desktop_pet = false;
-          saveSettingsDebounced72();
+          saveSettingsDebounced73();
           return;
         }
         const glCanvas = document.getElementById("st-chatu8-fab-video-canvas");
@@ -114411,7 +117917,7 @@ async function initUI({ check_update: check_update2 }) {
           toastr.error("\u672A\u627E\u5230\u89C6\u9891\u753B\u5E03\u5143\u7D20\uFF0C\u8BF7\u5148\u542F\u7528\u89C6\u9891\u5F62\u8C61", "\u72EC\u7ACB\u7A97\u53E3");
           $(event.target).prop("checked", false);
           settings2.enable_chatu8_desktop_pet = false;
-          saveSettingsDebounced72();
+          saveSettingsDebounced73();
           return;
         }
         videoPlayer.setPipBackground(true);
@@ -114443,7 +117949,7 @@ async function initUI({ check_update: check_update2 }) {
           }
           settings2.enable_chatu8_desktop_pet = false;
           $("#enable_chatu8_desktop_pet").prop("checked", false);
-          saveSettingsDebounced72();
+          saveSettingsDebounced73();
           toastr.info("\u753B\u4E2D\u753B\u5DF2\u5173\u95ED\uFF0C\u667A\u7ED8\u59EC\u56DE\u5230\u6D4F\u89C8\u5668\u5185", "\u72EC\u7ACB\u7A97\u53E3");
         });
         toastr.success("\u667A\u7ED8\u59EC\u5DF2\u5F39\u51FA\u5230\u753B\u4E2D\u753B\u7A97\u53E3\uFF0C\u53EF\u7F6E\u9876\u663E\u793A\u5728\u5176\u4ED6\u5E94\u7528\u4E0A\u65B9", "\u72EC\u7ACB\u7A97\u53E3");
@@ -114460,7 +117966,7 @@ async function initUI({ check_update: check_update2 }) {
         }
         $(event.target).prop("checked", false);
         settings2.enable_chatu8_desktop_pet = false;
-        saveSettingsDebounced72();
+        saveSettingsDebounced73();
         if (err.name === "NotAllowedError") {
           toastr.warning(
             "\u753B\u4E2D\u753B\u8BF7\u6C42\u88AB\u62D2\u7EDD\u3002\u8BF7\u786E\u4FDD\u901A\u8FC7\u7528\u6237\u64CD\u4F5C\uFF08\u5982\u70B9\u51FB\uFF09\u89E6\u53D1\uFF0C\u4E14\u6D4F\u89C8\u5668\u5141\u8BB8\u753B\u4E2D\u753B\u3002",
@@ -114505,7 +118011,7 @@ async function initUI({ check_update: check_update2 }) {
       if (settings2.enable_chatu8_desktop_pet) {
         settings2.enable_chatu8_desktop_pet = false;
         $("#enable_chatu8_desktop_pet").prop("checked", false);
-        saveSettingsDebounced72();
+        saveSettingsDebounced73();
         if (document.pictureInPictureElement) {
           document.exitPictureInPicture().catch(() => {
           });
@@ -114537,7 +118043,7 @@ async function initUI({ check_update: check_update2 }) {
       $("#chatu8_fab_opacity").val(theme.opacity);
       $("#chatu8_fab_opacity_value").val(theme.opacity);
     }
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
     applyFabSettings();
   });
   $("#chatu8_fab_bg_color").on("change", (event) => {
@@ -114549,7 +118055,7 @@ async function initUI({ check_update: check_update2 }) {
       }
       $("#chatu8_fab_theme").val("\u81EA\u5B9A\u4E49");
     }
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
     applyFabSettings();
   });
   $("#chatu8_fab_icon_color").on("change", (event) => {
@@ -114561,7 +118067,7 @@ async function initUI({ check_update: check_update2 }) {
       }
       $("#chatu8_fab_theme").val("\u81EA\u5B9A\u4E49");
     }
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
     applyFabSettings();
   });
   $("#chatu8_fab_icon_upload_btn").on("click", () => {
@@ -114581,7 +118087,7 @@ async function initUI({ check_update: check_update2 }) {
       }
       $("#chatu8_fab_theme").val("\u81EA\u5B9A\u4E49");
     }
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
     applyFabSettings();
   });
   function centerFabPosition() {
@@ -114603,7 +118109,7 @@ async function initUI({ check_update: check_update2 }) {
       settings2.chatu8_fab_position.desktop.top = fab.style.top;
       settings2.chatu8_fab_position.desktop.left = fab.style.left;
     }
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
   }
   $("#chatu8_fab_size, #chatu8_fab_size_value").on("input", (event) => {
     const value = parseInt($(event.target).val(), 10);
@@ -114622,7 +118128,7 @@ async function initUI({ check_update: check_update2 }) {
     } else {
       settings2.chatu8_fab_size.desktop = value;
     }
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
     updateFabSize(value);
     setTimeout(() => {
       centerFabPosition();
@@ -114644,7 +118150,7 @@ async function initUI({ check_update: check_update2 }) {
     const element = $(selector);
     if (element.length) {
       const elType = element.prop("type");
-      const event = elType === "text" || elType === "number" || element.is("textarea") ? "input" : "change";
+      const event = elType === "text" || elType === "password" || elType === "number" || element.is("textarea") ? "input change" : "change";
       element.on(event, function() {
         let value;
         if (elType === "checkbox") {
@@ -114664,7 +118170,7 @@ async function initUI({ check_update: check_update2 }) {
         settings2[settingKey] = value;
         if (settingKey == "scriptEnabled") {
           let conet = getContext23();
-          const settings3 = extension_settings114[extensionName];
+          const settings3 = extension_settings116[extensionName];
           if (conet && conet.chatId) {
             if (!conet.chatMetadata) conet.chatMetadata = {};
             if (!conet.chatMetadata.variables) conet.chatMetadata.variables = {};
@@ -114672,7 +118178,7 @@ async function initUI({ check_update: check_update2 }) {
           }
           updateGenerationModeHandlers();
         }
-        saveSettingsDebounced72();
+        saveSettingsDebounced73();
         if (settingKey === "mode") {
           updateGenerationModeHandlers();
           updateKeepAliveStatus();
@@ -114712,14 +118218,14 @@ async function initUI({ check_update: check_update2 }) {
             toastr.info("Vibe Transfer \u5DF2\u81EA\u52A8\u5173\u95ED\uFF0C\u56E0\u4E3A\u89D2\u8272\u53C2\u8003\u5DF2\u542F\u7528", "\u89D2\u8272\u53C2\u8003");
             addLog("[CharRef] Vibe Transfer disabled due to Character Reference activation");
           }
-          saveSettingsDebounced72();
+          saveSettingsDebounced73();
         } else {
           checkbox.prop("checked", false);
         }
       });
     } else {
       settings2.nai3CharRef = "false";
-      saveSettingsDebounced72();
+      saveSettingsDebounced73();
     }
   });
   settingsModal.find("#nai5PreciseCharRef").on("change", function() {
@@ -114728,14 +118234,14 @@ async function initUI({ check_update: check_update2 }) {
       stylishConfirm("\u4E0D\u5EFA\u8BAE\u4F7F\u7528\uFF0C\u6BCF\u591A\u4E00\u5F20\u542F\u7528\u7684\u53C2\u8003\u56FE\u7247\u5C31\u591A\u6536\u8D395\u70B9\uFF0C\u6BCF\u6B21\u751F\u56FE\u6536\u8D39\u4E00\u6B21\uFF01").then((confirmed) => {
         if (confirmed) {
           settings2.nai5PreciseCharRef = "true";
-          saveSettingsDebounced72();
+          saveSettingsDebounced73();
         } else {
           checkbox.prop("checked", false);
         }
       });
     } else {
       settings2.nai5PreciseCharRef = "false";
-      saveSettingsDebounced72();
+      saveSettingsDebounced73();
     }
   });
   settingsModal.find("#enableVibeGroupTransfer").on("change", function() {
@@ -114758,13 +118264,13 @@ async function initUI({ check_update: check_update2 }) {
       toastr.info("\u89D2\u8272\u53C2\u8003\u5DF2\u81EA\u52A8\u5173\u95ED\uFF0C\u56E0\u4E3A Vibe Transfer \u5DF2\u542F\u7528", "Vibe Transfer");
       addLog("[VibeTransfer] Character Reference disabled due to Vibe Transfer activation");
     }
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
     console.log("[VibeGroup] Vibe group transfer:", settings2.enableVibeGroupTransfer);
   });
   settingsModal.find("#randomVibeGroup").on("change", function() {
     const isEnabled = $(this).prop("checked");
     settings2.randomVibeGroup = isEnabled ? "true" : "false";
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
     if (isEnabled) {
       const vibeGroups = settings2.vibeGroups || {};
       const usableCount = Object.keys(vibeGroups).filter(
@@ -114794,7 +118300,7 @@ async function initUI({ check_update: check_update2 }) {
       }
       console.log("[VibeGroup] Disabled Vibe group transfer (mutual exclusivity)");
     }
-    saveSettingsDebounced72();
+    saveSettingsDebounced73();
     console.log("[NovelAI] Single Vibe transfer:", settings2.nai3VibeTransfer);
   });
   window.addEventListener("comfyui-cache-updated", async (event) => {
@@ -114906,7 +118412,7 @@ async function dispatchPregenTask(normPrompt) {
     let finalHeight = null;
     const sizeRegex = /,?\s*(\d{2,4})x(\d{2,4})(?=[;\s]|$)/i;
     const linkMatch = normPrompt.match(sizeRegex);
-    if (linkMatch && String(extension_settings115[extensionName]?.aiAutonomousResolution) !== "false") {
+    if (linkMatch && String(extension_settings117[extensionName]?.aiAutonomousResolution) !== "false") {
       finalWidth = linkMatch[1];
       finalHeight = linkMatch[2];
     }
@@ -114974,32 +118480,32 @@ function stripThinkingForPregen(text) {
   return cleaned;
 }
 function parsePrompts(text) {
-  const settings3 = extension_settings116[extensionName];
+  const settings3 = extension_settings118[extensionName];
   if (!settings3.startTag || !settings3.endTag) return [];
   const visibleText = stripThinkingForPregen(text);
   if (!visibleText) return [];
-  const escapeRegExp2 = (string) => {
+  const escapeRegExp3 = (string) => {
     return string.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   };
-  const start = escapeRegExp2(settings3.startTag);
-  const end = escapeRegExp2(settings3.endTag);
+  const start = escapeRegExp3(settings3.startTag);
+  const end = escapeRegExp3(settings3.endTag);
   const pattern = new RegExp(`${start}([\\s\\S]*?)${end}`, "g");
   const matches = [...visibleText.matchAll(pattern)];
   return matches.map((match) => normalizePromptTag(match[1])).filter(Boolean);
 }
 var genStartedEvent = event_types7.GENERATION_STARTED || "generation_started";
 eventSource47.on(genStartedEvent, () => {
-  if (String(extension_settings116[extensionName]?.enablePregen) !== "true") return;
+  if (String(extension_settings118[extensionName]?.enablePregen) !== "true") return;
   pregenManager.clear();
 });
 var genStoppedEvent = event_types7.GENERATION_STOPPED || "generation_stopped";
 eventSource47.on(genStoppedEvent, () => {
-  if (String(extension_settings116[extensionName]?.enablePregen) !== "true") return;
+  if (String(extension_settings118[extensionName]?.enablePregen) !== "true") return;
   pregenManager.clear();
 });
 var genEndedEvent = event_types7.GENERATION_ENDED || "generation_ended";
 eventSource47.on(genEndedEvent, () => {
-  if (String(extension_settings116[extensionName]?.enablePregen) !== "true") return;
+  if (String(extension_settings118[extensionName]?.enablePregen) !== "true") return;
   pregenManager.clear();
 });
 if (event_types7.CHAT_CHANGED) {
@@ -115008,7 +118514,7 @@ if (event_types7.CHAT_CHANGED) {
   });
 }
 eventSource47.on(event_types7.STREAM_TOKEN_RECEIVED, (text) => {
-  if (String(extension_settings116[extensionName]?.enablePregen) !== "true" || !text) return;
+  if (String(extension_settings118[extensionName]?.enablePregen) !== "true" || !text) return;
   const prompts = parsePrompts(text);
   if (prompts.length > 0) {
     pregenManager.add(prompts);
@@ -115538,10 +119044,11 @@ async function main() {
     "styles/responsive.css",
     "styles/click-trigger.css",
     "styles/ai-assistant.css",
-    "styles/summary-manager.css"
+    "styles/summary-manager.css",
+    "styles/promptTriggerEditor.css"
   ];
   cssFiles.forEach(loadCSS);
-  const mergedSettings = { ...JSON.parse(JSON.stringify(defaultSettings)), ...extension_settings117[extensionName] };
+  const mergedSettings = { ...JSON.parse(JSON.stringify(defaultSettings)), ...extension_settings119[extensionName] };
   if (mergedSettings.chatu8_fab_video_paths) {
     let pathsChanged = false;
     if (mergedSettings.chatu8_fab_video_paths.idle && mergedSettings.chatu8_fab_video_paths.idle.includes(".mp4")) {
@@ -115559,9 +119066,9 @@ async function main() {
   const configMigrated = migrateToolAndTailConfigIfOldDefault(mergedSettings);
   if (configMigrated) {
     console.log("[st-chatu8] \u81EA\u52A8\u66F4\u65B0\u5168\u5C40 Tool Call / Tail \u9ED8\u8BA4\u914D\u7F6E");
-    saveSettingsDebounced73();
+    saveSettingsDebounced74();
   }
-  extension_settings117[extensionName] = mergedSettings;
+  extension_settings119[extensionName] = mergedSettings;
   ensureInjectionTemplatesInit();
   installGlobalErrorHandler();
   initImageGenStatsListener();
