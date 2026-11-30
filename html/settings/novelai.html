@@ -48,6 +48,19 @@
                     </div>
                 </div>
             </div>
+            <div class="st-chatu8-field st-chatu8-trigger-entry-row">
+                <label for="promptTriggersEnabled_novelai">提示词触发器</label>
+                <div class="st-chatu8-profile-controls st-chatu8-trigger-entry-controls">
+                    <div class="st-chatu8-toggle" title="启用或关闭提示词触发器">
+                        <input id="promptTriggersEnabled_novelai" type="checkbox" class="st-chatu8-trigger-enabled-toggle" />
+                        <span class="st-chatu8-slider"></span>
+                    </div>
+                    <span class="st-chatu8-trigger-status-badge" data-trigger-status>默认 (0/0条)</span>
+                    <button type="button" class="st-chatu8-btn st-chatu8-open-trigger-editor-btn" title="打开提示词触发器编写界面">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> 编写触发器
+                    </button>
+                </div>
+            </div>
             <div class="st-chatu8-field-col">
                 <label for="fixedPrompt_novelai">固定正面提示词 <span class="st-chatu8-unsaved-warning" title="设置尚未保存" style="display: none;"><i class="fa-solid fa-triangle-exclamation"></i></span></label>
                 <button class="st-chatu8-icon-btn" id="translate_fixedPrompt_novelai" title="翻译" style="align-self: flex-end; margin: 4px 0;"><i class="fa-solid fa-language"></i></button>
@@ -151,18 +164,39 @@
             <label for="novelai_profile_id">当前配置</label>
             <div class="st-chatu8-profile-controls">
                 <select id="novelai_profile_id" class="st-chatu8-select"></select>
-                <button class="st-chatu8-icon-btn" id="novelai_profile_load" title="读取">
-                    <i class="fa-solid fa-folder-open"></i>
-                </button>
-                <button class="st-chatu8-icon-btn" id="novelai_profile_new" title="新建">
-                    <i class="fa-solid fa-plus"></i>
-                </button>
-                <button class="st-chatu8-icon-btn" id="novelai_profile_save" title="保存当前">
-                    <i class="fa-solid fa-save"></i>
-                </button>
-                <button class="st-chatu8-icon-btn danger" id="novelai_profile_delete" title="删除">
-                    <i class="fa-solid fa-trash"></i>
-                </button>
+                <div class="st-chatu8-preset-box-wrapper">
+                    <button type="button" class="st-chatu8-icon-btn st-chatu8-preset-box-btn" title="配置档案操作收纳盒">
+                        <i class="fa-solid fa-table-cells"></i>
+                    </button>
+                    <div class="st-chatu8-preset-box-dropdown">
+                        <div class="st-chatu8-preset-box-header">
+                            <span class="st-chatu8-preset-box-title"><i class="fa-solid fa-box-archive"></i> 配置档案操作</span>
+                            <button type="button" class="st-chatu8-preset-box-close" title="关闭">&times;</button>
+                        </div>
+                        <div class="st-chatu8-preset-box-group">
+                            <span class="st-chatu8-preset-box-group-label">档案管理</span>
+                            <div class="st-chatu8-preset-box-grid">
+                                <button type="button" class="st-chatu8-preset-box-item" id="novelai_profile_load" title="读取"><i class="fa-solid fa-folder-open"></i><span>读取</span></button>
+                                <button type="button" class="st-chatu8-preset-box-item" id="novelai_profile_new" title="新建"><i class="fa-solid fa-plus"></i><span>新建</span></button>
+                                <button type="button" class="st-chatu8-preset-box-item" id="novelai_profile_save" title="保存当前"><i class="fa-solid fa-save"></i><span>保存当前</span></button>
+                            </div>
+                        </div>
+                        <div class="st-chatu8-preset-box-group">
+                            <span class="st-chatu8-preset-box-group-label">导入与导出</span>
+                            <div class="st-chatu8-preset-box-grid">
+                                <button type="button" class="st-chatu8-preset-box-item" id="novelai_profile_export_current" title="导出当前配置档案"><i class="fa-solid fa-upload"></i><span>导出当前</span></button>
+                                <button type="button" class="st-chatu8-preset-box-item" id="novelai_profile_export_all" title="导出全部配置档案"><i class="fa-solid fa-file-export"></i><span>导出全部</span></button>
+                                <button type="button" class="st-chatu8-preset-box-item" id="novelai_profile_import" title="导入配置档案"><i class="fa-solid fa-download"></i><span>导入</span></button>
+                            </div>
+                        </div>
+                        <div class="st-chatu8-preset-box-group">
+                            <span class="st-chatu8-preset-box-group-label">危险操作</span>
+                            <div class="st-chatu8-preset-box-grid">
+                                <button type="button" class="st-chatu8-preset-box-item danger" id="novelai_profile_delete" title="删除"><i class="fa-solid fa-trash"></i><span>删除</span></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </div>

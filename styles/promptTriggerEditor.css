@@ -1,0 +1,1037 @@
+/* 提示词触发器编辑器样式（自适应浅色与深色全主题） */
+
+.st-chatu8-trigger-entry-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.st-chatu8-trigger-status-badge {
+    font-size: 0.85rem;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background-color: var(--st-chatu8-bg-tertiary, rgba(128, 128, 128, 0.14));
+    border: 1px solid var(--st-chatu8-border-color, rgba(128, 128, 128, 0.25));
+    color: var(--st-chatu8-text-secondary, inherit);
+    white-space: nowrap;
+}
+
+.st-chatu8-trigger-status-badge.is-active {
+    color: var(--st-chatu8-accent-primary, #6cb4ff);
+    border-color: var(--st-chatu8-accent-primary, #6cb4ff);
+    background-color: color-mix(in srgb, var(--st-chatu8-accent-primary, #4a90e2) 14%, transparent);
+}
+
+/* 弹窗主体容器：权重高于 modals.css 中的 .st-chatu8-workflow-viz-dialog */
+.st-chatu8-workflow-viz-backdrop .st-chatu8-trigger-editor-dialog {
+    --trg-surface-canvas: var(--st-chatu8-bg-primary, #f5f5f5);
+    --trg-surface-chrome: var(--st-chatu8-bg-secondary, #eeeeee);
+    --trg-surface-card: #ffffff;
+    --trg-surface-row: var(--st-chatu8-bg-secondary, #f4f4f8);
+    --trg-surface-input: var(--st-chatu8-input-bg, #ffffff);
+    --trg-surface-output: var(--st-chatu8-input-bg, #ffffff);
+    --trg-text-main: var(--st-chatu8-text-primary, #212529);
+    --trg-text-muted: var(--st-chatu8-text-secondary, #6c757d);
+    --trg-input-text: var(--st-chatu8-input-text, var(--st-chatu8-text-primary, #212529));
+    --trg-border: var(--st-chatu8-border-color, #dee2e6);
+    --trg-input-border: var(--st-chatu8-input-border, var(--st-chatu8-border-color, #ced4da));
+    --trg-btn-bg: var(--st-chatu8-bg-tertiary, #e9ecef);
+    --trg-btn-text: var(--st-chatu8-text-primary, #212529);
+    --trg-when-bg: #d97706;
+    --trg-when-fg: #ffffff;
+    --trg-then-bg: #059669;
+    --trg-then-fg: #ffffff;
+    --trg-autosave-bg: #dcfce7;
+    --trg-autosave-fg: #15803d;
+    --trg-autosave-border: #86efac;
+    --trg-remove-fg: #b45309;
+    --trg-danger-bg: rgba(220, 38, 38, 0.08);
+    --trg-danger-fg: var(--st-chatu8-danger-primary, #dc2626);
+    --trg-danger-border: rgba(220, 38, 38, 0.35);
+    --trg-card-shadow: 0 1px 4px rgba(15, 23, 42, 0.06);
+
+    width: 96vw;
+    max-width: 1260px;
+    height: 90vh;
+    max-height: 90dvh;
+    background-color: var(--trg-surface-canvas);
+    color: var(--trg-text-main);
+    border: 1px solid var(--trg-border);
+    border-radius: 12px;
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.28);
+}
+
+/* 深色主题微调 */
+.st-chatu8-workflow-viz-backdrop .st-chatu8-trigger-editor-dialog.is-theme-dark {
+    --trg-surface-canvas: var(--st-chatu8-bg-primary, #0f172a);
+    --trg-surface-chrome: var(--st-chatu8-bg-secondary, #1e293b);
+    --trg-surface-card: var(--st-chatu8-bg-secondary, #1e293b);
+    --trg-surface-row: var(--st-chatu8-bg-tertiary, #293548);
+    --trg-surface-input: var(--st-chatu8-input-bg, #0f172a);
+    --trg-surface-output: var(--st-chatu8-input-bg, #0b1324);
+    --trg-text-main: var(--st-chatu8-text-primary, #e2e8f0);
+    --trg-text-muted: var(--st-chatu8-text-secondary, #94a3b8);
+    --trg-input-text: var(--st-chatu8-input-text, #f1f5f9);
+    --trg-border: var(--st-chatu8-border-color, #334155);
+    --trg-input-border: var(--st-chatu8-input-border, #475569);
+    --trg-btn-bg: var(--st-chatu8-bg-tertiary, #293548);
+    --trg-btn-text: var(--st-chatu8-text-primary, #f1f5f9);
+    --trg-when-bg: #f59e0b;
+    --trg-when-fg: #111827;
+    --trg-then-bg: #10b981;
+    --trg-then-fg: #052e16;
+    --trg-autosave-bg: rgba(16, 185, 129, 0.16);
+    --trg-autosave-fg: #6ee7b7;
+    --trg-autosave-border: rgba(16, 185, 129, 0.4);
+    --trg-remove-fg: #fcd34d;
+    --trg-danger-bg: rgba(239, 68, 68, 0.14);
+    --trg-danger-fg: #fca5a5;
+    --trg-danger-border: rgba(239, 68, 68, 0.4);
+    --trg-card-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+/* 顶部标题栏 */
+.st-chatu8-workflow-viz-backdrop .st-chatu8-trigger-editor-dialog .st-chatu8-trigger-header {
+    background-color: var(--trg-surface-chrome);
+    color: var(--trg-text-main);
+    border-bottom: 1px solid var(--trg-border);
+    padding: 12px 18px;
+}
+
+.st-chatu8-trigger-editor-dialog .st-chatu8-trigger-header h3 {
+    margin: 0;
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: var(--trg-text-main);
+}
+
+.st-chatu8-trigger-header-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.st-chatu8-trigger-autosave-tip {
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background-color: var(--trg-autosave-bg);
+    color: var(--trg-autosave-fg);
+    border: 1px solid var(--trg-autosave-border);
+}
+
+.st-chatu8-trigger-close-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    border: 1px solid var(--trg-border);
+    background-color: var(--trg-btn-bg);
+    color: var(--trg-text-main);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.18s ease;
+    flex-shrink: 0;
+}
+
+.st-chatu8-trigger-close-btn:hover {
+    background-color: var(--st-chatu8-danger-primary, #dc3545);
+    border-color: var(--st-chatu8-danger-primary, #dc3545);
+    color: #ffffff;
+}
+
+/* 顶部方案工具栏 */
+.st-chatu8-trigger-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px 18px;
+    background-color: var(--trg-surface-chrome);
+    color: var(--trg-text-main);
+    border-bottom: 1px solid var(--trg-border);
+}
+
+.st-chatu8-trigger-toolbar-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.st-chatu8-trigger-master-switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 5px 11px;
+    border-radius: 8px;
+    background-color: var(--trg-surface-card);
+    color: var(--trg-text-main);
+    border: 1px solid var(--trg-border);
+    cursor: pointer;
+    font-size: 0.88rem;
+    font-weight: 600;
+    user-select: none;
+}
+
+.st-chatu8-trigger-master-switch input {
+    cursor: pointer;
+    accent-color: var(--st-chatu8-accent-primary, #a855f7);
+}
+
+.st-chatu8-trigger-chip-label {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--trg-text-muted);
+    white-space: nowrap;
+}
+
+.st-chatu8-trigger-select,
+.st-chatu8-trigger-input {
+    background-color: var(--trg-surface-input);
+    color: var(--trg-input-text);
+    border: 1px solid var(--trg-input-border);
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 0.88rem;
+    line-height: 1.35;
+    min-width: 0;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.st-chatu8-trigger-select option,
+.st-chatu8-trigger-select optgroup {
+    background-color: var(--st-chatu8-dropdown-list-bg, var(--trg-surface-input));
+    color: var(--st-chatu8-dropdown-text, var(--trg-input-text));
+}
+
+.st-chatu8-trigger-select:focus,
+.st-chatu8-trigger-input:focus {
+    outline: none;
+    border-color: var(--st-chatu8-accent-primary, #a855f7);
+    box-shadow: 0 0 0 2px color-mix(in srgb, var(--st-chatu8-accent-primary, #a855f7) 22%, transparent);
+}
+
+/* 通用按钮 */
+.st-chatu8-trigger-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    background-color: var(--trg-btn-bg);
+    color: var(--trg-btn-text);
+    border: 1px solid var(--trg-border);
+    transition: all 0.16s ease;
+    white-space: nowrap;
+}
+
+.st-chatu8-trigger-btn:hover:not(:disabled) {
+    background-color: var(--st-chatu8-accent-primary, #a855f7);
+    border-color: var(--st-chatu8-accent-primary, #a855f7);
+    color: var(--st-chatu8-text-highlight, #ffffff);
+}
+
+.st-chatu8-trigger-btn.primary {
+    background-color: var(--st-chatu8-accent-primary, #a855f7);
+    border-color: var(--st-chatu8-accent-primary, #a855f7);
+    color: var(--st-chatu8-text-highlight, #ffffff);
+    font-weight: 600;
+}
+
+.st-chatu8-trigger-btn.primary:hover:not(:disabled) {
+    background-color: var(--st-chatu8-accent-secondary, #9333ea);
+    border-color: var(--st-chatu8-accent-secondary, #9333ea);
+}
+
+.st-chatu8-trigger-btn.danger {
+    background-color: var(--trg-danger-bg);
+    color: var(--trg-danger-fg);
+    border-color: var(--trg-danger-border);
+}
+
+.st-chatu8-trigger-btn.danger:hover:not(:disabled) {
+    background-color: var(--st-chatu8-danger-primary, #dc2626);
+    border-color: var(--st-chatu8-danger-primary, #dc2626);
+    color: #ffffff;
+}
+
+.st-chatu8-trigger-btn.sm {
+    padding: 4px 9px;
+    font-size: 0.8rem;
+}
+
+.st-chatu8-trigger-btn.icon-only {
+    padding: 4px 7px;
+    min-width: 26px;
+    min-height: 26px;
+}
+
+.st-chatu8-trigger-btn:disabled {
+    opacity: 0.42;
+    cursor: not-allowed;
+}
+
+/* 主体双栏工作台 */
+.st-chatu8-trigger-workspace {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+    background-color: var(--trg-surface-canvas);
+    color: var(--trg-text-main);
+}
+
+/* 左侧触发器列表 */
+.st-chatu8-trigger-list-pane {
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid var(--trg-border);
+    background-color: var(--trg-surface-chrome);
+    min-height: 0;
+}
+
+.st-chatu8-trigger-pane-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--trg-border);
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--trg-text-main);
+}
+
+.st-chatu8-trigger-list {
+    flex: 1;
+    overflow-y: auto;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.st-chatu8-trigger-list-card {
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--trg-border);
+    border-left: 3px solid transparent;
+    background-color: var(--trg-surface-card);
+    color: var(--trg-text-main);
+    box-shadow: var(--trg-card-shadow);
+    cursor: pointer;
+    transition: all 0.16s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.st-chatu8-trigger-list-card:hover {
+    border-color: var(--st-chatu8-accent-primary, #a855f7);
+}
+
+.st-chatu8-trigger-list-card.is-selected {
+    border-color: var(--st-chatu8-accent-primary, #a855f7);
+    border-left: 4px solid var(--st-chatu8-accent-primary, #a855f7);
+    background-color: color-mix(in srgb, var(--st-chatu8-accent-primary, #a855f7) 10%, var(--trg-surface-card));
+}
+
+.st-chatu8-trigger-list-card.is-disabled {
+    opacity: 0.62;
+}
+
+.st-chatu8-trigger-list-card.dragging {
+    opacity: 0.5;
+    border: 2px dashed var(--st-chatu8-accent-primary, #a855f7);
+}
+
+.st-chatu8-trigger-list-card.drag-over-top {
+    border-top: 3px solid var(--st-chatu8-accent-primary, #a855f7);
+}
+
+.st-chatu8-trigger-list-card.drag-over-bottom {
+    border-bottom: 3px solid var(--st-chatu8-accent-primary, #a855f7);
+}
+
+.st-chatu8-trigger-list-card.moving-source {
+    border-color: var(--st-chatu8-accent-primary, #a855f7);
+    box-shadow: 0 0 8px color-mix(in srgb, var(--st-chatu8-accent-primary, #a855f7) 40%, transparent);
+}
+
+.st-chatu8-trigger-drag-handle {
+    cursor: grab;
+    color: var(--trg-text-muted);
+    padding: 2px 3px;
+    font-size: 0.85rem;
+    opacity: 0.65;
+    flex-shrink: 0;
+    transition: opacity 0.16s ease, color 0.16s ease;
+}
+
+.st-chatu8-trigger-drag-handle:hover {
+    opacity: 1;
+    color: var(--st-chatu8-accent-primary, #a855f7);
+}
+
+.st-chatu8-trigger-drag-handle:active {
+    cursor: grabbing;
+}
+
+.st-chatu8-trigger-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.st-chatu8-trigger-card-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    min-width: 0;
+    flex: 1;
+}
+
+.st-chatu8-trigger-card-title-wrap input[type="checkbox"] {
+    cursor: pointer;
+    flex-shrink: 0;
+    accent-color: var(--st-chatu8-accent-primary, #a855f7);
+}
+
+.st-chatu8-trigger-order-badge {
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 4px;
+    background-color: var(--trg-btn-bg);
+    border: 1px solid var(--trg-border);
+    color: var(--trg-text-main);
+    flex-shrink: 0;
+}
+
+.st-chatu8-trigger-disabled-badge {
+    font-size: 0.72rem;
+    padding: 1px 6px;
+    border-radius: 4px;
+    background-color: var(--trg-danger-bg);
+    color: var(--trg-danger-fg);
+    border: 1px solid var(--trg-danger-border);
+    flex-shrink: 0;
+}
+
+.st-chatu8-trigger-card-name {
+    font-weight: 700;
+    font-size: 0.92rem;
+    color: var(--trg-text-main);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.st-chatu8-trigger-card-summary {
+    font-size: 0.81rem;
+    line-height: 1.45;
+    color: var(--trg-text-muted);
+    word-break: break-word;
+}
+
+.st-chatu8-trigger-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-top: 4px;
+    border-top: 1px dashed var(--trg-border);
+}
+
+.st-chatu8-trigger-card-edit-hint {
+    display: none;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--st-chatu8-accent-primary, #a855f7);
+    opacity: 0.92;
+}
+
+.st-chatu8-trigger-card-actions {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.st-chatu8-trigger-move-btn {
+    transition: all 0.18s ease;
+}
+
+.st-chatu8-trigger-move-btn.active {
+    color: var(--st-chatu8-accent-primary, #a855f7);
+    border-color: var(--st-chatu8-accent-primary, #a855f7);
+    background-color: color-mix(in srgb, var(--st-chatu8-accent-primary, #a855f7) 18%, var(--trg-btn-bg));
+    animation: st-chatu8-trg-move-active-pulse 1.5s infinite;
+}
+
+.st-chatu8-trigger-list.move-mode .st-chatu8-trigger-list-card:not(.moving-source) .st-chatu8-trigger-move-btn:not(:disabled) {
+    color: #10b981;
+    background-color: rgba(16, 185, 129, 0.15);
+    border: 1px dashed #10b981;
+    animation: st-chatu8-trg-move-target-pulse 2s infinite;
+}
+
+.st-chatu8-trigger-list.move-mode .st-chatu8-trigger-list-card:not(.moving-source) .st-chatu8-trigger-move-btn:not(:disabled):hover {
+    background-color: rgba(16, 185, 129, 0.28);
+    border-color: #10b981;
+    border-style: solid;
+    color: #10b981;
+}
+
+@keyframes st-chatu8-trg-move-active-pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+    100% { transform: scale(1); }
+}
+
+@keyframes st-chatu8-trg-move-target-pulse {
+    0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4); }
+    70% { box-shadow: 0 0 0 6px rgba(16, 185, 129, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+}
+
+.st-chatu8-trigger-empty-state {
+    padding: 20px 14px;
+    text-align: center;
+    color: var(--trg-text-muted);
+    font-size: 0.88rem;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.st-chatu8-trigger-template-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 6px;
+}
+
+/* 右侧积木编排区 */
+.st-chatu8-trigger-detail-pane {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 16px 20px;
+    gap: 14px;
+    background-color: var(--trg-surface-canvas);
+}
+
+/* 移动端返回导航栏（桌面端隐藏） */
+.st-chatu8-trigger-mobile-back-bar {
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--trg-border);
+    flex-shrink: 0;
+}
+
+.st-chatu8-trigger-mobile-editing-badge {
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background-color: color-mix(in srgb, var(--st-chatu8-accent-primary, #a855f7) 14%, var(--trg-btn-bg));
+    color: var(--st-chatu8-accent-primary, #a855f7);
+    border: 1px solid color-mix(in srgb, var(--st-chatu8-accent-primary, #a855f7) 35%, transparent);
+    white-space: nowrap;
+}
+
+.st-chatu8-trigger-meta-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.st-chatu8-trigger-meta-bar .st-chatu8-trigger-input {
+    flex: 1;
+    min-width: 180px;
+    font-weight: 600;
+}
+
+/* 中文语句实时预览卡片 */
+.st-chatu8-trigger-sentence-box {
+    padding: 12px 14px;
+    border-radius: 8px;
+    background-color: var(--trg-surface-card);
+    color: var(--trg-text-main);
+    border: 1px solid var(--trg-border);
+    border-left: 4px solid var(--st-chatu8-accent-primary, #a855f7);
+    box-shadow: var(--trg-card-shadow);
+    line-height: 1.65;
+    font-size: 0.92rem;
+    word-break: break-word;
+}
+
+.st-chatu8-trigger-kw {
+    display: inline-block;
+    padding: 1px 8px;
+    margin: 0 3px;
+    border-radius: 5px;
+    font-weight: 700;
+    font-size: 0.82rem;
+    letter-spacing: 0.5px;
+}
+
+.st-chatu8-trigger-kw.when {
+    background-color: var(--trg-when-bg);
+    color: var(--trg-when-fg);
+}
+
+.st-chatu8-trigger-kw.then {
+    background-color: var(--trg-then-bg);
+    color: var(--trg-then-fg);
+}
+
+/* 积木区块 */
+.st-chatu8-trigger-block-section {
+    border: 1px solid var(--trg-border);
+    border-radius: 10px;
+    background-color: var(--trg-surface-card);
+    color: var(--trg-text-main);
+    box-shadow: var(--trg-card-shadow);
+    padding: 13px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.st-chatu8-trigger-block-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.st-chatu8-trigger-block-title {
+    font-weight: 700;
+    font-size: 0.94rem;
+    color: var(--trg-text-main);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.st-chatu8-trigger-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.st-chatu8-trigger-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background-color: var(--trg-surface-row);
+    border: 1px solid var(--trg-border);
+}
+
+.st-chatu8-trigger-row .st-chatu8-trigger-pattern-input {
+    flex: 1;
+    min-width: 180px;
+}
+
+.st-chatu8-trigger-scope-select {
+    font-weight: 600;
+    max-width: 168px;
+}
+
+/* 正则匹配条件下的正则替换子行 */
+.st-chatu8-trigger-regex-replace-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 8px 12px 8px 22px;
+    margin-top: -2px;
+    border-radius: 0 0 8px 8px;
+    background-color: var(--trg-surface-row);
+    border: 1px dashed var(--trg-border);
+    border-top: none;
+    transition: opacity 0.15s ease;
+}
+
+.st-chatu8-trigger-regex-replace-row.is-disabled {
+    opacity: 0.65;
+}
+
+.st-chatu8-trigger-replace-input {
+    flex: 1;
+    min-width: 200px;
+}
+
+.st-chatu8-trigger-replace-input:disabled {
+    cursor: not-allowed;
+    background-color: var(--trg-btn-bg);
+    color: var(--trg-text-muted);
+}
+
+.st-chatu8-trigger-replace-hint {
+    font-size: 0.78rem;
+    color: var(--trg-text-muted);
+    white-space: nowrap;
+}
+
+/* 存在条件上的位置标记命名控件 */
+.st-chatu8-trigger-marker-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.st-chatu8-trigger-marker-input {
+    width: 130px;
+    min-width: 100px;
+}
+
+/* 执行动作下方：位置标记填入子区块 */
+.st-chatu8-trigger-marker-actions-section {
+    margin-top: 6px;
+    padding-top: 12px;
+    border-top: 1px dashed var(--trg-border);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.st-chatu8-trigger-marker-subtitle {
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: var(--trg-text-main);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.st-chatu8-trigger-marker-subtitle i {
+    color: var(--st-chatu8-accent-primary, #a855f7);
+}
+
+.st-chatu8-trigger-remove-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--trg-remove-fg);
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+}
+
+.st-chatu8-trigger-remove-label input {
+    cursor: pointer;
+    accent-color: var(--st-chatu8-accent-primary, #a855f7);
+}
+
+.st-chatu8-trigger-hint {
+    font-size: 0.81rem;
+    color: var(--trg-text-muted);
+    line-height: 1.5;
+}
+
+.st-chatu8-trigger-warning-inline {
+    font-size: 0.82rem;
+    color: var(--trg-remove-fg);
+    padding: 6px 10px;
+    border-radius: 6px;
+    background-color: color-mix(in srgb, var(--trg-when-bg) 12%, transparent);
+    border: 1px solid color-mix(in srgb, var(--trg-when-bg) 40%, transparent);
+}
+
+/* 自定义字符串现场输入区域 */
+.st-chatu8-trigger-custom-box {
+    padding: 10px 12px;
+    border-radius: 8px;
+    background-color: var(--trg-surface-row);
+    border: 1px dashed var(--st-chatu8-accent-primary, #a855f7);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.st-chatu8-trigger-custom-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 10px;
+}
+
+.st-chatu8-trigger-custom-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.st-chatu8-trigger-custom-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--trg-text-muted);
+}
+
+.st-chatu8-trigger-custom-textarea {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 54px;
+    resize: vertical;
+    background-color: var(--trg-surface-input);
+    color: var(--trg-input-text);
+    border: 1px solid var(--trg-input-border);
+    border-radius: 6px;
+    padding: 7px 10px;
+    font-size: 0.85rem;
+    line-height: 1.45;
+}
+
+.st-chatu8-trigger-custom-textarea:focus {
+    outline: none;
+    border-color: var(--st-chatu8-accent-primary, #a855f7);
+}
+
+/* 底部测试面板（默认常驻展开） */
+.st-chatu8-trigger-sandbox {
+    border-top: 1px solid var(--trg-border);
+    background-color: var(--trg-surface-chrome);
+    color: var(--trg-text-main);
+    padding: 10px 18px 12px;
+    flex-shrink: 0;
+}
+
+.st-chatu8-trigger-sandbox-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.st-chatu8-trigger-sandbox-title {
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--trg-text-main);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.st-chatu8-trigger-sandbox-body {
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 12px;
+    align-items: stretch;
+}
+
+.st-chatu8-trigger-sandbox-col {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.st-chatu8-trigger-sandbox-col-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--trg-text-muted);
+}
+
+.st-chatu8-trigger-sandbox-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.st-chatu8-trigger-sandbox-textarea,
+.st-chatu8-trigger-sandbox-output {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 142px;
+    max-height: 260px;
+    resize: vertical;
+    background-color: var(--trg-surface-input);
+    color: var(--trg-input-text);
+    border: 1px solid var(--trg-input-border);
+    border-radius: 8px;
+    padding: 9px 11px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", "PingFang SC", "Microsoft YaHei", monospace;
+    font-size: 0.82rem;
+    line-height: 1.55;
+    tab-size: 2;
+    white-space: pre-wrap;
+    transition: border-color 0.15s ease;
+}
+
+.st-chatu8-trigger-sandbox-output {
+    min-height: 168px;
+    background-color: var(--trg-surface-output);
+}
+
+.st-chatu8-trigger-sandbox-textarea::placeholder,
+.st-chatu8-trigger-sandbox-output::placeholder {
+    color: var(--trg-text-muted);
+    opacity: 0.78;
+}
+
+.st-chatu8-trigger-sandbox-textarea:focus,
+.st-chatu8-trigger-sandbox-output:focus {
+    outline: none;
+    border-color: var(--st-chatu8-accent-primary, #a855f7);
+}
+
+.st-chatu8-trigger-sandbox.is-collapsed .st-chatu8-trigger-sandbox-body {
+    display: none;
+}
+
+/* 移动端自适应：列表页 -> 点击进入编辑界面 */
+@media (max-width: 820px) {
+    .st-chatu8-workflow-viz-backdrop .st-chatu8-trigger-editor-dialog {
+        width: 100vw;
+        height: 100vh;
+        height: 100dvh;
+        max-width: none;
+        max-height: 100vh;
+        max-height: 100dvh;
+        border-radius: 0;
+        border: none;
+    }
+
+    .st-chatu8-workflow-viz-backdrop .st-chatu8-trigger-editor-dialog .st-chatu8-trigger-header {
+        padding: max(10px, env(safe-area-inset-top, 0px)) 12px 10px;
+    }
+
+    .st-chatu8-trigger-editor-dialog .st-chatu8-trigger-header h3 {
+        font-size: 0.98rem;
+    }
+
+    .st-chatu8-trigger-autosave-tip {
+        font-size: 0.72rem;
+        padding: 2px 7px;
+    }
+
+    .st-chatu8-trigger-toolbar {
+        padding: 8px 12px;
+        gap: 8px;
+    }
+
+    .st-chatu8-trigger-toolbar-group {
+        width: 100%;
+        gap: 6px;
+    }
+
+    .st-chatu8-trigger-toolbar-group .st-chatu8-trigger-btn {
+        padding: 4px 8px;
+        font-size: 0.78rem;
+    }
+
+    .st-chatu8-trigger-workspace {
+        display: flex;
+        flex-direction: column;
+        grid-template-columns: none;
+        grid-template-rows: none;
+    }
+
+    .st-chatu8-trigger-list-pane {
+        flex: 1;
+        min-height: 0;
+        border-right: none;
+        border-bottom: none;
+    }
+
+    .st-chatu8-trigger-detail-pane {
+        display: none;
+        flex: 1;
+        min-height: 0;
+        padding: 12px 14px calc(14px + env(safe-area-inset-bottom, 0px));
+        gap: 12px;
+    }
+
+    .st-chatu8-trigger-editor-dialog.is-mobile-detail .st-chatu8-trigger-toolbar {
+        display: none;
+    }
+
+    .st-chatu8-trigger-editor-dialog.is-mobile-detail .st-chatu8-trigger-list-pane {
+        display: none;
+    }
+
+    .st-chatu8-trigger-editor-dialog.is-mobile-detail .st-chatu8-trigger-detail-pane {
+        display: flex;
+    }
+
+    .st-chatu8-trigger-mobile-back-bar {
+        display: flex;
+    }
+
+    .st-chatu8-trigger-card-footer {
+        justify-content: space-between;
+        padding-top: 6px;
+    }
+
+    .st-chatu8-trigger-card-edit-hint {
+        display: inline-flex;
+    }
+
+    .st-chatu8-trigger-meta-bar .st-chatu8-trigger-input,
+    .st-chatu8-trigger-row .st-chatu8-trigger-pattern-input,
+    .st-chatu8-trigger-replace-input {
+        min-width: 120px;
+    }
+
+    .st-chatu8-trigger-row .st-chatu8-trigger-select,
+    .st-chatu8-trigger-scope-select {
+        max-width: 100%;
+    }
+
+    .st-chatu8-trigger-custom-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .st-chatu8-trigger-sandbox {
+        padding: 8px 12px calc(10px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .st-chatu8-trigger-sandbox:not(.is-collapsed) {
+        max-height: 46dvh;
+        overflow-y: auto;
+    }
+
+    .st-chatu8-trigger-sandbox-body {
+        grid-template-columns: 1fr;
+    }
+
+    .st-chatu8-trigger-sandbox-textarea,
+    .st-chatu8-trigger-sandbox-output {
+        min-height: 78px;
+        max-height: 140px;
+    }
+}

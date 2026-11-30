@@ -3587,6 +3587,10 @@ function ensurePresetEntryStyle() {
 #st-chatu8-settings #dna-tab .dna-entry-item.is-on{border-color:var(--dna-ok-line,rgba(80,200,120,.45));box-shadow:inset 3px 0 0 var(--dna-ok-line,rgba(80,200,120,.55))}
 #st-chatu8-settings #dna-tab .dna-lib-row{transition:border-color .16s,box-shadow .16s,background-color .16s}
 #st-chatu8-settings #dna-tab .dna-lib-row:hover{border-color:var(--st-chatu8-accent-secondary,rgba(128,128,128,.6))}
+#st-chatu8-settings #dna-tab .dna-item-name-row{display:flex;align-items:center;gap:6px;min-width:0}
+#st-chatu8-settings #dna-tab .dna-item-name-row .dna-item-name{flex:1 1 auto;min-width:0}
+#st-chatu8-settings #dna-tab .dna-item-name-row .dna-mini-formcur{flex:0 0 auto;margin-left:auto;display:inline-flex;align-items:center;justify-content:center;height:22px;padding:0 6px;color:var(--st-chatu8-accent-primary,#4a90e2)}
+#st-chatu8-settings #dna-tab .dna-item-name-row .dna-mini-formcur:hover{background:var(--st-chatu8-accent-primary,#4a90e2);border-color:var(--st-chatu8-accent-primary,#4a90e2);color:var(--st-chatu8-text-highlight,#fff)}
 .st-chatu8-edit-backdrop.dna-modal-mask .st-chatu8-edit-dialog{border-radius:12px;box-shadow:0 24px 60px -20px rgba(0,0,0,.65),0 0 0 1px var(--st-chatu8-border-color,rgba(128,128,128,.25))}
 .st-chatu8-edit-backdrop.dna-modal-mask .dna-modal-title{display:flex;align-items:center;justify-content:center;padding:2px 32px 10px;font-size:1rem;font-weight:600;letter-spacing:.01em;border-bottom:1px solid var(--st-chatu8-border-color,rgba(128,128,128,.22))}
 .st-chatu8-edit-backdrop.dna-modal-mask .dna-modal-tname{display:inline-flex;align-items:center;gap:8px;min-width:0}
@@ -10874,6 +10878,23 @@ function bindPanel() {
             toggleLock(name);
             return;
         }
+        /* 手动选择当前形态：把 [当前] 挪到这条上，同组其它形态转 [非当前]。
+           发送数据本来只挑「正文点名的形态，没有就挑 [当前]」，所以切完立刻生效。 */
+        if (e.target.closest('[data-act="formcur"]')) {
+            e.stopPropagation();
+            const fi = formInfo(name);
+            if (isLocked(name)) { toast('「' + name + '」已锁定，先解锁再切换形态', 'error'); return; }
+            const changed = setCurrentForm(fi.base, name);
+            if (!changed.length) { toast('没有可切换的形态'); return; }
+            saveSettings(true);
+            const nowCur = changed.filter((c) => c.to.indexOf('[当前]') >= 0)[0];
+            if (nowCur && selected === name) selected = nowCur.to;
+            renderList();
+            const fname = fi.form || '本体';
+            toast('「' + fi.base + '」的当前形态已切到「' + fname + '」');
+            log('手动切换形态：' + fi.base + ' → ' + fname + '（[当前] 已移过去）');
+            return;
+        }
         if (e.target.closest('[data-act="force"]')) {
             e.stopPropagation();
             toggleForceSend(name);
@@ -11175,7 +11196,12 @@ function renderList() {
         if (lk) subBits.push('已锁定');
         return '<div class="dna-item' + active + (lk ? ' dna-item-locked' : '') + (fi.isForm ? ' dna-item-form' : '') + '" data-name="' + esc(n) + '">' +
             '<span class="dna-item-main">' +
+            '<span class="dna-item-name-row">' +
             '<span class="dna-item-name">' + (lk ? '<i class="fa-solid fa-lock dna-lock-ico"></i>' : '') + nameHtml + aliasHtml + '</span>' +
+            (fi.isForm && !fi.isCurrent && !fi.isSealed
+                ? '<button class="dna-mini dna-mini-formcur" data-act="formcur" title="手动设为当前形态：切换后发送数据优先带这个形态，同组其它形态自动标成 [非当前]"><i class="fa-solid fa-thumbtack"></i></button>'
+                : '') +
+            '</span>' +
             '<span class="dna-item-sub">' + subBits.join(' · ') + '</span>' +
             '</span>' +
             '<span class="dna-item-acts">' +

@@ -1795,6 +1795,37 @@
     padding: 0 7px;
 }
 
+/* 名字行：名字占满剩余宽度，手动切换当前形态的图钉贴在名字最右边。
+   只在「不是 [当前]、也没封印」的形态条目上出现这个图钉。 */
+#st-chatu8-settings #dna-tab .dna-item-name-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+}
+
+#st-chatu8-settings #dna-tab .dna-item-name-row .dna-item-name {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+#st-chatu8-settings #dna-tab .dna-item-name-row .dna-mini-formcur {
+    flex: 0 0 auto;
+    margin-left: auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 22px;
+    padding: 0 6px;
+    color: var(--st-chatu8-accent-primary, #4a90e2);
+}
+
+#st-chatu8-settings #dna-tab .dna-item-name-row .dna-mini-formcur:hover {
+    background: var(--st-chatu8-accent-primary, #4a90e2);
+    border-color: var(--st-chatu8-accent-primary, #4a90e2);
+    color: var(--st-chatu8-text-highlight, #fff);
+}
+
 #st-chatu8-settings #dna-tab .dna-item-acts .dna-mini {
     display: inline-flex;
     align-items: center;
