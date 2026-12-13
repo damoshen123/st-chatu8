@@ -25,25 +25,25 @@ import { eventSource, substituteParams } from "../../../../script.js";
 import { extension_settings as extension_settings4 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced4 } from "../../../../script.js";
 import { extension_settings as extension_settings5 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced5 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced5, eventSource as eventSource2 } from "../../../../script.js";
 import { saveSettingsDebounced as saveSettingsDebounced6 } from "../../../../script.js";
 import { extension_settings as extension_settings6 } from "../../../extensions.js";
 import { extension_settings as extension_settings7 } from "../../../extensions.js";
 import { extension_settings as extension_settings8 } from "../../../extensions.js";
 import { extension_settings as extension_settings9 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced7 } from "../../../../script.js";
-import { eventSource as eventSource2 } from "../../../../script.js";
 import { eventSource as eventSource3 } from "../../../../script.js";
+import { eventSource as eventSource4 } from "../../../../script.js";
 import { extension_settings as extension_settings10 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced8 } from "../../../../script.js";
 import { extension_settings as extension_settings11 } from "../../../extensions.js";
 import { extension_settings as extension_settings12 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced9 } from "../../../../script.js";
 import { getContext } from "../../../st-context.js";
-import { saveChatConditional, chat, messageFormatting, eventSource as eventSource4, event_types } from "../../../../script.js";
+import { saveChatConditional, chat, messageFormatting, eventSource as eventSource5, event_types } from "../../../../script.js";
 import { extension_settings as extension_settings13 } from "../../../extensions.js";
 import { getContext as getContext2 } from "../../../st-context.js";
-import { saveChatConditional as saveChatConditional2, eventSource as eventSource5, saveSettingsDebounced as saveSettingsDebounced10 } from "../../../../script.js";
+import { saveChatConditional as saveChatConditional2, eventSource as eventSource6, saveSettingsDebounced as saveSettingsDebounced10 } from "../../../../script.js";
 import { extension_settings as extension_settings14 } from "../../../extensions.js";
 import { world_names, world_info } from "../../../world-info.js";
 import { extension_settings as extension_settings15 } from "../../../extensions.js";
@@ -56,35 +56,35 @@ import { getContext as getContext5 } from "../../../st-context.js";
 import { extension_settings as extension_settings18 } from "../../../extensions.js";
 import { getContext as getContext6 } from "../../../st-context.js";
 import { extension_settings as extension_settings19 } from "../../../extensions.js";
-import { eventSource as eventSource6 } from "../../../../script.js";
+import { eventSource as eventSource7 } from "../../../../script.js";
 import { extension_settings as extension_settings20 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced12, eventSource as eventSource7 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced12, eventSource as eventSource8 } from "../../../../script.js";
 import { extension_settings as extension_settings21 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced13, eventSource as eventSource8 } from "../../../../script.js";
-import { eventSource as eventSource9 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced13, eventSource as eventSource9 } from "../../../../script.js";
+import { eventSource as eventSource10 } from "../../../../script.js";
 import { extension_settings as extension_settings22 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced14 } from "../../../../script.js";
-import { eventSource as eventSource10 } from "../../../../script.js";
+import { eventSource as eventSource11 } from "../../../../script.js";
 import { extension_settings as extension_settings23 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced15 } from "../../../../script.js";
 import { extension_settings as extension_settings24 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced16 } from "../../../../script.js";
 import { extension_settings as extension_settings25 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced17, eventSource as eventSource11 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced17, eventSource as eventSource12 } from "../../../../script.js";
 import { getContext as getContext7 } from "../../../st-context.js";
 import { extension_settings as extension_settings26 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced18 } from "../../../../script.js";
 import { extension_settings as extension_settings27 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced19, eventSource as eventSource12, event_types as event_types2 } from "../../../../script.js";
-import { eventSource as eventSource13 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced19, eventSource as eventSource13, event_types as event_types2 } from "../../../../script.js";
+import { eventSource as eventSource14 } from "../../../../script.js";
 import { extension_settings as extension_settings28 } from "../../../extensions.js";
 import { getContext as getContext8 } from "../../../st-context.js";
 import { saveSettingsDebounced as saveSettingsDebounced20 } from "../../../../script.js";
-import { eventSource as eventSource14 } from "../../../../script.js";
+import { eventSource as eventSource15 } from "../../../../script.js";
 import { extension_settings as extension_settings29 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced21 } from "../../../../script.js";
 import { extension_settings as extension_settings30 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced22, eventSource as eventSource15 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced22, eventSource as eventSource16 } from "../../../../script.js";
 import { getContext as getContext9 } from "../../../st-context.js";
 import { extension_settings as extension_settings31 } from "../../../extensions.js";
 import { extension_settings as extension_settings32 } from "../../../extensions.js";
@@ -99,13 +99,13 @@ import { saveSettingsDebounced as saveSettingsDebounced26 } from "../../../../sc
 import { extension_settings as extension_settings36 } from "../../../extensions.js";
 import { extension_settings as extension_settings37 } from "../../../extensions.js";
 import { extension_settings as extension_settings38 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced27, eventSource as eventSource16, event_types as event_types3, saveChatConditional as saveChatConditional3, chat as chat2, messageFormatting as messageFormatting2 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced27, eventSource as eventSource17, event_types as event_types3, saveChatConditional as saveChatConditional3, chat as chat2, messageFormatting as messageFormatting2 } from "../../../../script.js";
 import { extension_settings as extension_settings39 } from "../../../extensions.js";
 import { getContext as getContext11 } from "../../../st-context.js";
-import { eventSource as eventSource17 } from "../../../../script.js";
+import { eventSource as eventSource18 } from "../../../../script.js";
 import { extension_settings as extension_settings40 } from "../../../extensions.js";
 import { getContext as getContext12 } from "../../../st-context.js";
-import { eventSource as eventSource18 } from "../../../../script.js";
+import { eventSource as eventSource19 } from "../../../../script.js";
 import { extension_settings as extension_settings41 } from "../../../extensions.js";
 import { getContext as getContext13 } from "../../../st-context.js";
 import { extension_settings as extension_settings42 } from "../../../extensions.js";
@@ -117,40 +117,40 @@ import { extension_settings as extension_settings46 } from "../../../extensions.
 import { saveSettingsDebounced as saveSettingsDebounced28 } from "../../../../script.js";
 import { extension_settings as extension_settings47 } from "../../../extensions.js";
 import { extension_settings as extension_settings48 } from "../../../extensions.js";
-import { eventSource as eventSource19 } from "../../../../script.js";
+import { eventSource as eventSource20 } from "../../../../script.js";
 import { extension_settings as extension_settings49 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced29, eventSource as eventSource20 } from "../../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced29, eventSource as eventSource21 } from "../../../../../script.js";
 import { extension_settings as extension_settings50 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced30 } from "../../../../script.js";
 import { extension_settings as extension_settings51 } from "../../../extensions.js";
-import { saveChatDebounced, saveSettingsDebounced as saveSettingsDebounced31, eventSource as eventSource21 } from "../../../../script.js";
+import { saveChatDebounced, saveSettingsDebounced as saveSettingsDebounced31, eventSource as eventSource22 } from "../../../../script.js";
 import { extension_settings as extension_settings52 } from "../../../extensions.js";
-import { eventSource as eventSource22 } from "../../../../script.js";
-import { extension_settings as extension_settings53 } from "../../../extensions.js";
 import { eventSource as eventSource23 } from "../../../../script.js";
+import { extension_settings as extension_settings53 } from "../../../extensions.js";
+import { eventSource as eventSource24 } from "../../../../script.js";
 import { extension_settings as extension_settings54 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced32, eventSource as eventSource24 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced32, eventSource as eventSource25 } from "../../../../script.js";
 import { extension_settings as extension_settings55 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced33, eventSource as eventSource25 } from "../../../../script.js";
-import { eventSource as eventSource26 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced33, eventSource as eventSource26 } from "../../../../script.js";
+import { eventSource as eventSource27 } from "../../../../script.js";
 import { extension_settings as extension_settings56 } from "../../../extensions.js";
 import { extension_settings as extension_settings57 } from "../../../extensions.js";
-import { eventSource as eventSource27, saveChatConditional as saveChatConditional4 } from "../../../../script.js";
+import { eventSource as eventSource28, saveChatConditional as saveChatConditional4 } from "../../../../script.js";
 import { getContext as getContext15 } from "../../../st-context.js";
 import { extension_settings as extension_settings58 } from "../../../extensions.js";
-import { eventSource as eventSource28 } from "../../../../script.js";
-import { eventSource as eventSource29, event_types as event_types4 } from "../../../../script.js";
+import { eventSource as eventSource29 } from "../../../../script.js";
+import { eventSource as eventSource30, event_types as event_types4 } from "../../../../script.js";
 import { extension_settings as extension_settings59 } from "../../../extensions.js";
 import { getContext as getContext16 } from "../../../st-context.js";
 import { extension_settings as extension_settings89 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced60 } from "../../../../script.js";
-import { eventSource as eventSource36, event_types as event_types5, saveSettingsDebounced as saveSettingsDebounced61, saveChatConditional as saveChatConditional5, saveMetadata } from "../../../../script.js";
+import { eventSource as eventSource37, event_types as event_types5, saveSettingsDebounced as saveSettingsDebounced61, saveChatConditional as saveChatConditional5, saveMetadata } from "../../../../script.js";
 import { extension_settings as extension_settings90 } from "../../../extensions.js";
 import { getContext as getContext18 } from "../../../st-context.js";
 import { extension_settings as extension_settings91 } from "../../../extensions.js";
 import { getContext as getContext19 } from "../../../st-context.js";
-import { eventSource as eventSource37 } from "../../../../script.js";
 import { eventSource as eventSource38 } from "../../../../script.js";
+import { eventSource as eventSource39 } from "../../../../script.js";
 import { getContext as getContext20 } from "../../../st-context.js";
 import { extension_settings as extension_settings92 } from "../../../extensions.js";
 import { extension_settings as extension_settings95 } from "../../../extensions.js";
@@ -162,8 +162,8 @@ import { extension_settings as extension_settings97 } from "../../../extensions.
 import { extension_settings as extension_settings98 } from "../../../extensions.js";
 import { extension_settings as extension_settings101 } from "../../../extensions.js";
 import { extension_settings as extension_settings102 } from "../../../extensions.js";
-import { eventSource as eventSource40, saveSettingsDebounced as saveSettingsDebounced67 } from "../../../../script.js";
-import { eventSource as eventSource41, saveSettingsDebounced as saveSettingsDebounced68 } from "../../../../script.js";
+import { eventSource as eventSource41, saveSettingsDebounced as saveSettingsDebounced67 } from "../../../../script.js";
+import { eventSource as eventSource42, saveSettingsDebounced as saveSettingsDebounced68 } from "../../../../script.js";
 import { extension_settings as extension_settings103 } from "../../../extensions.js";
 import { extension_settings as extension_settings104 } from "../../../extensions.js";
 import { extension_settings as extension_settings105 } from "../../../extensions.js";
@@ -172,22 +172,22 @@ import { extension_settings as extension_settings106 } from "../../../extensions
 import { saveSettingsDebounced as saveSettingsDebounced70 } from "../../../../script.js";
 import { extension_settings as extension_settings107 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced71 } from "../../../../script.js";
-import { eventSource as eventSource42 } from "../../../../script.js";
-import { extension_settings as extension_settings108 } from "../../../extensions.js";
 import { eventSource as eventSource43 } from "../../../../script.js";
+import { extension_settings as extension_settings108 } from "../../../extensions.js";
+import { eventSource as eventSource44 } from "../../../../script.js";
 import { extension_settings as extension_settings109 } from "../../../extensions.js";
 import { extension_settings as extension_settings110 } from "../../../extensions.js";
 import { extension_settings as extension_settings111 } from "../../../extensions.js";
 import { getContext as getContext22 } from "../../../st-context.js";
 import { extension_settings as extension_settings112 } from "../../../extensions.js";
 import { extension_settings as extension_settings113 } from "../../../extensions.js";
-import { eventSource as eventSource44, saveSettingsDebounced as saveSettingsDebounced72 } from "../../../../script.js";
+import { eventSource as eventSource45, saveSettingsDebounced as saveSettingsDebounced72 } from "../../../../script.js";
 import { extension_settings as extension_settings120, extensionTypes } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced75, eventSource as eventSource48, event_types as event_types8, reloadCurrentChat, saveChatConditional as saveChatConditional6, chat as chat3, messageFormatting as messageFormatting3, saveChat } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced75, eventSource as eventSource50, event_types as event_types8, reloadCurrentChat, saveChatConditional as saveChatConditional6, chat as chat3, messageFormatting as messageFormatting3, saveChat } from "../../../../script.js";
 import { extension_settings as extension_settings60 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced34, eventSource as eventSource30 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced34, eventSource as eventSource31 } from "../../../../script.js";
 import { extension_settings as extension_settings66 } from "../../../extensions.js";
-import { saveChatDebounced as saveChatDebounced2, saveSettingsDebounced as saveSettingsDebounced39, eventSource as eventSource31 } from "../../../../script.js";
+import { saveChatDebounced as saveChatDebounced2, saveSettingsDebounced as saveSettingsDebounced39, eventSource as eventSource32 } from "../../../../script.js";
 import { extension_settings as extension_settings61 } from "../../../extensions.js";
 import { extension_settings as extension_settings63 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced36 } from "../../../../script.js";
@@ -199,7 +199,7 @@ import { extension_settings as extension_settings64 } from "../../../extensions.
 import { saveSettingsDebounced as saveSettingsDebounced37 } from "../../../../script.js";
 import { extension_settings as extension_settings117 } from "../../../extensions.js";
 import { getContext as getContext24 } from "../../../st-context.js";
-import { saveSettingsDebounced as saveSettingsDebounced74 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced74, eventSource as eventSource47 } from "../../../../script.js";
 import { extension_settings as extension_settings67 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced40 } from "../../../../script.js";
 import { extension_settings as extension_settings68 } from "../../../extensions.js";
@@ -210,7 +210,7 @@ import { extension_settings as extension_settings69 } from "../../../extensions.
 import { saveSettingsDebounced as saveSettingsDebounced42 } from "../../../../script.js";
 import { extension_settings as extension_settings72 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced44 } from "../../../../script.js";
-import { eventSource as eventSource32 } from "../../../../script.js";
+import { eventSource as eventSource33 } from "../../../../script.js";
 import { extension_settings as extension_settings71 } from "../../../extensions.js";
 import { extension_settings as extension_settings73 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced45 } from "../../../../script.js";
@@ -234,16 +234,16 @@ import { saveSettingsDebounced as saveSettingsDebounced53 } from "../../../../sc
 import { saveSettingsDebounced as saveSettingsDebounced54 } from "../../../../script.js";
 import { extension_settings as extension_settings83 } from "../../../extensions.js";
 import { extension_settings as extension_settings85 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced56, eventSource as eventSource33 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced56, eventSource as eventSource34 } from "../../../../script.js";
 import { extension_settings as extension_settings84 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced55 } from "../../../../script.js";
 import { extension_settings as extension_settings86 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced57, eventSource as eventSource34 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced57, eventSource as eventSource35 } from "../../../../script.js";
 import { extension_settings as extension_settings87 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced58, eventSource as eventSource35 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced58, eventSource as eventSource36 } from "../../../../script.js";
 import { getContext as getContext17 } from "../../../st-context.js";
 import { extension_settings as extension_settings94 } from "../../../extensions.js";
-import { saveSettingsDebounced as saveSettingsDebounced62, eventSource as eventSource39 } from "../../../../script.js";
+import { saveSettingsDebounced as saveSettingsDebounced62, eventSource as eventSource40 } from "../../../../script.js";
 import { extension_settings as extension_settings88 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced59 } from "../../../../script.js";
 import { getContext as getContext21 } from "../../../st-context.js";
@@ -255,13 +255,13 @@ import { saveSettingsDebounced as saveSettingsDebounced66 } from "../../../../sc
 import { extension_settings as extension_settings114 } from "../../../extensions.js";
 import { saveSettingsDebounced as saveSettingsDebounced73 } from "../../../../script.js";
 import { extension_settings as extension_settings115 } from "../../../extensions.js";
-import { eventSource as eventSource45, event_types as event_types6 } from "../../../../script.js";
+import { eventSource as eventSource46, event_types as event_types6 } from "../../../../script.js";
 import { extension_settings as extension_settings116 } from "../../../extensions.js";
 import { getContext as getContext23 } from "../../../st-context.js";
 import { extension_settings as extension_settings119 } from "../../../extensions.js";
-import { eventSource as eventSource47, event_types as event_types7 } from "../../../../script.js";
+import { eventSource as eventSource49, event_types as event_types7 } from "../../../../script.js";
 import { extension_settings as extension_settings118 } from "../../../extensions.js";
-import { eventSource as eventSource46 } from "../../../../script.js";
+import { eventSource as eventSource48 } from "../../../../script.js";
 
 var __defProp = Object.defineProperty;
 var __getOwnPropNames = Object.getOwnPropertyNames;
@@ -9048,57 +9048,6 @@ function calculateSkipCfgAboveSigma(width, height, modelName) {
   addLog(`\u8BA1\u7B97\u7ED3\u679C skip_cfg_above_sigma: ${result}`);
   return result;
 }
-function getBaseTag(tag) {
-  let base = tag.toLowerCase();
-  let prev;
-  do {
-    prev = base;
-    base = base.replace(/^[([{<]+/, "");
-    base = base.replace(/[)\]}>]+$/, "");
-    base = base.replace(/^[\d.]+::/, "");
-    base = base.replace(/::$/, "");
-    base = base.replace(/:(?:\d*\.\d+|\d+)$/, "");
-    base = base.trim();
-  } while (base !== prev);
-  return base;
-}
-function hasWeight(tag) {
-  return tag.toLowerCase() !== getBaseTag(tag);
-}
-function deduplicateTags(tagString) {
-  if (!tagString || typeof tagString !== "string") {
-    return "";
-  }
-  const placeholders = [];
-  let tempString = tagString.replace(/\$([^$]+)\$/g, (match) => {
-    placeholders.push(match);
-    return `__ST_JSON_TAG_${placeholders.length - 1}__`;
-  });
-  const tags = tempString.split(",").map((tag) => tag.trim()).filter((tag) => tag.length > 0);
-  if (tags.length === 0) {
-    return "";
-  }
-  const uniqueTags = /* @__PURE__ */ new Map();
-  for (let tag of tags) {
-    tag = tag.replace(/__ST_JSON_TAG_(\d+)__/g, (m, idx) => placeholders[parseInt(idx)]);
-    const baseTag = getBaseTag(tag);
-    if (!uniqueTags.has(baseTag)) {
-      uniqueTags.set(baseTag, tag);
-    } else {
-      const existingTag = uniqueTags.get(baseTag);
-      const isNewWeighted = hasWeight(tag);
-      const isExistingWeighted = hasWeight(existingTag);
-      if (!isExistingWeighted && isNewWeighted) {
-        uniqueTags.set(baseTag, tag);
-      }
-    }
-  }
-  const result = Array.from(uniqueTags.values()).join(", ");
-  if (tags.length !== uniqueTags.size) {
-    addLog(`[\u53BB\u91CD] ${tags.length} \u4E2A\u6807\u7B7E \u2192 ${uniqueTags.size} \u4E2A\u6807\u7B7E (\u79FB\u9664 ${tags.length - uniqueTags.size} \u4E2A\u91CD\u590D)`);
-  }
-  return result;
-}
 function getSortedCharacterIds(promptData) {
   if (!promptData || typeof promptData !== "object") return [];
   const ids = Object.keys(promptData).map((k) => {
@@ -9117,13 +9066,13 @@ function parsePromptStringWithCoordinates(promptString) {
   }
   const sceneMatch = promptString.match(/Scene Composition:([\s\S]*?);/i);
   if (sceneMatch) {
-    result["Scene Composition"] = deduplicateTags(sceneMatch[1].trim());
+    result["Scene Composition"] = sceneMatch[1].trim();
   }
   const promptRegex = /Character\s+(\d+)\s+Prompt:([\s\S]*?)(?:\s*\|\s*centers\s*:\s*([^;]+?))?\s*;/gi;
   let match;
   while ((match = promptRegex.exec(promptString)) !== null) {
     const charId = parseInt(match[1], 10);
-    const promptContent = match[2] ? deduplicateTags(match[2].trim()) : "";
+    const promptContent = match[2] ? match[2].trim() : "";
     result[`Character ${charId} Prompt`] = promptContent;
     if (match[3]) {
       const centersStr = match[3].trim();
@@ -13261,6 +13210,7 @@ function showSettingsPanel() {
   }
   panel.css("display", "grid");
   applySettingsPanelMobileLayout();
+  eventSource2.emit("st_chatu8_llm_preview_sync");
   if (!settingsPanelResizeHandler) {
     settingsPanelResizeHandler = () => {
       if ($("#ch-settings-modal").is(":visible")) {
@@ -17512,7 +17462,7 @@ var init_taskQueue = __esm({
         task.completedAt = Date.now();
         this.notify();
         console.log(`[TaskQueue] \u4EFB\u52A1\u5DF2\u53D6\u6D88: ${id}`);
-        eventSource2.emit("st_chatu8_task_cancelled", { taskId: id });
+        eventSource3.emit("st_chatu8_task_cancelled", { taskId: id });
         return wasRunning;
       }
       /**
@@ -17793,13 +17743,13 @@ function initFabBubble() {
     currentlyGeneratingCount = generatingSet && generatingSet.size || 0;
     refreshBubbleState();
   });
-  eventSource3.on(EventType.GENERATE_IMAGE_REQUEST, (data) => {
+  eventSource4.on(EventType.GENERATE_IMAGE_REQUEST, (data) => {
     if (data && data.id) {
       inFlightRequests.add(String(data.id));
       refreshBubbleState();
     }
   });
-  eventSource3.on(EventType.GENERATE_IMAGE_RESPONSE, (data) => {
+  eventSource4.on(EventType.GENERATE_IMAGE_RESPONSE, (data) => {
     if (data && data.id) {
       inFlightRequests.delete(String(data.id));
       inFlightRequests.delete(data.id);
@@ -19606,7 +19556,7 @@ async function renderMessage(messageId) {
       messageId
     );
   }
-  await eventSource4.emit(
+  await eventSource5.emit(
     chatMessage.is_user ? event_types.USER_MESSAGE_RENDERED : event_types.CHARACTER_MESSAGE_RENDERED,
     messageId
   );
@@ -21060,19 +21010,19 @@ async function getElContext(el, maxCount = 3, options = {}) {
         return new Promise((resolve) => {
           const requestId = `chatDataUtils-${Date.now()}-${index}`;
           const timeoutId = setTimeout(() => {
-            eventSource5.removeListener(eventNames.REGEX_RESULT_MESSAGE, listener);
+            eventSource6.removeListener(eventNames.REGEX_RESULT_MESSAGE, listener);
             console.warn("[chatDataUtils] Regex processing timed out, using original text");
             resolve(text);
           }, 5e3);
           const listener = (data) => {
             if (data.id === requestId) {
               clearTimeout(timeoutId);
-              eventSource5.removeListener(eventNames.REGEX_RESULT_MESSAGE, listener);
+              eventSource6.removeListener(eventNames.REGEX_RESULT_MESSAGE, listener);
               resolve(data.message);
             }
           };
-          eventSource5.on(eventNames.REGEX_RESULT_MESSAGE, listener);
-          eventSource5.emit(eventNames.REGEX_TEST_MESSAGE, { message: text, id: requestId, keepImageTag });
+          eventSource6.on(eventNames.REGEX_RESULT_MESSAGE, listener);
+          eventSource6.emit(eventNames.REGEX_TEST_MESSAGE, { message: text, id: requestId, keepImageTag });
         });
       });
       const retexts = await Promise.all(promises);
@@ -21135,19 +21085,19 @@ async function getElContext(el, maxCount = 3, options = {}) {
               return new Promise((resolve) => {
                 const reqId = `chatDataUtils-${Date.now()}-${index}`;
                 const timeoutId = setTimeout(() => {
-                  eventSource5.removeListener(eventNames.REGEX_RESULT_MESSAGE, listener);
+                  eventSource6.removeListener(eventNames.REGEX_RESULT_MESSAGE, listener);
                   console.warn("[chatDataUtils] Regex processing timed out, using original text");
                   resolve(txt);
                 }, 5e3);
                 const listener = (data) => {
                   if (data.id === reqId) {
                     clearTimeout(timeoutId);
-                    eventSource5.removeListener(eventNames.REGEX_RESULT_MESSAGE, listener);
+                    eventSource6.removeListener(eventNames.REGEX_RESULT_MESSAGE, listener);
                     resolve(data.message);
                   }
                 };
-                eventSource5.on(eventNames.REGEX_RESULT_MESSAGE, listener);
-                eventSource5.emit(eventNames.REGEX_TEST_MESSAGE, { message: txt, id: reqId, keepImageTag });
+                eventSource6.on(eventNames.REGEX_RESULT_MESSAGE, listener);
+                eventSource6.emit(eventNames.REGEX_TEST_MESSAGE, { message: txt, id: reqId, keepImageTag });
               });
             });
             const retexts = await Promise.all(promises);
@@ -21168,19 +21118,19 @@ async function getElContext(el, maxCount = 3, options = {}) {
       const requestId = `chatDataUtils-${Date.now()}`;
       const processedText = await new Promise((resolve) => {
         const timeoutId = setTimeout(() => {
-          eventSource5.removeListener(eventNames.REGEX_RESULT_MESSAGE, listener);
+          eventSource6.removeListener(eventNames.REGEX_RESULT_MESSAGE, listener);
           console.warn("[chatDataUtils] Regex processing timed out, using original text");
           resolve(text);
         }, 5e3);
         const listener = (data) => {
           if (data.id === requestId) {
             clearTimeout(timeoutId);
-            eventSource5.removeListener(eventNames.REGEX_RESULT_MESSAGE, listener);
+            eventSource6.removeListener(eventNames.REGEX_RESULT_MESSAGE, listener);
             resolve(data.message);
           }
         };
-        eventSource5.on(eventNames.REGEX_RESULT_MESSAGE, listener);
-        eventSource5.emit(eventNames.REGEX_TEST_MESSAGE, { message: text, id: requestId });
+        eventSource6.on(eventNames.REGEX_RESULT_MESSAGE, listener);
+        eventSource6.emit(eventNames.REGEX_TEST_MESSAGE, { message: text, id: requestId });
       });
       return [processedText];
     }
@@ -23484,7 +23434,7 @@ async function createSignedJWT(credentials) {
   const encodedSignature = base64UrlEncode(signatureBuffer);
   return `${signingInput}.${encodedSignature}`;
 }
-async function getVertexAccessToken(credentials, bypassProxy = false) {
+async function getVertexAccessToken(credentials, bypassProxy = false, signal = void 0) {
   if (!credentials || !credentials.client_email) {
     throw new Error("\u672A\u914D\u7F6E\u6709\u6548\u7684 Vertex Service Account \u51ED\u636E");
   }
@@ -23502,7 +23452,8 @@ async function getVertexAccessToken(credentials, bypassProxy = false) {
     headers: {
       "Content-Type": "application/x-www-form-urlencoded"
     },
-    body: postBody
+    body: postBody,
+    signal
   });
   if (!response.ok) {
     let errText = "";
@@ -23645,32 +23596,36 @@ function convertOpenAIToVertexGemini(openAiBody) {
     }
     let geminiRole = role === "assistant" || role === "model" ? "model" : "user";
     const parts = [];
-    if (typeof content === "string" && content !== "") {
-      parts.push({ text: content });
-    } else if (Array.isArray(content)) {
-      for (const item of content) {
-        if (item.type === "text" && item.text) {
-          parts.push({ text: item.text });
-        } else if (item.type === "image_url" && item.image_url?.url) {
-          const url = item.image_url.url;
-          if (url.startsWith("data:")) {
-            const commaIdx = url.indexOf(",");
-            if (commaIdx > 0) {
-              const header = url.slice(5, commaIdx);
-              const mime = header.split(";")[0] || "image/png";
-              const b64Data = url.slice(commaIdx + 1);
-              parts.push({
-                inlineData: {
-                  mimeType: mime,
-                  data: b64Data
-                }
-              });
+    if (role !== "tool") {
+      if (typeof content === "string" && content !== "") {
+        parts.push({ text: content });
+      } else if (Array.isArray(content)) {
+        for (const item of content) {
+          if (item.type === "text" && item.text) {
+            parts.push({ text: item.text });
+          } else if (item.type === "image_url" && item.image_url?.url) {
+            const url = item.image_url.url;
+            if (url.startsWith("data:")) {
+              const commaIdx = url.indexOf(",");
+              if (commaIdx > 0) {
+                const header = url.slice(5, commaIdx);
+                const mime = header.split(";")[0] || "image/png";
+                const b64Data = url.slice(commaIdx + 1);
+                parts.push({
+                  inlineData: {
+                    mimeType: mime,
+                    data: b64Data
+                  }
+                });
+              }
             }
           }
         }
       }
     }
     if (role === "assistant" && Array.isArray(msg.tool_calls)) {
+      const cleanModelName = typeof openAiBody.model === "string" ? openAiBody.model.trim().toLowerCase() : "";
+      const isLegacyNoThoughtSigModel = /^gemini-(1\.5|2\.0)\b/i.test(cleanModelName);
       for (const tc of msg.tool_calls) {
         const fnName = tc.function?.name || "";
         let fnArgs = {};
@@ -23678,12 +23633,18 @@ function convertOpenAIToVertexGemini(openAiBody) {
           fnArgs = JSON.parse(tc.function?.arguments || "{}");
         } catch (_e) {
         }
-        parts.push({
+        const part = {
           functionCall: {
             name: fnName,
             args: fnArgs
           }
-        });
+        };
+        const explicitThoughtSig = tc.thoughtSignature || tc.thought_signature || tc.extra_content?.google?.thoughtSignature || tc.extra_content?.google?.thought_signature || tc.signature || msg.thoughtSignature || msg.thought_signature || "";
+        const resolvedThoughtSig = explicitThoughtSig || "skip_thought_signature_validator";
+        if (!isLegacyNoThoughtSigModel && resolvedThoughtSig) {
+          part.thoughtSignature = resolvedThoughtSig;
+        }
+        parts.push(part);
       }
     }
     if (role === "tool") {
@@ -23693,6 +23654,9 @@ function convertOpenAIToVertexGemini(openAiBody) {
         respObj = JSON.parse(typeof content === "string" ? content : JSON.stringify(content));
       } catch (_e) {
         respObj = { response: String(content) };
+      }
+      if (!respObj || typeof respObj !== "object" || Array.isArray(respObj)) {
+        respObj = { response: respObj };
       }
       parts.push({
         functionResponse: {
@@ -23897,6 +23861,37 @@ function createThrottledUIUpdater(updateResultUI, intervalMs = 120) {
   };
   return { update, flush, cancel };
 }
+function createAbortError(message = "Request aborted") {
+  const err = new Error(message);
+  err.name = "AbortError";
+  return err;
+}
+function throwIfAborted(signal, taskId = null) {
+  if (signal?.aborted || taskId && !taskQueue.isTaskInQueue(taskId)) {
+    throw createAbortError();
+  }
+}
+function sleepWithAbort(ms, signal) {
+  return new Promise((resolve, reject) => {
+    if (signal?.aborted) {
+      reject(createAbortError());
+      return;
+    }
+    const onAbort = () => {
+      clearTimeout(timer);
+      reject(createAbortError());
+    };
+    const timer = setTimeout(() => {
+      if (signal) {
+        signal.removeEventListener("abort", onAbort);
+      }
+      resolve();
+    }, ms);
+    if (signal) {
+      signal.addEventListener("abort", onAbort, { once: true });
+    }
+  });
+}
 function generateRequestKey(prefix) {
   return `${prefix}_${Date.now()}_${++_reqSeq}`;
 }
@@ -23925,7 +23920,7 @@ function cleanupFailedRequest(requestKey, taskId, responseEventName, id, errorMs
   }
   releaseFabLoading();
   if (emit && responseEventName) {
-    eventSource6.emit(responseEventName, { success: false, result: errorMsg, id });
+    eventSource7.emit(responseEventName, { success: false, result: errorMsg, id });
   }
 }
 function isLLMRequestActive() {
@@ -23946,10 +23941,27 @@ function abortLLMChannelRequest(channel) {
   let aborted = false;
   for (const [key, entry] of activeRequests) {
     if (entry.channel === channel || entry.requestType === channel) {
+      controllerAbortReasons.set(entry.controller, "cancelled");
       entry.controller.abort();
       activeRequests.delete(key);
       aborted = true;
     }
+  }
+  return aborted;
+}
+function abortLLMRequestById(id, reason = "cancelled") {
+  if (!id) return false;
+  let aborted = false;
+  for (const [key, entry] of activeRequests) {
+    if (entry.id === id) {
+      controllerAbortReasons.set(entry.controller, reason);
+      entry.controller.abort();
+      activeRequests.delete(key);
+      aborted = true;
+    }
+  }
+  if (aborted) {
+    console.log(`[LLM] \u5DF2\u6309\u8BF7\u6C42 ID \u4E2D\u6B62\u5E95\u5C42\u8BF7\u6C42: ${id} (\u539F\u56E0: ${reason})`);
   }
   return aborted;
 }
@@ -24679,6 +24691,17 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
   let cachedSendImages = null;
   let cachedCleanedMessages = null;
   while (attempt <= maxRetries) {
+    if (attempt > 0 && taskId && !taskQueue.isTaskInQueue(taskId)) {
+      llmTaskControllers.delete(taskId);
+      releaseFabLoading();
+      eventSource7.emit(responseEventName, {
+        success: false,
+        result: null,
+        id,
+        error: { name: "AbortError", message: "Request aborted" }
+      });
+      return;
+    }
     const controller = new AbortController();
     const signal = controller.signal;
     const requestKey = generateRequestKey(`typed_${requestType}`);
@@ -24720,12 +24743,8 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
           updateResultUI(`${retryMsg}
 \u6B63\u5728\u5904\u7406 ${typeName} \u8BF7\u6C42\uFF0C\u8BF7\u7A0D\u5019...`);
         }
-        await new Promise((resolve) => setTimeout(resolve, 2e3));
-        if (signal.aborted) {
-          const abortErr = new Error("Request aborted");
-          abortErr.name = "AbortError";
-          throw abortErr;
-        }
+        await sleepWithAbort(2e3, signal);
+        throwIfAborted(signal, taskId);
       }
       const config = getEffectiveConfigForRequestType(requestType);
       const { api_url, api_key, model, temperature, top_p, max_tokens, stream, bypass_proxy, send_images } = config;
@@ -24743,6 +24762,7 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
         } catch (_e) {
         }
         const outboundMessages = send_images ? await processImagesInMessages(prompt2) : stripImagesFromMessages(prompt2);
+        throwIfAborted(signal, taskId);
         cleanedMessages = dropKnownEmptyMessages(outboundMessages);
         cleanedMessages = mergeAdjacentMessages(cleanedMessages);
         cleanedMessages = processVariablePlaceholdersInMessages(cleanedMessages);
@@ -24813,7 +24833,8 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
       console.log(`st-chatu8 [LLM\u8BF7\u6C42] \u7C7B\u578B: ${requestType} (${typeName}), \u6E20\u9053: ${isVertexChannel ? "Vertex" : "OpenAI"}, \u9884\u8BBE: ${config.apiProfileName || "\u9ED8\u8BA4"}, \u6A21\u578B: ${targetModel}, \u601D\u8003\u5F3A\u5EA6: ${transformedBody.reasoning_effort || "\u9ED8\u8BA4"}, ToolCall: ${isToolCallEnabled ? "\u5DF2\u542F\u7528 (" + syntheticToolName + (isPresetGuide ? " - \u9884\u8BBE\u5185\u5D4C\u5F15\u5BFC" : "") + ")" : "\u5DF2\u5173\u95ED"}, \u56FE\u7247\u6570: ${finalImgCount}, tool_choice: ${transformedBody.tool_choice ? JSON.stringify(transformedBody.tool_choice) : "\u65E0"}`);
       const customHeadersMap = config.enable_custom_headers ? parseCustomHeaders(config.custom_headers) : {};
       if (isVertexChannel) {
-        const vertexToken = await getVertexAccessToken(config.vertex_credentials, bypass_proxy);
+        const vertexToken = await getVertexAccessToken(config.vertex_credentials, bypass_proxy, signal);
+        throwIfAborted(signal, taskId);
         requestUrl = buildVertexEndpoint(config.vertex_location, config.vertex_credentials.project_id, targetModel, stream);
         requestHeaders = {
           "Content-Type": "application/json",
@@ -24872,6 +24893,7 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
           toolFields,
           updateResultUI
         });
+        throwIfAborted(signal, taskId);
         if (isEmptyResponse(reply)) {
           if (attempt < maxRetries) {
             lastError = new Error("\u672A\u6536\u5230\u6709\u6548\u56DE\u590D");
@@ -24888,6 +24910,7 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
         }
       } else {
         const rawData = await parseJsonResponseSafely(response);
+        throwIfAborted(signal, taskId);
         if (hasApiErrorPayload(rawData)) {
           const formattedError = extractApiErrorMessage(response, rawData);
           throw new Error(formattedError);
@@ -24934,19 +24957,31 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
       }
       taskQueue.completeTask(taskId, true);
       llmTaskControllers.delete(taskId);
-      eventSource6.emit(responseEventName, { success: true, result: reply, id, testMode: false });
+      eventSource7.emit(responseEventName, { success: true, result: reply, id, testMode: false });
       activeRequests.delete(requestKey);
       releaseFabLoading();
       return;
     } catch (error) {
       activeRequests.delete(requestKey);
       if (error.name === "AbortError") {
+        const abortReason = controllerAbortReasons.get(controller);
+        if (abortReason === "timeout") {
+          if (taskId) {
+            taskQueue.completeTask(taskId, false);
+            llmTaskControllers.delete(taskId);
+          }
+          if (updateResultUI) {
+            updateResultUI(`${typeName}: \u8BF7\u6C42\u8D85\u65F6\uFF0C\u5DF2\u81EA\u52A8\u4E2D\u6B62\u540E\u53F0\u8BF7\u6C42\u3002`);
+          }
+          releaseFabLoading();
+          return;
+        }
         if (taskId) {
           taskQueue.updateStatus(taskId, TaskStatus.CANCELLED);
           llmTaskControllers.delete(taskId);
         }
         releaseFabLoading();
-        eventSource6.emit(responseEventName, {
+        eventSource7.emit(responseEventName, {
           success: false,
           result: null,
           id,
@@ -24974,7 +25009,7 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
         llmTaskControllers.delete(taskId);
       }
       releaseFabLoading();
-      eventSource6.emit(responseEventName, { success: false, result: errorMessage, id });
+      eventSource7.emit(responseEventName, { success: false, result: errorMessage, id });
       return;
     }
   }
@@ -25002,6 +25037,17 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
   let cachedSendImages = null;
   let cachedCleanedMessages = null;
   while (attempt <= maxRetries) {
+    if (attempt > 0 && taskId && !taskQueue.isTaskInQueue(taskId)) {
+      llmTaskControllers.delete(taskId);
+      releaseFabLoading();
+      eventSource7.emit(eventNames.LLM_EXECUTE_RESPONSE, {
+        success: false,
+        result: null,
+        id,
+        error: { name: "AbortError", message: "Request aborted" }
+      });
+      return;
+    }
     const controller = new AbortController();
     const signal = controller.signal;
     const requestKey = generateRequestKey(`default_${channel}`);
@@ -25043,12 +25089,8 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
           updateResultUI(`${retryMsg}
 \u6B63\u5728\u5904\u7406\u5916\u90E8\u8BF7\u6C42\uFF0C\u8BF7\u7A0D\u5019...`);
         }
-        await new Promise((resolve) => setTimeout(resolve, 2e3));
-        if (signal.aborted) {
-          const abortErr = new Error("Request aborted");
-          abortErr.name = "AbortError";
-          throw abortErr;
-        }
+        await sleepWithAbort(2e3, signal);
+        throwIfAborted(signal, taskId);
       }
       const api_url = (profileData.api_url || "").trim();
       const api_key = (profileData.api_key || "").trim();
@@ -25068,6 +25110,7 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
         } catch (_e) {
         }
         const outboundMessages = send_images ? await processImagesInMessages(prompt2) : stripImagesFromMessages(prompt2);
+        throwIfAborted(signal, taskId);
         cleanedMessages = dropKnownEmptyMessages(outboundMessages);
         cleanedMessages = mergeAdjacentMessages(cleanedMessages);
         cleanedMessages = processVariablePlaceholdersInMessages(cleanedMessages);
@@ -25137,7 +25180,8 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
       console.log(`st-chatu8 [LLM\u5916\u90E8\u8BF7\u6C42] Channel: ${channel}, \u6E20\u9053\u7C7B\u578B: ${isVertexChannel ? "Vertex" : "OpenAI"}, \u6A21\u578B: ${targetModel}, \u601D\u8003\u5F3A\u5EA6: ${transformedBody.reasoning_effort || "\u9ED8\u8BA4"}, ToolCall: ${isToolCallEnabled ? "\u5DF2\u542F\u7528 (" + syntheticToolName + (isPresetGuide ? " - \u9884\u8BBE\u5185\u5D4C\u5F15\u5BFC" : "") + ")" : "\u5DF2\u5173\u95ED"}, tool_choice: ${transformedBody.tool_choice ? JSON.stringify(transformedBody.tool_choice) : "\u65E0"}`);
       const customHeadersMap = profileData.enable_custom_headers ? parseCustomHeaders(profileData.custom_headers) : {};
       if (isVertexChannel) {
-        const vertexToken = await getVertexAccessToken(profileData.vertex_credentials, bypass_proxy);
+        const vertexToken = await getVertexAccessToken(profileData.vertex_credentials, bypass_proxy, signal);
+        throwIfAborted(signal, taskId);
         requestUrl = buildVertexEndpoint(profileData.vertex_location, profileData.vertex_credentials.project_id, targetModel, stream ?? false);
         requestHeaders = {
           "Content-Type": "application/json",
@@ -25222,6 +25266,7 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
         });
       }
       console.log("[DEBUG-SVC] \u{1F4DD} reply \u957F\u5EA6:", reply.length, ", \u524D50\u5B57\u7B26:", reply.substring(0, 50));
+      throwIfAborted(signal, taskId);
       if (isEmptyResponse(reply)) {
         if (attempt < maxRetries) {
           console.warn("[DEBUG-SVC] \u26A0 reply \u4E3A\u7A7A\uFF0C\u5C06\u91CD\u8BD5");
@@ -25255,7 +25300,7 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
       taskQueue.completeTask(taskId, true);
       llmTaskControllers.delete(taskId);
       console.log("[DEBUG-SVC] \u{1F4E4} \u5373\u5C06 emit LLM_EXECUTE_RESPONSE, success: true, reply\u957F\u5EA6:", reply.length);
-      eventSource6.emit(eventNames.LLM_EXECUTE_RESPONSE, { success: true, result: reply, id });
+      eventSource7.emit(eventNames.LLM_EXECUTE_RESPONSE, { success: true, result: reply, id });
       console.log("[DEBUG-SVC] \u25C0 executeDefaultLLMRequest() \u6B63\u5E38\u5B8C\u6210");
       activeRequests.delete(requestKey);
       releaseFabLoading();
@@ -25263,13 +25308,26 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
     } catch (error) {
       activeRequests.delete(requestKey);
       if (error.name === "AbortError") {
+        const abortReason = controllerAbortReasons.get(controller);
+        if (abortReason === "timeout") {
+          console.log("LLM execute request aborted due to timeout.");
+          if (taskId) {
+            taskQueue.completeTask(taskId, false);
+            llmTaskControllers.delete(taskId);
+          }
+          if (updateResultUI) {
+            updateResultUI("\u5916\u90E8\u8BF7\u6C42\u8D85\u65F6\uFF0C\u5DF2\u81EA\u52A8\u4E2D\u6B62\u540E\u53F0\u8BF7\u6C42\u3002");
+          }
+          releaseFabLoading();
+          return;
+        }
         console.log("LLM execute request aborted.");
         if (taskId) {
           taskQueue.updateStatus(taskId, TaskStatus.CANCELLED);
           llmTaskControllers.delete(taskId);
         }
         releaseFabLoading();
-        eventSource6.emit(eventNames.LLM_EXECUTE_RESPONSE, {
+        eventSource7.emit(eventNames.LLM_EXECUTE_RESPONSE, {
           success: false,
           result: null,
           id,
@@ -25297,7 +25355,7 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
         llmTaskControllers.delete(taskId);
       }
       releaseFabLoading();
-      eventSource6.emit(eventNames.LLM_EXECUTE_RESPONSE, { success: false, result: errorMessage, id });
+      eventSource7.emit(eventNames.LLM_EXECUTE_RESPONSE, { success: false, result: errorMessage, id });
       return;
     }
   }
@@ -25314,7 +25372,7 @@ function createGetPromptHandler(requestType, responseEventName) {
     const typeName = REQUEST_TYPE_NAMES[requestType] || requestType;
     console.log(`st-chatu8: \u6536\u5230${typeName}\u63D0\u793A\u8BCD\u83B7\u53D6\u8BF7\u6C42 (ID: ${id})`);
     const prompt2 = buildPromptForRequestType(requestType);
-    eventSource6.emit(responseEventName, { prompt: prompt2, id });
+    eventSource7.emit(responseEventName, { prompt: prompt2, id });
   };
 }
 function createExecuteHandler(requestType, responseEventName, getUpdateResultUI = null) {
@@ -25323,7 +25381,7 @@ function createExecuteHandler(requestType, responseEventName, getUpdateResultUI 
     await executeTypedLLMRequest(data, requestType, responseEventName, updateResultUI);
   };
 }
-var activeRequests, llmTaskControllers, fabLoadingRefCount, _reqSeq, REQUEST_TYPE_NAMES, AI_REPLACEMENT_REQUEST_TYPES;
+var activeRequests, llmTaskControllers, controllerAbortReasons, fabLoadingRefCount, _reqSeq, REQUEST_TYPE_NAMES, AI_REPLACEMENT_REQUEST_TYPES;
 var init_llmService = __esm({
   "utils/settings/llmService.js"() {
     init_config();
@@ -25338,15 +25396,42 @@ var init_llmService = __esm({
     init_vertexService();
     activeRequests = /* @__PURE__ */ new Map();
     llmTaskControllers = /* @__PURE__ */ new Map();
+    controllerAbortReasons = /* @__PURE__ */ new WeakMap();
     fabLoadingRefCount = 0;
     _reqSeq = 0;
-    eventSource6.on("st_chatu8_cancel_llm_task", ({ taskId }) => {
-      const controller = llmTaskControllers.get(taskId);
-      if (controller) {
-        controller.abort();
-        llmTaskControllers.delete(taskId);
-        console.log(`[LLM] \u4EFB\u52A1\u5DF2\u53D6\u6D88: ${taskId}`);
+    eventSource7.on("st_chatu8_cancel_llm_task", ({ taskId } = {}) => {
+      if (taskId) {
+        const controller = llmTaskControllers.get(taskId);
+        if (controller) {
+          controllerAbortReasons.set(controller, "cancelled");
+          controller.abort();
+          llmTaskControllers.delete(taskId);
+          console.log(`[LLM] \u4EFB\u52A1\u5DF2\u53D6\u6D88: ${taskId}`);
+        }
+        return;
       }
+      let cancelledCount = 0;
+      for (const [, controller] of llmTaskControllers) {
+        controllerAbortReasons.set(controller, "cancelled");
+        controller.abort();
+        cancelledCount++;
+      }
+      llmTaskControllers.clear();
+      for (const [, entry] of activeRequests) {
+        if (entry?.controller) {
+          controllerAbortReasons.set(entry.controller, "cancelled");
+          entry.controller.abort();
+          cancelledCount++;
+        }
+      }
+      activeRequests.clear();
+      if (cancelledCount > 0) {
+        console.log(`[LLM] \u5DF2\u5168\u91CF\u53D6\u6D88\u6240\u6709\u6D3B\u52A8 LLM \u8BF7\u6C42 (${cancelledCount} \u9879)`);
+      }
+    });
+    eventSource7.on("st_chatu8_cancel_llm_request_by_id", ({ id, reason = "timeout" } = {}) => {
+      if (!id) return;
+      abortLLMRequestById(id, reason);
     });
     REQUEST_TYPE_NAMES = {
       "image_gen": "\u6B63\u6587\u56FE\u7247\u751F\u6210",
@@ -25383,75 +25468,73 @@ function isLLMSettingsTabVisible() {
   const tab = document.getElementById("st-chatu8-tab-llm");
   return Boolean(tab && tab.classList.contains("active"));
 }
-function setTextareaValueSafely($el, text, maxChars, suffix) {
-  const safeText = truncateTextSafely(text, maxChars, suffix);
-  if (!$el || !$el.length) return safeText;
-  const el = $el[0];
-  if (el && el.value !== safeText) {
-    $el.val(safeText);
+function formatCombinedPromptPreview(text) {
+  return truncateTextSafely(
+    text,
+    MAX_COMBINED_PROMPT_PREVIEW_CHARS,
+    "\n...\uFF08\u63D0\u793A\u8BCD\u8FC7\u957F\uFF0C\u8BBE\u7F6E\u9875\u4EC5\u5C55\u793A\u524D 20,000 \u5B57\u7B26\uFF09"
+  );
+}
+function formatResultPreviewText(text, maxChars = MAX_RESULT_TEXTAREA_CHARS) {
+  if (typeof text !== "string") {
+    text = text == null ? "" : String(text);
   }
-  return safeText;
+  if (maxChars <= 0 || text.length <= maxChars) {
+    return text;
+  }
+  const totalChars = text.length.toLocaleString();
+  const shownChars = maxChars.toLocaleString();
+  const header = `...\uFF08\u5185\u5BB9\u8F83\u957F\uFF0C\u5F53\u524D\u5171 ${totalChars} \u5B57\u7B26\uFF0C\u5B8C\u6574\u5185\u5BB9\u5DF2\u4FDD\u7559\uFF0C\u4EE5\u4E0B\u5B9E\u65F6\u5C55\u793A\u6700\u65B0 ${shownChars} \u5B57\u7B26\uFF09...
+
+`;
+  return header + text.slice(-maxChars);
+}
+function writeTextareaValueIfChanged($el, value, { stickToBottom = false } = {}) {
+  if (!$el || !$el.length) return value;
+  const el = $el[0];
+  if (!el || el.value === value) return value;
+  const wasNearBottom = stickToBottom && el.scrollHeight - el.scrollTop - el.clientHeight <= 48;
+  $el.val(value);
+  if (wasNearBottom) {
+    el.scrollTop = el.scrollHeight;
+  }
+  return value;
+}
+function setResultTextareaPreview(text) {
+  const formatted = formatResultPreviewText(text, MAX_RESULT_TEXTAREA_CHARS);
+  if (!resultTextarea) return formatted;
+  if (!isLLMSettingsTabVisible()) {
+    pendingResultText = formatted;
+    return formatted;
+  }
+  pendingResultText = null;
+  return writeTextareaValueIfChanged(resultTextarea, formatted, { stickToBottom: true });
 }
 function syncPendingPreviewsIfVisible() {
   if (!isLLMSettingsTabVisible()) return;
   if (pendingCombinedPromptText !== null && combinedPromptTextarea) {
-    setTextareaValueSafely(
-      combinedPromptTextarea,
-      pendingCombinedPromptText,
-      MAX_COMBINED_PROMPT_PREVIEW_CHARS,
-      "\n...\uFF08\u63D0\u793A\u8BCD\u8FC7\u957F\uFF0C\u8BBE\u7F6E\u9875\u4EC5\u5C55\u793A\u524D 20,000 \u5B57\u7B26\uFF09"
-    );
+    writeTextareaValueIfChanged(combinedPromptTextarea, pendingCombinedPromptText);
     pendingCombinedPromptText = null;
   }
   if (pendingResultText !== null && resultTextarea) {
-    setTextareaValueSafely(
-      resultTextarea,
-      pendingResultText,
-      MAX_RESULT_TEXTAREA_CHARS,
-      "\n...\uFF08\u5185\u5BB9\u8FC7\u957F\uFF0C\u8BBE\u7F6E\u9875\u4EC5\u5C55\u793A\u524D 30,000 \u5B57\u7B26\uFF09"
-    );
+    writeTextareaValueIfChanged(resultTextarea, pendingResultText, { stickToBottom: true });
     pendingResultText = null;
   }
 }
 function updateCombinedPrompt(promptOrText, diagnosticText = "") {
   if (!combinedPromptTextarea) return;
   const rawDisplay = String(diagnosticText || "") + formatPromptForDisplay(promptOrText);
-  const safeText = truncateTextSafely(
-    rawDisplay,
-    MAX_COMBINED_PROMPT_PREVIEW_CHARS,
-    "\n...\uFF08\u63D0\u793A\u8BCD\u8FC7\u957F\uFF0C\u8BBE\u7F6E\u9875\u4EC5\u5C55\u793A\u524D 20,000 \u5B57\u7B26\uFF09"
-  );
+  const safeText = formatCombinedPromptPreview(rawDisplay);
   if (!isLLMSettingsTabVisible()) {
     pendingCombinedPromptText = safeText;
     return;
   }
   pendingCombinedPromptText = null;
-  setTextareaValueSafely(
-    combinedPromptTextarea,
-    safeText,
-    MAX_COMBINED_PROMPT_PREVIEW_CHARS,
-    "\n...\uFF08\u63D0\u793A\u8BCD\u8FC7\u957F\uFF0C\u8BBE\u7F6E\u9875\u4EC5\u5C55\u793A\u524D 20,000 \u5B57\u7B26\uFF09"
-  );
+  writeTextareaValueIfChanged(combinedPromptTextarea, safeText);
 }
 function getResultTextareaUpdater() {
   return (text) => {
-    if (!resultTextarea) return;
-    const safeText = truncateTextSafely(
-      text,
-      MAX_RESULT_TEXTAREA_CHARS,
-      "\n...\uFF08\u5185\u5BB9\u8FC7\u957F\uFF0C\u8BBE\u7F6E\u9875\u4EC5\u5C55\u793A\u524D 30,000 \u5B57\u7B26\uFF09"
-    );
-    if (!isLLMSettingsTabVisible()) {
-      pendingResultText = safeText;
-      return;
-    }
-    pendingResultText = null;
-    setTextareaValueSafely(
-      resultTextarea,
-      safeText,
-      MAX_RESULT_TEXTAREA_CHARS,
-      "\n...\uFF08\u5185\u5BB9\u8FC7\u957F\uFF0C\u8BBE\u7F6E\u9875\u4EC5\u5C55\u793A\u524D 30,000 \u5B57\u7B26\uFF09"
-    );
+    setResultTextareaPreview(text);
   };
 }
 function getEntryEditModalHTML() {
@@ -26995,6 +27078,7 @@ function onImportTestContextClick() {
 async function onFetchModelsClick() {
   if (currentChannelType === "vertex") {
     const defaultVertexModels = [
+      "gemini-4-hydrogen",
       "gemini-4-argon",
       "gemini-3.8-flash",
       "gemini-2.5-flash",
@@ -27125,7 +27209,7 @@ async function onTestLLMClick() {
       toastr.warning("\u8BF7\u8F93\u5165\u6216\u9009\u62E9 Vertex \u6A21\u578B\u540D\u79F0\u3002");
       return;
     }
-    setTextareaValueSafely(resultTextarea, "\u6B63\u5728\u5411 Google Vertex AI \u53D1\u9001\u6D4B\u8BD5\u8BF7\u6C42\uFF0C\u8BF7\u7A0D\u5019...", MAX_RESULT_TEXTAREA_CHARS);
+    setResultTextareaPreview("\u6B63\u5728\u5411 Google Vertex AI \u53D1\u9001\u6D4B\u8BD5\u8BF7\u6C42\uFF0C\u8BF7\u7A0D\u5019...");
     testButton.prop("disabled", true);
     try {
       const token2 = await getVertexAccessToken(currentData.vertex_credentials, currentData.bypass_proxy);
@@ -27172,17 +27256,17 @@ async function onTestLLMClick() {
       }
       const openAiResp = convertVertexToOpenAIResponse(vertexJson, currentData.vertex_model);
       const reply = openAiResp.choices?.[0]?.message?.content || "\u672A\u8FD4\u56DE\u6709\u6548\u5185\u5BB9";
-      setTextareaValueSafely(resultTextarea, `[Vertex AI \u8FDE\u63A5\u6210\u529F]
+      setResultTextareaPreview(`[Vertex AI \u8FDE\u63A5\u6210\u529F]
 
-${reply}`, MAX_RESULT_TEXTAREA_CHARS);
+${reply}`);
       toastr.success("Vertex AI \u6D4B\u8BD5\u8FDE\u63A5\u6210\u529F\uFF01");
     } catch (err) {
       if (err.name === "AbortError") {
-        setTextareaValueSafely(resultTextarea, "\u8BF7\u6C42\u5DF2\u53D6\u6D88\u3002", MAX_RESULT_TEXTAREA_CHARS);
+        setResultTextareaPreview("\u8BF7\u6C42\u5DF2\u53D6\u6D88\u3002");
       } else {
         const safeErrMsg = truncateTextSafely(err?.message || "\u672A\u77E5\u9519\u8BEF", 1200);
-        setTextareaValueSafely(resultTextarea, `[Vertex \u8BF7\u6C42\u5931\u8D25]
-${safeErrMsg}`, MAX_RESULT_TEXTAREA_CHARS);
+        setResultTextareaPreview(`[Vertex \u8BF7\u6C42\u5931\u8D25]
+${safeErrMsg}`);
         toastr.error(`Vertex \u6D4B\u8BD5\u5931\u8D25: ${safeErrMsg}`);
       }
     } finally {
@@ -27198,7 +27282,7 @@ ${safeErrMsg}`, MAX_RESULT_TEXTAREA_CHARS);
     toastr.warning("\u8BF7\u5B8C\u6574\u586B\u5199 API URL, API Key, \u548C\u6A21\u578B\u3002");
     return;
   }
-  setTextareaValueSafely(resultTextarea, "\u6B63\u5728\u8BF7\u6C42\uFF0C\u8BF7\u7A0D\u5019...", MAX_RESULT_TEXTAREA_CHARS);
+  setResultTextareaPreview("\u6B63\u5728\u8BF7\u6C42\uFF0C\u8BF7\u7A0D\u5019...");
   testButton.prop("disabled", true);
   try {
     const isStreamMode = Boolean(stream);
@@ -27269,11 +27353,11 @@ ${safeErrMsg}`, MAX_RESULT_TEXTAREA_CHARS);
       const streamReply = await readLLMStreamResponse(response, {
         isVertexChannel: false,
         targetModel: model,
-        updateResultUI: (text) => setTextareaValueSafely(resultTextarea, text, MAX_RESULT_TEXTAREA_CHARS)
+        updateResultUI: (text) => setResultTextareaPreview(text)
       });
       const reply = streamReply && streamReply.trim() ? streamReply : "\u672A\u6536\u5230\u6709\u6548\u56DE\u590D\u3002";
-      setTextareaValueSafely(resultTextarea, reply, MAX_RESULT_TEXTAREA_CHARS);
-      eventSource7.emit(eventNames.LLM_TEST_RESULT, { success: true, data: { reply, stream: true } });
+      setResultTextareaPreview(reply);
+      eventSource8.emit(eventNames.LLM_TEST_RESULT, { success: true, data: { reply, stream: true } });
     } else {
       const data = await parseJsonResponseSafely(response);
       if (hasApiErrorPayload(data)) {
@@ -27281,19 +27365,19 @@ ${safeErrMsg}`, MAX_RESULT_TEXTAREA_CHARS);
         throw new Error(formattedError);
       }
       const reply = extractReplyFromOpenAIResponse(data) || "\u672A\u6536\u5230\u6709\u6548\u56DE\u590D\u3002";
-      setTextareaValueSafely(resultTextarea, reply, MAX_RESULT_TEXTAREA_CHARS);
-      eventSource7.emit(eventNames.LLM_TEST_RESULT, { success: true, data });
+      setResultTextareaPreview(reply);
+      eventSource8.emit(eventNames.LLM_TEST_RESULT, { success: true, data });
     }
   } catch (error) {
     if (error.name === "AbortError") {
-      setTextareaValueSafely(resultTextarea, "\u8BF7\u6C42\u5DF2\u4E2D\u6B62\u3002", MAX_RESULT_TEXTAREA_CHARS);
+      setResultTextareaPreview("\u8BF7\u6C42\u5DF2\u4E2D\u6B62\u3002");
       return;
     }
     const safeErrMsg = truncateTextSafely(error?.message || "\u672A\u77E5\u9519\u8BEF", 1200);
     const errorMessage = `\u8BF7\u6C42\u9519\u8BEF: ${safeErrMsg}`;
-    setTextareaValueSafely(resultTextarea, errorMessage, MAX_RESULT_TEXTAREA_CHARS);
+    setResultTextareaPreview(errorMessage);
     toastr.error(errorMessage);
-    eventSource7.emit(eventNames.LLM_TEST_RESULT, { success: false, error: errorMessage });
+    eventSource8.emit(eventNames.LLM_TEST_RESULT, { success: false, error: errorMessage });
   } finally {
     testButton.prop("disabled", false);
     if (activeTestRequestController === controller) {
@@ -27319,7 +27403,7 @@ function onGetPromptRequest(data) {
   if (!id) return;
   console.log(`st-chatu8: \u6536\u5230\u63D0\u793A\u8BCD\u83B7\u53D6\u8BF7\u6C42 (ID: ${id})`);
   const prompt2 = buildPrompt();
-  eventSource7.emit(eventNames.LLM_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
+  eventSource8.emit(eventNames.LLM_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
 }
 function loadRequestTypeProfiles(isInit = false) {
   const profiles = extension_settings20[extensionName].llm_request_type_profiles || {};
@@ -27902,63 +27986,63 @@ function onImageGenGetPromptRequest(data) {
   if (!id) return;
   console.log(`st-chatu8: \u6536\u5230\u6B63\u6587\u56FE\u7247\u751F\u6210\u63D0\u793A\u8BCD\u83B7\u53D6\u8BF7\u6C42 (ID: ${id})`);
   const prompt2 = buildPromptForRequestType(LLMRequestTypes.IMAGE_GEN);
-  eventSource7.emit(eventNames.LLM_IMAGE_GEN_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
+  eventSource8.emit(eventNames.LLM_IMAGE_GEN_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
 }
 function onCharDesignGetPromptRequest(data) {
   const { id } = data;
   if (!id) return;
   console.log(`st-chatu8: \u6536\u5230\u89D2\u8272/\u670D\u88C5\u8BBE\u8BA1\u63D0\u793A\u8BCD\u83B7\u53D6\u8BF7\u6C42 (ID: ${id})`);
   const prompt2 = buildPromptForRequestType(LLMRequestTypes.CHAR_DESIGN);
-  eventSource7.emit(eventNames.LLM_CHAR_DESIGN_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
+  eventSource8.emit(eventNames.LLM_CHAR_DESIGN_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
 }
 function onCharDisplayGetPromptRequest(data) {
   const { id } = data;
   if (!id) return;
   console.log(`st-chatu8: \u6536\u5230\u89D2\u8272/\u670D\u88C5\u5C55\u793A\u63D0\u793A\u8BCD\u83B7\u53D6\u8BF7\u6C42 (ID: ${id})`);
   const prompt2 = buildPromptForRequestType(LLMRequestTypes.CHAR_DISPLAY);
-  eventSource7.emit(eventNames.LLM_CHAR_DISPLAY_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
+  eventSource8.emit(eventNames.LLM_CHAR_DISPLAY_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
 }
 function onCharModifyGetPromptRequest(data) {
   const { id } = data;
   if (!id) return;
   console.log(`st-chatu8: \u6536\u5230\u89D2\u8272/\u670D\u88C5\u4FEE\u6539\u63D0\u793A\u8BCD\u83B7\u53D6\u8BF7\u6C42 (ID: ${id})`);
   const prompt2 = buildPromptForRequestType(LLMRequestTypes.CHAR_MODIFY);
-  eventSource7.emit(eventNames.LLM_CHAR_MODIFY_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
+  eventSource8.emit(eventNames.LLM_CHAR_MODIFY_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
 }
 function onTranslationGetPromptRequest(data) {
   const { id } = data;
   if (!id) return;
   console.log(`st-chatu8: \u6536\u5230\u7FFB\u8BD1\u63D0\u793A\u8BCD\u83B7\u53D6\u8BF7\u6C42 (ID: ${id})`);
   const prompt2 = buildPromptForRequestType(LLMRequestTypes.TRANSLATION);
-  eventSource7.emit(eventNames.LLM_TRANSLATION_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
+  eventSource8.emit(eventNames.LLM_TRANSLATION_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
 }
 function onTagModifyGetPromptRequest(data) {
   const { id } = data;
   if (!id) return;
   console.log(`st-chatu8: \u6536\u5230Tag\u4FEE\u6539\u63D0\u793A\u8BCD\u83B7\u53D6\u8BF7\u6C42 (ID: ${id})`);
   const prompt2 = buildPromptForRequestType(LLMRequestTypes.TAG_MODIFY);
-  eventSource7.emit(eventNames.LLM_TAG_MODIFY_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
+  eventSource8.emit(eventNames.LLM_TAG_MODIFY_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
 }
 function onVisualMatPrepGetPromptRequest(data) {
   const { id } = data;
   if (!id) return;
   console.log(`st-chatu8: \u6536\u5230\u89C6\u6750\u51C6\u5907\u63D0\u793A\u8BCD\u83B7\u53D6\u8BF7\u6C42 (ID: ${id})`);
   const prompt2 = buildPromptForRequestType(LLMRequestTypes.VISUAL_MAT_PREP);
-  eventSource7.emit(eventNames.LLM_VISUAL_MAT_PREP_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
+  eventSource8.emit(eventNames.LLM_VISUAL_MAT_PREP_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
 }
 function onVideoGenGetPromptRequest(data) {
   const { id } = data;
   if (!id) return;
   console.log(`st-chatu8: \u6536\u5230\u56FE\u751F\u89C6\u9891\u63D0\u793A\u8BCD\u83B7\u53D6\u8BF7\u6C42 (ID: ${id})`);
   const prompt2 = buildPromptForRequestType(LLMRequestTypes.VIDEO_GEN);
-  eventSource7.emit(eventNames.LLM_VIDEO_GEN_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
+  eventSource8.emit(eventNames.LLM_VIDEO_GEN_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
 }
 function onVideoAssetGenGetPromptRequest(data) {
   const { id } = data;
   if (!id) return;
   console.log(`st-chatu8: \u6536\u5230\u89C6\u9891\u8D44\u4EA7\u751F\u6210\u63D0\u793A\u8BCD\u83B7\u53D6\u8BF7\u6C42 (ID: ${id})`);
   const prompt2 = buildPromptForRequestType(LLMRequestTypes.VIDEO_ASSET_GEN);
-  eventSource7.emit(eventNames.LLM_VIDEO_ASSET_GEN_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
+  eventSource8.emit(eventNames.LLM_VIDEO_ASSET_GEN_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
 }
 async function onExecuteRequest(data) {
   const profileData = collectProfileDataFromUI();
@@ -28023,7 +28107,7 @@ function onPersonaGenGetPromptRequest(data) {
   if (!id) return;
   console.log(`st-chatu8: \u6536\u5230\u4EBA\u8BBE\u751F\u6210\u63D0\u793A\u8BCD\u83B7\u53D6\u8BF7\u6C42 (ID: ${id})`);
   const prompt2 = buildPromptForRequestType(LLMRequestTypes.PERSONA_GEN);
-  eventSource7.emit(eventNames.LLM_PERSONA_GEN_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
+  eventSource8.emit(eventNames.LLM_PERSONA_GEN_GET_PROMPT_RESPONSE, { prompt: prompt2, id });
 }
 async function onPersonaGenRequest(data) {
   if (data.prompt) {
@@ -28265,7 +28349,7 @@ function bindUIEvents() {
     }
   });
   $(document).off("click.llmPreviewSync", '#st-chatu8-settings .st-chatu8-nav-link[data-tab="llm"], #option_toggle_AN88').on("click.llmPreviewSync", '#st-chatu8-settings .st-chatu8-nav-link[data-tab="llm"], #option_toggle_AN88', () => {
-    setTimeout(syncPendingPreviewsIfVisible, 120);
+    requestAnimationFrame(syncPendingPreviewsIfVisible);
   });
   let profileAutoSaveTimer = null;
   function triggerProfileAutoSave(immediate = false) {
@@ -28489,30 +28573,31 @@ function bindUIEvents() {
   });
 }
 function registerEventListeners() {
-  eventSource7.on(eventNames.LLM_GET_PROMPT_REQUEST, onGetPromptRequest);
-  eventSource7.on(eventNames.LLM_EXECUTE_REQUEST, onExecuteRequest);
-  eventSource7.on(eventNames.LLM_IMAGE_GEN_REQUEST, onImageGenRequest);
-  eventSource7.on(eventNames.LLM_CHAR_DESIGN_REQUEST, onCharDesignRequest);
-  eventSource7.on(eventNames.LLM_CHAR_DISPLAY_REQUEST, onCharDisplayRequest);
-  eventSource7.on(eventNames.LLM_CHAR_MODIFY_REQUEST, onCharModifyRequest);
-  eventSource7.on(eventNames.LLM_TRANSLATION_REQUEST, onTranslationRequest);
-  eventSource7.on(eventNames.LLM_TAG_MODIFY_REQUEST, onTagModifyRequest);
-  eventSource7.on(eventNames.LLM_VISUAL_MAT_PREP_REQUEST, onVisualMatPrepRequest);
-  eventSource7.on(eventNames.LLM_VIDEO_GEN_REQUEST, onVideoGenRequest);
-  eventSource7.on(eventNames.LLM_VIDEO_ASSET_GEN_REQUEST, onVideoAssetGenRequest);
-  eventSource7.on(eventNames.LLM_IMAGE_GEN_GET_PROMPT_REQUEST, onImageGenGetPromptRequest);
-  eventSource7.on(eventNames.LLM_CHAR_DESIGN_GET_PROMPT_REQUEST, onCharDesignGetPromptRequest);
-  eventSource7.on(eventNames.LLM_CHAR_DISPLAY_GET_PROMPT_REQUEST, onCharDisplayGetPromptRequest);
-  eventSource7.on(eventNames.LLM_CHAR_MODIFY_GET_PROMPT_REQUEST, onCharModifyGetPromptRequest);
-  eventSource7.on(eventNames.LLM_TRANSLATION_GET_PROMPT_REQUEST, onTranslationGetPromptRequest);
-  eventSource7.on(eventNames.LLM_TAG_MODIFY_GET_PROMPT_REQUEST, onTagModifyGetPromptRequest);
-  eventSource7.on(eventNames.LLM_VISUAL_MAT_PREP_GET_PROMPT_REQUEST, onVisualMatPrepGetPromptRequest);
-  eventSource7.on(eventNames.LLM_VIDEO_GEN_GET_PROMPT_REQUEST, onVideoGenGetPromptRequest);
-  eventSource7.on(eventNames.LLM_VIDEO_ASSET_GEN_GET_PROMPT_REQUEST, onVideoAssetGenGetPromptRequest);
-  eventSource7.on(eventNames.LLM_PERSONA_GEN_REQUEST, onPersonaGenRequest);
-  eventSource7.on(eventNames.LLM_PERSONA_GEN_GET_PROMPT_REQUEST, onPersonaGenGetPromptRequest);
-  eventSource7.on(eventNames.LLM_USER_PERSONA_GEN_REQUEST, onUserPersonaGenRequest);
-  eventSource7.on(eventNames.LLM_USER_PERSONA_GEN_GET_PROMPT_REQUEST, onPersonaGenGetPromptRequest);
+  eventSource8.on(eventNames.LLM_GET_PROMPT_REQUEST, onGetPromptRequest);
+  eventSource8.on(eventNames.LLM_EXECUTE_REQUEST, onExecuteRequest);
+  eventSource8.on(eventNames.LLM_IMAGE_GEN_REQUEST, onImageGenRequest);
+  eventSource8.on(eventNames.LLM_CHAR_DESIGN_REQUEST, onCharDesignRequest);
+  eventSource8.on(eventNames.LLM_CHAR_DISPLAY_REQUEST, onCharDisplayRequest);
+  eventSource8.on(eventNames.LLM_CHAR_MODIFY_REQUEST, onCharModifyRequest);
+  eventSource8.on(eventNames.LLM_TRANSLATION_REQUEST, onTranslationRequest);
+  eventSource8.on(eventNames.LLM_TAG_MODIFY_REQUEST, onTagModifyRequest);
+  eventSource8.on(eventNames.LLM_VISUAL_MAT_PREP_REQUEST, onVisualMatPrepRequest);
+  eventSource8.on(eventNames.LLM_VIDEO_GEN_REQUEST, onVideoGenRequest);
+  eventSource8.on(eventNames.LLM_VIDEO_ASSET_GEN_REQUEST, onVideoAssetGenRequest);
+  eventSource8.on(eventNames.LLM_IMAGE_GEN_GET_PROMPT_REQUEST, onImageGenGetPromptRequest);
+  eventSource8.on(eventNames.LLM_CHAR_DESIGN_GET_PROMPT_REQUEST, onCharDesignGetPromptRequest);
+  eventSource8.on(eventNames.LLM_CHAR_DISPLAY_GET_PROMPT_REQUEST, onCharDisplayGetPromptRequest);
+  eventSource8.on(eventNames.LLM_CHAR_MODIFY_GET_PROMPT_REQUEST, onCharModifyGetPromptRequest);
+  eventSource8.on(eventNames.LLM_TRANSLATION_GET_PROMPT_REQUEST, onTranslationGetPromptRequest);
+  eventSource8.on(eventNames.LLM_TAG_MODIFY_GET_PROMPT_REQUEST, onTagModifyGetPromptRequest);
+  eventSource8.on(eventNames.LLM_VISUAL_MAT_PREP_GET_PROMPT_REQUEST, onVisualMatPrepGetPromptRequest);
+  eventSource8.on(eventNames.LLM_VIDEO_GEN_GET_PROMPT_REQUEST, onVideoGenGetPromptRequest);
+  eventSource8.on(eventNames.LLM_VIDEO_ASSET_GEN_GET_PROMPT_REQUEST, onVideoAssetGenGetPromptRequest);
+  eventSource8.on(eventNames.LLM_PERSONA_GEN_REQUEST, onPersonaGenRequest);
+  eventSource8.on(eventNames.LLM_PERSONA_GEN_GET_PROMPT_REQUEST, onPersonaGenGetPromptRequest);
+  eventSource8.on(eventNames.LLM_USER_PERSONA_GEN_REQUEST, onUserPersonaGenRequest);
+  eventSource8.on(eventNames.LLM_USER_PERSONA_GEN_GET_PROMPT_REQUEST, onPersonaGenGetPromptRequest);
+  eventSource8.on("st_chatu8_llm_preview_sync", syncPendingPreviewsIfVisible);
 }
 function loadInitialData() {
   loadLLMProfiles();
@@ -29360,7 +29445,7 @@ function LLM_TRANSLATION(prompt2, { timeoutMs = 6e5 } = {}) {
     console.log(`st-chatu8: \u8BF7\u6C42\u7FFB\u8BD1 LLM (ID: ${executeRequestId})`);
     let timeoutTimer = null;
     const cleanup = () => {
-      eventSource8.removeListener(eventNames.LLM_TRANSLATION_RESPONSE, executeResponseHandler);
+      eventSource9.removeListener(eventNames.LLM_TRANSLATION_RESPONSE, executeResponseHandler);
       if (timeoutTimer) clearTimeout(timeoutTimer);
     };
     const executeResponseHandler = (executeData) => {
@@ -29379,8 +29464,8 @@ function LLM_TRANSLATION(prompt2, { timeoutMs = 6e5 } = {}) {
         }
       }
     };
-    eventSource8.on(eventNames.LLM_TRANSLATION_RESPONSE, executeResponseHandler);
-    eventSource8.emit(eventNames.LLM_TRANSLATION_REQUEST, { prompt: prompt2, id: executeRequestId });
+    eventSource9.on(eventNames.LLM_TRANSLATION_RESPONSE, executeResponseHandler);
+    eventSource9.emit(eventNames.LLM_TRANSLATION_REQUEST, { prompt: prompt2, id: executeRequestId });
     timeoutTimer = setTimeout(() => {
       cleanup();
       reject(new Error(`\u7FFB\u8BD1 LLM \u6267\u884C\u8D85\u65F6\uFF08${timeoutMs}ms\uFF09`));
@@ -29447,17 +29532,17 @@ function LLM_OUTFIT_DISPLAY(prompt2, options = {}) {
     console.log(`[outfitImagePromptGen] \u6267\u884C\u670D\u88C5\u5C55\u793A LLM \u8BF7\u6C42 (ID: ${requestId})`);
     const handler = (responseData) => {
       if (responseData.id !== requestId) return;
-      eventSource9.removeListener(eventNames.LLM_CHAR_DISPLAY_RESPONSE, handler);
+      eventSource10.removeListener(eventNames.LLM_CHAR_DISPLAY_RESPONSE, handler);
       if (responseData.success) {
         resolve(responseData.result);
       } else {
         reject(new Error(responseData.result || "LLM \u8BF7\u6C42\u5931\u8D25"));
       }
     };
-    eventSource9.on(eventNames.LLM_CHAR_DISPLAY_RESPONSE, handler);
-    eventSource9.emit(eventNames.LLM_CHAR_DISPLAY_REQUEST, { prompt: prompt2, id: requestId });
+    eventSource10.on(eventNames.LLM_CHAR_DISPLAY_RESPONSE, handler);
+    eventSource10.emit(eventNames.LLM_CHAR_DISPLAY_REQUEST, { prompt: prompt2, id: requestId });
     setTimeout(() => {
-      eventSource9.removeListener(eventNames.LLM_CHAR_DISPLAY_RESPONSE, handler);
+      eventSource10.removeListener(eventNames.LLM_CHAR_DISPLAY_RESPONSE, handler);
       reject(new Error("\u670D\u88C5\u5C55\u793A LLM \u8BF7\u6C42\u8D85\u65F6"));
     }, timeoutMs);
   });
@@ -30034,17 +30119,17 @@ function LLM_OUTFIT_MODIFY(prompt2, options = {}) {
     console.log(`[outfitPromptModify] Executing outfit modify LLM request (ID: ${requestId})`);
     const handler = (responseData) => {
       if (responseData.id !== requestId) return;
-      eventSource10.removeListener(eventNames.LLM_CHAR_MODIFY_RESPONSE, handler);
+      eventSource11.removeListener(eventNames.LLM_CHAR_MODIFY_RESPONSE, handler);
       if (responseData.success) {
         resolve(responseData.result);
       } else {
         reject(new Error(responseData.result || "LLM \u8BF7\u6C42\u5931\u8D25"));
       }
     };
-    eventSource10.on(eventNames.LLM_CHAR_MODIFY_RESPONSE, handler);
-    eventSource10.emit(eventNames.LLM_CHAR_MODIFY_REQUEST, { prompt: prompt2, id: requestId });
+    eventSource11.on(eventNames.LLM_CHAR_MODIFY_RESPONSE, handler);
+    eventSource11.emit(eventNames.LLM_CHAR_MODIFY_REQUEST, { prompt: prompt2, id: requestId });
     setTimeout(() => {
-      eventSource10.removeListener(eventNames.LLM_CHAR_MODIFY_RESPONSE, handler);
+      eventSource11.removeListener(eventNames.LLM_CHAR_MODIFY_RESPONSE, handler);
       reject(new Error("\u670D\u88C5\u4FEE\u6539 LLM \u8BF7\u6C42\u8D85\u65F6"));
     }, timeoutMs);
   });
@@ -31903,7 +31988,7 @@ async function handleOutfitPhotoGenerate() {
     }
     const requestInfo = activeOutfitPhotoRequests.get(requestId);
     if (requestInfo) {
-      eventSource11.removeListener(EventType.GENERATE_IMAGE_RESPONSE, requestInfo.listener);
+      eventSource12.removeListener(EventType.GENERATE_IMAGE_RESPONSE, requestInfo.listener);
       activeOutfitPhotoRequests.delete(requestId);
     }
     toastr.clear();
@@ -31938,8 +32023,8 @@ async function handleOutfitPhotoGenerate() {
     listener: handleResponse,
     timestamp: Date.now()
   });
-  eventSource11.on(EventType.GENERATE_IMAGE_RESPONSE, handleResponse);
-  eventSource11.emit(EventType.GENERATE_IMAGE_REQUEST, {
+  eventSource12.on(EventType.GENERATE_IMAGE_RESPONSE, handleResponse);
+  eventSource12.emit(EventType.GENERATE_IMAGE_REQUEST, {
     id: requestId,
     prompt: prompt2
   });
@@ -33513,7 +33598,7 @@ async function getCommonCharacterImages() {
   return collectedImages;
 }
 function setupWorldBookEventListener() {
-  eventSource12.on(event_types2.WORLDINFO_ENTRIES_LOADED, (data) => {
+  eventSource13.on(event_types2.WORLDINFO_ENTRIES_LOADED, (data) => {
     const settings3 = extension_settings27[extensionName];
     const characterListText = generateCharacterListText();
     const outfitEnableListText = generateOutfitEnableListText();
@@ -33643,7 +33728,7 @@ function LLM_CHAR_MODIFY(prompt2, options = {}) {
     let timeoutTimer = null;
     console.log(`[characterPromptModify] Executing char modify LLM request (ID: ${requestId})`);
     const cleanup = () => {
-      eventSource13.removeListener(eventNames.LLM_CHAR_MODIFY_RESPONSE, handler);
+      eventSource14.removeListener(eventNames.LLM_CHAR_MODIFY_RESPONSE, handler);
       if (timeoutTimer) {
         clearTimeout(timeoutTimer);
         timeoutTimer = null;
@@ -33658,8 +33743,8 @@ function LLM_CHAR_MODIFY(prompt2, options = {}) {
         reject(new Error(responseData.result || "LLM \u8BF7\u6C42\u5931\u8D25"));
       }
     };
-    eventSource13.on(eventNames.LLM_CHAR_MODIFY_RESPONSE, handler);
-    eventSource13.emit(eventNames.LLM_CHAR_MODIFY_REQUEST, { prompt: prompt2, id: requestId });
+    eventSource14.on(eventNames.LLM_CHAR_MODIFY_RESPONSE, handler);
+    eventSource14.emit(eventNames.LLM_CHAR_MODIFY_REQUEST, { prompt: prompt2, id: requestId });
     timeoutTimer = setTimeout(() => {
       cleanup();
       reject(new Error("\u89D2\u8272\u4FEE\u6539 LLM \u8BF7\u6C42\u8D85\u65F6"));
@@ -34132,7 +34217,7 @@ function LLM_CHAR_DISPLAY(prompt2, options = {}) {
     let timeoutTimer = null;
     console.log(`[imagePromptGen] \u6267\u884C\u89D2\u8272/\u670D\u88C5\u5C55\u793A LLM \u8BF7\u6C42 (ID: ${requestId})`);
     const cleanup = () => {
-      eventSource14.removeListener(eventNames.LLM_CHAR_DISPLAY_RESPONSE, handler);
+      eventSource15.removeListener(eventNames.LLM_CHAR_DISPLAY_RESPONSE, handler);
       if (timeoutTimer) {
         clearTimeout(timeoutTimer);
         timeoutTimer = null;
@@ -34147,8 +34232,8 @@ function LLM_CHAR_DISPLAY(prompt2, options = {}) {
         reject(new Error(responseData.result || "LLM \u8BF7\u6C42\u5931\u8D25"));
       }
     };
-    eventSource14.on(eventNames.LLM_CHAR_DISPLAY_RESPONSE, handler);
-    eventSource14.emit(eventNames.LLM_CHAR_DISPLAY_REQUEST, { prompt: prompt2, id: requestId });
+    eventSource15.on(eventNames.LLM_CHAR_DISPLAY_RESPONSE, handler);
+    eventSource15.emit(eventNames.LLM_CHAR_DISPLAY_REQUEST, { prompt: prompt2, id: requestId });
     timeoutTimer = setTimeout(() => {
       cleanup();
       reject(new Error("\u89D2\u8272/\u670D\u88C5\u5C55\u793A LLM \u8BF7\u6C42\u8D85\u65F6"));
@@ -35722,7 +35807,7 @@ async function handlePhotoGenerate() {
     }
     const requestInfo = activePhotoRequests.get(requestId);
     if (requestInfo) {
-      eventSource15.removeListener(EventType.GENERATE_IMAGE_RESPONSE, requestInfo.listener);
+      eventSource16.removeListener(EventType.GENERATE_IMAGE_RESPONSE, requestInfo.listener);
       activePhotoRequests.delete(requestId);
     }
     toastr.clear();
@@ -35765,8 +35850,8 @@ async function handlePhotoGenerate() {
     listener: handleResponse,
     timestamp: Date.now()
   });
-  eventSource15.on(EventType.GENERATE_IMAGE_RESPONSE, handleResponse);
-  eventSource15.emit(EventType.GENERATE_IMAGE_REQUEST, {
+  eventSource16.on(EventType.GENERATE_IMAGE_RESPONSE, handleResponse);
+  eventSource16.emit(EventType.GENERATE_IMAGE_REQUEST, {
     id: requestId,
     prompt: prompt2
     // 可选：指定图片尺寸
@@ -39814,7 +39899,7 @@ var init_character = __esm({
 
 
 function initializeNewlineFixer() {
-  eventSource16.on(event_types3.MESSAGE_RECEIVED, async function(id) {
+  eventSource17.on(event_types3.MESSAGE_RECEIVED, async function(id) {
     if (String(extension_settings39[extensionName].newlineFixEnabled) !== "true") {
       return;
     }
@@ -39840,7 +39925,7 @@ function initializeNewlineFixer() {
       render(id);
     }
   });
-  eventSource16.on(event_types3.MESSAGE_RECEIVED, async function(id) {
+  eventSource17.on(event_types3.MESSAGE_RECEIVED, async function(id) {
     console.log(`ChatU8: Extracting character and outfit tags for message ID: ${id}`);
     if (!chat2[id] || typeof chat2[id].mes !== "string") {
       return;
@@ -39852,7 +39937,7 @@ function initializeNewlineFixer() {
     }
     await handleExtractedData(extracted);
   });
-  eventSource16.on(event_types3.MESSAGE_EDITED, async function(id) {
+  eventSource17.on(event_types3.MESSAGE_EDITED, async function(id) {
     console.log(`ChatU8: Extracting character and outfit tags for message ID: ${id}`);
     if (!chat2[id] || typeof chat2[id].mes !== "string") {
       return;
@@ -40232,7 +40317,7 @@ var init_newline_fix = __esm({
       mes_html.querySelectorAll("pre code").forEach((element) => {
         highlight_code(element);
       });
-      await eventSource16.emit(
+      await eventSource17.emit(
         chat_message.is_user ? event_types3.USER_MESSAGE_RENDERED : event_types3.CHARACTER_MESSAGE_RENDERED,
         message_id
       );
@@ -40498,7 +40583,7 @@ function LLM_CHAR_DESIGN(prompt2, options = {}) {
     let timeoutTimer = null;
     console.log(`[characterGen] Executing char design LLM request (ID: ${requestId})`);
     const cleanup = () => {
-      eventSource17.removeListener(eventNames.LLM_CHAR_DESIGN_RESPONSE, handler);
+      eventSource18.removeListener(eventNames.LLM_CHAR_DESIGN_RESPONSE, handler);
       if (timeoutTimer) {
         clearTimeout(timeoutTimer);
         timeoutTimer = null;
@@ -40517,8 +40602,8 @@ function LLM_CHAR_DESIGN(prompt2, options = {}) {
         reject(new Error(responseData.result || "LLM \u8BF7\u6C42\u5931\u8D25"));
       }
     };
-    eventSource17.on(eventNames.LLM_CHAR_DESIGN_RESPONSE, handler);
-    eventSource17.emit(eventNames.LLM_CHAR_DESIGN_REQUEST, { prompt: prompt2, id: requestId });
+    eventSource18.on(eventNames.LLM_CHAR_DESIGN_RESPONSE, handler);
+    eventSource18.emit(eventNames.LLM_CHAR_DESIGN_REQUEST, { prompt: prompt2, id: requestId });
     timeoutTimer = setTimeout(() => {
       cleanup();
       reject(new Error("\u89D2\u8272\u8BBE\u8BA1 LLM \u8BF7\u6C42\u8D85\u65F6"));
@@ -40703,7 +40788,7 @@ async function onCharDataImportRequest(requestData) {
   const requestId = requestData?.id || "";
   console.log(`[characterGen] \u6536\u5230\u5916\u90E8\u6570\u636E\u5F55\u5165\u8BF7\u6C42 (ID: ${requestId}, mode: ${requestData?.mode})`);
   const emitResponse2 = (success, message, extra = {}) => {
-    eventSource17.emit(eventNames.CHAR_DATA_IMPORT_RESPONSE, {
+    eventSource18.emit(eventNames.CHAR_DATA_IMPORT_RESPONSE, {
       id: requestId,
       success,
       message,
@@ -40777,7 +40862,7 @@ async function onCharDataImportRequest(requestData) {
   }
 }
 function registerCharDataImportListener() {
-  eventSource17.on(eventNames.CHAR_DATA_IMPORT_REQUEST, onCharDataImportRequest);
+  eventSource18.on(eventNames.CHAR_DATA_IMPORT_REQUEST, onCharDataImportRequest);
   console.log("[characterGen] \u5DF2\u6CE8\u518C\u5916\u90E8\u6570\u636E\u5F55\u5165\u4E8B\u4EF6\u76D1\u542C\u5668");
 }
 var init_characterGen = __esm({
@@ -40798,6 +40883,7 @@ var llm_exports = {};
 __export(llm_exports, {
   abortLLMChannelRequest: () => abortLLMChannelRequest,
   abortLLMRequest: () => abortLLMRequest,
+  abortLLMRequestById: () => abortLLMRequestById,
   buildPromptForRequestType: () => buildPromptForRequestType,
   collectProfileDataFromUI: () => collectProfileDataFromUI,
   createExecuteHandler: () => createExecuteHandler,
@@ -41136,15 +41222,15 @@ function LLM_GET_PROMPT() {
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42\u83B7\u53D6 LLM \u63D0\u793A\u8BCD (ID: ${promptRequestId})`);
     const handler = (promptData) => {
       if (promptData.id !== promptRequestId) return;
-      eventSource18.removeListener(eventNames.LLM_GET_PROMPT_RESPONSE, handler);
+      eventSource19.removeListener(eventNames.LLM_GET_PROMPT_RESPONSE, handler);
       const { prompt: prompt2 } = promptData;
       console.log(`\u63D2\u56FE\u5427\uFF1A\u5DF2\u83B7\u53D6 LLM \u63D0\u793A\u8BCD (ID: ${promptRequestId}):`, prompt2);
       resolve(prompt2);
     };
-    eventSource18.on(eventNames.LLM_GET_PROMPT_RESPONSE, handler);
-    eventSource18.emit(eventNames.LLM_GET_PROMPT_REQUEST, { id: promptRequestId });
+    eventSource19.on(eventNames.LLM_GET_PROMPT_RESPONSE, handler);
+    eventSource19.emit(eventNames.LLM_GET_PROMPT_REQUEST, { id: promptRequestId });
     setTimeout(() => {
-      eventSource18.removeListener(eventNames.LLM_GET_PROMPT_RESPONSE, handler);
+      eventSource19.removeListener(eventNames.LLM_GET_PROMPT_RESPONSE, handler);
       reject(new Error("\u83B7\u53D6 prompt \u8D85\u65F6"));
     }, 1e4);
   });
@@ -41155,15 +41241,15 @@ function LLM_IMAGE_GEN_GET_PROMPT() {
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42\u83B7\u53D6\u6B63\u6587\u56FE\u7247\u751F\u6210\u63D0\u793A\u8BCD (ID: ${promptRequestId})`);
     const handler = (promptData) => {
       if (promptData.id !== promptRequestId) return;
-      eventSource18.removeListener(eventNames.LLM_IMAGE_GEN_GET_PROMPT_RESPONSE, handler);
+      eventSource19.removeListener(eventNames.LLM_IMAGE_GEN_GET_PROMPT_RESPONSE, handler);
       const { prompt: prompt2 } = promptData;
       console.log(`\u63D2\u56FE\u5427\uFF1A\u5DF2\u83B7\u53D6\u6B63\u6587\u56FE\u7247\u751F\u6210\u63D0\u793A\u8BCD (ID: ${promptRequestId}):`, prompt2);
       resolve(prompt2);
     };
-    eventSource18.on(eventNames.LLM_IMAGE_GEN_GET_PROMPT_RESPONSE, handler);
-    eventSource18.emit(eventNames.LLM_IMAGE_GEN_GET_PROMPT_REQUEST, { id: promptRequestId });
+    eventSource19.on(eventNames.LLM_IMAGE_GEN_GET_PROMPT_RESPONSE, handler);
+    eventSource19.emit(eventNames.LLM_IMAGE_GEN_GET_PROMPT_REQUEST, { id: promptRequestId });
     setTimeout(() => {
-      eventSource18.removeListener(eventNames.LLM_IMAGE_GEN_GET_PROMPT_RESPONSE, handler);
+      eventSource19.removeListener(eventNames.LLM_IMAGE_GEN_GET_PROMPT_RESPONSE, handler);
       reject(new Error("\u83B7\u53D6\u6B63\u6587\u56FE\u7247\u751F\u6210\u63D0\u793A\u8BCD\u8D85\u65F6"));
     }, 1e4);
   });
@@ -41174,15 +41260,15 @@ function LLM_CHAR_DESIGN_GET_PROMPT() {
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42\u83B7\u53D6\u89D2\u8272/\u670D\u88C5\u8BBE\u8BA1\u63D0\u793A\u8BCD (ID: ${promptRequestId})`);
     const handler = (promptData) => {
       if (promptData.id !== promptRequestId) return;
-      eventSource18.removeListener(eventNames.LLM_CHAR_DESIGN_GET_PROMPT_RESPONSE, handler);
+      eventSource19.removeListener(eventNames.LLM_CHAR_DESIGN_GET_PROMPT_RESPONSE, handler);
       const { prompt: prompt2 } = promptData;
       console.log(`\u63D2\u56FE\u5427\uFF1A\u5DF2\u83B7\u53D6\u89D2\u8272/\u670D\u88C5\u8BBE\u8BA1\u63D0\u793A\u8BCD (ID: ${promptRequestId}):`, prompt2);
       resolve(prompt2);
     };
-    eventSource18.on(eventNames.LLM_CHAR_DESIGN_GET_PROMPT_RESPONSE, handler);
-    eventSource18.emit(eventNames.LLM_CHAR_DESIGN_GET_PROMPT_REQUEST, { id: promptRequestId });
+    eventSource19.on(eventNames.LLM_CHAR_DESIGN_GET_PROMPT_RESPONSE, handler);
+    eventSource19.emit(eventNames.LLM_CHAR_DESIGN_GET_PROMPT_REQUEST, { id: promptRequestId });
     setTimeout(() => {
-      eventSource18.removeListener(eventNames.LLM_CHAR_DESIGN_GET_PROMPT_RESPONSE, handler);
+      eventSource19.removeListener(eventNames.LLM_CHAR_DESIGN_GET_PROMPT_RESPONSE, handler);
       reject(new Error("\u83B7\u53D6\u89D2\u8272/\u670D\u88C5\u8BBE\u8BA1\u63D0\u793A\u8BCD\u8D85\u65F6"));
     }, 1e4);
   });
@@ -41193,15 +41279,15 @@ function LLM_CHAR_DISPLAY_GET_PROMPT() {
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42\u83B7\u53D6\u89D2\u8272/\u670D\u88C5\u5C55\u793A\u63D0\u793A\u8BCD (ID: ${promptRequestId})`);
     const handler = (promptData) => {
       if (promptData.id !== promptRequestId) return;
-      eventSource18.removeListener(eventNames.LLM_CHAR_DISPLAY_GET_PROMPT_RESPONSE, handler);
+      eventSource19.removeListener(eventNames.LLM_CHAR_DISPLAY_GET_PROMPT_RESPONSE, handler);
       const { prompt: prompt2 } = promptData;
       console.log(`\u63D2\u56FE\u5427\uFF1A\u5DF2\u83B7\u53D6\u89D2\u8272/\u670D\u88C5\u5C55\u793A\u63D0\u793A\u8BCD (ID: ${promptRequestId}):`, prompt2);
       resolve(prompt2);
     };
-    eventSource18.on(eventNames.LLM_CHAR_DISPLAY_GET_PROMPT_RESPONSE, handler);
-    eventSource18.emit(eventNames.LLM_CHAR_DISPLAY_GET_PROMPT_REQUEST, { id: promptRequestId });
+    eventSource19.on(eventNames.LLM_CHAR_DISPLAY_GET_PROMPT_RESPONSE, handler);
+    eventSource19.emit(eventNames.LLM_CHAR_DISPLAY_GET_PROMPT_REQUEST, { id: promptRequestId });
     setTimeout(() => {
-      eventSource18.removeListener(eventNames.LLM_CHAR_DISPLAY_GET_PROMPT_RESPONSE, handler);
+      eventSource19.removeListener(eventNames.LLM_CHAR_DISPLAY_GET_PROMPT_RESPONSE, handler);
       reject(new Error("\u83B7\u53D6\u89D2\u8272/\u670D\u88C5\u5C55\u793A\u63D0\u793A\u8BCD\u8D85\u65F6"));
     }, 1e4);
   });
@@ -41212,15 +41298,15 @@ function LLM_CHAR_MODIFY_GET_PROMPT() {
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42\u83B7\u53D6\u89D2\u8272/\u670D\u88C5\u4FEE\u6539\u63D0\u793A\u8BCD (ID: ${promptRequestId})`);
     const handler = (promptData) => {
       if (promptData.id !== promptRequestId) return;
-      eventSource18.removeListener(eventNames.LLM_CHAR_MODIFY_GET_PROMPT_RESPONSE, handler);
+      eventSource19.removeListener(eventNames.LLM_CHAR_MODIFY_GET_PROMPT_RESPONSE, handler);
       const { prompt: prompt2 } = promptData;
       console.log(`\u63D2\u56FE\u5427\uFF1A\u5DF2\u83B7\u53D6\u89D2\u8272/\u670D\u88C5\u4FEE\u6539\u63D0\u793A\u8BCD (ID: ${promptRequestId}):`, prompt2);
       resolve(prompt2);
     };
-    eventSource18.on(eventNames.LLM_CHAR_MODIFY_GET_PROMPT_RESPONSE, handler);
-    eventSource18.emit(eventNames.LLM_CHAR_MODIFY_GET_PROMPT_REQUEST, { id: promptRequestId });
+    eventSource19.on(eventNames.LLM_CHAR_MODIFY_GET_PROMPT_RESPONSE, handler);
+    eventSource19.emit(eventNames.LLM_CHAR_MODIFY_GET_PROMPT_REQUEST, { id: promptRequestId });
     setTimeout(() => {
-      eventSource18.removeListener(eventNames.LLM_CHAR_MODIFY_GET_PROMPT_RESPONSE, handler);
+      eventSource19.removeListener(eventNames.LLM_CHAR_MODIFY_GET_PROMPT_RESPONSE, handler);
       reject(new Error("\u83B7\u53D6\u89D2\u8272/\u670D\u88C5\u4FEE\u6539\u63D0\u793A\u8BCD\u8D85\u65F6"));
     }, 1e4);
   });
@@ -41231,15 +41317,15 @@ function LLM_TAG_MODIFY_GET_PROMPT() {
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42\u83B7\u53D6Tag\u4FEE\u6539\u63D0\u793A\u8BCD (ID: ${promptRequestId})`);
     const handler = (promptData) => {
       if (promptData.id !== promptRequestId) return;
-      eventSource18.removeListener(eventNames.LLM_TAG_MODIFY_GET_PROMPT_RESPONSE, handler);
+      eventSource19.removeListener(eventNames.LLM_TAG_MODIFY_GET_PROMPT_RESPONSE, handler);
       const { prompt: prompt2 } = promptData;
       console.log(`\u63D2\u56FE\u5427\uFF1A\u5DF2\u83B7\u53D6Tag\u4FEE\u6539\u63D0\u793A\u8BCD (ID: ${promptRequestId}):`, prompt2);
       resolve(prompt2);
     };
-    eventSource18.on(eventNames.LLM_TAG_MODIFY_GET_PROMPT_RESPONSE, handler);
-    eventSource18.emit(eventNames.LLM_TAG_MODIFY_GET_PROMPT_REQUEST, { id: promptRequestId });
+    eventSource19.on(eventNames.LLM_TAG_MODIFY_GET_PROMPT_RESPONSE, handler);
+    eventSource19.emit(eventNames.LLM_TAG_MODIFY_GET_PROMPT_REQUEST, { id: promptRequestId });
     setTimeout(() => {
-      eventSource18.removeListener(eventNames.LLM_TAG_MODIFY_GET_PROMPT_RESPONSE, handler);
+      eventSource19.removeListener(eventNames.LLM_TAG_MODIFY_GET_PROMPT_RESPONSE, handler);
       reject(new Error("\u83B7\u53D6Tag\u4FEE\u6539\u63D0\u793A\u8BCD\u8D85\u65F6"));
     }, 1e4);
   });
@@ -41250,15 +41336,15 @@ function LLM_VIDEO_ASSET_GEN_GET_PROMPT() {
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42\u83B7\u53D6\u89C6\u9891\u8D44\u4EA7\u751F\u6210\u63D0\u793A\u8BCD (ID: ${promptRequestId})`);
     const handler = (promptData) => {
       if (promptData.id !== promptRequestId) return;
-      eventSource18.removeListener(eventNames.LLM_VIDEO_ASSET_GEN_GET_PROMPT_RESPONSE, handler);
+      eventSource19.removeListener(eventNames.LLM_VIDEO_ASSET_GEN_GET_PROMPT_RESPONSE, handler);
       const { prompt: prompt2 } = promptData;
       console.log(`\u63D2\u56FE\u5427\uFF1A\u5DF2\u83B7\u53D6\u89C6\u9891\u8D44\u4EA7\u751F\u6210\u63D0\u793A\u8BCD (ID: ${promptRequestId}):`, prompt2);
       resolve(prompt2);
     };
-    eventSource18.on(eventNames.LLM_VIDEO_ASSET_GEN_GET_PROMPT_RESPONSE, handler);
-    eventSource18.emit(eventNames.LLM_VIDEO_ASSET_GEN_GET_PROMPT_REQUEST, { id: promptRequestId });
+    eventSource19.on(eventNames.LLM_VIDEO_ASSET_GEN_GET_PROMPT_RESPONSE, handler);
+    eventSource19.emit(eventNames.LLM_VIDEO_ASSET_GEN_GET_PROMPT_REQUEST, { id: promptRequestId });
     setTimeout(() => {
-      eventSource18.removeListener(eventNames.LLM_VIDEO_ASSET_GEN_GET_PROMPT_RESPONSE, handler);
+      eventSource19.removeListener(eventNames.LLM_VIDEO_ASSET_GEN_GET_PROMPT_RESPONSE, handler);
       reject(new Error("\u83B7\u53D6\u89C6\u9891\u8D44\u4EA7\u751F\u6210\u63D0\u793A\u8BCD\u8D85\u65F6"));
     }, 1e4);
   });
@@ -41269,7 +41355,7 @@ function LLM_EXECUTE(prompt2, { timeoutMs = 6e5 } = {}) {
     console.log(`\u58F0\u4E34\u5176\u5883\uFF1A\u8BF7\u6C42\u6267\u884C LLM (ID: ${executeRequestId})`);
     let timeoutTimer = null;
     const cleanup = () => {
-      eventSource18.removeListener(eventNames.LLM_EXECUTE_RESPONSE, executeResponseHandler);
+      eventSource19.removeListener(eventNames.LLM_EXECUTE_RESPONSE, executeResponseHandler);
       if (timeoutTimer) clearTimeout(timeoutTimer);
     };
     const executeResponseHandler = (executeData) => {
@@ -41288,9 +41374,10 @@ function LLM_EXECUTE(prompt2, { timeoutMs = 6e5 } = {}) {
         }
       }
     };
-    eventSource18.on(eventNames.LLM_EXECUTE_RESPONSE, executeResponseHandler);
-    eventSource18.emit(eventNames.LLM_EXECUTE_REQUEST, { prompt: prompt2, id: executeRequestId });
+    eventSource19.on(eventNames.LLM_EXECUTE_RESPONSE, executeResponseHandler);
+    eventSource19.emit(eventNames.LLM_EXECUTE_REQUEST, { prompt: prompt2, id: executeRequestId });
     timeoutTimer = setTimeout(() => {
+      eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "timeout" });
       cleanup();
       reject(new Error(`LLM \u6267\u884C\u8D85\u65F6\uFF08${timeoutMs}ms\uFF09`));
     }, timeoutMs);
@@ -41309,7 +41396,7 @@ function LLM_IMAGE_GEN(prompt2, { timeoutMs = 6e5 } = {}) {
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42\u6B63\u6587\u56FE\u7247\u751F\u6210 LLM (ID: ${executeRequestId})`);
     let timeoutTimer = null;
     const cleanup = () => {
-      eventSource18.removeListener(eventNames.LLM_IMAGE_GEN_RESPONSE, executeResponseHandler);
+      eventSource19.removeListener(eventNames.LLM_IMAGE_GEN_RESPONSE, executeResponseHandler);
       if (timeoutTimer) clearTimeout(timeoutTimer);
     };
     const executeResponseHandler = (executeData) => {
@@ -41349,12 +41436,13 @@ function LLM_IMAGE_GEN(prompt2, { timeoutMs = 6e5 } = {}) {
         }
       }
     };
-    eventSource18.on(eventNames.LLM_IMAGE_GEN_RESPONSE, executeResponseHandler);
-    eventSource18.emit(eventNames.LLM_IMAGE_GEN_REQUEST, { prompt: prompt2, id: executeRequestId });
+    eventSource19.on(eventNames.LLM_IMAGE_GEN_RESPONSE, executeResponseHandler);
+    eventSource19.emit(eventNames.LLM_IMAGE_GEN_REQUEST, { prompt: prompt2, id: executeRequestId });
     debugLog("llmRequest.LLM_IMAGE_GEN", "\u5DF2\u53D1\u9001\u8BF7\u6C42\u4E8B\u4EF6\uFF0C\u7B49\u5F85\u54CD\u5E94", {
       \u4E8B\u4EF6\u540D: eventNames.LLM_IMAGE_GEN_REQUEST
     });
     timeoutTimer = setTimeout(() => {
+      eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "timeout" });
       cleanup();
       debugBranch("LLM_IMAGE_GEN", "\u8D85\u65F6", true);
       debugLog("llmRequest.LLM_IMAGE_GEN", "LLM\u8BF7\u6C42\u8D85\u65F6", {
@@ -41372,7 +41460,7 @@ function LLM_VISUAL_MAT_PREP(prompt2, { timeoutMs = 6e5 } = {}) {
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42\u89C6\u6750\u51C6\u5907 LLM (ID: ${executeRequestId})`);
     let timeoutTimer = null;
     const cleanup = () => {
-      eventSource18.removeListener(eventNames.LLM_VISUAL_MAT_PREP_RESPONSE, executeResponseHandler);
+      eventSource19.removeListener(eventNames.LLM_VISUAL_MAT_PREP_RESPONSE, executeResponseHandler);
       if (timeoutTimer) clearTimeout(timeoutTimer);
     };
     const executeResponseHandler = (executeData) => {
@@ -41398,9 +41486,10 @@ function LLM_VISUAL_MAT_PREP(prompt2, { timeoutMs = 6e5 } = {}) {
         }
       }
     };
-    eventSource18.on(eventNames.LLM_VISUAL_MAT_PREP_RESPONSE, executeResponseHandler);
-    eventSource18.emit(eventNames.LLM_VISUAL_MAT_PREP_REQUEST, { prompt: prompt2, id: executeRequestId });
+    eventSource19.on(eventNames.LLM_VISUAL_MAT_PREP_RESPONSE, executeResponseHandler);
+    eventSource19.emit(eventNames.LLM_VISUAL_MAT_PREP_REQUEST, { prompt: prompt2, id: executeRequestId });
     timeoutTimer = setTimeout(() => {
+      eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "timeout" });
       cleanup();
       timer.end("\u8D85\u65F6");
       reject(new Error(`\u89C6\u6750\u51C6\u5907 LLM \u6267\u884C\u8D85\u65F6\uFF08${timeoutMs}ms\uFF09`));
@@ -41414,7 +41503,7 @@ function LLM_VIDEO_GEN(prompt2, { timeoutMs = 6e5 } = {}) {
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42\u56FE\u751F\u89C6\u9891 LLM (ID: ${executeRequestId})`);
     let timeoutTimer = null;
     const cleanup = () => {
-      eventSource18.removeListener(eventNames.LLM_VIDEO_GEN_RESPONSE, executeResponseHandler);
+      eventSource19.removeListener(eventNames.LLM_VIDEO_GEN_RESPONSE, executeResponseHandler);
       if (timeoutTimer) clearTimeout(timeoutTimer);
     };
     const executeResponseHandler = (executeData) => {
@@ -41440,9 +41529,10 @@ function LLM_VIDEO_GEN(prompt2, { timeoutMs = 6e5 } = {}) {
         }
       }
     };
-    eventSource18.on(eventNames.LLM_VIDEO_GEN_RESPONSE, executeResponseHandler);
-    eventSource18.emit(eventNames.LLM_VIDEO_GEN_REQUEST, { prompt: prompt2, id: executeRequestId });
+    eventSource19.on(eventNames.LLM_VIDEO_GEN_RESPONSE, executeResponseHandler);
+    eventSource19.emit(eventNames.LLM_VIDEO_GEN_REQUEST, { prompt: prompt2, id: executeRequestId });
     timeoutTimer = setTimeout(() => {
+      eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "timeout" });
       cleanup();
       timer.end("\u8D85\u65F6");
       reject(new Error(`\u56FE\u751F\u89C6\u9891 LLM \u6267\u884C\u8D85\u65F6\uFF08${timeoutMs}ms\uFF09`));
@@ -41456,7 +41546,7 @@ function LLM_VIDEO_ASSET_GEN(prompt2, { timeoutMs = 6e5 } = {}) {
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42\u89C6\u9891\u8D44\u4EA7\u751F\u6210 LLM (ID: ${executeRequestId})`);
     let timeoutTimer = null;
     const cleanup = () => {
-      eventSource18.removeListener(eventNames.LLM_VIDEO_ASSET_GEN_RESPONSE, executeResponseHandler);
+      eventSource19.removeListener(eventNames.LLM_VIDEO_ASSET_GEN_RESPONSE, executeResponseHandler);
       if (timeoutTimer) clearTimeout(timeoutTimer);
     };
     const executeResponseHandler = (executeData) => {
@@ -41482,9 +41572,10 @@ function LLM_VIDEO_ASSET_GEN(prompt2, { timeoutMs = 6e5 } = {}) {
         }
       }
     };
-    eventSource18.on(eventNames.LLM_VIDEO_ASSET_GEN_RESPONSE, executeResponseHandler);
-    eventSource18.emit(eventNames.LLM_VIDEO_ASSET_GEN_REQUEST, { prompt: prompt2, id: executeRequestId });
+    eventSource19.on(eventNames.LLM_VIDEO_ASSET_GEN_RESPONSE, executeResponseHandler);
+    eventSource19.emit(eventNames.LLM_VIDEO_ASSET_GEN_REQUEST, { prompt: prompt2, id: executeRequestId });
     timeoutTimer = setTimeout(() => {
+      eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "timeout" });
       cleanup();
       timer.end("\u8D85\u65F6");
       reject(new Error(`\u89C6\u9891\u8D44\u4EA7\u751F\u6210 LLM \u6267\u884C\u8D85\u65F6\uFF08${timeoutMs}ms\uFF09`));
@@ -41497,7 +41588,7 @@ function LLM_CHAR_DESIGN2(prompt2, { timeoutMs = 6e5 } = {}) {
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42\u89D2\u8272/\u670D\u88C5\u8BBE\u8BA1 LLM (ID: ${executeRequestId})`);
     let timeoutTimer = null;
     const cleanup = () => {
-      eventSource18.removeListener(eventNames.LLM_CHAR_DESIGN_RESPONSE, executeResponseHandler);
+      eventSource19.removeListener(eventNames.LLM_CHAR_DESIGN_RESPONSE, executeResponseHandler);
       if (timeoutTimer) clearTimeout(timeoutTimer);
     };
     const executeResponseHandler = (executeData) => {
@@ -41520,9 +41611,10 @@ function LLM_CHAR_DESIGN2(prompt2, { timeoutMs = 6e5 } = {}) {
         }
       }
     };
-    eventSource18.on(eventNames.LLM_CHAR_DESIGN_RESPONSE, executeResponseHandler);
-    eventSource18.emit(eventNames.LLM_CHAR_DESIGN_REQUEST, { prompt: prompt2, id: executeRequestId });
+    eventSource19.on(eventNames.LLM_CHAR_DESIGN_RESPONSE, executeResponseHandler);
+    eventSource19.emit(eventNames.LLM_CHAR_DESIGN_REQUEST, { prompt: prompt2, id: executeRequestId });
     timeoutTimer = setTimeout(() => {
+      eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "timeout" });
       cleanup();
       reject(new Error(`\u89D2\u8272/\u670D\u88C5\u8BBE\u8BA1 LLM \u6267\u884C\u8D85\u65F6\uFF08${timeoutMs}ms\uFF09`));
     }, timeoutMs);
@@ -41534,7 +41626,7 @@ function LLM_CHAR_DISPLAY2(prompt2, { timeoutMs = 6e5 } = {}) {
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42\u89D2\u8272/\u670D\u88C5\u5C55\u793A LLM (ID: ${executeRequestId})`);
     let timeoutTimer = null;
     const cleanup = () => {
-      eventSource18.removeListener(eventNames.LLM_CHAR_DISPLAY_RESPONSE, executeResponseHandler);
+      eventSource19.removeListener(eventNames.LLM_CHAR_DISPLAY_RESPONSE, executeResponseHandler);
       if (timeoutTimer) clearTimeout(timeoutTimer);
     };
     const executeResponseHandler = (executeData) => {
@@ -41557,9 +41649,10 @@ function LLM_CHAR_DISPLAY2(prompt2, { timeoutMs = 6e5 } = {}) {
         }
       }
     };
-    eventSource18.on(eventNames.LLM_CHAR_DISPLAY_RESPONSE, executeResponseHandler);
-    eventSource18.emit(eventNames.LLM_CHAR_DISPLAY_REQUEST, { prompt: prompt2, id: executeRequestId });
+    eventSource19.on(eventNames.LLM_CHAR_DISPLAY_RESPONSE, executeResponseHandler);
+    eventSource19.emit(eventNames.LLM_CHAR_DISPLAY_REQUEST, { prompt: prompt2, id: executeRequestId });
     timeoutTimer = setTimeout(() => {
+      eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "timeout" });
       cleanup();
       reject(new Error(`\u89D2\u8272/\u670D\u88C5\u5C55\u793A LLM \u6267\u884C\u8D85\u65F6\uFF08${timeoutMs}ms\uFF09`));
     }, timeoutMs);
@@ -41571,7 +41664,7 @@ function LLM_CHAR_MODIFY2(prompt2, { timeoutMs = 6e5 } = {}) {
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42\u89D2\u8272/\u670D\u88C5\u4FEE\u6539 LLM (ID: ${executeRequestId})`);
     let timeoutTimer = null;
     const cleanup = () => {
-      eventSource18.removeListener(eventNames.LLM_CHAR_MODIFY_RESPONSE, executeResponseHandler);
+      eventSource19.removeListener(eventNames.LLM_CHAR_MODIFY_RESPONSE, executeResponseHandler);
       if (timeoutTimer) clearTimeout(timeoutTimer);
     };
     const executeResponseHandler = (executeData) => {
@@ -41594,9 +41687,10 @@ function LLM_CHAR_MODIFY2(prompt2, { timeoutMs = 6e5 } = {}) {
         }
       }
     };
-    eventSource18.on(eventNames.LLM_CHAR_MODIFY_RESPONSE, executeResponseHandler);
-    eventSource18.emit(eventNames.LLM_CHAR_MODIFY_REQUEST, { prompt: prompt2, id: executeRequestId });
+    eventSource19.on(eventNames.LLM_CHAR_MODIFY_RESPONSE, executeResponseHandler);
+    eventSource19.emit(eventNames.LLM_CHAR_MODIFY_REQUEST, { prompt: prompt2, id: executeRequestId });
     timeoutTimer = setTimeout(() => {
+      eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "timeout" });
       cleanup();
       reject(new Error(`\u89D2\u8272/\u670D\u88C5\u4FEE\u6539 LLM \u6267\u884C\u8D85\u65F6\uFF08${timeoutMs}ms\uFF09`));
     }, timeoutMs);
@@ -41608,7 +41702,7 @@ function LLM_TAG_MODIFY(prompt2, { timeoutMs = 6e5 } = {}) {
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42Tag\u4FEE\u6539 LLM (ID: ${executeRequestId})`);
     let timeoutTimer = null;
     const cleanup = () => {
-      eventSource18.removeListener(eventNames.LLM_TAG_MODIFY_RESPONSE, executeResponseHandler);
+      eventSource19.removeListener(eventNames.LLM_TAG_MODIFY_RESPONSE, executeResponseHandler);
       if (timeoutTimer) clearTimeout(timeoutTimer);
     };
     const executeResponseHandler = (executeData) => {
@@ -41631,9 +41725,10 @@ function LLM_TAG_MODIFY(prompt2, { timeoutMs = 6e5 } = {}) {
         }
       }
     };
-    eventSource18.on(eventNames.LLM_TAG_MODIFY_RESPONSE, executeResponseHandler);
-    eventSource18.emit(eventNames.LLM_TAG_MODIFY_REQUEST, { prompt: prompt2, id: executeRequestId });
+    eventSource19.on(eventNames.LLM_TAG_MODIFY_RESPONSE, executeResponseHandler);
+    eventSource19.emit(eventNames.LLM_TAG_MODIFY_REQUEST, { prompt: prompt2, id: executeRequestId });
     timeoutTimer = setTimeout(() => {
+      eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "timeout" });
       cleanup();
       reject(new Error(`Tag\u4FEE\u6539 LLM \u6267\u884C\u8D85\u65F6\uFF08${timeoutMs}ms\uFF09`));
     }, timeoutMs);
@@ -42984,7 +43079,7 @@ async function processImageLikeRequest(el, gestureId, requestType, title, llmFun
     const autoClickEnabled = String(extension_settings42[extensionName]?.zidongdianji) === "true";
     if (autoClickEnabled) {
       const { taskQueue: taskQueue2, TaskType: TaskType2, TaskStatus: TaskStatus2 } = await Promise.resolve().then(() => (init_taskQueue(), taskQueue_exports));
-      const { eventSource: eventSource49 } = await import("../../../../script.js");
+      const { eventSource: eventSource51 } = await import("../../../../script.js");
       const { activateAutoClickWindow: activateAutoClickWindow2, deactivateAutoClickWindow: deactivateAutoClickWindow2 } = await Promise.resolve().then(() => (init_iframe(), iframe_exports));
       const autoClickTaskId = taskQueue2.addTask({
         name: `\u81EA\u52A8\u6279\u91CF\u751F\u6210 (${images.length} \u9879)`,
@@ -42995,13 +43090,13 @@ async function processImageLikeRequest(el, gestureId, requestType, title, llmFun
       const completeHandler = (data) => {
         if (data.taskId === autoClickTaskId) {
           taskQueue2.completeTask(autoClickTaskId, data.success !== false);
-          eventSource49.removeListener("st_chatu8_auto_click_complete", completeHandler);
+          eventSource51.removeListener("st_chatu8_auto_click_complete", completeHandler);
           if (String(extension_settings42[extensionName]?.zidongdianji2) !== "true") {
             deactivateAutoClickWindow2();
           }
         }
       };
-      eventSource49.on("st_chatu8_auto_click_complete", completeHandler);
+      eventSource51.on("st_chatu8_auto_click_complete", completeHandler);
       setTimeout(() => {
         Promise.resolve().then(() => (init_iframe(), iframe_exports)).then(({ processImagePlaceholdersForElement: processImagePlaceholdersForElement2 }) => {
           let targetEl = el;
@@ -43023,7 +43118,7 @@ async function processImageLikeRequest(el, gestureId, requestType, title, llmFun
           console.error(`[promptReq] \u52A0\u8F7D iframe \u6A21\u5757\u5931\u8D25:`, err);
           deactivateAutoClickWindow2();
           taskQueue2.completeTask(autoClickTaskId, false);
-          eventSource49.removeListener("st_chatu8_auto_click_complete", completeHandler);
+          eventSource51.removeListener("st_chatu8_auto_click_complete", completeHandler);
         });
       }, 80);
     }
@@ -47787,18 +47882,16 @@ ${p1}`;
     const presetsText = getNovelAIQualityPresetsText(extension_settings47[extensionName]);
     const pos2 = await calculateNovelAITokens(positiveText) + charTokens;
     const combinedPositive = [fixedPositive, positiveText, fixedPositiveEnd, presetsText.aqt].filter((p) => p && p.trim()).join(", ");
-    const deduplicatedPositive = deduplicateTags(combinedPositive);
-    const basePositiveTokens = await calculateNovelAITokens(deduplicatedPositive);
+    const basePositiveTokens = await calculateNovelAITokens(combinedPositive);
     const totalPositive = basePositiveTokens + charTokens;
     const neg2 = await calculateNovelAITokens(negativeText) + charNegTokens;
     const combinedNegative = [fixedNegative, negativeText, presetsText.ucp].filter((p) => p && p.trim()).join(", ");
-    const deduplicatedNegative = deduplicateTags(combinedNegative);
-    const baseNegativeTokens = await calculateNovelAITokens(deduplicatedNegative);
+    const baseNegativeTokens = await calculateNovelAITokens(combinedNegative);
     const totalNegative = baseNegativeTokens + charNegTokens;
     const maxTokens = getNovelAIMaxTokens(extension_settings47[extensionName]);
     const triggerTag = triggerRes.matchedTriggers.length > 0 ? ` [\u89E6\u53D1\u5668:${triggerRes.effectivePresetLabel}${triggerRes.isRandomHit ? "~\u968F\u673A" : ""}]` : "";
-    positiveTokensSpan.textContent = `\u6B63\u9762: \u5F53\u524D ${pos2} + \u53BB\u91CD\u5408\u5E76\u9884\u8BBE = \u771F\u5B9E\u603B\u8BA1 ${totalPositive} / ${maxTokens}${triggerTag}`;
-    negativeTokensSpan.textContent = `\u8D1F\u9762: \u5F53\u524D ${neg2} + \u53BB\u91CD\u5408\u5E76\u9884\u8BBE = \u771F\u5B9E\u603B\u8BA1 ${totalNegative} / ${maxTokens}`;
+    positiveTokensSpan.textContent = `\u6B63\u9762: \u5F53\u524D ${pos2} + \u5408\u5E76\u9884\u8BBE = \u771F\u5B9E\u603B\u8BA1 ${totalPositive} / ${maxTokens}${triggerTag}`;
+    negativeTokensSpan.textContent = `\u8D1F\u9762: \u5F53\u524D ${neg2} + \u5408\u5E76\u9884\u8BBE = \u771F\u5B9E\u603B\u8BA1 ${totalNegative} / ${maxTokens}`;
     positiveTokensSpan.style.color = totalPositive > maxTokens ? "#ff6b6b" : "inherit";
     negativeTokensSpan.style.color = totalNegative > maxTokens ? "#ff6b6b" : "inherit";
   }
@@ -48009,7 +48102,7 @@ function resetImageGenStats() {
   saveSettingsDebounced();
 }
 function initImageGenStatsListener() {
-  eventSource19.on(EventType.GENERATE_IMAGE_RESPONSE, handleImageResponse);
+  eventSource20.on(EventType.GENERATE_IMAGE_RESPONSE, handleImageResponse);
   console.log(`[${extensionName}] \u751F\u56FE\u751F\u6DAF\u7EDF\u8BA1\u76D1\u542C\u5668\u5DF2\u521D\u59CB\u5316`);
 }
 var KNOWN_BACKENDS;
@@ -48468,8 +48561,8 @@ function recordKeyConsumption(apiKey, coins) {
   const updated = Math.round((current + numCoins) * 100) / 100;
   settings3.runninghub_key_consumption[apiKey][todayStr] = updated;
   saveSettingsDebounced29();
-  if (eventSource20 && typeof eventSource20.emit === "function") {
-    eventSource20.emit("rh_consumption_updated", { apiKey, coins: numCoins, date: todayStr });
+  if (eventSource21 && typeof eventSource21.emit === "function") {
+    eventSource21.emit("rh_consumption_updated", { apiKey, coins: numCoins, date: todayStr });
   }
   keyReleaseEventTarget.dispatchEvent(new CustomEvent("consumptionUpdated", { detail: { apiKey, coins: numCoins } }));
   addLog(`[RunningHub \u6D88\u8017] Key (${apiKey.slice(0, 5)}...${apiKey.slice(-4)}) \u672C\u6B21\u6D88\u8017 ${numCoins} RH\u5E01\uFF0C\u4ECA\u65E5\u7D2F\u8BA1: ${updated} RH\u5E01`);
@@ -48741,8 +48834,8 @@ var init_runninghubKeyManager = __esm({
       log: addLog
     });
     try {
-      if (eventSource20 && typeof eventSource20.on === "function") {
-        eventSource20.on("st_chatu8_task_cancelled", (data) => {
+      if (eventSource21 && typeof eventSource21.on === "function") {
+        eventSource21.on("st_chatu8_task_cancelled", (data) => {
           if (data && data.taskId) {
             releaseTaskKeyLeases(data.taskId);
           }
@@ -50622,7 +50715,7 @@ async function generateComfyUIImage({ prompt: link, width: Xwidth, height: Xheig
     }
   } else {
     addLog("\u6807\u51C6\u6A21\u5F0F: \u4F7F\u7528\u8BF7\u6C42\u4E2D\u7684 prompt\u3002");
-    mainPrompt = deduplicateTags(promptForGeneration);
+    mainPrompt = promptForGeneration;
   }
   let { modifiedPrompt, insertions } = await prompt_replace(mainPrompt, other_prompt);
   if (Divide_roles) {
@@ -51111,7 +51204,7 @@ async function comfyuigenerate(requestData) {
       addLog(`\u7F13\u5B58\u8BBE\u7F6E\u4E3A\u4E0D\u5B58\u5165\u6570\u636E\u5E93`);
     }
     recordImageGeneration("comfyui", true);
-    eventSource21.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+    eventSource22.emit(EventType.GENERATE_IMAGE_RESPONSE, {
       id,
       success: true,
       imageData: imageUrl,
@@ -51127,7 +51220,7 @@ async function comfyuigenerate(requestData) {
     addLog(`\u9519\u8BEF: ${errorMsg}`);
     console.error("Error generating image:", error);
     recordImageGeneration("comfyui", false);
-    eventSource21.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+    eventSource22.emit(EventType.GENERATE_IMAGE_RESPONSE, {
       id,
       success: false,
       error: error.message,
@@ -51137,9 +51230,9 @@ async function comfyuigenerate(requestData) {
   }
 }
 function initializeComfyuiListener() {
-  eventSource21.on(EventType.GENERATE_IMAGE_REQUEST, comfyuigenerate);
-  eventSource21.on("st_chatu8_cancel_task", handleComfyuiCancel);
-  eventSource21.on("st_chatu8_cancel_comfyui_task", handleComfyuiCancel);
+  eventSource22.on(EventType.GENERATE_IMAGE_REQUEST, comfyuigenerate);
+  eventSource22.on("st_chatu8_cancel_task", handleComfyuiCancel);
+  eventSource22.on("st_chatu8_cancel_comfyui_task", handleComfyuiCancel);
   addLog("comfyui \u751F\u56FE\u4E8B\u4EF6\u76D1\u542C\u5668\u5DF2\u521D\u59CB\u5316\uFF08\u542B\u65E7\u7248\u517C\u5BB9\uFF09\u3002");
 }
 async function replaceWithcomfyui() {
@@ -51151,7 +51244,7 @@ async function replaceWithcomfyui() {
     initializeImageProcessing();
   } else {
     if (window.initializeComfyuiListener) {
-      eventSource21.removeListener(EventType.GENERATE_IMAGE_REQUEST, comfyuigenerate);
+      eventSource22.removeListener(EventType.GENERATE_IMAGE_REQUEST, comfyuigenerate);
       window.initializeComfyuiListener = false;
       addLog("comfyui \u751F\u56FE\u4E8B\u4EF6\u76D1\u542C\u5668\u5DF2\u5173\u95ED\u3002");
     }
@@ -52208,7 +52301,7 @@ async function bananaGenerate(requestData) {
         addLog(`\u7F13\u5B58\u8BBE\u7F6E\u4E3A\u4E0D\u5B58\u5165\u6570\u636E\u5E93`);
       }
       recordImageGeneration("banana", true);
-      eventSource22.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+      eventSource23.emit(EventType.GENERATE_IMAGE_RESPONSE, {
         id,
         success: true,
         imageData: imageUrl,
@@ -52223,7 +52316,7 @@ async function bananaGenerate(requestData) {
       addLog(`\u9519\u8BEF: ${errorMsg}`);
       console.error("Error generating ComfyUI inpaint image:", error);
       recordImageGeneration("banana", false);
-      eventSource22.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+      eventSource23.emit(EventType.GENERATE_IMAGE_RESPONSE, {
         id,
         success: false,
         error: error.message,
@@ -52260,7 +52353,7 @@ async function bananaGenerate(requestData) {
       addLog(`\u7F13\u5B58\u8BBE\u7F6E\u4E3A\u4E0D\u5B58\u5165\u6570\u636E\u5E93`);
     }
     recordImageGeneration("banana", true);
-    eventSource22.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+    eventSource23.emit(EventType.GENERATE_IMAGE_RESPONSE, {
       id,
       success: true,
       imageData: imageUrl,
@@ -52270,7 +52363,7 @@ async function bananaGenerate(requestData) {
       format: format || "image",
       originalUrl: originalUrl || ""
     });
-    eventSource22.emit("generate-image-response", {
+    eventSource23.emit("generate-image-response", {
       id,
       success: true,
       imageData: imageUrl,
@@ -52286,13 +52379,13 @@ async function bananaGenerate(requestData) {
     addLog(errorMessage);
     console.error(errorMessage);
     recordImageGeneration("banana", false);
-    eventSource22.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+    eventSource23.emit(EventType.GENERATE_IMAGE_RESPONSE, {
       id,
       success: false,
       error: error.message,
       prompt: prompt2
     });
-    eventSource22.emit("generate-image-response", {
+    eventSource23.emit("generate-image-response", {
       id,
       success: false,
       error: error.message,
@@ -52307,13 +52400,13 @@ function handleCancelBananaTask(data) {
   if (currentTaskId2 === taskId && currentRequestId) {
     addLog(`[Banana] \u53D6\u6D88\u5F53\u524D\u4EFB\u52A1\uFF0C\u53D1\u9001\u5931\u8D25\u54CD\u5E94 (ID: ${currentRequestId})`);
     recordImageGeneration("banana", false);
-    eventSource22.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+    eventSource23.emit(EventType.GENERATE_IMAGE_RESPONSE, {
       id: currentRequestId,
       success: false,
       error: "\u4EFB\u52A1\u5DF2\u53D6\u6D88",
       prompt: currentPrompt || ""
     });
-    eventSource22.emit("generate-image-response", {
+    eventSource23.emit("generate-image-response", {
       id: currentRequestId,
       success: false,
       error: "\u4EFB\u52A1\u5DF2\u53D6\u6D88",
@@ -52330,8 +52423,8 @@ function handleCancelBananaTask(data) {
   }
 }
 function initializeBananaListener() {
-  eventSource22.on(EventType.GENERATE_IMAGE_REQUEST, bananaGenerate);
-  eventSource22.on("st_chatu8_cancel_banana_task", handleCancelBananaTask);
+  eventSource23.on(EventType.GENERATE_IMAGE_REQUEST, bananaGenerate);
+  eventSource23.on("st_chatu8_cancel_banana_task", handleCancelBananaTask);
   addLog("banana \u751F\u56FE\u4E8B\u4EF6\u76D1\u542C\u5668\u5DF2\u521D\u59CB\u5316\u3002");
 }
 async function replaceWithBanana() {
@@ -52343,8 +52436,8 @@ async function replaceWithBanana() {
     initializeImageProcessing();
   } else {
     if (window.initializeBananaListener) {
-      eventSource22.removeListener(EventType.GENERATE_IMAGE_REQUEST, bananaGenerate);
-      eventSource22.removeListener("st_chatu8_cancel_banana_task", handleCancelBananaTask);
+      eventSource23.removeListener(EventType.GENERATE_IMAGE_REQUEST, bananaGenerate);
+      eventSource23.removeListener("st_chatu8_cancel_banana_task", handleCancelBananaTask);
       window.initializeBananaListener = false;
       addLog("[Banana] \u751F\u56FE\u4E8B\u4EF6\u76D1\u542C\u5668\u5DF2\u5173\u95ED\u3002");
     }
@@ -52709,7 +52802,7 @@ async function generateRunningHubImage({ prompt: link, width: Xwidth, height: Xh
     }
   } else {
     addLog("\u6807\u51C6\u6A21\u5F0F: \u4F7F\u7528\u8BF7\u6C42\u4E2D\u7684 prompt\u3002");
-    mainPrompt = deduplicateTags(promptForGeneration);
+    mainPrompt = promptForGeneration;
   }
   let { modifiedPrompt, insertions } = await prompt_replace(mainPrompt, other_prompt);
   if (Divide_roles) {
@@ -52803,7 +52896,7 @@ async function generateRunningHubImage({ prompt: link, width: Xwidth, height: Xh
       abortController.abort(new Error("\u4EFB\u52A1\u5DF2\u53D6\u6D88"));
     }
   };
-  eventSource23.on("st_chatu8_task_cancelled", onTaskCancelled);
+  eventSource24.on("st_chatu8_task_cancelled", onTaskCancelled);
   const abortSignal = abortController.signal;
   let keyLease = null;
   let apiKey = null;
@@ -53008,8 +53101,8 @@ async function generateRunningHubImage({ prompt: link, width: Xwidth, height: Xh
     console.error("[RunningHub \u9519\u8BEF]", err);
     throw err;
   } finally {
-    if (eventSource23 && typeof eventSource23.off === "function") {
-      eventSource23.off("st_chatu8_task_cancelled", onTaskCancelled);
+    if (eventSource24 && typeof eventSource24.off === "function") {
+      eventSource24.off("st_chatu8_task_cancelled", onTaskCancelled);
     }
     if (keyLease && typeof keyLease.releaseKey === "function") {
       try {
@@ -53060,7 +53153,7 @@ async function runninghubgenerate(requestData) {
       addLog(`[RunningHub] \u7F13\u5B58\u8BBE\u7F6E\u4E3A\u4E0D\u5B58\u5165\u6570\u636E\u5E93`);
     }
     recordImageGeneration("runninghub", true);
-    eventSource23.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+    eventSource24.emit(EventType.GENERATE_IMAGE_RESPONSE, {
       id,
       success: true,
       imageData: imageUrl,
@@ -53078,7 +53171,7 @@ async function runninghubgenerate(requestData) {
     const errorMsg = `RunningHub \u751F\u56FE\u6D41\u7A0B\u6355\u83B7\u5230\u5F02\u5E38 (ID: ${id}): ${error.message}`;
     addLog(`\u9519\u8BEF: ${errorMsg}`);
     console.error("Error generating image via RunningHub:", error);
-    eventSource23.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+    eventSource24.emit(EventType.GENERATE_IMAGE_RESPONSE, {
       id,
       success: false,
       error: error.message,
@@ -53089,7 +53182,7 @@ async function runninghubgenerate(requestData) {
   }
 }
 function initializeRunningHubListener() {
-  eventSource23.on(EventType.GENERATE_IMAGE_REQUEST, runninghubgenerate);
+  eventSource24.on(EventType.GENERATE_IMAGE_REQUEST, runninghubgenerate);
   addLog("RunningHub \u751F\u56FE\u4E8B\u4EF6\u76D1\u542C\u5668\u5DF2\u521D\u59CB\u5316\u3002");
 }
 async function replaceWithRunningHub() {
@@ -53101,7 +53194,7 @@ async function replaceWithRunningHub() {
     initializeImageProcessing();
   } else {
     if (window.initializeRunningHubListener) {
-      eventSource23.removeListener(EventType.GENERATE_IMAGE_REQUEST, runninghubgenerate);
+      eventSource24.removeListener(EventType.GENERATE_IMAGE_REQUEST, runninghubgenerate);
       window.initializeRunningHubListener = false;
       addLog("RunningHub \u751F\u56FE\u4E8B\u4EF6\u76D1\u542C\u5668\u5DF2\u5173\u95ED\u3002");
     }
@@ -53933,7 +54026,7 @@ async function generateRunningHubRefVideo({ prompt: rawPrompt, width: Xwidth, he
   const onTaskCancelled = (data) => {
     if (data && data.taskId === taskId) abortController.abort(new Error("\u4EFB\u52A1\u5DF2\u53D6\u6D88"));
   };
-  eventSource24.on("st_chatu8_task_cancelled", onTaskCancelled);
+  eventSource25.on("st_chatu8_task_cancelled", onTaskCancelled);
   const abortSignal = abortController.signal;
   let keyLease = null;
   let apiKey = null;
@@ -54126,8 +54219,8 @@ async function generateRunningHubRefVideo({ prompt: rawPrompt, width: Xwidth, he
     console.error("[RunningHubRefVideo \u9519\u8BEF]", err);
     throw err;
   } finally {
-    if (eventSource24 && typeof eventSource24.off === "function") {
-      eventSource24.off("st_chatu8_task_cancelled", onTaskCancelled);
+    if (eventSource25 && typeof eventSource25.off === "function") {
+      eventSource25.off("st_chatu8_task_cancelled", onTaskCancelled);
     }
     if (keyLease && typeof keyLease.releaseKey === "function") {
       try {
@@ -55504,9 +55597,9 @@ var init_comfyuiVideo = __esm({
         abortComfyUIVideoTask(taskId);
       }
     };
-    if (typeof eventSource25 !== "undefined" && eventSource25?.on) {
-      eventSource25.on("st_chatu8_cancel_task", handleComfyUIVideoCancel);
-      eventSource25.on("st_chatu8_cancel_comfyui_task", handleComfyUIVideoCancel);
+    if (typeof eventSource26 !== "undefined" && eventSource26?.on) {
+      eventSource26.on("st_chatu8_cancel_task", handleComfyUIVideoCancel);
+      eventSource26.on("st_chatu8_cancel_comfyui_task", handleComfyUIVideoCancel);
     }
     generateComfyUIVideo = generateComfyUIRefVideo;
   }
@@ -55534,14 +55627,14 @@ function _chatu8RespDedupEnabled() {
 }
 function trackImageResponseHandler(requestId, handler) {
   if (!requestId || !_chatu8RespDedupEnabled()) {
-    eventSource26.on(EventType.GENERATE_IMAGE_RESPONSE, handler);
+    eventSource27.on(EventType.GENERATE_IMAGE_RESPONSE, handler);
     return;
   }
   const key = String(requestId);
   const previous = _chatu8PendingImageRespHandlers.get(key);
   if (previous && previous !== handler) {
     try {
-      eventSource26.removeListener(EventType.GENERATE_IMAGE_RESPONSE, previous);
+      eventSource27.removeListener(EventType.GENERATE_IMAGE_RESPONSE, previous);
     } catch (_) {
     }
   }
@@ -55553,7 +55646,7 @@ function trackImageResponseHandler(requestId, handler) {
         window.addEventListener("pagehide", () => {
           _chatu8PendingImageRespHandlers.forEach((h) => {
             try {
-              eventSource26.removeListener(EventType.GENERATE_IMAGE_RESPONSE, h);
+              eventSource27.removeListener(EventType.GENERATE_IMAGE_RESPONSE, h);
             } catch (_) {
             }
           });
@@ -55563,7 +55656,7 @@ function trackImageResponseHandler(requestId, handler) {
     } catch (_) {
     }
   }
-  eventSource26.on(EventType.GENERATE_IMAGE_RESPONSE, handler);
+  eventSource27.on(EventType.GENERATE_IMAGE_RESPONSE, handler);
 }
 function untrackImageResponseHandler(requestId, handler) {
   if (requestId && _chatu8RespDedupEnabled()) {
@@ -55573,7 +55666,7 @@ function untrackImageResponseHandler(requestId, handler) {
     }
   }
   try {
-    eventSource26.removeListener(EventType.GENERATE_IMAGE_RESPONSE, handler);
+    eventSource27.removeListener(EventType.GENERATE_IMAGE_RESPONSE, handler);
   } catch (_) {
   }
 }
@@ -56522,7 +56615,7 @@ var init_generation = __esm({
                   }
                 });
               });
-              eventSource26.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+              eventSource27.emit(EventType.GENERATE_IMAGE_RESPONSE, {
                 id: requestId,
                 success: true,
                 imageData: result.mediaData,
@@ -56548,7 +56641,7 @@ var init_generation = __esm({
                   btn.textContent = "\u751F\u6210\u89C6\u9891";
                 });
               });
-              eventSource26.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+              eventSource27.emit(EventType.GENERATE_IMAGE_RESPONSE, {
                 id: requestId,
                 success: false,
                 error: err.message,
@@ -56569,7 +56662,7 @@ var init_generation = __esm({
               });
             });
             toastr.error("\u52A0\u8F7D\u89C6\u9891\u751F\u6210\u6A21\u5757\u5931\u8D25: " + err.message);
-            eventSource26.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+            eventSource27.emit(EventType.GENERATE_IMAGE_RESPONSE, {
               id: requestId,
               success: false,
               error: err.message,
@@ -56714,7 +56807,7 @@ var init_generation = __esm({
               button.dataset.change = button.dataset.change?.replaceAll("{\u89C6\u9891}", "");
             }
           }
-          eventSource26.emit(EventType.GENERATE_IMAGE_REQUEST, requestData);
+          eventSource27.emit(EventType.GENERATE_IMAGE_REQUEST, requestData);
           addLog(`\u53D1\u51FA${isVideoMode ? "\u89C6\u9891" : "\u56FE\u50CF"}\u751F\u6210\u8BF7\u6C42 (ID: ${requestData.id})`);
         }
       };
@@ -56750,7 +56843,7 @@ var init_generation = __esm({
                 }
               }
             }
-            eventSource26.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+            eventSource27.emit(EventType.GENERATE_IMAGE_RESPONSE, {
               id: requestId,
               success: true,
               imageData: imageUrl,
@@ -57217,7 +57310,7 @@ async function findAndReplaceInElement(rootElement, imageAlt = "Generated Image"
   }
   const notifyAutoClick = (success = true) => {
     if (taskId) {
-      eventSource27.emit("st_chatu8_auto_click_complete", {
+      eventSource28.emit("st_chatu8_auto_click_complete", {
         taskId,
         success
       });
@@ -57603,7 +57696,7 @@ async function findAndReplaceInElement(rootElement, imageAlt = "Generated Image"
       }
     }
     if (taskId) {
-      eventSource27.emit("st_chatu8_auto_click_complete", {
+      eventSource28.emit("st_chatu8_auto_click_complete", {
         taskId,
         success: true
       });
@@ -57612,7 +57705,7 @@ async function findAndReplaceInElement(rootElement, imageAlt = "Generated Image"
   }).catch((err) => {
     console.error("[iframe] \u5904\u7406\u5360\u4F4D\u7B26\u6309\u94AE\u51FA\u73B0\u9519\u8BEF:", err);
     if (taskId) {
-      eventSource27.emit("st_chatu8_auto_click_complete", {
+      eventSource28.emit("st_chatu8_auto_click_complete", {
         taskId,
         success: false
       });
@@ -59423,12 +59516,12 @@ var init_iframe = __esm({
       processMesTextElements();
       processIframes();
     }, 200);
-    eventSource29.on(event_types4.GENERATION_ENDED, async (data) => {
+    eventSource30.on(event_types4.GENERATION_ENDED, async (data) => {
       activateAutoClickWindow();
       processLatestMessagesNow();
       setTimeout(processLatestMessagesNow, 80);
     });
-    eventSource29.on(event_types4.MESSAGE_SWIPED, async (data) => {
+    eventSource30.on(event_types4.MESSAGE_SWIPED, async (data) => {
       if (String(extension_settings59[extensionName]?.zidongdianji2) !== "true") {
         deactivateAutoClickWindow();
       }
@@ -59437,17 +59530,17 @@ var init_iframe = __esm({
         processIframes();
       }, 60);
     });
-    eventSource29.on("js_generation_ended", async (data) => {
+    eventSource30.on("js_generation_ended", async (data) => {
       activateAutoClickWindow();
       processLatestMessagesNow();
       setTimeout(processLatestMessagesNow, 80);
     });
-    eventSource29.on(event_types4.MESSAGE_EDITED, async (data) => {
+    eventSource30.on(event_types4.MESSAGE_EDITED, async (data) => {
       if (String(extension_settings59[extensionName]?.zidongdianji2) !== "true") {
         deactivateAutoClickWindow();
       }
     });
-    eventSource29.on(event_types4.CHAT_CHANGED, async (data) => {
+    eventSource30.on(event_types4.CHAT_CHANGED, async (data) => {
       deactivateAutoClickWindow();
       clearHandledAutoClickCache();
     });
@@ -61528,7 +61621,7 @@ function initSendData(settingsModal) {
   settingsModal.find("#ch-send-data-disable-new-entries").off("click").on("click", handleDisableNewEntries);
   settingsModal.find("#ch-send-data-refresh-worlds").off("click").on("click", handleRefreshWorlds);
   settingsModal.find("#ch-send-data-test-trigger").off("click").on("click", handleTestTrigger);
-  eventSource36.on(event_types5.GENERATION_STARTED, loadAndRenderWorlds);
+  eventSource37.on(event_types5.GENERATION_STARTED, loadAndRenderWorlds);
   const intervalId = setInterval(async () => {
     let conet = getContext18();
     const settings3 = extension_settings90[extensionName];
@@ -61540,7 +61633,7 @@ function initSendData(settingsModal) {
       clearInterval(intervalId);
     }
   }, 2e3);
-  eventSource36.on(event_types5.CHAT_CHANGED, async () => {
+  eventSource37.on(event_types5.CHAT_CHANGED, async () => {
     try {
       currentCharWorldName = await getcharWorld();
       recalculateEffectiveWorldBooks();
@@ -62130,19 +62223,19 @@ function processTextThroughRegex2(text) {
     }
     const requestId = `floorMsg-${Date.now()}-${Math.random().toString(36).slice(2)}`;
     const timeoutId = setTimeout(() => {
-      eventSource37.removeListener(eventNames.REGEX_RESULT_MESSAGE, listener);
+      eventSource38.removeListener(eventNames.REGEX_RESULT_MESSAGE, listener);
       console.warn("[FloorMessage] \u6B63\u5219\u5904\u7406\u8D85\u65F6\uFF0C\u4F7F\u7528\u539F\u59CB\u6587\u672C");
       resolve(text);
     }, 5e3);
     const listener = (data) => {
       if (data.id === requestId) {
         clearTimeout(timeoutId);
-        eventSource37.removeListener(eventNames.REGEX_RESULT_MESSAGE, listener);
+        eventSource38.removeListener(eventNames.REGEX_RESULT_MESSAGE, listener);
         resolve(data.message);
       }
     };
-    eventSource37.on(eventNames.REGEX_RESULT_MESSAGE, listener);
-    eventSource37.emit(eventNames.REGEX_TEST_MESSAGE, { message: text, id: requestId });
+    eventSource38.on(eventNames.REGEX_RESULT_MESSAGE, listener);
+    eventSource38.emit(eventNames.REGEX_TEST_MESSAGE, { message: text, id: requestId });
   });
 }
 async function buildFloorContext() {
@@ -63071,7 +63164,7 @@ function LLM_PERSONA_GEN(prompt2, options = {}) {
     let timeoutTimer = null;
     console.log(`[PersonaGen] Executing LLM request (ID: ${requestId})`);
     const cleanup = () => {
-      eventSource38.removeListener(eventNames.LLM_PERSONA_GEN_RESPONSE, handler);
+      eventSource39.removeListener(eventNames.LLM_PERSONA_GEN_RESPONSE, handler);
       if (timeoutTimer) {
         clearTimeout(timeoutTimer);
         timeoutTimer = null;
@@ -63086,8 +63179,8 @@ function LLM_PERSONA_GEN(prompt2, options = {}) {
         reject(new Error(responseData.result || "LLM \u8BF7\u6C42\u5931\u8D25"));
       }
     };
-    eventSource38.on(eventNames.LLM_PERSONA_GEN_RESPONSE, handler);
-    eventSource38.emit(eventNames.LLM_PERSONA_GEN_REQUEST, { prompt: prompt2, id: requestId });
+    eventSource39.on(eventNames.LLM_PERSONA_GEN_RESPONSE, handler);
+    eventSource39.emit(eventNames.LLM_PERSONA_GEN_REQUEST, { prompt: prompt2, id: requestId });
     timeoutTimer = setTimeout(() => {
       cleanup();
       reject(new Error("\u4EBA\u8BBE\u751F\u6210 LLM \u8BF7\u6C42\u8D85\u65F6"));
@@ -63101,7 +63194,7 @@ function LLM_USER_PERSONA_GEN(prompt2, options = {}) {
     let timeoutTimer = null;
     console.log(`[PersonaGen] Executing User LLM request (ID: ${requestId})`);
     const cleanup = () => {
-      eventSource38.removeListener(eventNames.LLM_USER_PERSONA_GEN_RESPONSE, handler);
+      eventSource39.removeListener(eventNames.LLM_USER_PERSONA_GEN_RESPONSE, handler);
       if (timeoutTimer) {
         clearTimeout(timeoutTimer);
         timeoutTimer = null;
@@ -63116,8 +63209,8 @@ function LLM_USER_PERSONA_GEN(prompt2, options = {}) {
         reject(new Error(responseData.result || "User \u4EBA\u8BBE\u751F\u6210 LLM \u8BF7\u6C42\u5931\u8D25"));
       }
     };
-    eventSource38.on(eventNames.LLM_USER_PERSONA_GEN_RESPONSE, handler);
-    eventSource38.emit(eventNames.LLM_USER_PERSONA_GEN_REQUEST, { prompt: prompt2, id: requestId });
+    eventSource39.on(eventNames.LLM_USER_PERSONA_GEN_RESPONSE, handler);
+    eventSource39.emit(eventNames.LLM_USER_PERSONA_GEN_REQUEST, { prompt: prompt2, id: requestId });
     timeoutTimer = setTimeout(() => {
       cleanup();
       reject(new Error("User \u4EBA\u8BBE\u751F\u6210 LLM \u8BF7\u6C42\u8D85\u65F6"));
@@ -65844,7 +65937,7 @@ function stopAll() {
 }
 function setState(s) {
   state = s;
-  eventSource40.emit(eventNames.TTS_STATE_CHANGED, {
+  eventSource41.emit(eventNames.TTS_STATE_CHANGED, {
     state: s,
     requestId: currentRequestId2 || void 0
   });
@@ -65854,7 +65947,7 @@ function setState(s) {
   }
 }
 function emitResponse(id, data) {
-  eventSource40.emit(eventNames.TTS_RESPONSE, {
+  eventSource41.emit(eventNames.TTS_RESPONSE, {
     id,
     ...data
   });
@@ -65879,8 +65972,8 @@ function onTTSStop(data) {
   }
 }
 function initializeTTS() {
-  eventSource40.on(eventNames.TTS_REQUEST, onTTSRequest);
-  eventSource40.on(eventNames.TTS_STOP, onTTSStop);
+  eventSource41.on(eventNames.TTS_REQUEST, onTTSRequest);
+  eventSource41.on(eventNames.TTS_STOP, onTTSStop);
   const loaded = loadEdgePingFromSettings();
   if (loaded) {
     log("\u{1F4C2} \u5DF2\u6062\u590D\u4E0A\u6B21 Edge ping \u7ED3\u679C\uFF0C\u65E0\u9700\u91CD\u65B0\u68C0\u6D4B");
@@ -66155,7 +66248,7 @@ async function ensureMic() {
   if (typeof window !== "undefined" && window.isSecureContext === false) {
     log2("\u274C \u975E\u5B89\u5168\u4E0A\u4E0B\u6587\uFF08\u9700\u8981 HTTPS\uFF09\uFF0C\u65E0\u6CD5\u4F7F\u7528\u9EA6\u514B\u98CE");
     showMobileToast("\u9700\u8981 HTTPS \u624D\u80FD\u4F7F\u7528\u9EA6\u514B\u98CE\uFF0C\u8BF7\u786E\u4FDD\u901A\u8FC7 HTTPS \u8BBF\u95EE");
-    eventSource41.emit(eventNames.ASR_ERROR, {
+    eventSource42.emit(eventNames.ASR_ERROR, {
       message: "\u9700\u8981 HTTPS \u624D\u80FD\u4F7F\u7528\u9EA6\u514B\u98CE\uFF0C\u8BF7\u786E\u4FDD\u901A\u8FC7 HTTPS \u8BBF\u95EE",
       code: "INSECURE_CONTEXT"
     });
@@ -66164,7 +66257,7 @@ async function ensureMic() {
   if (!navigator.mediaDevices || typeof navigator.mediaDevices.getUserMedia !== "function") {
     log2("\u274C \u6D4F\u89C8\u5668\u4E0D\u652F\u6301 mediaDevices.getUserMedia\uFF08\u53EF\u80FD\u4E3A\u975E\u5B89\u5168\u4E0A\u4E0B\u6587\u6216\u65E7\u7248\u6D4F\u89C8\u5668\uFF09");
     showMobileToast("\u5F53\u524D\u6D4F\u89C8\u5668\u6216\u73AF\u5883\u4E0D\u652F\u6301\u9EA6\u514B\u98CE\uFF0C\u8BF7\u4F7F\u7528 HTTPS \u8BBF\u95EE");
-    eventSource41.emit(eventNames.ASR_ERROR, {
+    eventSource42.emit(eventNames.ASR_ERROR, {
       message: "\u5F53\u524D\u6D4F\u89C8\u5668\u4E0D\u652F\u6301\u9EA6\u514B\u98CE\u529F\u80FD\uFF0C\u8BF7\u786E\u8BA4\u4F7F\u7528 HTTPS \u8BBF\u95EE\u4E14\u6D4F\u89C8\u5668\u7248\u672C\u652F\u6301",
       code: "NOT_SUPPORTED"
     });
@@ -66188,7 +66281,7 @@ async function ensureMic() {
   } catch (e) {
     log2("\u274C \u9EA6\u514B\u98CE\u6743\u9650\u88AB\u62D2: " + e.message);
     showMobileToast("\u9EA6\u514B\u98CE\u6743\u9650\u88AB\u62D2\u7EDD\uFF0C\u8BF7\u5728\u6D4F\u89C8\u5668\u8BBE\u7F6E\u4E2D\u5141\u8BB8");
-    eventSource41.emit(eventNames.ASR_ERROR, {
+    eventSource42.emit(eventNames.ASR_ERROR, {
       message: "\u9EA6\u514B\u98CE\u6743\u9650\u88AB\u62D2\u7EDD\uFF0C\u8BF7\u5141\u8BB8\u540E\u91CD\u8BD5",
       code: "MIC_DENIED"
     });
@@ -66409,7 +66502,7 @@ async function processAudio(blob, duration) {
       buffer = await audioCtx.decodeAudioData(arrBuf);
     } catch (e) {
       log2("\u26A0\uFE0F \u97F3\u9891\u89E3\u7801\u5931\u8D25: " + e.message);
-      eventSource41.emit(eventNames.ASR_ERROR, { message: "\u97F3\u9891\u89E3\u7801\u5931\u8D25", code: "DECODE_ERROR" });
+      eventSource42.emit(eventNames.ASR_ERROR, { message: "\u97F3\u9891\u89E3\u7801\u5931\u8D25", code: "DECODE_ERROR" });
       setState2("idle");
       return;
     }
@@ -66440,7 +66533,7 @@ async function processAudio(blob, duration) {
     if (text && isValidASRResult(text)) {
       log2(`\u{1F524} \u8BC6\u522B\u7ED3\u679C: "${text}"`);
       const target = currentTargetInput || "#send_textarea";
-      eventSource41.emit(eventNames.ASR_RESULT, {
+      eventSource42.emit(eventNames.ASR_RESULT, {
         text,
         target,
         success: true,
@@ -66458,7 +66551,7 @@ async function processAudio(blob, duration) {
       currentTargetInput = null;
     } else {
       log2("\u26A0\uFE0F ASR \u54CD\u5E94\u7ED3\u6784\u4E0D\u5B8C\u6574\u6216\u672A\u8FD4\u56DE\u6709\u6548\u7ED3\u679C\uFF0C\u4E0D\u586B\u5165\u6587\u5B57");
-      eventSource41.emit(eventNames.ASR_RESULT, {
+      eventSource42.emit(eventNames.ASR_RESULT, {
         text: "",
         target: currentTargetInput || "#send_textarea",
         success: false,
@@ -66478,7 +66571,7 @@ async function processAudio(blob, duration) {
     setState2("idle");
   } catch (e) {
     log2("\u274C \u97F3\u9891\u5904\u7406\u5931\u8D25: " + e.message);
-    eventSource41.emit(eventNames.ASR_ERROR, { message: e.message, code: "PROCESS_ERROR" });
+    eventSource42.emit(eventNames.ASR_ERROR, { message: e.message, code: "PROCESS_ERROR" });
     setState2("idle");
     const shouldRestart = conversationModeActive ? !conversationMuted : currentMode === "vad";
     if (shouldRestart) {
@@ -66651,7 +66744,7 @@ async function runASR(file) {
     throw new Error("ASR \u54CD\u5E94\u7ED3\u6784\u4E0D\u5B8C\u6574\uFF1A\u672A\u8FD4\u56DE\u6709\u6548\u8BC6\u522B\u6587\u672C");
   } catch (e) {
     log2("\u26A0\uFE0F ASR \u5931\u8D25: " + e.message);
-    eventSource41.emit(eventNames.ASR_ERROR, {
+    eventSource42.emit(eventNames.ASR_ERROR, {
       message: "ASR \u8BC6\u522B\u5931\u8D25: " + e.message,
       code: "ASR_FAILED"
     });
@@ -66679,7 +66772,7 @@ function fillTextToInput(text, target = "#send_textarea") {
 }
 function setState2(s) {
   state2 = s;
-  eventSource41.emit(eventNames.ASR_STATE_CHANGED, {
+  eventSource42.emit(eventNames.ASR_STATE_CHANGED, {
     state: s,
     mode: currentMode
   });
@@ -66914,15 +67007,15 @@ function toggleAdvancedSettings(show) {
   }
 }
 function initializeASR() {
-  eventSource41.on(eventNames.ASR_START, (data) => {
+  eventSource42.on(eventNames.ASR_START, (data) => {
     if (data?.mode) currentMode = data.mode;
     if (data?.targetInput) currentTargetInput = data.targetInput;
     startRecording();
   });
-  eventSource41.on(eventNames.ASR_STOP, () => {
+  eventSource42.on(eventNames.ASR_STOP, () => {
     if (state2 === "recording") stopRecording();
   });
-  eventSource41.on(eventNames.TTS_STATE_CHANGED, (data) => {
+  eventSource42.on(eventNames.TTS_STATE_CHANGED, (data) => {
     if (!conversationModeActive) return;
     const ttsState = data?.state;
     if (ttsState === "active") {
@@ -76791,7 +76884,7 @@ async function requestImageGeneration(prompt2, negative_prompt = "", options = {
   });
   const completionPromise = new Promise((resolve, reject) => {
     const timeout = setTimeout(() => {
-      eventSource42.removeListener(EventType.GENERATE_IMAGE_RESPONSE, responseHandler);
+      eventSource43.removeListener(EventType.GENERATE_IMAGE_RESPONSE, responseHandler);
       imageGenerationQueue.delete(generationId);
       reject(new Error("\u751F\u56FE\u8BF7\u6C42\u8D85\u65F6\uFF085\u5206\u949F\uFF09"));
     }, 5 * 60 * 1e3);
@@ -76799,7 +76892,7 @@ async function requestImageGeneration(prompt2, negative_prompt = "", options = {
       if (responseData.id !== generationId) return;
       console.log("[AI Image Generation] \u6536\u5230\u54CD\u5E94:", responseData);
       clearTimeout(timeout);
-      eventSource42.removeListener(EventType.GENERATE_IMAGE_RESPONSE, responseHandler);
+      eventSource43.removeListener(EventType.GENERATE_IMAGE_RESPONSE, responseHandler);
       const record = imageGenerationQueue.get(generationId);
       if (!record) {
         console.warn("[AI Image Generation] \u672A\u627E\u5230\u751F\u56FE\u8BB0\u5F55:", generationId);
@@ -76822,7 +76915,7 @@ async function requestImageGeneration(prompt2, negative_prompt = "", options = {
         reject(new Error(`\u751F\u56FE\u5931\u8D25: ${record.error}`));
       }
     };
-    eventSource42.on(EventType.GENERATE_IMAGE_RESPONSE, responseHandler);
+    eventSource43.on(EventType.GENERATE_IMAGE_RESPONSE, responseHandler);
     console.log("[AI Image Generation] \u5DF2\u6CE8\u518C\u54CD\u5E94\u76D1\u542C\u5668:", generationId);
   });
   const requestData = {
@@ -76835,7 +76928,7 @@ async function requestImageGeneration(prompt2, negative_prompt = "", options = {
     requestData.negative_prompt = negative_prompt;
   }
   console.log("[AI Image Generation] \u53D1\u9001\u751F\u56FE\u8BF7\u6C42:", requestData);
-  eventSource42.emit(EventType.GENERATE_IMAGE_REQUEST, requestData);
+  eventSource43.emit(EventType.GENERATE_IMAGE_REQUEST, requestData);
   try {
     const result = await completionPromise;
     return result;
@@ -77834,10 +77927,10 @@ function getEdgeTTSParams() {
 function speakNotification(text) {
   const aiConfig = extension_settings108[extensionName]?.chatu8_ai_assistant || {};
   if (!aiConfig.tts_enabled || !text) return;
-  eventSource43.emit(eventNames.TTS_STOP);
+  eventSource44.emit(eventNames.TTS_STOP);
   const reqId = "tts-notify-" + Date.now();
   const edgeParams = getEdgeTTSParams();
-  eventSource43.emit(eventNames.TTS_REQUEST, { id: reqId, text, ...edgeParams });
+  eventSource44.emit(eventNames.TTS_REQUEST, { id: reqId, text, ...edgeParams });
 }
 function injectTTSStyleInstruction(systemPromptStr) {
   const aiConfig = extension_settings108[extensionName]?.chatu8_ai_assistant || {};
@@ -77935,9 +78028,9 @@ function playCachedAudio(blobUrls, messageIndex) {
     }
     cleanup();
   };
-  eventSource43.on(eventNames.TTS_STOP, onStop);
+  eventSource44.on(eventNames.TTS_STOP, onStop);
   function cleanup() {
-    eventSource43.removeListener(eventNames.TTS_STOP, onStop);
+    eventSource44.removeListener(eventNames.TTS_STOP, onStop);
     setTtsActiveMessageIndex(-1);
     setTtsButtonState("idle");
     setTtsCurrentRequestId("");
@@ -77992,7 +78085,7 @@ function tryPlayTTS(accumulatedReply, messageIndex = -1) {
   const result = extractDialogueForTTS(accumulatedReply, scope);
   if (!result || !result.text) return;
   console.log("[AI Assistant TTS] \u63D0\u53D6\u5230\u5BF9\u8BDD\u6587\u672C\uFF0C\u51C6\u5907\u6717\u8BFB:", result.text.substring(0, 100));
-  eventSource43.emit(eventNames.TTS_STOP);
+  eventSource44.emit(eventNames.TTS_STOP);
   const reqId = "tts-auto-" + Date.now();
   const edgeParams = getEdgeTTSParams();
   if (messageIndex >= 0) {
@@ -78005,21 +78098,21 @@ function tryPlayTTS(accumulatedReply, messageIndex = -1) {
   }
   const hasPerSegmentStyle = result.segments.some((s) => s.style);
   if (hasPerSegmentStyle && aiConfig.tts_engine === "edge") {
-    eventSource43.emit(eventNames.TTS_REQUEST, {
+    eventSource44.emit(eventNames.TTS_REQUEST, {
       id: reqId,
       text: result.text,
       segments: result.segments,
       ...edgeParams
     });
   } else {
-    eventSource43.emit(eventNames.TTS_REQUEST, { id: reqId, text: result.text, ...edgeParams });
+    eventSource44.emit(eventNames.TTS_REQUEST, { id: reqId, text: result.text, ...edgeParams });
   }
 }
 function handleTTSButtonClick(messageIndex) {
   if (!activeChat || !activeChat.messages[messageIndex]) return;
   if (ttsActiveMessageIndex === messageIndex && ttsButtonState !== "idle") {
     console.log("[AI Assistant TTS] \u505C\u6B62\u5F53\u524D\u6D88\u606F\u7684 TTS");
-    eventSource43.emit(eventNames.TTS_STOP);
+    eventSource44.emit(eventNames.TTS_STOP);
     setTtsActiveMessageIndex(-1);
     setTtsButtonState("idle");
     setTtsCurrentRequestId("");
@@ -78028,7 +78121,7 @@ function handleTTSButtonClick(messageIndex) {
   }
   if (ttsActiveMessageIndex >= 0 && ttsButtonState !== "idle") {
     const prevIndex = ttsActiveMessageIndex;
-    eventSource43.emit(eventNames.TTS_STOP);
+    eventSource44.emit(eventNames.TTS_STOP);
     updateTTSButtonIcon(prevIndex, "idle");
   }
   const msgContent = activeChat.messages[messageIndex].content;
@@ -78046,7 +78139,7 @@ function handleTTSButtonClick(messageIndex) {
     const isComplete = !cached.totalSegments || cached.blobUrls.length >= cached.totalSegments;
     if (isComplete) {
       console.log(`[AI Assistant TTS] \u7F13\u5B58\u547D\u4E2D\uFF08${cached.blobUrls.length}/${cached.totalSegments || "?"} \u6BB5\uFF09\uFF0C\u76F4\u63A5\u64AD\u653E`);
-      eventSource43.emit(eventNames.TTS_STOP);
+      eventSource44.emit(eventNames.TTS_STOP);
       playCachedAudio(cached.blobUrls, messageIndex);
       return;
     } else {
@@ -78065,7 +78158,7 @@ function handleTTSButtonClick(messageIndex) {
   const hasPerSegmentStyle = result.segments.some((s) => s.style);
   if (hasPerSegmentStyle && aiConfig.tts_engine === "edge" && scope === "dialogue") {
     console.log("[AI Assistant TTS] \u624B\u52A8\u6717\u8BFB(\u9010\u53E5\u98CE\u683C):", result.text.substring(0, 100), "reqId:", reqId);
-    eventSource43.emit(eventNames.TTS_REQUEST, {
+    eventSource44.emit(eventNames.TTS_REQUEST, {
       id: reqId,
       text: result.text,
       segments: result.segments,
@@ -78073,11 +78166,11 @@ function handleTTSButtonClick(messageIndex) {
     });
   } else {
     console.log("[AI Assistant TTS] \u624B\u52A8\u6717\u8BFB:", result.text.substring(0, 100), "reqId:", reqId);
-    eventSource43.emit(eventNames.TTS_REQUEST, { id: reqId, text: result.text, ...edgeParams });
+    eventSource44.emit(eventNames.TTS_REQUEST, { id: reqId, text: result.text, ...edgeParams });
   }
 }
 function setupTTSEventListeners() {
-  eventSource43.on(eventNames.TTS_STATE_CHANGED, (data) => {
+  eventSource44.on(eventNames.TTS_STATE_CHANGED, (data) => {
     const { state: ttsState } = data;
     if (ttsState === "idle") {
       if (ttsActiveMessageIndex >= 0) {
@@ -78115,7 +78208,7 @@ function setupTTSEventListeners() {
     } else if (ttsState === "active") {
     }
   });
-  eventSource43.on(eventNames.TTS_RESPONSE, (data) => {
+  eventSource44.on(eventNames.TTS_RESPONSE, (data) => {
     const { status, blobUrl, totalSegments, segIndex } = data;
     if (totalSegments > 0 && ttsActiveMessageIndex >= 0) {
       setTtsCollectingTotalSegments(totalSegments);
@@ -83328,13 +83421,13 @@ function initDialogEvents() {
     } else {
       const $btn = $(this);
       if ($btn.hasClass("asr-recording")) {
-        eventSource44.emit(eventNames.ASR_STOP);
+        eventSource45.emit(eventNames.ASR_STOP);
       } else {
-        eventSource44.emit(eventNames.ASR_START, { mode: "vad", targetInput: "#st-chatu8-ai-input" });
+        eventSource45.emit(eventNames.ASR_START, { mode: "vad", targetInput: "#st-chatu8-ai-input" });
       }
     }
   });
-  eventSource44.on(eventNames.ASR_STATE_CHANGED, (data) => {
+  eventSource45.on(eventNames.ASR_STATE_CHANGED, (data) => {
     const $icon = asrMicBtn.find("i");
     const inConvMode = isConversationMode();
     const asrCfg = getASRConfig();
@@ -83857,7 +83950,7 @@ async function generateSDImage({ prompt: link, width: Xwidth, height: Xheight, c
     }
   } else {
     addLog("\u6807\u51C6\u6A21\u5F0F: \u4F7F\u7528\u8BF7\u6C42\u4E2D\u7684 prompt\u3002");
-    mainPrompt = deduplicateTags(promptForGeneration);
+    mainPrompt = promptForGeneration;
   }
   let { modifiedPrompt, insertions } = await prompt_replace(mainPrompt, other_prompt);
   if (Divide_roles) {
@@ -84164,7 +84257,7 @@ async function sdGenerate(requestData) {
         addLog(`\u7F13\u5B58\u8BBE\u7F6E\u4E3A\u4E0D\u5B58\u5165\u6570\u636E\u5E93`);
       }
       recordImageGeneration("sd", true);
-      eventSource30.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+      eventSource31.emit(EventType.GENERATE_IMAGE_RESPONSE, {
         id,
         success: true,
         imageData: imageUrl,
@@ -84179,7 +84272,7 @@ async function sdGenerate(requestData) {
       addLog(`\u9519\u8BEF: ${errorMsg}`);
       console.error("Error generating ComfyUI inpaint image:", error);
       recordImageGeneration("sd", false);
-      eventSource30.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+      eventSource31.emit(EventType.GENERATE_IMAGE_RESPONSE, {
         id,
         success: false,
         error: error.message,
@@ -84206,7 +84299,7 @@ async function sdGenerate(requestData) {
       addLog(`\u7F13\u5B58\u8BBE\u7F6E\u4E3A\u4E0D\u5B58\u5165\u6570\u636E\u5E93`);
     }
     recordImageGeneration("sd", true);
-    eventSource30.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+    eventSource31.emit(EventType.GENERATE_IMAGE_RESPONSE, {
       id,
       success: true,
       imageData: imageUrl,
@@ -84219,7 +84312,7 @@ async function sdGenerate(requestData) {
     addLog(`\u9519\u8BEF: ${errorMsg}`);
     console.error("Error generating SD image:", error);
     recordImageGeneration("sd", false);
-    eventSource30.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+    eventSource31.emit(EventType.GENERATE_IMAGE_RESPONSE, {
       id,
       success: false,
       error: error.message,
@@ -84229,7 +84322,7 @@ async function sdGenerate(requestData) {
   }
 }
 function initializeSDListener() {
-  eventSource30.on(EventType.GENERATE_IMAGE_REQUEST, sdGenerate);
+  eventSource31.on(EventType.GENERATE_IMAGE_REQUEST, sdGenerate);
   addLog("SD \u751F\u56FE\u4E8B\u4EF6\u76D1\u542C\u5668\u5DF2\u521D\u59CB\u5316\u3002");
 }
 async function replaceWithSd() {
@@ -84241,7 +84334,7 @@ async function replaceWithSd() {
     initializeImageProcessing();
   } else {
     if (window.initializeSDListener) {
-      eventSource30.removeListener(EventType.GENERATE_IMAGE_REQUEST, sdGenerate);
+      eventSource31.removeListener(EventType.GENERATE_IMAGE_REQUEST, sdGenerate);
       window.initializeSDListener = false;
       addLog("SD \u751F\u56FE\u4E8B\u4EF6\u76D1\u542C\u5668\u5DF2\u5173\u95ED\u3002");
     }
@@ -90294,7 +90387,7 @@ async function generateNovelAIImage({ prompt: link, width: Xwidth, height: Xheig
     }
   } else {
     addLog("\u6807\u51C6\u6A21\u5F0F: \u4F7F\u7528\u8BF7\u6C42\u4E2D\u7684 prompt\u3002");
-    mainPrompt = deduplicateTags(promptForGeneration);
+    mainPrompt = promptForGeneration;
   }
   let { modifiedPrompt, insertions } = await prompt_replace(mainPrompt, other_prompt);
   if (Divide_roles && extension_settings66[extensionName].client == "jiuguan") {
@@ -91200,7 +91293,7 @@ async function novelaigenerate(requestData) {
         addLog(`\u8B66\u544A: \u65E0\u6CD5\u5C06\u56FE\u50CF\u5B58\u5165\u7F13\u5B58\u6570\u636E\u5E93 (ID: ${id}): ${dbError.message}`);
       }
       recordImageGeneration("novelai", true);
-      eventSource31.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+      eventSource32.emit(EventType.GENERATE_IMAGE_RESPONSE, {
         id,
         success: true,
         imageData: imageUrl,
@@ -91213,7 +91306,7 @@ async function novelaigenerate(requestData) {
     } catch (error) {
       addLog(`[ComfyUI\u8F6C\u53D1] \u9519\u8BEF: ${error.message}`);
       recordImageGeneration("novelai", false);
-      eventSource31.emit(EventType.GENERATE_IMAGE_RESPONSE, { id, success: false, error: error.message, prompt: prompt2 });
+      eventSource32.emit(EventType.GENERATE_IMAGE_RESPONSE, { id, success: false, error: error.message, prompt: prompt2 });
     }
     return;
   }
@@ -91242,7 +91335,7 @@ async function novelaigenerate(requestData) {
         console.warn("Could not save image to DB cache:", dbError);
       }
       recordImageGeneration("novelai", true);
-      eventSource31.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+      eventSource32.emit(EventType.GENERATE_IMAGE_RESPONSE, {
         id,
         success: true,
         imageData: imageUrl,
@@ -91256,7 +91349,7 @@ async function novelaigenerate(requestData) {
       if (isAborted) {
         addLog(`\u4EFB\u52A1\u5DF2\u53D6\u6D88 (ID: ${id})`);
         recordImageGeneration("novelai", false);
-        eventSource31.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+        eventSource32.emit(EventType.GENERATE_IMAGE_RESPONSE, {
           id,
           success: false,
           cancelled: true,
@@ -91268,7 +91361,7 @@ async function novelaigenerate(requestData) {
         addLog(`\u9519\u8BEF: ${errorMsg}`);
         console.error("Error generating image:", error);
         recordImageGeneration("novelai", false);
-        eventSource31.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+        eventSource32.emit(EventType.GENERATE_IMAGE_RESPONSE, {
           id,
           success: false,
           error: error.message,
@@ -91302,7 +91395,7 @@ async function novelaigenerate(requestData) {
       console.warn("Could not save image to DB cache:", dbError);
     }
     recordImageGeneration("novelai", true);
-    eventSource31.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+    eventSource32.emit(EventType.GENERATE_IMAGE_RESPONSE, {
       id,
       success: true,
       imageData: imageUrl,
@@ -91316,7 +91409,7 @@ async function novelaigenerate(requestData) {
     if (isAborted) {
       addLog(`\u4EFB\u52A1\u5DF2\u53D6\u6D88 (ID: ${id})`);
       recordImageGeneration("novelai", false);
-      eventSource31.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+      eventSource32.emit(EventType.GENERATE_IMAGE_RESPONSE, {
         id,
         success: false,
         cancelled: true,
@@ -91328,7 +91421,7 @@ async function novelaigenerate(requestData) {
       addLog(`\u9519\u8BEF: ${errorMsg}`);
       console.error("Error generating image:", error);
       recordImageGeneration("novelai", false);
-      eventSource31.emit(EventType.GENERATE_IMAGE_RESPONSE, {
+      eventSource32.emit(EventType.GENERATE_IMAGE_RESPONSE, {
         id,
         success: false,
         error: error.message,
@@ -91339,8 +91432,8 @@ async function novelaigenerate(requestData) {
   }
 }
 function initializeNovelAIListener() {
-  eventSource31.on(EventType.GENERATE_IMAGE_REQUEST, novelaigenerate);
-  eventSource31.on("st_chatu8_cancel_novelai_task", ({ taskId } = {}) => {
+  eventSource32.on(EventType.GENERATE_IMAGE_REQUEST, novelaigenerate);
+  eventSource32.on("st_chatu8_cancel_novelai_task", ({ taskId } = {}) => {
     if (taskId) {
       const controller = activeAbortControllers.get(taskId);
       if (controller) {
@@ -91373,7 +91466,7 @@ async function replaceWithnovelai() {
     initializeImageProcessing();
   } else {
     if (window.initializeNovelAIListener) {
-      eventSource31.removeListener(EventType.GENERATE_IMAGE_REQUEST, novelaigenerate);
+      eventSource32.removeListener(EventType.GENERATE_IMAGE_REQUEST, novelaigenerate);
       window.initializeNovelAIListener = false;
       addLog("NovelAI \u751F\u56FE\u4E8B\u4EF6\u76D1\u542C\u5668\u5DF2\u5173\u95ED\u3002");
     }
@@ -94941,7 +95034,7 @@ function openPromptTriggerEditor() {
           }
         }
       } else {
-        mainPrompt = deduplicateTags(cleanedPrompt);
+        mainPrompt = cleanedPrompt;
       }
       const { modifiedPrompt, insertions } = await prompt_replace(mainPrompt, otherPrompt);
       if (isDivideRoles) {
@@ -95173,32 +95266,34 @@ function handleCancelTask(taskId) {
     window.zidongdianji = false;
     console.log("[TaskManager] \u5DF2\u505C\u6B62\u81EA\u52A8\u70B9\u51FB\u4EFB\u52A1");
   } else if (task.type === TaskType.LLM) {
-    eventSource32.emit("st_chatu8_cancel_llm_task", { taskId });
+    eventSource33.emit("st_chatu8_cancel_llm_task", { taskId });
     console.log("[TaskManager] \u5DF2\u89E6\u53D1 LLM \u53D6\u6D88\u4E8B\u4EF6");
   } else if (task.type === TaskType.NOVELAI) {
-    eventSource32.emit("st_chatu8_cancel_novelai_task", { taskId });
+    eventSource33.emit("st_chatu8_cancel_novelai_task", { taskId });
     console.log("[TaskManager] \u5DF2\u89E6\u53D1 NovelAI \u53D6\u6D88\u4E8B\u4EF6");
   } else if (task.type === TaskType.BANANA) {
-    eventSource32.emit("st_chatu8_cancel_banana_task", { taskId });
+    eventSource33.emit("st_chatu8_cancel_banana_task", { taskId });
     console.log("[TaskManager] \u5DF2\u89E6\u53D1 Banana \u53D6\u6D88\u4E8B\u4EF6");
   } else if (task.type === TaskType.RUNNINGHUB || task.type === TaskType.RUNNINGHUB_IMG || task.type === TaskType.RUNNINGHUB_IMG2VID || task.type === TaskType.RUNNINGHUB_REF2VID) {
-    eventSource32.emit("st_chatu8_cancel_runninghub_task", { taskId });
-    eventSource32.emit("st_chatu8_cancel_task", { taskId });
+    eventSource33.emit("st_chatu8_cancel_runninghub_task", { taskId });
+    eventSource33.emit("st_chatu8_cancel_task", { taskId });
     console.log("[TaskManager] \u5DF2\u89E6\u53D1 RunningHub \u53D6\u6D88\u4E8B\u4EF6");
   } else if (task.type === TaskType.COMFYUI || task.type === TaskType.COMFYUI_IMG || task.type === TaskType.COMFYUI_IMG2VID || task.type === TaskType.COMFYUI_REF2VID) {
-    eventSource32.emit("st_chatu8_cancel_comfyui_task", { taskId });
-    eventSource32.emit("st_chatu8_cancel_task", { taskId });
+    eventSource33.emit("st_chatu8_cancel_comfyui_task", { taskId });
+    eventSource33.emit("st_chatu8_cancel_task", { taskId });
     console.log("[TaskManager] \u5DF2\u89E6\u53D1 ComfyUI \u53D6\u6D88\u4E8B\u4EF6");
   } else if (extension_settings71[extensionName]?.client === "jiuguan") {
-    eventSource32.emit("sd_stop_generation");
+    eventSource33.emit("sd_stop_generation");
     console.log("[TaskManager] \u5DF2\u901A\u77E5\u9152\u9986\u53D6\u6D88\u4EFB\u52A1");
   } else {
-    eventSource32.emit("st_chatu8_cancel_task", { taskId });
+    eventSource33.emit("st_chatu8_cancel_task", { taskId });
     console.log("[TaskManager] \u5DF2\u89E6\u53D1\u76F4\u8FDE\u53D6\u6D88\u4E8B\u4EF6");
   }
   if (taskQueue.getRunningCount() === 0) {
     try {
-      stopFabLoading(false);
+      if (task.type !== TaskType.LLM) {
+        stopFabLoading(false);
+      }
       refreshBubbleState();
     } catch (_e) {
     }
@@ -95211,14 +95306,14 @@ function handleCancelAll() {
   for (const task of runningTasks) {
     handleCancelTask(task.id);
   }
-  eventSource32.emit("st_chatu8_cancel_novelai_task", {});
-  eventSource32.emit("st_chatu8_cancel_banana_task", {});
-  eventSource32.emit("st_chatu8_cancel_runninghub_task", {});
-  eventSource32.emit("st_chatu8_cancel_comfyui_task", {});
-  eventSource32.emit("st_chatu8_cancel_llm_task", {});
-  eventSource32.emit("st_chatu8_cancel_task", {});
+  eventSource33.emit("st_chatu8_cancel_novelai_task", {});
+  eventSource33.emit("st_chatu8_cancel_banana_task", {});
+  eventSource33.emit("st_chatu8_cancel_runninghub_task", {});
+  eventSource33.emit("st_chatu8_cancel_comfyui_task", {});
+  eventSource33.emit("st_chatu8_cancel_llm_task", {});
+  eventSource33.emit("st_chatu8_cancel_task", {});
   if (extension_settings71[extensionName]?.client === "jiuguan") {
-    eventSource32.emit("sd_stop_generation");
+    eventSource33.emit("sd_stop_generation");
   }
   clearAllGenerating();
   clearInFlightRequests();
@@ -104324,8 +104419,8 @@ function initRunningHubUI(settingsModal) {
     $consumptionContainer.show().html(html);
   }
   renderRunningHubKeyConsumptionSummary();
-  if (eventSource33 && typeof eventSource33.on === "function") {
-    eventSource33.on("rh_consumption_updated", () => {
+  if (eventSource34 && typeof eventSource34.on === "function") {
+    eventSource34.on("rh_consumption_updated", () => {
       renderRunningHubKeyConsumptionSummary();
     });
   }
@@ -104741,8 +104836,8 @@ function initRunningHubUI(settingsModal) {
       }
     }
   };
-  eventSource33.on("st_chatu8_cancel_task", handleTaskMgrCancel);
-  eventSource33.on("st_chatu8_cancel_runninghub_task", handleTaskMgrCancel);
+  eventSource34.on("st_chatu8_cancel_task", handleTaskMgrCancel);
+  eventSource34.on("st_chatu8_cancel_runninghub_task", handleTaskMgrCancel);
   async function compressImageSource(source, maxDim = 768, quality = 0.8) {
     if (!source) return null;
     const calcFitDimensions = (origWidth, origHeight, maxLimit) => {
@@ -106188,8 +106283,8 @@ function initComfyUIVideoUI() {
       }
     }
   };
-  eventSource34.on("st_chatu8_cancel_task", handleTaskMgrCancel);
-  eventSource34.on("st_chatu8_cancel_comfyui_task", handleTaskMgrCancel);
+  eventSource35.on("st_chatu8_cancel_task", handleTaskMgrCancel);
+  eventSource35.on("st_chatu8_cancel_comfyui_task", handleTaskMgrCancel);
   async function compressImageSource(source, maxDim = 768, quality = 0.8) {
     if (!source) return null;
     const calcFitDimensions = (origWidth, origHeight, maxLimit) => {
@@ -110218,18 +110313,18 @@ function processTextThroughRegex(text) {
     }
     const requestId = `vag-body-${Date.now()}-${Math.random().toString(36).slice(2)}`;
     const timeoutId = setTimeout(() => {
-      eventSource35.removeListener(eventNames.REGEX_RESULT_MESSAGE, listener);
+      eventSource36.removeListener(eventNames.REGEX_RESULT_MESSAGE, listener);
       resolve(text);
     }, 3e3);
     const listener = (data) => {
       if (data.id === requestId) {
         clearTimeout(timeoutId);
-        eventSource35.removeListener(eventNames.REGEX_RESULT_MESSAGE, listener);
+        eventSource36.removeListener(eventNames.REGEX_RESULT_MESSAGE, listener);
         resolve(data.message);
       }
     };
-    eventSource35.on(eventNames.REGEX_RESULT_MESSAGE, listener);
-    eventSource35.emit(eventNames.REGEX_TEST_MESSAGE, { message: text, id: requestId });
+    eventSource36.on(eventNames.REGEX_RESULT_MESSAGE, listener);
+    eventSource36.emit(eventNames.REGEX_TEST_MESSAGE, { message: text, id: requestId });
   });
 }
 async function collectAndSetBodyText(targetElement = null) {
@@ -110576,7 +110671,7 @@ function cancelImageGeneration() {
   if (!isGeneratingImage) return;
   if (activeImageRequestId && activeImageListener) {
     try {
-      eventSource35.removeListener(EventType.GENERATE_IMAGE_RESPONSE, activeImageListener);
+      eventSource36.removeListener(EventType.GENERATE_IMAGE_RESPONSE, activeImageListener);
     } catch (e) {
       console.warn("[VideoAssetGen] \u79FB\u9664\u751F\u56FE\u76D1\u542C\u5668\u5931\u8D25:", e);
     }
@@ -110746,7 +110841,7 @@ async function executeImageGeneration() {
       return;
     }
     try {
-      eventSource35.removeListener(EventType.GENERATE_IMAGE_RESPONSE, handleImageResponse2);
+      eventSource36.removeListener(EventType.GENERATE_IMAGE_RESPONSE, handleImageResponse2);
     } catch (e) {
       console.warn("[VideoAssetGen] \u79FB\u9664\u76D1\u542C\u5668\u5F02\u5E38:", e);
     }
@@ -110767,7 +110862,7 @@ async function executeImageGeneration() {
     }
   };
   activeImageListener = handleImageResponse2;
-  eventSource35.on(EventType.GENERATE_IMAGE_RESPONSE, handleImageResponse2);
+  eventSource36.on(EventType.GENERATE_IMAGE_RESPONSE, handleImageResponse2);
   try {
     const payload = {
       id: requestId,
@@ -110778,10 +110873,10 @@ async function executeImageGeneration() {
       payload.retouchImage = currentImg2ImgRefImage;
       payload.retouchPrompt = promptToUse;
     }
-    eventSource35.emit(EventType.GENERATE_IMAGE_REQUEST, payload);
+    eventSource36.emit(EventType.GENERATE_IMAGE_REQUEST, payload);
   } catch (emitErr) {
     console.error("[VideoAssetGen] \u53D1\u9001\u751F\u56FE\u8BF7\u6C42\u5931\u8D25:", emitErr);
-    eventSource35.removeListener(EventType.GENERATE_IMAGE_RESPONSE, handleImageResponse2);
+    eventSource36.removeListener(EventType.GENERATE_IMAGE_RESPONSE, handleImageResponse2);
     isGeneratingImage = false;
     activeImageRequestId = null;
     activeImageListener = null;
@@ -114177,7 +114272,7 @@ ${final_text}`);
         \u662F\u81EA\u52A8\u8C03\u7528: isAutomatedCall,
         \u6D4B\u8BD5\u6A21\u5F0F: isTestMode
       });
-      eventSource39.emit(eventNames.REGEX_RESULT_MESSAGE, {
+      eventSource40.emit(eventNames.REGEX_RESULT_MESSAGE, {
         message: final_text,
         removedRanges: finalRemovedRanges,
         // Include the ranges
@@ -114483,7 +114578,7 @@ function initRegexSettings() {
   loadDemandProfiles();
   $("#ch-gesture-1-button").on("click", () => onRecordGestureClick("gesture1"));
   $("#ch-gesture-2-button").on("click", () => onRecordGestureClick("gesture2"));
-  eventSource39.on(eventNames.REGEX_TEST_MESSAGE, (data) => {
+  eventSource40.on(eventNames.REGEX_TEST_MESSAGE, (data) => {
     const { message, id, keepImageTag } = data;
     if (originalText && message) {
       clearLog();
@@ -118036,7 +118131,7 @@ async function findElement(messageId) {
   timer.end("\u672A\u627E\u5230\u5143\u7D20");
   return null;
 }
-eventSource45.on(event_types6.GENERATION_STARTED, (data) => {
+eventSource46.on(event_types6.GENERATION_STARTED, (data) => {
   console.log("[st-chatu8] GENERATION_STARTED data:", data);
   debugStartSession("\u81EA\u52A8LLM\u56FE\u7247\u751F\u6210");
   debugLog("autoLLMClick.GENERATION_STARTED", "LLM\u751F\u6210\u5F00\u59CB\u4E8B\u4EF6\u89E6\u53D1", {
@@ -118068,7 +118163,7 @@ eventSource45.on(event_types6.GENERATION_STARTED, (data) => {
     });
   }
 });
-eventSource45.on(event_types6.GENERATION_ENDED, async (data) => {
+eventSource46.on(event_types6.GENERATION_ENDED, async (data) => {
   const timer = debugTimer("autoLLMClick.GENERATION_ENDED", "\u5904\u7406LLM\u751F\u6210\u7ED3\u675F\u4E8B\u4EF6");
   console.log("[st-chatu8] GENERATION_ENDED data:", data);
   console.log("[st-chatu8] Start chat length:", generationStartChatLength, "Start swipes length:", generationStartSwipesLength);
@@ -118207,7 +118302,7 @@ eventSource45.on(event_types6.GENERATION_ENDED, async (data) => {
   }
   timer.end("\u5904\u7406\u5B8C\u6210");
 });
-eventSource45.on(event_types6.CHAT_CHANGED, () => {
+eventSource46.on(event_types6.CHAT_CHANGED, () => {
   processedAutoLLMMessageIds.clear();
 });
 function initAutoLLMClick() {
@@ -119049,6 +119144,8 @@ async function initUI({ check_update: check_update2 }) {
         refreshVideoAssetGenUI();
       } else if (tabId === "knowledgeBase") {
         refreshKnowledgeBaseSettings(targetTab);
+      } else if (tabId === "llm") {
+        eventSource47.emit("st_chatu8_llm_preview_sync");
       }
     }
     settings2.lastTab = tabId;
@@ -119905,7 +120002,7 @@ async function dispatchPregenTask(normPrompt) {
         clearTimeout(timeoutTimer);
         timeoutTimer = null;
       }
-      eventSource46.removeListener(EventType.GENERATE_IMAGE_RESPONSE, imageResponseHandler);
+      eventSource48.removeListener(EventType.GENERATE_IMAGE_RESPONSE, imageResponseHandler);
       stopGenerating(normPrompt);
     };
     activeTaskCleanups.add(cleanup);
@@ -119915,7 +120012,7 @@ async function dispatchPregenTask(normPrompt) {
       addLog(`[Pregen] \u4EFB\u52A1\u8D85\u65F6\u672A\u54CD\u5E94 (ID: ${requestId})\uFF0C\u5DF2\u81EA\u52A8\u89E3\u9664\u72B6\u6001`);
       onTaskFinish();
     }, 18e4);
-    eventSource46.on(EventType.GENERATE_IMAGE_RESPONSE, imageResponseHandler);
+    eventSource48.on(EventType.GENERATE_IMAGE_RESPONSE, imageResponseHandler);
     let finalWidth = null;
     let finalHeight = null;
     const sizeRegex = /,?\s*(\d{2,4})x(\d{2,4})(?=[;\s]|$)/i;
@@ -119930,7 +120027,7 @@ async function dispatchPregenTask(normPrompt) {
       width: finalWidth,
       height: finalHeight
     };
-    eventSource46.emit(EventType.GENERATE_IMAGE_REQUEST, requestData);
+    eventSource48.emit(EventType.GENERATE_IMAGE_REQUEST, requestData);
     addLog(`[Pregen] \u5DF2\u5E76\u53D1\u6D3E\u53D1\u751F\u56FE\u8BF7\u6C42 (ID: ${requestId}): ${normPrompt}`);
   } catch (err) {
     console.error(`[Pregen] \u6D3E\u53D1\u9884\u751F\u6210\u4EFB\u52A1\u5F02\u5E38: ${normPrompt}`, err);
@@ -120002,26 +120099,26 @@ function parsePrompts(text) {
   return matches.map((match) => normalizePromptTag(match[1])).filter(Boolean);
 }
 var genStartedEvent = event_types7.GENERATION_STARTED || "generation_started";
-eventSource47.on(genStartedEvent, () => {
+eventSource49.on(genStartedEvent, () => {
   if (String(extension_settings119[extensionName]?.enablePregen) !== "true") return;
   pregenManager.clear();
 });
 var genStoppedEvent = event_types7.GENERATION_STOPPED || "generation_stopped";
-eventSource47.on(genStoppedEvent, () => {
+eventSource49.on(genStoppedEvent, () => {
   if (String(extension_settings119[extensionName]?.enablePregen) !== "true") return;
   pregenManager.clear();
 });
 var genEndedEvent = event_types7.GENERATION_ENDED || "generation_ended";
-eventSource47.on(genEndedEvent, () => {
+eventSource49.on(genEndedEvent, () => {
   if (String(extension_settings119[extensionName]?.enablePregen) !== "true") return;
   pregenManager.clear();
 });
 if (event_types7.CHAT_CHANGED) {
-  eventSource47.on(event_types7.CHAT_CHANGED, () => {
+  eventSource49.on(event_types7.CHAT_CHANGED, () => {
     pregenManager.clear();
   });
 }
-eventSource47.on(event_types7.STREAM_TOKEN_RECEIVED, (text) => {
+eventSource49.on(event_types7.STREAM_TOKEN_RECEIVED, (text) => {
   if (String(extension_settings119[extensionName]?.enablePregen) !== "true" || !text) return;
   const prompts = parsePrompts(text);
   if (prompts.length > 0) {
