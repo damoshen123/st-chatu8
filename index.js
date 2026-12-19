@@ -23895,20 +23895,46 @@ function sleepWithAbort(ms, signal) {
 function generateRequestKey(prefix) {
   return `${prefix}_${Date.now()}_${++_reqSeq}`;
 }
-function acquireFabLoading() {
+function acquireFabLoading(token = null) {
+  if (token) {
+    if (activeFabLoadingTokens.has(token)) return token;
+    activeFabLoadingTokens.add(token);
+    fabLoadingRefCount = activeFabLoadingTokens.size;
+    if (fabLoadingRefCount === 1) {
+      startFabLoading();
+    }
+    return token;
+  }
   fabLoadingRefCount++;
   if (fabLoadingRefCount === 1) {
     startFabLoading();
   }
+  return null;
 }
-function releaseFabLoading() {
+function releaseFabLoading(token = null) {
+  if (token) {
+    if (!activeFabLoadingTokens.delete(token)) return;
+    fabLoadingRefCount = activeFabLoadingTokens.size;
+    if (fabLoadingRefCount === 0) {
+      stopFabLoading();
+    }
+    return;
+  }
   fabLoadingRefCount--;
   if (fabLoadingRefCount <= 0) {
     fabLoadingRefCount = 0;
     stopFabLoading();
   }
 }
-function cleanupFailedRequest(requestKey, taskId, responseEventName, id, errorMsg, { emit = true, completeTask: completeTask2 = true } = {}) {
+function resetFabLoading() {
+  const hadLoading = activeFabLoadingTokens.size > 0 || fabLoadingRefCount > 0;
+  activeFabLoadingTokens.clear();
+  fabLoadingRefCount = 0;
+  if (hadLoading) {
+    stopFabLoading(true);
+  }
+}
+function cleanupFailedRequest(requestKey, taskId, responseEventName, id, errorMsg, { emit = true, completeTask: completeTask2 = true, fabLoadingToken = null } = {}) {
   if (requestKey) {
     activeRequests.delete(requestKey);
   }
@@ -23918,7 +23944,7 @@ function cleanupFailedRequest(requestKey, taskId, responseEventName, id, errorMs
     }
     llmTaskControllers.delete(taskId);
   }
-  releaseFabLoading();
+  releaseFabLoading(fabLoadingToken);
   if (emit && responseEventName) {
     eventSource7.emit(responseEventName, { success: false, result: errorMsg, id });
   }
@@ -24690,10 +24716,12 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
   let taskId = null;
   let cachedSendImages = null;
   let cachedCleanedMessages = null;
+  const isAiAssistantRequest = String(id).startsWith("ai-assistant-") || String(id).length === 13;
+  const fabLoadingToken = {};
   while (attempt <= maxRetries) {
     if (attempt > 0 && taskId && !taskQueue.isTaskInQueue(taskId)) {
       llmTaskControllers.delete(taskId);
-      releaseFabLoading();
+      releaseFabLoading(fabLoadingToken);
       eventSource7.emit(responseEventName, {
         success: false,
         result: null,
@@ -24719,15 +24747,14 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
       });
       llmTaskControllers.set(taskId, controller);
       taskQueue.updateStatus(taskId, TaskStatus.RUNNING);
-      acquireFabLoading();
+      acquireFabLoading(fabLoadingToken);
     } else {
       if (taskId) {
         llmTaskControllers.set(taskId, controller);
       }
     }
     try {
-      const isAiAssistantRequest2 = String(id).startsWith("ai-assistant-") || String(id).length === 13;
-      if (!isAiAssistantRequest2 && attempt === 0) {
+      if (!isAiAssistantRequest && attempt === 0) {
         addLog(`===== LLM \u8BF7\u6C42\u5F00\u59CB (${typeName}) [${requestKey}] =====`);
         addLog(`\u8BF7\u6C42 ID: ${id}`);
         addLog(`\u53D1\u9001\u7684 Prompt:`);
@@ -24736,7 +24763,7 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
       if (attempt > 0) {
         const retryMsg = `\u7B2C ${attempt} \u6B21\u91CD\u8BD5\uFF08\u5171 ${maxRetries} \u6B21\uFF09...`;
         console.log(`[LLM Retry] ${typeName} ${retryMsg}`);
-        if (!isAiAssistantRequest2) {
+        if (!isAiAssistantRequest) {
           addLog(`\u23F3 ${retryMsg}`);
         }
         if (updateResultUI) {
@@ -24779,7 +24806,7 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
         if (updateResultUI) {
           updateResultUI(emptyErr);
         }
-        cleanupFailedRequest(requestKey, taskId, responseEventName, id, emptyErr);
+        cleanupFailedRequest(requestKey, taskId, responseEventName, id, emptyErr, { fabLoadingToken });
         return;
       }
       const isVertexChannel = config.channel_type === "vertex";
@@ -24788,14 +24815,14 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
         if (!config.vertex_credentials || !config.vertex_credentials.client_email) {
           const errorMsg = `${typeName}: Vertex \u6E20\u9053\u672A\u914D\u7F6E\u6709\u6548\u7684 GCP Service Account JSON \u51ED\u636E\u3002`;
           toastr.error(errorMsg);
-          cleanupFailedRequest(requestKey, taskId, responseEventName, id, errorMsg);
+          cleanupFailedRequest(requestKey, taskId, responseEventName, id, errorMsg, { fabLoadingToken });
           return;
         }
       } else {
         if (!api_url || !api_key || !model) {
           const errorMsg = `${typeName}: API URL, API Key, \u6216 Model \u672A\u914D\u7F6E\u3002`;
           toastr.error(errorMsg);
-          cleanupFailedRequest(requestKey, taskId, responseEventName, id, errorMsg);
+          cleanupFailedRequest(requestKey, taskId, responseEventName, id, errorMsg, { fabLoadingToken });
           return;
         }
       }
@@ -24946,7 +24973,7 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
           updateResultUI(reply);
         }
       }
-      if (!isAiAssistantRequest2) {
+      if (!isAiAssistantRequest) {
         addLog(`
 ----- LLM \u56DE\u590D -----`);
         addLog(reply);
@@ -24959,7 +24986,7 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
       llmTaskControllers.delete(taskId);
       eventSource7.emit(responseEventName, { success: true, result: reply, id, testMode: false });
       activeRequests.delete(requestKey);
-      releaseFabLoading();
+      releaseFabLoading(fabLoadingToken);
       return;
     } catch (error) {
       activeRequests.delete(requestKey);
@@ -24973,14 +25000,14 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
           if (updateResultUI) {
             updateResultUI(`${typeName}: \u8BF7\u6C42\u8D85\u65F6\uFF0C\u5DF2\u81EA\u52A8\u4E2D\u6B62\u540E\u53F0\u8BF7\u6C42\u3002`);
           }
-          releaseFabLoading();
+          releaseFabLoading(fabLoadingToken);
           return;
         }
         if (taskId) {
           taskQueue.updateStatus(taskId, TaskStatus.CANCELLED);
           llmTaskControllers.delete(taskId);
         }
-        releaseFabLoading();
+        releaseFabLoading(fabLoadingToken);
         eventSource7.emit(responseEventName, {
           success: false,
           result: null,
@@ -25008,7 +25035,7 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
         taskQueue.completeTask(taskId, false);
         llmTaskControllers.delete(taskId);
       }
-      releaseFabLoading();
+      releaseFabLoading(fabLoadingToken);
       eventSource7.emit(responseEventName, { success: false, result: errorMessage, id });
       return;
     }
@@ -25016,7 +25043,7 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
   if (taskId) {
     taskQueue.completeTask(taskId, false);
     llmTaskControllers.delete(taskId);
-    releaseFabLoading();
+    releaseFabLoading(fabLoadingToken);
   }
 }
 async function executeDefaultLLMRequest(data, profileData, updateResultUI = null, channel = "default") {
@@ -25036,10 +25063,12 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
   let taskId = null;
   let cachedSendImages = null;
   let cachedCleanedMessages = null;
+  const isAiAssistantRequest = String(id).startsWith("ai-assistant-") || String(id).length === 13;
+  const fabLoadingToken = {};
   while (attempt <= maxRetries) {
     if (attempt > 0 && taskId && !taskQueue.isTaskInQueue(taskId)) {
       llmTaskControllers.delete(taskId);
-      releaseFabLoading();
+      releaseFabLoading(fabLoadingToken);
       eventSource7.emit(eventNames.LLM_EXECUTE_RESPONSE, {
         success: false,
         result: null,
@@ -25065,15 +25094,14 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
       });
       llmTaskControllers.set(taskId, controller);
       taskQueue.updateStatus(taskId, TaskStatus.RUNNING);
-      acquireFabLoading();
+      acquireFabLoading(fabLoadingToken);
     } else {
       if (taskId) {
         llmTaskControllers.set(taskId, controller);
       }
     }
     try {
-      const isAiAssistantRequest2 = String(id).startsWith("ai-assistant-") || String(id).length === 13;
-      if (!isAiAssistantRequest2 && attempt === 0) {
+      if (!isAiAssistantRequest && attempt === 0) {
         addLog(`===== LLM \u9ED8\u8BA4\u8BF7\u6C42\u5F00\u59CB [${requestKey}] =====`);
         addLog(`\u8BF7\u6C42 ID: ${id}`);
         addLog(`\u53D1\u9001\u7684 Prompt:`);
@@ -25082,7 +25110,7 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
       if (attempt > 0) {
         const retryMsg = `\u7B2C ${attempt} \u6B21\u91CD\u8BD5\uFF08\u5171 ${maxRetries} \u6B21\uFF09...`;
         console.log(`[LLM Retry] \u5916\u90E8\u8BF7\u6C42 ${retryMsg}`);
-        if (!isAiAssistantRequest2) {
+        if (!isAiAssistantRequest) {
           addLog(`\u23F3 ${retryMsg}`);
         }
         if (updateResultUI) {
@@ -25127,7 +25155,7 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
         if (updateResultUI) {
           updateResultUI(emptyErr);
         }
-        cleanupFailedRequest(requestKey, taskId, eventNames.LLM_EXECUTE_RESPONSE, id, emptyErr);
+        cleanupFailedRequest(requestKey, taskId, eventNames.LLM_EXECUTE_RESPONSE, id, emptyErr, { fabLoadingToken });
         return { aborted: true, reason: emptyErr };
       }
       const isVertexChannel = profileData.channel_type === "vertex";
@@ -25136,14 +25164,14 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
         if (!profileData.vertex_credentials || !profileData.vertex_credentials.client_email) {
           const errorMsg = "Vertex \u6E20\u9053\u672A\u914D\u7F6E\u6709\u6548\u7684 GCP Service Account JSON \u51ED\u636E\u3002";
           toastr.error(errorMsg);
-          cleanupFailedRequest(requestKey, taskId, eventNames.LLM_EXECUTE_RESPONSE, id, errorMsg);
+          cleanupFailedRequest(requestKey, taskId, eventNames.LLM_EXECUTE_RESPONSE, id, errorMsg, { fabLoadingToken });
           return;
         }
       } else {
         if (!api_url || !api_key || !model) {
           const errorMsg = "API URL, API Key, \u6216 Model \u672A\u914D\u7F6E\u3002";
           toastr.error(errorMsg);
-          cleanupFailedRequest(requestKey, taskId, eventNames.LLM_EXECUTE_RESPONSE, id, errorMsg);
+          cleanupFailedRequest(requestKey, taskId, eventNames.LLM_EXECUTE_RESPONSE, id, errorMsg, { fabLoadingToken });
           return;
         }
       }
@@ -25288,7 +25316,7 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
           console.warn("[DEBUG-SVC] \u26A0 updateResultUI \u4E3A null\uFF0C\u65E0\u6CD5\u66F4\u65B0\u5B9E\u9645\u56DE\u590D\u5230 UI");
         }
       }
-      if (!isAiAssistantRequest2) {
+      if (!isAiAssistantRequest) {
         addLog(`
 ----- LLM \u56DE\u590D -----`);
         addLog(reply);
@@ -25303,7 +25331,7 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
       eventSource7.emit(eventNames.LLM_EXECUTE_RESPONSE, { success: true, result: reply, id });
       console.log("[DEBUG-SVC] \u25C0 executeDefaultLLMRequest() \u6B63\u5E38\u5B8C\u6210");
       activeRequests.delete(requestKey);
-      releaseFabLoading();
+      releaseFabLoading(fabLoadingToken);
       return;
     } catch (error) {
       activeRequests.delete(requestKey);
@@ -25318,7 +25346,7 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
           if (updateResultUI) {
             updateResultUI("\u5916\u90E8\u8BF7\u6C42\u8D85\u65F6\uFF0C\u5DF2\u81EA\u52A8\u4E2D\u6B62\u540E\u53F0\u8BF7\u6C42\u3002");
           }
-          releaseFabLoading();
+          releaseFabLoading(fabLoadingToken);
           return;
         }
         console.log("LLM execute request aborted.");
@@ -25326,7 +25354,7 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
           taskQueue.updateStatus(taskId, TaskStatus.CANCELLED);
           llmTaskControllers.delete(taskId);
         }
-        releaseFabLoading();
+        releaseFabLoading(fabLoadingToken);
         eventSource7.emit(eventNames.LLM_EXECUTE_RESPONSE, {
           success: false,
           result: null,
@@ -25354,7 +25382,7 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
         taskQueue.completeTask(taskId, false);
         llmTaskControllers.delete(taskId);
       }
-      releaseFabLoading();
+      releaseFabLoading(fabLoadingToken);
       eventSource7.emit(eventNames.LLM_EXECUTE_RESPONSE, { success: false, result: errorMessage, id });
       return;
     }
@@ -25362,7 +25390,7 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
   if (taskId) {
     taskQueue.completeTask(taskId, false);
     llmTaskControllers.delete(taskId);
-    releaseFabLoading();
+    releaseFabLoading(fabLoadingToken);
   }
 }
 function createGetPromptHandler(requestType, responseEventName) {
@@ -25381,7 +25409,7 @@ function createExecuteHandler(requestType, responseEventName, getUpdateResultUI 
     await executeTypedLLMRequest(data, requestType, responseEventName, updateResultUI);
   };
 }
-var activeRequests, llmTaskControllers, controllerAbortReasons, fabLoadingRefCount, _reqSeq, REQUEST_TYPE_NAMES, AI_REPLACEMENT_REQUEST_TYPES;
+var activeRequests, llmTaskControllers, controllerAbortReasons, activeFabLoadingTokens, fabLoadingRefCount, _reqSeq, REQUEST_TYPE_NAMES, AI_REPLACEMENT_REQUEST_TYPES;
 var init_llmService = __esm({
   "utils/settings/llmService.js"() {
     init_config();
@@ -25397,6 +25425,7 @@ var init_llmService = __esm({
     activeRequests = /* @__PURE__ */ new Map();
     llmTaskControllers = /* @__PURE__ */ new Map();
     controllerAbortReasons = /* @__PURE__ */ new WeakMap();
+    activeFabLoadingTokens = /* @__PURE__ */ new Set();
     fabLoadingRefCount = 0;
     _reqSeq = 0;
     eventSource7.on("st_chatu8_cancel_llm_task", ({ taskId } = {}) => {
@@ -25425,6 +25454,7 @@ var init_llmService = __esm({
         }
       }
       activeRequests.clear();
+      resetFabLoading();
       if (cancelledCount > 0) {
         console.log(`[LLM] \u5DF2\u5168\u91CF\u53D6\u6D88\u6240\u6709\u6D3B\u52A8 LLM \u8BF7\u6C42 (${cancelledCount} \u9879)`);
       }
@@ -95212,6 +95242,66 @@ var typeTexts = {
   [TaskType.BANANA]: "Banana \u751F\u56FE",
   [TaskType.SD]: "SD \u751F\u56FE"
 };
+var taskDurationTimer = null;
+function getTaskMetaText(task) {
+  const statusText = statusTexts[task.status] || task.status;
+  const typeText = typeTexts[task.type] || task.type;
+  let durationText = "";
+  if (task.completedAt && (task.startedAt || task.createdAt)) {
+    const start = task.startedAt || task.createdAt;
+    const duration = ((task.completedAt - start) / 1e3).toFixed(1);
+    durationText = ` \xB7 \u8017\u65F6 ${duration}s`;
+  } else if (task.status === TaskStatus.RUNNING && (task.startedAt || task.createdAt)) {
+    const start = task.startedAt || task.createdAt;
+    const duration = ((Date.now() - start) / 1e3).toFixed(0);
+    durationText = ` \xB7 \u8FD0\u884C\u4E2D ${duration}s`;
+  }
+  return `${typeText} \xB7 ${statusText}${durationText}`;
+}
+function stopTaskDurationTimer() {
+  if (taskDurationTimer !== null) {
+    clearInterval(taskDurationTimer);
+    taskDurationTimer = null;
+  }
+}
+function updateRunningTaskDurations() {
+  if (document.hidden) return;
+  const container = document.getElementById("ch-task-list");
+  if (!container || container.getClientRects().length === 0) return;
+  let hasRunning = false;
+  for (const task of taskQueue.tasks.values()) {
+    if (task.status === TaskStatus.RUNNING) {
+      hasRunning = true;
+      break;
+    }
+  }
+  if (!hasRunning) {
+    stopTaskDurationTimer();
+    return;
+  }
+  container.querySelectorAll(".st-chatu8-task-item").forEach((itemEl) => {
+    const taskId = itemEl.getAttribute("data-task-id");
+    if (!taskId) return;
+    const task = taskQueue.tasks.get(taskId);
+    if (!task || task.status !== TaskStatus.RUNNING) return;
+    const metaEl = itemEl.querySelector(".task-meta");
+    if (!metaEl) return;
+    const nextText = getTaskMetaText(task);
+    if (metaEl.textContent !== nextText) {
+      metaEl.textContent = nextText;
+    }
+  });
+}
+function syncTaskDurationTimer(tasks) {
+  const hasRunning = Array.isArray(tasks) && tasks.some((t) => t.status === TaskStatus.RUNNING);
+  if (hasRunning) {
+    if (taskDurationTimer === null) {
+      taskDurationTimer = setInterval(updateRunningTaskDurations, 1e3);
+    }
+  } else {
+    stopTaskDurationTimer();
+  }
+}
 function renderTaskList(tasks) {
   const container = document.getElementById("ch-task-list");
   if (!container) return;
@@ -95221,25 +95311,14 @@ function renderTaskList(tasks) {
   }
   const html = tasks.map((task) => {
     const icon = statusIcons[task.status] || "\u2753";
-    const statusText = statusTexts[task.status] || task.status;
-    const typeText = typeTexts[task.type] || task.type;
     const canCancel = task.status === TaskStatus.QUEUED || task.status === TaskStatus.RUNNING;
-    let durationText = "";
-    if (task.completedAt && (task.startedAt || task.createdAt)) {
-      const start = task.startedAt || task.createdAt;
-      const duration = ((task.completedAt - start) / 1e3).toFixed(1);
-      durationText = ` \xB7 \u8017\u65F6 ${duration}s`;
-    } else if (task.status === TaskStatus.RUNNING && (task.startedAt || task.createdAt)) {
-      const start = task.startedAt || task.createdAt;
-      const duration = ((Date.now() - start) / 1e3).toFixed(0);
-      durationText = ` \xB7 \u8FD0\u884C\u4E2D ${duration}s`;
-    }
+    const metaText = getTaskMetaText(task);
     return `
             <div class="st-chatu8-task-item" data-task-id="${task.id}">
                 <span class="task-icon">${icon}</span>
                 <span class="task-info">
                     <span class="task-name" title="${task.prompt || task.name}">${task.name}</span>
-                    <span class="task-meta">${typeText} \xB7 ${statusText}${durationText}</span>
+                    <span class="task-meta">${metaText}</span>
                 </span>
                 ${canCancel ? `<button class="task-cancel-btn" data-task-id="${task.id}" title="\u53D6\u6D88\u4EFB\u52A1">\u274C</button>` : ""}
             </div>
@@ -95360,6 +95439,7 @@ function initTaskManager(settingsModal) {
   taskQueue.subscribe((tasks) => {
     renderTaskList(tasks);
     updateStats(tasks);
+    syncTaskDurationTimer(tasks);
   });
   settingsModal.find("#ch-cancel-all-tasks").on("click", handleCancelAll);
   settingsModal.find("#ch-clear-completed").on("click", handleClearCompleted);
@@ -95369,6 +95449,7 @@ function updateTaskManagerView() {
   const tasks = taskQueue.getAllTasks();
   renderTaskList(tasks);
   updateStats(tasks);
+  syncTaskDurationTimer(tasks);
 }
 
 // utils/settings/log.js
