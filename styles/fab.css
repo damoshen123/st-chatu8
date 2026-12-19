@@ -116,7 +116,7 @@
 
 /* Loading state for FAB during LLM requests (仅在非视频模式下隐藏内容并显示转圈) */
 #st-chatu8-fab.st-chatu8-fab-loading:not(.st-chatu8-fab-video-mode) i {
-    display: none;
+    display: none !important;
 }
 
 #st-chatu8-fab.st-chatu8-fab-loading:not(.st-chatu8-fab-video-mode) .st-chatu8-fab-custom-icon {
