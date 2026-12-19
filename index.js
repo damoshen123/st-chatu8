@@ -256,6 +256,7 @@ import { extension_settings as extension_settings114 } from "../../../extensions
 import { saveSettingsDebounced as saveSettingsDebounced73 } from "../../../../script.js";
 import { extension_settings as extension_settings115 } from "../../../extensions.js";
 import { eventSource as eventSource46, event_types as event_types6 } from "../../../../script.js";
+import * as stScript46 from "../../../../script.js";
 import { extension_settings as extension_settings116 } from "../../../extensions.js";
 import { getContext as getContext23 } from "../../../st-context.js";
 import { extension_settings as extension_settings119 } from "../../../extensions.js";
@@ -2771,6 +2772,10 @@ var init_config = __esm({
       enablePregen: "false",
       autoLLMImageGen: "false",
       // 自动LLM请求生图
+      autoLLMMinLength: 500,
+      // 自动LLM生图最小正文字数（剔除思考标签后）
+      autoLLMAllowFirstMessage: "false",
+      // 是否允许开场白触发自动LLM生图
       imageAlignment: "center",
       // 图片对齐方式：left（靠左）、center（居中）、right（靠右）
       imageSizeScale: "100",
@@ -19131,7 +19136,71 @@ function parseImagesFromPrompt(text) {
   }
   return images;
 }
-async function insertImagesIntoElement(rootElement, images) {
+function getMessageGenFinishedKey(msg) {
+  const val = msg?.gen_finished;
+  if (val instanceof Date) return String(val.getTime());
+  return val ? String(val) : "";
+}
+function validateAutoWriteBackTarget(mesId, currentContext, options = {}) {
+  if (!options || options.isAuto !== true) {
+    return { ok: true };
+  }
+  if (options.expectedChatId !== void 0 && currentContext?.chatId !== options.expectedChatId) {
+    return {
+      ok: false,
+      reason: "chat_changed",
+      expectedChatId: options.expectedChatId,
+      currentChatId: currentContext?.chatId
+    };
+  }
+  const hasExpectedId = Number.isInteger(options.expectedMessageId);
+  const targetId = hasExpectedId ? options.expectedMessageId : mesId;
+  if (!Number.isInteger(targetId) || targetId < 0) {
+    return { ok: false, reason: "invalid_message_id", targetId };
+  }
+  if (hasExpectedId && Number.isInteger(mesId) && mesId !== options.expectedMessageId) {
+    return {
+      ok: false,
+      reason: "message_id_mismatch",
+      mesId,
+      expectedMessageId: options.expectedMessageId
+    };
+  }
+  const targetMsg = currentContext?.chat?.[targetId];
+  if (!targetMsg) {
+    return { ok: false, reason: "message_missing", targetId };
+  }
+  if (targetMsg.is_user === true || targetMsg.is_system === true) {
+    return {
+      ok: false,
+      reason: "non_assistant_message",
+      targetId,
+      is_user: !!targetMsg.is_user,
+      is_system: !!targetMsg.is_system
+    };
+  }
+  if (options.expectedSwipeId !== void 0 && (targetMsg.swipe_id ?? 0) !== options.expectedSwipeId) {
+    return {
+      ok: false,
+      reason: "swipe_changed",
+      targetId,
+      expectedSwipeId: options.expectedSwipeId,
+      currentSwipeId: targetMsg.swipe_id ?? 0
+    };
+  }
+  if (options.expectedGenFinished) {
+    const currentGenFinished = getMessageGenFinishedKey(targetMsg);
+    if (currentGenFinished && currentGenFinished !== options.expectedGenFinished) {
+      return {
+        ok: false,
+        reason: "message_replaced",
+        targetId
+      };
+    }
+  }
+  return { ok: true, targetId };
+}
+async function insertImagesIntoElement(rootElement, images, options = {}) {
   const timer = debugTimer("imageInserter.insertImagesIntoElement", "\u5C06\u56FE\u7247\u6807\u7B7E\u63D2\u5165\u5230 DOM");
   if (!rootElement || !images || images.length === 0) {
     debugBranch("insertImagesIntoElement", "\u8F93\u5165\u65E0\u6548 - \u8DF3\u8FC7", true, {
@@ -19186,9 +19255,9 @@ async function insertImagesIntoElement(rootElement, images) {
           mesId,
           mes\u957F\u5EA6: chat[mesId].mes.length
         });
-        await saveImageGroup(images, "", rootElement);
-        timer.end("insertOriginalText \u5FEB\u901F\u8DEF\u5F84\u5B8C\u6210");
-        return;
+        const saved = await saveImageGroup(images, "", rootElement, options);
+        timer.end(saved === false ? "insertOriginalText \u81EA\u52A8\u56DE\u586B\u5DF2\u4E2D\u6B62" : "insertOriginalText \u5FEB\u901F\u8DEF\u5F84\u5B8C\u6210");
+        return saved;
       } else {
         console.log("[insertImagesIntoElement] insertOriginalText \u6761\u4EF6\u4E0D\u6EE1\u8DB3\uFF0C\u9000\u56DE DOM \u903B\u8F91");
       }
@@ -19388,8 +19457,9 @@ async function insertImagesIntoElement(rootElement, images) {
       \u5339\u914D\u6570\u91CF: matches.length
     });
     console.log("[insertImagesIntoElement] Non-insertOriginalText mode - saving data only, skipping DOM insertion");
-    await saveImageGroup(positionedImages, logicalText, rootElement);
-    timer.end(`\u4FDD\u5B58 ${positionedImages.length} \u4E2A\u56FE\u7247\u6570\u636E\uFF08\u8DF3\u8FC7 DOM \u63D2\u5165\uFF09`);
+    const saved = await saveImageGroup(positionedImages, logicalText, rootElement, options);
+    timer.end(saved === false ? "\u81EA\u52A8\u56DE\u586B\u5DF2\u4E2D\u6B62" : `\u4FDD\u5B58 ${positionedImages.length} \u4E2A\u56FE\u7247\u6570\u636E\uFF08\u8DF3\u8FC7 DOM \u63D2\u5165\uFF09`);
+    if (saved === false) return false;
     console.log("[insertImagesIntoElement] Saved image group with", positionedImages.length, "images (DOM insertion skipped)");
     return;
   }
@@ -19473,8 +19543,9 @@ async function insertImagesIntoElement(rootElement, images) {
     \u8DF3\u8FC7: skippedCount,
     \u603B\u8BA1: matches.length
   });
-  await saveImageGroup(positionedImages, logicalText, rootElement);
-  timer.end(`\u63D2\u5165 ${insertedCount} \u4E2A\u6807\u7B7E`);
+  const saved = await saveImageGroup(positionedImages, logicalText, rootElement, options);
+  timer.end(saved === false ? "\u81EA\u52A8\u56DE\u586B\u5DF2\u4E2D\u6B62" : `\u63D2\u5165 ${insertedCount} \u4E2A\u6807\u7B7E`);
+  if (saved === false) return false;
   console.log("[insertImagesIntoElement] Saved image group with", positionedImages.length, "images");
 }
 function generateElKey2(text) {
@@ -19561,7 +19632,7 @@ async function renderMessage(messageId) {
     messageId
   );
 }
-async function saveImageGroup(images, logicalText, el) {
+async function saveImageGroup(images, logicalText, el, options = {}) {
   const timer = debugTimer("imageInserter.saveImageGroup", "\u4FDD\u5B58\u56FE\u7247\u7EC4\u4F4D\u7F6E\u4FE1\u606F");
   if (!images || images.length === 0) {
     debugBranch("saveImageGroup", "\u65E0\u56FE\u7247 - \u8DF3\u8FC7\u4FDD\u5B58", true);
@@ -19768,8 +19839,15 @@ async function saveImageGroup(images, logicalText, el) {
               return htmlComments[index] || match;
             });
           }
-          chat[mesId].mes = mes;
           const context = getContext();
+          const autoCheck = validateAutoWriteBackTarget(mesId, context, options);
+          if (!autoCheck.ok) {
+            console.warn("[imageInserter] Auto LLM write-back aborted (insertOriginalText):", autoCheck.reason, autoCheck);
+            debugBranch("saveImageGroup", "\u81EA\u52A8LLM\u56DE\u586B\u6821\u9A8C\u5931\u8D25 - \u8DF3\u8FC7\u5199\u5165", true, autoCheck);
+            timer.end("\u81EA\u52A8LLM\u56DE\u586B\u6821\u9A8C\u5931\u8D25");
+            return false;
+          }
+          chat[mesId].mes = mes;
           if (context.chat[mesId]?.extra?.images) {
             const swipeKey = context.chat[mesId].swipe_id ?? 0;
             if (context.chat[mesId].extra.images[swipeKey]) {
@@ -19815,6 +19893,11 @@ async function saveImageGroup(images, logicalText, el) {
     const grandParent = el.parentElement?.parentElement;
     const idStr = grandParent?.getAttribute("mesid");
     if (!idStr) {
+      if (options?.isAuto === true) {
+        console.warn("[imageInserter] Auto LLM write-back aborted: mesid not found");
+        timer.end("\u81EA\u52A8LLM\u56DE\u586B\u6821\u9A8C\u5931\u8D25 (mesid\u672A\u627E\u5230)");
+        return false;
+      }
       debugBranch("saveImageGroup", "mesid \u672A\u627E\u5230 - \u9000\u56DE metadata", true);
       console.warn("[imageInserter] mes_text element but mesid not found, falling back to chatMetadata");
       await saveToMetadata(images, logicalText);
@@ -19823,6 +19906,13 @@ async function saveImageGroup(images, logicalText, el) {
     }
     const id = parseInt(idStr, 10);
     const context = getContext();
+    const autoCheck = validateAutoWriteBackTarget(id, context, options);
+    if (!autoCheck.ok) {
+      console.warn("[imageInserter] Auto LLM write-back aborted (extra.images):", autoCheck.reason, autoCheck);
+      debugBranch("saveImageGroup", "\u81EA\u52A8LLM\u56DE\u586B\u6821\u9A8C\u5931\u8D25 - \u8DF3\u8FC7\u5199\u5165", true, autoCheck);
+      timer.end("\u81EA\u52A8LLM\u56DE\u586B\u6821\u9A8C\u5931\u8D25");
+      return false;
+    }
     if (!context.chat || !context.chat[id]) {
       debugBranch("saveImageGroup", "chat \u6D88\u606F\u4E0D\u5B58\u5728 - \u9000\u56DE metadata", true, {
         id
@@ -19868,6 +19958,11 @@ async function saveImageGroup(images, logicalText, el) {
       await renderMessage(id);
     }
   } else {
+    if (options?.isAuto === true) {
+      console.warn("[imageInserter] Auto LLM write-back aborted: target is not .mes_text");
+      timer.end("\u81EA\u52A8LLM\u56DE\u586B\u6821\u9A8C\u5931\u8D25 (\u975E mes_text)");
+      return false;
+    }
     debugBranch("saveImageGroup", "\u4FDD\u5B58\u5230 chatMetadata (\u975E mes_text)", true);
     await saveToMetadata(images, logicalText);
     timer.end("\u4FDD\u5B58\u5230 metadata");
@@ -42777,6 +42872,7 @@ async function processImageLikeRequest(el, gestureId, requestType, title, llmFun
   }
   toastr.info(`\u6B63\u5728\u5904\u7406${title}\u8BF7\u6C42...`);
   let context = getContext13();
+  const initialChatId = context?.chatId;
   const historyDepth = (extension_settings42[extensionName]?.llm_history_depth ?? 2) + 1;
   const keepImageTagInHistory = extension_settings42[extensionName]?.historyKeepImageTag === true;
   debugLog(requestType, "\u83B7\u53D6\u4E0A\u4E0B\u6587", {
@@ -43072,10 +43168,52 @@ async function processImageLikeRequest(el, gestureId, requestType, title, llmFun
     });
   }
   if (images.length > 0 && el) {
+    let autoWriteOptions = {};
+    if (isAutoTrigger) {
+      const currentContext = getContext13();
+      const mesBlock = el?.closest?.(".mes") || el?.parentElement?.closest?.(".mes");
+      const domMesId = mesBlock ? parseInt(mesBlock.getAttribute("mesid"), 10) : NaN;
+      const expectedMessageId = Number.isInteger(options?.expectedMessageId) ? options.expectedMessageId : domMesId;
+      autoWriteOptions = {
+        isAuto: true,
+        expectedChatId: initialChatId,
+        expectedMessageId,
+        expectedSwipeId: options?.expectedSwipeId,
+        expectedGenFinished: options?.expectedGenFinished
+      };
+      const writeCheck = validateAutoWriteBackTarget(Number.isNaN(domMesId) ? expectedMessageId : domMesId, currentContext, autoWriteOptions);
+      if (!writeCheck.ok) {
+        console.warn("[promptReq] \u81EA\u52A8LLM\u56DE\u586B\u6821\u9A8C\u672A\u901A\u8FC7\uFF0C\u8DF3\u8FC7\u5199\u5165:", writeCheck.reason, writeCheck);
+        debugBranch(requestType, "\u81EA\u52A8LLM\u56DE\u586B\u4E8C\u6B21\u6821\u9A8C\u5931\u8D25 - \u8DF3\u8FC7\u5199\u5165", true, writeCheck);
+        mainTimer.end("\u81EA\u52A8LLM\u56DE\u586B\u6821\u9A8C\u5931\u8D25");
+        return;
+      }
+      let targetMesEl = el?.isConnected ? el.closest?.(".mes") || el.parentElement?.closest?.(".mes") : null;
+      if (!targetMesEl && Number.isInteger(expectedMessageId)) {
+        const reboundMesEl = document.querySelector(`div.mes[mesid="${expectedMessageId}"]`);
+        const reboundMesText = reboundMesEl && reboundMesEl.getAttribute("is_user") !== "true" && reboundMesEl.getAttribute("is_system") !== "true" ? reboundMesEl.querySelector(".mes_text") : null;
+        if (!reboundMesText) {
+          console.warn("[promptReq] \u81EA\u52A8LLM\u56DE\u586B\u65F6\u672A\u627E\u5230\u6709\u6548\u7684\u975E\u7528\u6237\u6D88\u606F DOM:", expectedMessageId);
+          mainTimer.end("\u81EA\u52A8LLM\u56DE\u586B\u76EE\u6807DOM\u5931\u6548");
+          return;
+        }
+        el = reboundMesText;
+        targetMesEl = reboundMesEl;
+      }
+      if (targetMesEl && (targetMesEl.getAttribute("is_user") === "true" || targetMesEl.getAttribute("is_system") === "true")) {
+        console.warn("[promptReq] \u81EA\u52A8LLM\u56DE\u586B\u76EE\u6807 DOM \u4E3A\u975E AI \u697C\u5C42\uFF0C\u8DF3\u8FC7\u5199\u5165:", expectedMessageId);
+        mainTimer.end("\u81EA\u52A8LLM\u56DE\u586B\u76EE\u6807DOM\u89D2\u8272\u4E0D\u5339\u914D");
+        return;
+      }
+    }
     debugLog(requestType, "\u63D2\u5165\u56FE\u7247\u6807\u7B7E\u5230 DOM");
     const insertTimer = debugTimer("insertImagesIntoElement", "\u63D2\u5165\u56FE\u7247\u6807\u7B7E");
-    await insertImagesIntoElement(el, images);
+    const insertResult = await insertImagesIntoElement(el, images, autoWriteOptions);
     insertTimer.end("\u63D2\u5165\u5B8C\u6210");
+    if (insertResult === false) {
+      mainTimer.end("\u81EA\u52A8LLM\u56DE\u586B\u5DF2\u4E2D\u6B62");
+      return;
+    }
     const autoClickEnabled = String(extension_settings42[extensionName]?.zidongdianji) === "true";
     if (autoClickEnabled) {
       const { taskQueue: taskQueue2, TaskType: TaskType2, TaskStatus: TaskStatus2 } = await Promise.resolve().then(() => (init_taskQueue(), taskQueue_exports));
@@ -117456,6 +117594,8 @@ var SettingsHelpText = {
 
 > \u26A0\uFE0F \u9700\u8981\u5148\u5728 **LLM** \u9875\u9762\u6B63\u786E\u586B\u5199 api_url\u3001api_key\u3001model\u3002`
   },
+  autoLLMMinLength: "\u81EA\u52A8 LLM \u751F\u56FE\u7684\u6700\u5C0F\u6B63\u6587\u5B57\u6570\uFF08\u5254\u9664 `<think>` \u7B49\u601D\u8003\u6807\u7B7E\u540E\u8BA1\u7B97\uFF0C\u9ED8\u8BA4 `500`\uFF1B\u8BBE\u4E3A `0` \u8868\u793A\u53EA\u8981\u6B63\u6587\u975E\u7A7A\u5373\u89E6\u53D1\uFF09",
+  autoLLMAllowFirstMessage: "\u5F00\u542F\u540E\uFF0C\u89D2\u8272\u5361\u5F00\u573A\u767D\uFF08`first_message`\uFF09\u6E32\u67D3\u65F6\u4E5F\u4F1A\u89E6\u53D1\u81EA\u52A8 LLM \u751F\u56FE\uFF08\u9ED8\u8BA4\u5173\u95ED\uFF09",
   imageGenInterval: {
     short: "\u8FDE\u7EED\u751F\u56FE\u4E4B\u95F4\u7684\u6700\u5C0F\u95F4\u9694\uFF08\u6BEB\u79D2\uFF09\uFF0C\u9632\u6B62\u8BF7\u6C42\u8FC7\u4E8E\u9891\u7E41",
     long: `### \u751F\u56FE\u95F4\u9694\u65F6\u95F4\uFF08\u6BEB\u79D2\uFF09
@@ -118078,9 +118218,10 @@ init_debugLogger();
 
 
 
-var processedAutoLLMMessageIds = /* @__PURE__ */ new Set();
-var generationStartChatLength = 0;
-var generationStartSwipesLength = 0;
+var DEFAULT_AUTO_LLM_MIN_LENGTH = 500;
+var AUTO_LLM_BASE_ALLOWED_TYPES = /* @__PURE__ */ new Set(["normal", "swipe", "regenerate", "continue", "appendFinal"]);
+var processedAutoLLMKeys = /* @__PURE__ */ new Set();
+var autoLLMGenerationStopped = false;
 function isPluginEnabled2() {
   const scriptEnabled = extension_settings116[extensionName]?.scriptEnabled;
   const enabled = scriptEnabled === true || scriptEnabled === "true";
@@ -118105,22 +118246,131 @@ function isAutoLLMEnabled() {
   });
   return enabled;
 }
+function isAutoLLMFirstMessageAllowed() {
+  const val = extension_settings116[extensionName]?.autoLLMAllowFirstMessage;
+  return val === true || val === "true";
+}
+function getAutoLLMMinLength() {
+  const raw = extension_settings116[extensionName]?.autoLLMMinLength;
+  if (raw === void 0 || raw === null || raw === "") {
+    return DEFAULT_AUTO_LLM_MIN_LENGTH;
+  }
+  const parsed = Number(raw);
+  if (!Number.isFinite(parsed) || parsed < 0) {
+    return DEFAULT_AUTO_LLM_MIN_LENGTH;
+  }
+  return Math.floor(parsed);
+}
+function getAutoLLMBodyText(rawContent) {
+  if (typeof rawContent !== "string") return "";
+  return removeThinkingTags(rawContent).trim();
+}
+function buildAutoLLMDedupKey(messageId, msg, type) {
+  const swipeId = msg?.swipe_id ?? 0;
+  const genFinished = getMessageGenFinishedKey(msg);
+  const text = typeof msg?.mes === "string" ? msg.mes : "";
+  if (genFinished) {
+    return `${messageId}:${swipeId}:${genFinished}:${text.length}`;
+  }
+  return `${messageId}:${type || ""}:${swipeId}:${text.length}:${text.slice(0, 32)}:${text.slice(-32)}`;
+}
+function evaluateAutoLLMTrigger({ messageId, type, chat: chat4, streamSnapshot, generationStopped }) {
+  if (!isAutoLLMEnabled()) {
+    return { ok: false, reason: "disabled" };
+  }
+  const allowFirstMessage = isAutoLLMFirstMessageAllowed();
+  const isAllowedType = AUTO_LLM_BASE_ALLOWED_TYPES.has(type) || allowFirstMessage && type === "first_message";
+  if (!isAllowedType) {
+    return { ok: false, reason: "disallowed_type", type };
+  }
+  if (generationStopped) {
+    return { ok: false, reason: "generation_stopped" };
+  }
+  if (streamSnapshot?.isStopped) {
+    return { ok: false, reason: "stream_error" };
+  }
+  if (streamSnapshot?.isAborted) {
+    return { ok: false, reason: "stream_aborted" };
+  }
+  if (streamSnapshot?.hasToolCalls) {
+    return { ok: false, reason: "stream_tool_calls_intermediate" };
+  }
+  if (!Number.isInteger(messageId) || messageId < 0) {
+    return { ok: false, reason: "invalid_message_id", messageId };
+  }
+  const msg = chat4?.[messageId];
+  if (!msg) {
+    return { ok: false, reason: "message_missing", messageId };
+  }
+  if (msg.is_user === true || msg.is_system === true) {
+    return {
+      ok: false,
+      reason: "non_assistant_message",
+      messageId,
+      is_user: !!msg.is_user,
+      is_system: !!msg.is_system
+    };
+  }
+  const rawMes = msg.mes;
+  if (typeof rawMes !== "string" || !rawMes.trim() || rawMes.trim() === "...") {
+    return { ok: false, reason: "empty_or_placeholder", messageId };
+  }
+  const bodyText = getAutoLLMBodyText(rawMes);
+  const minLength = getAutoLLMMinLength();
+  if (bodyText.length <= minLength) {
+    return {
+      ok: false,
+      reason: "body_too_short",
+      messageId,
+      rawLength: rawMes.length,
+      bodyLength: bodyText.length,
+      minLength
+    };
+  }
+  const dedupKey = buildAutoLLMDedupKey(messageId, msg, type);
+  if (processedAutoLLMKeys.has(dedupKey)) {
+    return { ok: false, reason: "already_processed", messageId, dedupKey };
+  }
+  return {
+    ok: true,
+    dedupKey,
+    bodyText,
+    rawLength: rawMes.length,
+    bodyLength: bodyText.length,
+    minLength,
+    swipeId: msg.swipe_id ?? 0,
+    genFinishedKey: getMessageGenFinishedKey(msg)
+  };
+}
 async function findElement(messageId) {
   const timer = debugTimer("autoLLMClick.findElement", "\u67E5\u627E\u76EE\u6807\u5143\u7D20");
   const maxWaitMs = 1e3;
   const intervalMs = 50;
   const startTime = Date.now();
   while (Date.now() - startTime < maxWaitMs) {
-    const realMesText = document.querySelector(`div.mes[mesid="${messageId}"] .mes_text`);
-    if (realMesText) {
-      console.log("[st-chatu8] Found real mes_text element for messageId:", messageId, "in", Date.now() - startTime, "ms");
-      debugBranch("autoLLMClick.findElement", "\u627E\u5230\u771F\u5B9EDOM\u5143\u7D20", true, {
-        messageId,
-        \u8017\u65F6: Date.now() - startTime
-      });
-      debugElement("autoLLMClick.findElement", "\u771F\u5B9Emes_text\u5143\u7D20", realMesText);
-      timer.end("\u627E\u5230\u771F\u5B9E\u5143\u7D20");
-      return realMesText;
+    const mesEl = document.querySelector(`div.mes[mesid="${messageId}"]`);
+    if (mesEl) {
+      if (mesEl.getAttribute("is_user") === "true" || mesEl.getAttribute("is_system") === "true") {
+        console.log("[st-chatu8] Target DOM is non-assistant message, skipping. messageId:", messageId);
+        debugBranch("autoLLMClick.findElement", "\u76EE\u6807DOM\u4E3A\u975EAI\u697C\u5C42", false, {
+          messageId,
+          is_user: mesEl.getAttribute("is_user"),
+          is_system: mesEl.getAttribute("is_system")
+        });
+        timer.end("\u8DF3\u8FC7 - \u975EAI\u697C\u5C42");
+        return null;
+      }
+      const realMesText = mesEl.querySelector(".mes_text");
+      if (realMesText) {
+        console.log("[st-chatu8] Found real mes_text element for messageId:", messageId, "in", Date.now() - startTime, "ms");
+        debugBranch("autoLLMClick.findElement", "\u627E\u5230\u771F\u5B9EDOM\u5143\u7D20", true, {
+          messageId,
+          \u8017\u65F6: Date.now() - startTime
+        });
+        debugElement("autoLLMClick.findElement", "\u771F\u5B9Emes_text\u5143\u7D20", realMesText);
+        timer.end("\u627E\u5230\u771F\u5B9E\u5143\u7D20");
+        return realMesText;
+      }
     }
     await new Promise((resolve) => setTimeout(resolve, intervalMs));
   }
@@ -118131,179 +118381,133 @@ async function findElement(messageId) {
   timer.end("\u672A\u627E\u5230\u5143\u7D20");
   return null;
 }
-eventSource46.on(event_types6.GENERATION_STARTED, (data) => {
-  console.log("[st-chatu8] GENERATION_STARTED data:", data);
+eventSource46.on(event_types6.GENERATION_STARTED || "generation_started", (type, _options, dryRun) => {
+  console.log("[st-chatu8] GENERATION_STARTED type:", type, "dryRun:", dryRun);
+  if (dryRun || type === "quiet" || type === "impersonate") {
+    return;
+  }
+  autoLLMGenerationStopped = false;
   debugStartSession("\u81EA\u52A8LLM\u56FE\u7247\u751F\u6210");
   debugLog("autoLLMClick.GENERATION_STARTED", "LLM\u751F\u6210\u5F00\u59CB\u4E8B\u4EF6\u89E6\u53D1", {
-    eventData: data
+    type,
+    dryRun: !!dryRun
   });
-  const context = getContext23();
-  const chat4 = context?.chat;
-  if (chat4 && chat4.length > 0) {
-    generationStartChatLength = chat4.length;
-    const lastMessage = chat4[generationStartChatLength - 1];
-    generationStartSwipesLength = lastMessage?.swipes?.length || 0;
-    processedAutoLLMMessageIds.delete(generationStartChatLength - 1);
-    if (typeof data === "number" && !isNaN(data) && data > 0) {
-      processedAutoLLMMessageIds.delete(data - 1);
-    }
-    console.log("[st-chatu8] Chat array length:", generationStartChatLength);
-    console.log("[st-chatu8] Last message swipes length:", generationStartSwipesLength);
-    debugLog("autoLLMClick.GENERATION_STARTED", "\u8BB0\u5F55\u751F\u6210\u5F00\u59CB\u65F6\u7684\u72B6\u6001\u5E76\u91CD\u7F6E\u5F53\u524D\u6D88\u606F\u9632\u91CD\u6807\u8BB0", {
-      chatLength: generationStartChatLength,
-      swipesLength: generationStartSwipesLength
-    });
-  } else {
-    generationStartChatLength = 0;
-    generationStartSwipesLength = 0;
-    console.log("[st-chatu8] Chat array is empty or not available");
-    debugBranch("autoLLMClick.GENERATION_STARTED", "Chat\u4E3A\u7A7A", true, {
-      chatExists: !!chat4,
-      chatLength: chat4?.length
-    });
-  }
 });
-eventSource46.on(event_types6.GENERATION_ENDED, async (data) => {
-  const timer = debugTimer("autoLLMClick.GENERATION_ENDED", "\u5904\u7406LLM\u751F\u6210\u7ED3\u675F\u4E8B\u4EF6");
-  console.log("[st-chatu8] GENERATION_ENDED data:", data);
-  console.log("[st-chatu8] Start chat length:", generationStartChatLength, "Start swipes length:", generationStartSwipesLength);
-  debugLog("autoLLMClick.GENERATION_ENDED", "LLM\u751F\u6210\u7ED3\u675F\u4E8B\u4EF6\u89E6\u53D1", {
-    eventData: data,
-    startChatLength: generationStartChatLength,
-    startSwipesLength: generationStartSwipesLength
-  });
+eventSource46.on(event_types6.GENERATION_STOPPED || "generation_stopped", () => {
+  autoLLMGenerationStopped = true;
+  console.log("[st-chatu8] GENERATION_STOPPED received, marking autoLLM generation as stopped");
+  debugLog("autoLLMClick.GENERATION_STOPPED", "\u68C0\u6D4B\u5230\u751F\u6210\u505C\u6B62\u4E8B\u4EF6");
+});
+eventSource46.on(event_types6.CHARACTER_MESSAGE_RENDERED || "character_message_rendered", async (messageId, type) => {
+  const streamProc = stScript46.streamingProcessor;
+  const streamSnapshot = {
+    isStopped: streamProc?.isStopped === true,
+    isAborted: streamProc?.abortController?.signal?.aborted === true,
+    hasToolCalls: Array.isArray(streamProc?.toolCalls) && streamProc.toolCalls.length > 0
+  };
+  const stoppedSnapshot = autoLLMGenerationStopped;
+  const timer = debugTimer("autoLLMClick.CHARACTER_MESSAGE_RENDERED", "\u5904\u7406\u89D2\u8272\u6D88\u606F\u6E32\u67D3\u4E8B\u4EF6");
   const context = getContext23();
+  const initialChatId = context?.chatId;
   const chat4 = context?.chat;
-  const currentChatLength = chat4?.length || 0;
-  const currentLastMessage = chat4 && chat4.length > 0 ? chat4[chat4.length - 1] : null;
-  const currentSwipesLength = currentLastMessage?.swipes?.length || 0;
-  console.log("[st-chatu8] Current chat length:", currentChatLength, "Current swipes length:", currentSwipesLength);
-  debugLog("autoLLMClick.GENERATION_ENDED", "\u83B7\u53D6\u5F53\u524D\u72B6\u6001", {
-    currentChatLength,
-    currentSwipesLength
+  const parsedMessageId = typeof messageId === "number" ? messageId : Number(messageId);
+  const decision = evaluateAutoLLMTrigger({
+    messageId: parsedMessageId,
+    type,
+    chat: chat4,
+    streamSnapshot,
+    generationStopped: stoppedSnapshot
   });
-  const isChatIncreased = currentChatLength > generationStartChatLength;
-  const isSwipesIncreased = !isChatIncreased && currentSwipesLength > generationStartSwipesLength;
-  console.log("[st-chatu8] Chat increased:", isChatIncreased, "Swipes increased:", isSwipesIncreased);
-  debugBranch("autoLLMClick.GENERATION_ENDED", "Chat\u6216Swipes\u53D8\u5316\u68C0\u6D4B", isChatIncreased || isSwipesIncreased, {
-    isChatIncreased,
-    isSwipesIncreased,
-    chatDelta: currentChatLength - generationStartChatLength,
-    swipesDelta: currentSwipesLength - generationStartSwipesLength
+  debugLog("autoLLMClick.CHARACTER_MESSAGE_RENDERED", "\u51C6\u5165\u68C0\u67E5\u7ED3\u679C", {
+    messageId: parsedMessageId,
+    type,
+    streamSnapshot,
+    stoppedSnapshot,
+    decision: { ...decision, bodyText: void 0 }
   });
-  if (!isChatIncreased && !isSwipesIncreased) {
-    console.log("[st-chatu8] No chat or swipes increase detected, skipping");
-    debugLog("autoLLMClick.GENERATION_ENDED", "\u65E0\u53D8\u5316 - \u8DF3\u8FC7\u5904\u7406", {
-      \u539F\u56E0: "Chat\u548CSwipes\u5747\u672A\u589E\u52A0"
+  if (!decision.ok) {
+    console.log("[st-chatu8] autoLLM skipped:", decision.reason, {
+      messageId: parsedMessageId,
+      type,
+      bodyLength: decision.bodyLength,
+      minLength: decision.minLength
     });
-    timer.end("\u8DF3\u8FC7 - \u65E0\u53D8\u5316");
+    debugBranch("autoLLMClick.CHARACTER_MESSAGE_RENDERED", `\u8DF3\u8FC7 - ${decision.reason}`, false, {
+      messageId: parsedMessageId,
+      type,
+      rawLength: decision.rawLength,
+      bodyLength: decision.bodyLength,
+      minLength: decision.minLength
+    });
+    timer.end(`\u8DF3\u8FC7 - ${decision.reason}`);
     return;
   }
-  if (!isAutoLLMEnabled()) {
-    console.log("[st-chatu8] autoLLMImageGen is disabled, skipping");
-    debugBranch("autoLLMClick.GENERATION_ENDED", "\u81EA\u52A8LLM\u751F\u56FE\u672A\u542F\u7528", true, {
-      \u6761\u4EF6: "isAutoLLMEnabled()"
+  const el = await findElement(parsedMessageId);
+  if (!el) {
+    console.log("[st-chatu8] Element not found for messageId:", parsedMessageId, "- skipping");
+    debugBranch("autoLLMClick.CHARACTER_MESSAGE_RENDERED", "\u5143\u7D20\u67E5\u627E\u5931\u8D25", false, {
+      messageId: parsedMessageId,
+      \u539F\u56E0: "DOM\u5143\u7D20\u672A\u627E\u5230\u6216\u4E3A\u975EAI\u697C\u5C42"
     });
-    timer.end("\u8DF3\u8FC7 - \u529F\u80FD\u672A\u542F\u7528");
+    timer.end("\u8DF3\u8FC7 - \u5143\u7D20\u67E5\u627E\u5931\u8D25");
     return;
   }
-  let messageId = -1;
-  if (typeof data === "number" && !isNaN(data) && data > 0) {
-    messageId = data - 1;
-  } else if (chat4 && chat4.length > 0) {
-    messageId = chat4.length - 1;
+  const latestContext = getContext23();
+  const latestMsg = latestContext?.chat?.[parsedMessageId];
+  const latestTargetOk = latestContext?.chatId === initialChatId && latestMsg && latestMsg.is_user !== true && latestMsg.is_system !== true && (latestMsg.swipe_id ?? 0) === decision.swipeId && !autoLLMGenerationStopped && !processedAutoLLMKeys.has(decision.dedupKey);
+  if (!latestTargetOk) {
+    console.log("[st-chatu8] Target state changed while waiting for DOM, skipping autoLLM. messageId:", parsedMessageId);
+    timer.end("\u8DF3\u8FC7 - \u7B49\u5F85DOM\u671F\u95F4\u72B6\u6001\u5DF2\u53D8\u5316");
+    return;
   }
-  debugLog("autoLLMClick.GENERATION_ENDED", "\u8BA1\u7B97\u6D88\u606FID", {
-    eventData: data,
-    messageId
-  });
-  if (messageId >= 0) {
-    if (processedAutoLLMMessageIds.has(messageId)) {
-      console.log("[st-chatu8] Message ID already processed for autoLLM:", messageId, "- skipping");
-      timer.end("\u8DF3\u8FC7 - \u8BE5\u6D88\u606F\u5DF2\u89E6\u53D1\u8FC7\u81EA\u52A8LLM\u751F\u56FE");
-      return;
+  if (extension_settings116[extensionName]?.insertOriginalText !== "true") {
+    extension_settings116[extensionName].insertOriginalText = "true";
+    console.log(`[st-chatu8] Auto-enabled insertOriginalText due to body length > ${decision.minLength}`);
+    debugLog("autoLLMClick.CHARACTER_MESSAGE_RENDERED", "\u81EA\u52A8\u542F\u7528 insertOriginalText", {
+      \u539F\u56E0: `\u6B63\u6587\u957F\u5EA6 ${decision.bodyLength} > ${decision.minLength}`
+    });
+    const insertTextSwitch = document.getElementById("insertOriginalText");
+    if (insertTextSwitch) {
+      insertTextSwitch.checked = true;
     }
-    if (chat4 && chat4[messageId]) {
-      const messageContent = chat4[messageId].mes;
-      console.log("[st-chatu8] Message ID:", messageId);
-      console.log("[st-chatu8] Message content:", messageContent);
-      debugContent("autoLLMClick.GENERATION_ENDED", "\u6D88\u606F\u5185\u5BB9", messageContent, 300);
-      if (!messageContent || messageContent.length <= 500) {
-        console.log("[st-chatu8] Message content too short (<=500), skipping. Length:", messageContent?.length || 0);
-        debugBranch("autoLLMClick.GENERATION_ENDED", "\u6D88\u606F\u957F\u5EA6\u68C0\u67E5", false, {
-          \u6761\u4EF6: "messageContent.length > 500",
-          \u5B9E\u9645\u957F\u5EA6: messageContent?.length || 0,
-          \u8981\u6C42: "> 500"
-        });
-        timer.end("\u8DF3\u8FC7 - \u6D88\u606F\u8FC7\u77ED");
-        return;
-      }
-      debugBranch("autoLLMClick.GENERATION_ENDED", "\u6D88\u606F\u957F\u5EA6\u68C0\u67E5\u901A\u8FC7", true, {
-        \u6D88\u606F\u957F\u5EA6: messageContent.length
-      });
-      if (extension_settings116[extensionName]?.insertOriginalText !== "true") {
-        extension_settings116[extensionName].insertOriginalText = "true";
-        console.log("[st-chatu8] Auto-enabled insertOriginalText due to message length > 500");
-        debugLog("autoLLMClick.GENERATION_ENDED", "\u81EA\u52A8\u542F\u7528 insertOriginalText", {
-          \u539F\u56E0: "\u6D88\u606F\u957F\u5EA6 > 500"
-        });
-        const insertTextSwitch = document.getElementById("insertOriginalText");
-        if (insertTextSwitch) {
-          insertTextSwitch.checked = true;
-        }
-        try {
-          const { saveSettingsDebounced: saveSettingsDebounced76 } = await import("../../../../script.js");
-          saveSettingsDebounced76();
-        } catch (e) {
-          console.warn("[st-chatu8] Failed to save settings:", e);
-        }
-      }
-      const el = await findElement(messageId);
-      if (!el) {
-        console.log("[st-chatu8] Element not found for messageId:", messageId, "- skipping");
-        debugBranch("autoLLMClick.GENERATION_ENDED", "\u5143\u7D20\u67E5\u627E\u5931\u8D25", false, {
-          messageId,
-          \u539F\u56E0: "DOM\u5143\u7D20\u672A\u627E\u5230"
-        });
-        return;
-      }
-      console.log("[st-chatu8] Got element for messageId:", messageId, "isConnected:", el.isConnected);
-      debugElement("autoLLMClick.GENERATION_ENDED", "\u76EE\u6807\u5143\u7D20", el);
-      processedAutoLLMMessageIds.add(messageId);
-      try {
-        console.log("[st-chatu8] Triggering handlePromptRequest with gesture1 for messageId:", messageId);
-        debugMilestone("autoLLMClick.GENERATION_ENDED", "\u5F00\u59CB\u89E6\u53D1 handlePromptRequest");
-        debugLog("autoLLMClick.GENERATION_ENDED", "\u8C03\u7528 handlePromptRequest (\u81EA\u52A8\u89E6\u53D1\u6A21\u5F0F)", {
-          gestureId: "gesture1",
-          messageId,
-          elementConnected: el.isConnected,
-          source: "auto"
-        });
-        handlePromptRequest(el, "gesture1", { source: "auto", isAuto: true, skipDemandPopup: true });
-      } catch (error) {
-        console.error("[st-chatu8] handlePromptRequest failed:", error);
-        debugLog("autoLLMClick.GENERATION_ENDED", "handlePromptRequest \u8C03\u7528\u5931\u8D25", {
-          error: error.message
-        });
-      }
-    } else {
-      console.log("[st-chatu8] No message found for ID:", messageId);
-      debugBranch("autoLLMClick.GENERATION_ENDED", "\u6D88\u606F\u67E5\u627E", false, {
-        messageId,
-        chatExists: !!chat4,
-        \u539F\u56E0: "\u6D88\u606F\u4E0D\u5B58\u5728"
-      });
+    try {
+      const { saveSettingsDebounced: saveSettingsDebounced76 } = await import("../../../../script.js");
+      saveSettingsDebounced76();
+    } catch (e) {
+      console.warn("[st-chatu8] Failed to save settings:", e);
     }
-  } else {
-    debugBranch("autoLLMClick.GENERATION_ENDED", "messageId\u6709\u6548\u6027\u68C0\u67E5", false, {
-      messageId,
-      \u539F\u56E0: "messageId < 0"
+  }
+  processedAutoLLMKeys.add(decision.dedupKey);
+  try {
+    console.log("[st-chatu8] Triggering handlePromptRequest with gesture1 for messageId:", parsedMessageId, "type:", type);
+    debugMilestone("autoLLMClick.CHARACTER_MESSAGE_RENDERED", "\u5F00\u59CB\u89E6\u53D1 handlePromptRequest");
+    debugLog("autoLLMClick.CHARACTER_MESSAGE_RENDERED", "\u8C03\u7528 handlePromptRequest (\u81EA\u52A8\u89E6\u53D1\u6A21\u5F0F)", {
+      gestureId: "gesture1",
+      messageId: parsedMessageId,
+      type,
+      swipeId: decision.swipeId,
+      elementConnected: el.isConnected,
+      source: "auto"
+    });
+    handlePromptRequest(el, "gesture1", {
+      source: "auto",
+      isAuto: true,
+      skipDemandPopup: true,
+      expectedMessageId: parsedMessageId,
+      expectedSwipeId: decision.swipeId,
+      expectedGenFinished: decision.genFinishedKey
+    });
+  } catch (error) {
+    console.error("[st-chatu8] handlePromptRequest failed:", error);
+    debugLog("autoLLMClick.CHARACTER_MESSAGE_RENDERED", "handlePromptRequest \u8C03\u7528\u5931\u8D25", {
+      error: error.message
     });
   }
   timer.end("\u5904\u7406\u5B8C\u6210");
 });
-eventSource46.on(event_types6.CHAT_CHANGED, () => {
-  processedAutoLLMMessageIds.clear();
+eventSource46.on(event_types6.CHAT_CHANGED || "chat_id_changed", () => {
+  processedAutoLLMKeys.clear();
+  autoLLMGenerationStopped = false;
 });
 function initAutoLLMClick() {
   console.log("[st-chatu8] autoLLMClick module initialized");
@@ -118617,6 +118821,14 @@ async function initUI({ check_update: check_update2 }) {
       settings2.vibeJiuguanchucun = defaultSettings.vibeJiuguanchucun;
       saveSettingsDebounced74();
     }
+    if (settings2.autoLLMMinLength === void 0) {
+      settings2.autoLLMMinLength = defaultSettings.autoLLMMinLength;
+      saveSettingsDebounced74();
+    }
+    if (settings2.autoLLMAllowFirstMessage === void 0) {
+      settings2.autoLLMAllowFirstMessage = defaultSettings.autoLLMAllowFirstMessage;
+      saveSettingsDebounced74();
+    }
     if (!settings2.cacheStorageMigrated) {
       console.log("[UI] \u68C0\u6D4B\u5230\u672A\u8FC1\u79FB\u7684 cache \u6570\u636E\uFF0C\u5F00\u59CB\u8FC1\u79FB...");
       const result = await migrateCacheToDatabase();
@@ -118648,7 +118860,7 @@ async function initUI({ check_update: check_update2 }) {
       settings2.theme_id = "\u9ED8\u8BA4-\u767D\u5929";
     }
     applyTheme(settings2.themes[settings2.theme_id]);
-    const mainKeys = ["scriptEnabled", "helpTipsEnabled", "disablePluginToast", "newlineFixEnabled", "mode", "client", "displayMode", "heavyFrontendMode", "insertOriginalText", "dbclike", "collapseImage", "zidongdianji", "zidongdianji2", "longPressToEdit", "clickToPreview", "startTag", "endTag", "cache", "sdUrl", "st_chatu8_sd_auth", "comfyuiUrl", "comfyui_max_concurrency", "comfyui_timeout", "novelaiApi", "novelaisite", "novelaiOtherSite", "enableCloudQueue", "cloudQueueUrl", "cloudQueueGreeting", "showQueueGreeting", "novelaimode", "novelai_v5_effort", "novelai_sampler", "Schedule", "novelai_v5_schedule", "nai3Scale", "cfg_rescale", "AI_use_coords", "sm", "dyn", "nai3Variety", "nai3Deceisp", "sd_cwidth", "sd_cheight", "sd_csteps", "sd_cseed", "sdCfgScale", "restoreFaces", "novelai_width", "novelai_height", "novelai_steps", "novelai_seed", "nai3VibeTransfer", "enableVibeGroupTransfer", "randomVibeGroup", "normalizeRefStrength", "InformationExtracted", "ReferenceStrength", "nai3CharRef", "nai5PreciseCharRef", "nai3StylePerception", "comfyui_width", "comfyui_height", "comfyui_steps", "comfyui_seed", "cfg_comfyui", "worker", "ipa", "c_fenwei", "c_xijie", "c_quanzhong", "c_idquanzhong", "AQT_sd", "UCP_sd", "AQT_novelai", "UCP_novelai", "AQT_comfyui", "UCP_comfyui", "addFurryDataset", "sd_cupscale_factor", "sd_chires_fix", "sd_chires_steps", "sd_cdenoising_strength", "sd_cclip_skip", "sd_cadetailer", "worldBookEnabled", "ai_temperature", "ai_top_p", "ai_presence_penalty", "ai_frequency_penalty", "ai_stream", "ai_private", "ai_token", "vocabulary_search_startswith", "vocabulary_search_limit", "vocabulary_search_sort", "enablePregen", "autoLLMImageGen", "randomYushe", "aiAutonomousResolution", "videoChannel", "imageAlignment", "imageSizeScale", "imageGenInterval", "translation_system_prompt", "ai_test_system", "ai_test_user", "ai_test_output", "jiuguanchucun", "vibeJiuguanchucun", "convertToJpegStorage", "weilin_lora_fix"];
+    const mainKeys = ["scriptEnabled", "helpTipsEnabled", "disablePluginToast", "newlineFixEnabled", "mode", "client", "displayMode", "heavyFrontendMode", "insertOriginalText", "dbclike", "collapseImage", "zidongdianji", "zidongdianji2", "longPressToEdit", "clickToPreview", "startTag", "endTag", "cache", "sdUrl", "st_chatu8_sd_auth", "comfyuiUrl", "comfyui_max_concurrency", "comfyui_timeout", "novelaiApi", "novelaisite", "novelaiOtherSite", "enableCloudQueue", "cloudQueueUrl", "cloudQueueGreeting", "showQueueGreeting", "novelaimode", "novelai_v5_effort", "novelai_sampler", "Schedule", "novelai_v5_schedule", "nai3Scale", "cfg_rescale", "AI_use_coords", "sm", "dyn", "nai3Variety", "nai3Deceisp", "sd_cwidth", "sd_cheight", "sd_csteps", "sd_cseed", "sdCfgScale", "restoreFaces", "novelai_width", "novelai_height", "novelai_steps", "novelai_seed", "nai3VibeTransfer", "enableVibeGroupTransfer", "randomVibeGroup", "normalizeRefStrength", "InformationExtracted", "ReferenceStrength", "nai3CharRef", "nai5PreciseCharRef", "nai3StylePerception", "comfyui_width", "comfyui_height", "comfyui_steps", "comfyui_seed", "cfg_comfyui", "worker", "ipa", "c_fenwei", "c_xijie", "c_quanzhong", "c_idquanzhong", "AQT_sd", "UCP_sd", "AQT_novelai", "UCP_novelai", "AQT_comfyui", "UCP_comfyui", "addFurryDataset", "sd_cupscale_factor", "sd_chires_fix", "sd_chires_steps", "sd_cdenoising_strength", "sd_cclip_skip", "sd_cadetailer", "worldBookEnabled", "ai_temperature", "ai_top_p", "ai_presence_penalty", "ai_frequency_penalty", "ai_stream", "ai_private", "ai_token", "vocabulary_search_startswith", "vocabulary_search_limit", "vocabulary_search_sort", "enablePregen", "autoLLMImageGen", "autoLLMMinLength", "autoLLMAllowFirstMessage", "randomYushe", "aiAutonomousResolution", "videoChannel", "imageAlignment", "imageSizeScale", "imageGenInterval", "translation_system_prompt", "ai_test_system", "ai_test_user", "ai_test_output", "jiuguanchucun", "vibeJiuguanchucun", "convertToJpegStorage", "weilin_lora_fix"];
     mainKeys.forEach((key) => {
       const element = document.getElementById(key);
       if (element) {
