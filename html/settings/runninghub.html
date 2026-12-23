@@ -49,6 +49,28 @@
                     </div>
                 </div>
             </div>
+            <div class="st-chatu8-field st-chatu8-preset-params-row">
+                <label for="presetParamsAutoLoad_runninghub">预设参数</label>
+                <div class="st-chatu8-profile-controls st-chatu8-preset-params-controls">
+                    <span class="st-chatu8-preset-params-badge" data-preset-params-status="runninghub" title="当前预设尚未储存本渠道的设置参数">未存参数</span>
+                    <button type="button" class="st-chatu8-btn st-chatu8-preset-params-save-btn" data-mode="runninghub" data-preset-params-save="runninghub" title="将当前页面的全部安全设置参数（含尺寸与种子，不含 API Key/实例等敏感项）储存到当前提示词预设">
+                        <i class="fa-solid fa-floppy-disk"></i> 储存参数
+                    </button>
+                    <button type="button" class="st-chatu8-btn st-chatu8-preset-params-load-btn" data-mode="runninghub" data-preset-params-load="runninghub" title="将当前提示词预设已储存的设置参数读取回填到本页面" disabled>
+                        <i class="fa-solid fa-rotate-left"></i> 读取参数
+                    </button>
+                    <button type="button" class="st-chatu8-icon-btn st-chatu8-preset-params-clear-btn danger" data-mode="runninghub" data-preset-params-clear="runninghub" title="清除当前预设储存的本渠道参数（不影响提示词本身）" disabled>
+                        <i class="fa-solid fa-trash"></i>
+                    </button>
+                    <div class="st-chatu8-preset-params-auto-wrap" title="开启后，在主设置页手动切换提示词预设时若目标预设存有参数则自动读取（覆盖当前改动；切到未存参数的预设时保留当前设置；随机预设生图需在触发器内勾选「临时应用预设参数」）">
+                        <div class="st-chatu8-toggle">
+                            <input id="presetParamsAutoLoad_runninghub" type="checkbox" class="st-chatu8-preset-params-auto-toggle" />
+                            <span class="st-chatu8-slider"></span>
+                        </div>
+                        <span class="st-chatu8-preset-params-auto-text">自动读取</span>
+                    </div>
+                </div>
+            </div>
             <div class="st-chatu8-field st-chatu8-trigger-entry-row">
                 <label for="promptTriggersEnabled_runninghub">提示词触发器</label>
                 <div class="st-chatu8-profile-controls st-chatu8-trigger-entry-controls">

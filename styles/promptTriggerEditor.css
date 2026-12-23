@@ -111,6 +111,20 @@
     align-items: center;
     gap: 10px;
     flex-wrap: wrap;
+    min-width: 0;
+}
+
+.st-chatu8-trigger-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.st-chatu8-trigger-save-btn {
+    min-height: 32px;
+    padding: 4px 12px;
+    font-weight: 600;
 }
 
 .st-chatu8-trigger-autosave-tip {
@@ -121,6 +135,27 @@
     background-color: var(--trg-autosave-bg);
     color: var(--trg-autosave-fg);
     border: 1px solid var(--trg-autosave-border);
+    transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.st-chatu8-trigger-autosave-tip.is-dirty {
+    background-color: color-mix(in srgb, #f59e0b 16%, transparent);
+    color: #b45309;
+    border-color: color-mix(in srgb, #f59e0b 45%, transparent);
+}
+
+.st-chatu8-trigger-editor-dialog.is-theme-dark .st-chatu8-trigger-autosave-tip.is-dirty {
+    color: #fcd34d;
+}
+
+.st-chatu8-trigger-autosave-tip.is-saving {
+    background-color: color-mix(in srgb, #0ea5e9 15%, transparent);
+    color: #0369a1;
+    border-color: color-mix(in srgb, #0ea5e9 40%, transparent);
+}
+
+.st-chatu8-trigger-editor-dialog.is-theme-dark .st-chatu8-trigger-autosave-tip.is-saving {
+    color: #7dd3fc;
 }
 
 .st-chatu8-trigger-close-btn {
@@ -497,15 +532,31 @@
 }
 
 @keyframes st-chatu8-trg-move-active-pulse {
-    0% { transform: scale(1); }
-    50% { transform: scale(1.08); }
-    100% { transform: scale(1); }
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.08);
+    }
+
+    100% {
+        transform: scale(1);
+    }
 }
 
 @keyframes st-chatu8-trg-move-target-pulse {
-    0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4); }
-    70% { box-shadow: 0 0 0 6px rgba(16, 185, 129, 0); }
-    100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+    0% {
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4);
+    }
+
+    70% {
+        box-shadow: 0 0 0 6px rgba(16, 185, 129, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+    }
 }
 
 .st-chatu8-trigger-empty-state {
@@ -815,6 +866,232 @@
     border-color: var(--st-chatu8-accent-primary, #a855f7);
 }
 
+/* 临时渠道参数独立区块 */
+.st-chatu8-trigger-kw.param {
+    background-color: color-mix(in srgb, #0ea5e9 18%, transparent);
+    color: #0284c7;
+    border: 1px solid color-mix(in srgb, #0ea5e9 40%, transparent);
+}
+
+.is-theme-dark .st-chatu8-trigger-kw.param {
+    color: #38bdf8;
+}
+
+.st-chatu8-trigger-channel-section {
+    border-color: color-mix(in srgb, #0ea5e9 30%, var(--trg-border));
+}
+
+.st-chatu8-trigger-channel-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background-color: var(--trg-surface-row);
+    border: 1px solid var(--trg-border);
+}
+
+.st-chatu8-trigger-channel-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    background-color: color-mix(in srgb, #0ea5e9 16%, transparent);
+    color: #0284c7;
+    border: 1px solid color-mix(in srgb, #0ea5e9 35%, transparent);
+    white-space: nowrap;
+}
+
+.is-theme-dark .st-chatu8-trigger-channel-badge {
+    color: #38bdf8;
+}
+
+.st-chatu8-trigger-channel-profile-select,
+.st-chatu8-trigger-channel-add-param {
+    max-width: 260px;
+}
+
+.st-chatu8-trigger-channel-card .st-chatu8-trigger-select {
+    padding-right: 26px;
+}
+
+.st-chatu8-trigger-channel-param-control>.st-chatu8-trigger-select {
+    min-width: 112px;
+}
+
+.st-chatu8-trigger-channel-body {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.st-chatu8-trigger-channel-param-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.st-chatu8-trigger-channel-param-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    padding: 6px 8px;
+    border-radius: 6px;
+    background-color: var(--trg-surface-input);
+    border: 1px solid color-mix(in srgb, var(--trg-border) 75%, transparent);
+}
+
+.st-chatu8-trigger-channel-param-row.is-locked {
+    opacity: 0.72;
+    border-style: dashed;
+}
+
+.st-chatu8-trigger-channel-param-label {
+    min-width: 145px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--trg-text-main);
+    white-space: nowrap;
+}
+
+.st-chatu8-trigger-channel-param-control {
+    flex: 1 1 220px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+}
+
+.st-chatu8-trigger-channel-val-select,
+.st-chatu8-trigger-channel-text-input,
+.st-chatu8-trigger-channel-num-input {
+    flex: 1 1 auto;
+    min-width: 120px;
+    max-width: 100%;
+}
+
+.st-chatu8-trigger-channel-tip {
+    padding: 6px 9px;
+    border-radius: 6px;
+    background-color: color-mix(in srgb, #0ea5e9 10%, transparent);
+    border: 1px solid color-mix(in srgb, #0ea5e9 25%, transparent);
+}
+
+/* 引用配置档案时的参数只读预览网格 */
+.st-chatu8-trigger-profile-preview {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background-color: var(--trg-surface-input);
+    border: 1px solid color-mix(in srgb, #0ea5e9 28%, var(--trg-border));
+}
+
+.st-chatu8-trigger-profile-preview-title {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--trg-text-main);
+}
+
+.st-chatu8-trigger-profile-preview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: 6px;
+}
+
+.st-chatu8-trigger-profile-preview-item {
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 0.79rem;
+    background-color: var(--trg-surface-row);
+    border: 1px solid color-mix(in srgb, var(--trg-border) 70%, transparent);
+    min-width: 0;
+}
+
+.st-chatu8-trigger-profile-preview-item.is-changed {
+    background-color: color-mix(in srgb, #0ea5e9 14%, var(--trg-surface-row));
+    border-color: color-mix(in srgb, #0ea5e9 45%, transparent);
+}
+
+.st-chatu8-trigger-profile-preview-label {
+    font-weight: 600;
+    color: var(--trg-text-muted);
+    white-space: nowrap;
+}
+
+.st-chatu8-trigger-profile-preview-val {
+    color: var(--trg-text-main);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.st-chatu8-trigger-profile-preview-item.is-changed .st-chatu8-trigger-profile-preview-val {
+    font-weight: 700;
+    color: #0284c7;
+}
+
+.st-chatu8-trigger-bound-params-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    color: var(--trg-text-main);
+    background-color: color-mix(in srgb, #0ea5e9 10%, transparent);
+    border: 1px solid color-mix(in srgb, #0ea5e9 30%, transparent);
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+}
+
+.st-chatu8-trigger-bound-params-toggle input[type="checkbox"] {
+    margin: 0;
+    cursor: pointer;
+}
+
+.st-chatu8-trigger-bound-params-note {
+    font-size: 0.78rem;
+    color: #0369a1;
+    padding-left: 4px;
+}
+
+.is-theme-dark .st-chatu8-trigger-bound-params-note {
+    color: #7dd3fc;
+}
+
+.st-chatu8-trigger-bound-params-note.is-empty {
+    color: #b45309;
+}
+
+.is-theme-dark .st-chatu8-trigger-bound-params-note.is-empty {
+    color: #fcd34d;
+}
+
+.is-theme-dark .st-chatu8-trigger-profile-preview-item.is-changed .st-chatu8-trigger-profile-preview-val {
+    color: #38bdf8;
+}
+
+@media (max-width: 820px) {
+    .st-chatu8-trigger-channel-param-label {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .st-chatu8-trigger-channel-profile-select,
+    .st-chatu8-trigger-channel-add-param {
+        max-width: 100%;
+    }
+}
+
 /* 底部测试面板（默认常驻展开） */
 .st-chatu8-trigger-sandbox {
     border-top: 1px solid var(--trg-border);
@@ -939,6 +1216,16 @@
         padding: 2px 7px;
     }
 
+    .st-chatu8-trigger-header-actions {
+        gap: 6px;
+    }
+
+    .st-chatu8-trigger-save-btn {
+        min-height: 30px;
+        padding: 3px 9px;
+        font-size: 0.76rem;
+    }
+
     .st-chatu8-trigger-toolbar {
         padding: 8px 12px;
         gap: 8px;
@@ -1010,6 +1297,18 @@
     .st-chatu8-trigger-row .st-chatu8-trigger-select,
     .st-chatu8-trigger-scope-select {
         max-width: 100%;
+    }
+
+    .st-chatu8-trigger-bound-params-toggle {
+        white-space: normal;
+        font-size: 0.76rem;
+        padding: 4px 8px;
+    }
+
+    .st-chatu8-trigger-bound-params-note {
+        font-size: 0.75rem;
+        word-break: break-word;
+        line-height: 1.45;
     }
 
     .st-chatu8-trigger-custom-grid {

@@ -89,6 +89,25 @@
     #st-chatu8-settings .st-chatu8-profile-controls {
         flex-wrap: nowrap;
     }
+
+    /* 覆盖移动端 nowrap，确保「预设参数」行在手机端自然换行不溢出 */
+    #st-chatu8-settings .st-chatu8-field > .st-chatu8-profile-controls.st-chatu8-preset-params-controls {
+        flex-wrap: wrap;
+        width: 100%;
+        gap: 6px 8px;
+    }
+
+    #st-chatu8-settings .st-chatu8-preset-params-badge {
+        font-size: 0.78rem;
+        padding: 3px 8px;
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    #st-chatu8-settings .st-chatu8-preset-params-auto-wrap {
+        margin-left: auto;
+    }
 }
 
 @media (max-width: 480px) {
@@ -111,6 +130,30 @@
     #st-chatu8-settings .st-chatu8-btn, #st-chatu8-settings .st-chatu8-icon-btn {
         padding: 8px 12px;
         font-size: 0.9rem;
+    }
+
+    #st-chatu8-settings .st-chatu8-preset-params-controls {
+        gap: 6px;
+    }
+
+    #st-chatu8-settings .st-chatu8-preset-params-save-btn,
+    #st-chatu8-settings .st-chatu8-preset-params-load-btn {
+        padding: 6px 10px;
+        font-size: 0.8rem;
+        flex: 1 1 auto;
+        justify-content: center;
+    }
+
+    #st-chatu8-settings .st-chatu8-preset-params-clear-btn {
+        padding: 6px 10px;
+        font-size: 0.8rem;
+    }
+
+    #st-chatu8-settings .st-chatu8-preset-params-auto-wrap {
+        margin-left: 0;
+        width: 100%;
+        justify-content: flex-start;
+        padding-top: 2px;
     }
     #st-chatu8-settings .st-chatu8-cache-controls {
         gap: 8px;

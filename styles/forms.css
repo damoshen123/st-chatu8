@@ -962,3 +962,59 @@
 #st-chatu8-settings .st-chatu8-quota-separator {
     opacity: 0.4;
 }
+
+/* 提示词预设参数绑定操作行（四大渠道共用，自适应深浅主题与移动端换行） */
+#st-chatu8-settings .st-chatu8-preset-params-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+#st-chatu8-settings .st-chatu8-preset-params-badge {
+    font-size: 0.82rem;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background-color: var(--st-chatu8-bg-tertiary, rgba(128, 128, 128, 0.14));
+    border: 1px solid var(--st-chatu8-border-color, rgba(128, 128, 128, 0.25));
+    color: var(--st-chatu8-text-secondary, inherit);
+    white-space: nowrap;
+}
+
+#st-chatu8-settings .st-chatu8-preset-params-badge.is-saved {
+    color: var(--st-chatu8-accent-primary, #6cb4ff);
+    border-color: var(--st-chatu8-accent-primary, #6cb4ff);
+    background-color: color-mix(in srgb, var(--st-chatu8-accent-primary, #4a90e2) 14%, transparent);
+}
+
+#st-chatu8-settings .st-chatu8-preset-params-save-btn,
+#st-chatu8-settings .st-chatu8-preset-params-load-btn {
+    padding: 5px 11px;
+    font-size: 0.84rem;
+    white-space: nowrap;
+}
+
+#st-chatu8-settings .st-chatu8-preset-params-clear-btn.danger:not(:disabled):hover {
+    color: #ef4444;
+    border-color: color-mix(in srgb, #ef4444 45%, transparent);
+}
+
+#st-chatu8-settings .st-chatu8-preset-params-clear-btn:disabled,
+#st-chatu8-settings .st-chatu8-preset-params-save-btn:disabled,
+#st-chatu8-settings .st-chatu8-preset-params-load-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#st-chatu8-settings .st-chatu8-preset-params-auto-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: 2px;
+    white-space: nowrap;
+}
+
+#st-chatu8-settings .st-chatu8-preset-params-auto-text {
+    font-size: 0.82rem;
+    color: var(--st-chatu8-text-secondary, inherit);
+}
