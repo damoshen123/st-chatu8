@@ -24956,15 +24956,120 @@ function releaseFabLoading() {
     stopFabLoading();
   }
 }
-function cleanupFailedRequest(requestKey, taskId, responseEventName, id, errorMsg, { emit = true, completeTask: completeTask2 = true } = {}) {
+function finalizeRequestContext(ctx, outcome) {
+  if (!ctx || ctx.settled) return false;
+  ctx.settled = true;
+  if (ctx.requestKey && activeRequests.get(ctx.requestKey) === ctx) {
+    activeRequests.delete(ctx.requestKey);
+  } else if (ctx.requestKey) {
+    activeRequests.delete(ctx.requestKey);
+  }
+  if (ctx.taskId) {
+    llmTaskControllers.delete(ctx.taskId);
+    llmTaskContexts.delete(ctx.taskId);
+  }
+  if (ctx.fabAcquired) {
+    ctx.fabAcquired = false;
+    releaseFabLoading();
+  }
+  const shouldEmit = outcome.emit !== false && Boolean(ctx.responseEventName);
+  if (outcome.status === "success") {
+    if (ctx.taskId && taskQueue.isTaskInQueue(ctx.taskId)) {
+      taskQueue.completeTask(ctx.taskId, true);
+    }
+    if (shouldEmit) {
+      const payload = ctx.kind === "typed" ? { success: true, result: outcome.reply, id: ctx.id, testMode: false } : { success: true, result: outcome.reply, id: ctx.id };
+      eventSource7.emit(ctx.responseEventName, payload);
+    }
+    return true;
+  }
+  if (outcome.status === "cancelled") {
+    if (ctx.taskId && taskQueue.isTaskInQueue(ctx.taskId)) {
+      taskQueue.updateStatus(ctx.taskId, TaskStatus.CANCELLED);
+    }
+    if (shouldEmit) {
+      eventSource7.emit(ctx.responseEventName, {
+        success: false,
+        result: null,
+        id: ctx.id,
+        error: { name: "AbortError", message: "Request aborted" }
+      });
+    }
+    return true;
+  }
+  if (outcome.status === "timeout") {
+    if (ctx.taskId && taskQueue.isTaskInQueue(ctx.taskId)) {
+      taskQueue.completeTask(ctx.taskId, false);
+    }
+    if (typeof ctx.updateResultUI === "function") {
+      const label = ctx.typeName ? `${ctx.typeName}: ` : "";
+      ctx.updateResultUI(`${label}\u8BF7\u6C42\u8D85\u65F6\uFF0C\u5DF2\u81EA\u52A8\u4E2D\u6B62\u540E\u53F0\u8BF7\u6C42\u3002`);
+    }
+    return true;
+  }
+  if (ctx.taskId && taskQueue.isTaskInQueue(ctx.taskId)) {
+    taskQueue.completeTask(ctx.taskId, false);
+  }
+  if (shouldEmit) {
+    eventSource7.emit(ctx.responseEventName, {
+      success: false,
+      result: outcome.errorMessage,
+      id: ctx.id
+    });
+  }
+  return true;
+}
+function abortRequestContext(ctx, reason = "cancelled") {
+  if (!ctx) return false;
+  if (!ctx.abortReason) {
+    ctx.abortReason = reason;
+  }
+  const effectiveReason = ctx.abortReason;
+  if (ctx.controller) {
+    controllerAbortReasons.set(ctx.controller, effectiveReason);
+    if (!ctx.controller.signal.aborted) {
+      try {
+        ctx.controller.abort();
+      } catch (_e) {
+      }
+    }
+  }
+  return finalizeRequestContext(ctx, {
+    status: effectiveReason === "timeout" ? "timeout" : "cancelled"
+  });
+}
+function collectMatchingContexts(predicate) {
+  const targets = /* @__PURE__ */ new Set();
+  for (const entry of activeRequests.values()) {
+    if (entry && predicate(entry)) {
+      targets.add(entry);
+    }
+  }
+  for (const entry of llmTaskContexts.values()) {
+    if (entry && predicate(entry)) {
+      targets.add(entry);
+    }
+  }
+  return targets;
+}
+function cleanupFailedRequest(requestKey, taskId, responseEventName, id, errorMsg, { emit = true, completeTask: completeTask2 = true, ctx = null } = {}) {
+  if (ctx) {
+    finalizeRequestContext(ctx, {
+      status: "error",
+      errorMessage: errorMsg,
+      emit
+    });
+    return;
+  }
   if (requestKey) {
     activeRequests.delete(requestKey);
   }
   if (taskId) {
-    if (completeTask2) {
+    if (completeTask2 && taskQueue.isTaskInQueue(taskId)) {
       taskQueue.completeTask(taskId, false);
     }
     llmTaskControllers.delete(taskId);
+    llmTaskContexts.delete(taskId);
   }
   releaseFabLoading();
   if (emit && responseEventName) {
@@ -24978,42 +25083,51 @@ function getActiveLLMRequestCount() {
   return activeRequests.size;
 }
 function abortLLMRequest() {
-  if (activeRequests.size === 0) return;
-  for (const [key, entry] of activeRequests) {
-    entry.controller.abort();
+  const targets = collectMatchingContexts(() => true);
+  if (targets.size === 0 && llmTaskControllers.size === 0) return;
+  for (const entry of targets) {
+    abortRequestContext(entry, "cancelled");
   }
+  for (const [, controller] of llmTaskControllers) {
+    controllerAbortReasons.set(controller, "cancelled");
+    if (!controller.signal.aborted) {
+      try {
+        controller.abort();
+      } catch (_e) {
+      }
+    }
+  }
+  llmTaskControllers.clear();
+  llmTaskContexts.clear();
   activeRequests.clear();
   toastr.info("\u6240\u6709 LLM \u8BF7\u6C42\u5DF2\u4E2D\u6B62\u3002");
 }
 function abortLLMChannelRequest(channel) {
+  const targets = collectMatchingContexts((entry) => entry.channel === channel || entry.requestType === channel);
   let aborted = false;
-  for (const [key, entry] of activeRequests) {
-    if (entry.channel === channel || entry.requestType === channel) {
-      controllerAbortReasons.set(entry.controller, "cancelled");
-      entry.controller.abort();
-      activeRequests.delete(key);
-      aborted = true;
-    }
+  for (const entry of targets) {
+    abortRequestContext(entry, "cancelled");
+    aborted = true;
   }
   return aborted;
 }
 function abortLLMRequestById(id, reason = "cancelled") {
   if (!id) return false;
+  const targets = collectMatchingContexts((entry) => entry.id === id);
   let aborted = false;
-  for (const [key, entry] of activeRequests) {
-    if (entry.id === id) {
-      controllerAbortReasons.set(entry.controller, reason);
-      entry.controller.abort();
-      activeRequests.delete(key);
-      aborted = true;
-    }
+  for (const entry of targets) {
+    abortRequestContext(entry, reason);
+    aborted = true;
   }
   if (aborted) {
     console.log(`[LLM] \u5DF2\u6309\u8BF7\u6C42 ID \u4E2D\u6B62\u5E95\u5C42\u8BF7\u6C42: ${id} (\u539F\u56E0: ${reason})`);
   }
   return aborted;
 }
-function isNonRetryableError(error) {
+function isNonRetryableError(error, signal = null, ctx = null) {
+  if (ctx?.settled || ctx?.abortReason || signal?.aborted) {
+    return true;
+  }
   if (!error) return false;
   if (error.name === "AbortError" || error.message?.includes("aborted") || error.message?.includes("Request aborted")) {
     return true;
@@ -25032,9 +25146,9 @@ function isNonRetryableError(error) {
   }
   return false;
 }
-function shouldRetryError(error, attempt, maxRetries) {
+function shouldRetryError(error, attempt, maxRetries, signal = null, ctx = null) {
   if (attempt >= maxRetries) return false;
-  if (isNonRetryableError(error)) return false;
+  if (isNonRetryableError(error, signal, ctx)) return false;
   return true;
 }
 function isEmptyResponse(reply) {
@@ -25062,8 +25176,35 @@ function hasApiErrorPayload(data) {
   }
   return false;
 }
-async function parseJsonResponseSafely(response) {
-  const rawText = await response.text();
+async function readResponseTextWithAbort(response, signal = null, taskId = null) {
+  throwIfAborted(signal, taskId);
+  if (!signal) {
+    return await response.text();
+  }
+  let onAbort = null;
+  const abortPromise = new Promise((_, reject) => {
+    onAbort = () => {
+      try {
+        if (response.body && !response.body.locked && typeof response.body.cancel === "function") {
+          Promise.resolve(response.body.cancel()).catch(() => {
+          });
+        }
+      } catch (_e) {
+      }
+      reject(createAbortError());
+    };
+    signal.addEventListener("abort", onAbort, { once: true });
+  });
+  try {
+    return await Promise.race([response.text(), abortPromise]);
+  } finally {
+    if (onAbort) {
+      signal.removeEventListener("abort", onAbort);
+    }
+  }
+}
+async function parseJsonResponseSafely(response, signal = null, taskId = null) {
+  const rawText = await readResponseTextWithAbort(response, signal, taskId);
   const trimmed = rawText.trim();
   if (!trimmed) {
     return {};
@@ -25099,12 +25240,17 @@ async function readLLMStreamResponse(response, {
   isToolCallEnabled = false,
   syntheticToolName = "",
   toolFields = null,
-  updateResultUI = null
+  updateResultUI = null,
+  signal = null,
+  taskId = null,
+  idleTimeoutMs = STREAM_IDLE_TIMEOUT_MS
 } = {}) {
+  throwIfAborted(signal, taskId);
   const contentType = (response.headers?.get?.("content-type") || "").toLowerCase();
   const isJsonContentType = contentType.includes("application/json") && !contentType.includes("text/event-stream");
   if (isJsonContentType || !response.body || typeof response.body.getReader !== "function") {
-    const rawData = await parseJsonResponseSafely(response);
+    const rawData = await parseJsonResponseSafely(response, signal, taskId);
+    throwIfAborted(signal, taskId);
     if (hasApiErrorPayload(rawData)) {
       throw new Error(extractApiErrorMessage(response, rawData));
     }
@@ -25117,7 +25263,7 @@ async function readLLMStreamResponse(response, {
       syntheticToolName,
       toolFields
     });
-    if (fallbackReply && updateResultUI) {
+    if (fallbackReply && updateResultUI && !signal?.aborted) {
       updateResultUI(fallbackReply);
     }
     return fallbackReply;
@@ -25130,10 +25276,85 @@ async function readLLMStreamResponse(response, {
   let reasoningEnded = false;
   let parsedSseEventCount = 0;
   let nonSseText = "";
+  let currentSseEvent = "";
   const streamToolCallParser = new StreamToolCallParser(syntheticToolName, toolFields);
-  const throttledUI = createThrottledUIUpdater(updateResultUI, 120);
+  const safeUpdateResultUI = typeof updateResultUI === "function" ? (text) => {
+    if (signal?.aborted || taskId && !taskQueue.isTaskInQueue(taskId)) return;
+    updateResultUI(text);
+  } : null;
+  const throttledUI = createThrottledUIUpdater(safeUpdateResultUI, 120);
   const streamRespId = `chatcmpl-${Date.now()}`;
   const streamCreated = Math.floor(Date.now() / 1e3);
+  let pendingReject = null;
+  const onAbort = () => {
+    throttledUI.cancel();
+    try {
+      Promise.resolve(reader.cancel()).catch(() => {
+      });
+    } catch (_cancelErr) {
+    }
+    if (pendingReject) {
+      const rejectFn = pendingReject;
+      pendingReject = null;
+      rejectFn(createAbortError());
+    }
+  };
+  if (signal) {
+    signal.addEventListener("abort", onAbort, { once: true });
+  }
+  const readNextChunk = () => {
+    throwIfAborted(signal, taskId);
+    let idleTimer = null;
+    const guardedPromise = new Promise((resolve, reject) => {
+      let doneFlag = false;
+      pendingReject = (err) => {
+        if (doneFlag) return;
+        doneFlag = true;
+        if (idleTimer) {
+          clearTimeout(idleTimer);
+          idleTimer = null;
+        }
+        reject(err);
+      };
+      if (idleTimeoutMs > 0) {
+        idleTimer = setTimeout(() => {
+          if (doneFlag) return;
+          doneFlag = true;
+          pendingReject = null;
+          try {
+            Promise.resolve(reader.cancel()).catch(() => {
+            });
+          } catch (_cancelErr) {
+          }
+          const sec = Math.round(idleTimeoutMs / 1e3);
+          reject(new Error(`\u6D41\u5F0F\u54CD\u5E94\u8D85\u8FC7 ${sec} \u79D2\u672A\u6536\u5230\u4EFB\u4F55\u6570\u636E\uFF0C\u8FDE\u63A5\u53EF\u80FD\u5DF2\u88AB\u4E0A\u6E38\u6216\u4EE3\u7406\u65AD\u5F00`));
+        }, idleTimeoutMs);
+      }
+      reader.read().then(
+        (result) => {
+          if (doneFlag) return;
+          doneFlag = true;
+          pendingReject = null;
+          if (idleTimer) {
+            clearTimeout(idleTimer);
+            idleTimer = null;
+          }
+          resolve(result);
+        },
+        (err) => {
+          if (doneFlag) return;
+          doneFlag = true;
+          pendingReject = null;
+          if (idleTimer) {
+            clearTimeout(idleTimer);
+            idleTimer = null;
+          }
+          reject(err);
+        }
+      );
+    });
+    return guardedPromise;
+  };
   const handleParsedChunk = (chunk) => {
     const deltaReasoning = chunk.choices?.[0]?.delta?.reasoning_content;
     if (deltaReasoning) {
@@ -25170,10 +25391,29 @@ async function readLLMStreamResponse(response, {
   };
   const processLine = (rawLine) => {
     const trimmedLine = rawLine.trim();
-    if (!trimmedLine) return;
+    if (!trimmedLine) {
+      currentSseEvent = "";
+      return;
+    }
+    if (trimmedLine.startsWith("event:")) {
+      currentSseEvent = trimmedLine.slice(6).trim().toLowerCase();
+      return;
+    }
     if (trimmedLine.startsWith("data:")) {
       const jsonStr = trimmedLine.slice(5).trim();
-      if (!jsonStr || jsonStr === "[DONE]") return;
+      if (!jsonStr || jsonStr === "[DONE]") {
+        currentSseEvent = "";
+        return;
+      }
+      if (currentSseEvent === "error") {
+        currentSseEvent = "";
+        let errPayload = jsonStr;
+        try {
+          errPayload = JSON.parse(jsonStr);
+        } catch (_e) {
+        }
+        throw new Error(extractApiErrorMessage(response, errPayload));
+      }
       let rawChunk;
       try {
         rawChunk = JSON.parse(jsonStr);
@@ -25202,7 +25442,7 @@ async function readLLMStreamResponse(response, {
       }
       return;
     }
-    if (trimmedLine.startsWith(":") || trimmedLine.startsWith("event:") || trimmedLine.startsWith("id:") || trimmedLine.startsWith("retry:")) {
+    if (trimmedLine.startsWith(":") || trimmedLine.startsWith("id:") || trimmedLine.startsWith("retry:")) {
       return;
     }
     if (nonSseText.length < 8e3) {
@@ -25211,12 +25451,14 @@ async function readLLMStreamResponse(response, {
   };
   try {
     while (true) {
-      const { done, value } = await reader.read();
+      const { done, value } = await readNextChunk();
+      throwIfAborted(signal, taskId);
       if (done) break;
       buffer += decoder.decode(value, { stream: true });
       const lines = buffer.split(/\r?\n/);
       buffer = lines.pop() || "";
       for (const line of lines) {
+        throwIfAborted(signal, taskId);
         processLine(line);
       }
     }
@@ -25226,17 +25468,23 @@ async function readLLMStreamResponse(response, {
     }
   } catch (streamErr) {
     try {
-      await reader.cancel();
+      Promise.resolve(reader.cancel()).catch(() => {
+      });
     } catch (_cancelErr) {
     }
     throw streamErr;
   } finally {
+    pendingReject = null;
+    if (signal) {
+      signal.removeEventListener("abort", onAbort);
+    }
     throttledUI.cancel();
     try {
       reader.releaseLock();
     } catch (_lockErr) {
     }
   }
+  throwIfAborted(signal, taskId);
   if (hasReasoning && !reasoningEnded) {
     reply += "\n\n";
     reasoningEnded = true;
@@ -25450,16 +25698,18 @@ function stripImagesFromMessages(messages) {
   });
   return dropKnownEmptyMessages(stripped);
 }
-async function processImagesInMessages(messages) {
+async function processImagesInMessages(messages, signal = null, taskId = null) {
   if (!Array.isArray(messages)) return messages;
   const processedMessages = [];
   for (const msg of messages) {
+    throwIfAborted(signal, taskId);
     if (!msg || !Array.isArray(msg.content)) {
       processedMessages.push(msg);
       continue;
     }
     const newContent = [];
     for (const part of msg.content) {
+      throwIfAborted(signal, taskId);
       if (part && part.type === "image_url" && part.image_url?.url) {
         try {
           const origUrl = part.image_url.url;
@@ -25738,39 +25988,52 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
   let taskId = null;
   let cachedSendImages = null;
   let cachedCleanedMessages = null;
+  const ctx = {
+    requestKey: null,
+    controller: null,
+    kind: "typed",
+    requestType,
+    id,
+    taskId: null,
+    responseEventName,
+    typeName,
+    updateResultUI: null,
+    fabAcquired: false,
+    settled: false,
+    abortReason: null
+  };
+  const safeUpdateResultUI = typeof updateResultUI === "function" ? (text) => {
+    if (ctx.settled || ctx.abortReason) return;
+    updateResultUI(text);
+  } : null;
+  ctx.updateResultUI = safeUpdateResultUI;
   while (attempt <= maxRetries) {
-    if (attempt > 0 && taskId && !taskQueue.isTaskInQueue(taskId)) {
-      llmTaskControllers.delete(taskId);
-      releaseFabLoading();
-      eventSource7.emit(responseEventName, {
-        success: false,
-        result: null,
-        id,
-        error: { name: "AbortError", message: "Request aborted" }
-      });
+    if (ctx.settled || ctx.abortReason || taskId && !taskQueue.isTaskInQueue(taskId)) {
+      abortRequestContext(ctx, ctx.abortReason || "cancelled");
       return;
     }
     const controller = new AbortController();
     const signal = controller.signal;
     const requestKey = generateRequestKey(`typed_${requestType}`);
-    activeRequests.set(requestKey, {
-      controller,
-      kind: "typed",
-      requestType,
-      id
-    });
+    ctx.controller = controller;
+    ctx.requestKey = requestKey;
+    activeRequests.set(requestKey, ctx);
     if (attempt === 0) {
       taskId = taskQueue.addTask({
         name: `LLM: ${typeName}`,
         type: TaskType.LLM,
         prompt: id
       });
+      ctx.taskId = taskId;
       llmTaskControllers.set(taskId, controller);
+      llmTaskContexts.set(taskId, ctx);
       taskQueue.updateStatus(taskId, TaskStatus.RUNNING);
       acquireFabLoading();
+      ctx.fabAcquired = true;
     } else {
       if (taskId) {
         llmTaskControllers.set(taskId, controller);
+        llmTaskContexts.set(taskId, ctx);
       }
     }
     try {
@@ -25787,8 +26050,8 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
         if (!isAiAssistantRequest2) {
           addLog(`\u23F3 ${retryMsg}`);
         }
-        if (updateResultUI) {
-          updateResultUI(`${retryMsg}
+        if (safeUpdateResultUI) {
+          safeUpdateResultUI(`${retryMsg}
 \u6B63\u5728\u5904\u7406 ${typeName} \u8BF7\u6C42\uFF0C\u8BF7\u7A0D\u5019...`);
         }
         await sleepWithAbort(2e3, signal);
@@ -25809,7 +26072,7 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
           );
         } catch (_e) {
         }
-        const outboundMessages = send_images ? await processImagesInMessages(prompt2) : stripImagesFromMessages(prompt2);
+        const outboundMessages = send_images ? await processImagesInMessages(prompt2, signal, taskId) : stripImagesFromMessages(prompt2);
         throwIfAborted(signal, taskId);
         cleanedMessages = dropKnownEmptyMessages(outboundMessages);
         cleanedMessages = mergeAdjacentMessages(cleanedMessages);
@@ -25823,11 +26086,13 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
       const isFirstRoleInvalid = firstRole === "assistant" || firstRole === "tool" || firstRole === "function";
       if (!cleanedMessages || cleanedMessages.length === 0 || isFirstRoleInvalid) {
         const emptyErr = isFirstRoleInvalid ? `${typeName}: \u8D77\u59CB\u6D88\u606F\u9000\u5316\u4E3A\u975E\u6CD5\u7684 ${firstRole} \u89D2\u8272\uFF08\u524D\u7F6E\u8F93\u5165\u5DF2\u88AB\u5B89\u5168\u8FC7\u6EE4\uFF09\uFF0C\u5DF2\u963B\u6B62\u53D1\u9001\u975E\u6CD5\u8BF7\u6C42\u3002` : `${typeName}: \u5904\u7406\u540E\u6240\u6709\u6D88\u606F\u5747\u4E3A\u7A7A\uFF08\u4F8B\u5982\u7EAF\u56FE\u7247\u88AB\u8FC7\u6EE4\uFF09\uFF0C\u5DF2\u963B\u6B62\u53D1\u9001\u7A7A\u8BF7\u6C42\u3002`;
-        toastr.warning(emptyErr);
-        if (updateResultUI) {
-          updateResultUI(emptyErr);
+        if (!ctx.settled && !ctx.abortReason) {
+          toastr.warning(emptyErr);
+          if (safeUpdateResultUI) {
+            safeUpdateResultUI(emptyErr);
+          }
         }
-        cleanupFailedRequest(requestKey, taskId, responseEventName, id, emptyErr);
+        cleanupFailedRequest(requestKey, taskId, responseEventName, id, emptyErr, { ctx });
         return;
       }
       const isVertexChannel = config.channel_type === "vertex";
@@ -25835,15 +26100,15 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
       if (isVertexChannel) {
         if (!config.vertex_credentials || !config.vertex_credentials.client_email) {
           const errorMsg = `${typeName}: Vertex \u6E20\u9053\u672A\u914D\u7F6E\u6709\u6548\u7684 GCP Service Account JSON \u51ED\u636E\u3002`;
-          toastr.error(errorMsg);
-          cleanupFailedRequest(requestKey, taskId, responseEventName, id, errorMsg);
+          if (!ctx.settled && !ctx.abortReason) toastr.error(errorMsg);
+          cleanupFailedRequest(requestKey, taskId, responseEventName, id, errorMsg, { ctx });
           return;
         }
       } else {
         if (!api_url || !api_key || !model) {
           const errorMsg = `${typeName}: API URL, API Key, \u6216 Model \u672A\u914D\u7F6E\u3002`;
-          toastr.error(errorMsg);
-          cleanupFailedRequest(requestKey, taskId, responseEventName, id, errorMsg);
+          if (!ctx.settled && !ctx.abortReason) toastr.error(errorMsg);
+          cleanupFailedRequest(requestKey, taskId, responseEventName, id, errorMsg, { ctx });
           return;
         }
       }
@@ -25913,20 +26178,25 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
           requestBody.custom_include_body = proxyIncludeBody;
         }
       }
-      if (updateResultUI && attempt === 0) {
-        updateResultUI(`\u6B63\u5728\u5904\u7406 ${typeName} \u8BF7\u6C42${isToolCallEnabled ? " [Tool Call \u6A21\u5F0F]" : ""}\uFF0C\u8BF7\u7A0D\u5019...`);
+      if (safeUpdateResultUI && attempt === 0) {
+        safeUpdateResultUI(`\u6B63\u5728\u5904\u7406 ${typeName} \u8BF7\u6C42${isToolCallEnabled ? " [Tool Call \u6A21\u5F0F]" : ""}\uFF0C\u8BF7\u7A0D\u5019...`);
       }
+      throwIfAborted(signal, taskId);
       const response = await fetch(requestUrl, {
         method: "POST",
         headers: requestHeaders,
         body: JSON.stringify(requestBody),
         signal
       });
+      throwIfAborted(signal, taskId);
       if (!response.ok) {
         let errorBodyText = "";
         try {
-          errorBodyText = await response.text();
-        } catch (_readErr) {
+          errorBodyText = await readResponseTextWithAbort(response, signal, taskId);
+        } catch (readErr) {
+          if (readErr?.name === "AbortError" || signal.aborted) {
+            throw readErr;
+          }
         }
         const formattedError = extractApiErrorMessage(response, errorBodyText);
         throw new Error(formattedError);
@@ -25939,25 +26209,33 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
           isToolCallEnabled,
           syntheticToolName,
           toolFields,
-          updateResultUI
+          updateResultUI: safeUpdateResultUI,
+          signal,
+          taskId,
+          idleTimeoutMs: STREAM_IDLE_TIMEOUT_MS
         });
         throwIfAborted(signal, taskId);
         if (isEmptyResponse(reply)) {
-          if (attempt < maxRetries) {
+          if (attempt < maxRetries && !ctx.settled && !ctx.abortReason && !signal.aborted && (!taskId || taskQueue.isTaskInQueue(taskId))) {
             lastError = new Error("\u672A\u6536\u5230\u6709\u6548\u56DE\u590D");
-            activeRequests.delete(requestKey);
+            if (activeRequests.get(requestKey) === ctx) {
+              activeRequests.delete(requestKey);
+            }
             attempt++;
             continue;
+          } else if (ctx.settled || ctx.abortReason || signal.aborted || taskId && !taskQueue.isTaskInQueue(taskId)) {
+            abortRequestContext(ctx, ctx.abortReason || "cancelled");
+            return;
           } else {
             reply = "\u672A\u6536\u5230\u6709\u6548\u56DE\u590D\u3002";
-            if (updateResultUI) {
-              updateResultUI(reply);
+            if (safeUpdateResultUI) {
+              safeUpdateResultUI(reply);
             }
             toastr.warning(`${typeName}: LLM \u8BF7\u6C42\u8FD4\u56DE\u4E3A\u7A7A\uFF08\u5DF2\u91CD\u8BD5 ${maxRetries} \u6B21\uFF09\uFF0C\u53EF\u80FD\u662F\u8BF7\u6C42\u88AB\u622A\u65AD\u3001max_tokens \u8BBE\u7F6E\u8FC7\u5C0F\u3001\u6216 API \u8FDE\u63A5\u95EE\u9898\u3002`);
           }
         }
       } else {
-        const rawData = await parseJsonResponseSafely(response);
+        const rawData = await parseJsonResponseSafely(response, signal, taskId);
         throwIfAborted(signal, taskId);
         if (hasApiErrorPayload(rawData)) {
           const formattedError = extractApiErrorMessage(response, rawData);
@@ -25974,27 +26252,34 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
           toolFields
         });
         if (isEmptyResponse(reply)) {
-          if (attempt < maxRetries) {
+          if (attempt < maxRetries && !ctx.settled && !ctx.abortReason && !signal.aborted && (!taskId || taskQueue.isTaskInQueue(taskId))) {
             lastError = new Error("\u672A\u6536\u5230\u6709\u6548\u56DE\u590D");
-            activeRequests.delete(requestKey);
+            if (activeRequests.get(requestKey) === ctx) {
+              activeRequests.delete(requestKey);
+            }
             attempt++;
             continue;
+          } else if (ctx.settled || ctx.abortReason || signal.aborted || taskId && !taskQueue.isTaskInQueue(taskId)) {
+            abortRequestContext(ctx, ctx.abortReason || "cancelled");
+            return;
           } else {
             reply = "\u672A\u6536\u5230\u6709\u6548\u56DE\u590D\u3002";
             toastr.warning(`${typeName}: LLM \u8BF7\u6C42\u8FD4\u56DE\u4E3A\u7A7A\uFF08\u5DF2\u91CD\u8BD5 ${maxRetries} \u6B21\uFF09\uFF0C\u53EF\u80FD\u662F\u8BF7\u6C42\u88AB\u622A\u65AD\u3001max_tokens \u8BBE\u7F6E\u8FC7\u5C0F\u3001\u6216 API \u8FDE\u63A5\u95EE\u9898\u3002`);
           }
         }
-        if (updateResultUI) {
-          updateResultUI(reply);
+        if (safeUpdateResultUI) {
+          safeUpdateResultUI(reply);
         }
       }
+      throwIfAborted(signal, taskId);
       if (shouldApplyAiReplacement(requestType)) {
         reply = applyWordReplacement(reply, "ai");
-        if (updateResultUI) {
-          updateResultUI(reply);
+        if (safeUpdateResultUI) {
+          safeUpdateResultUI(reply);
         }
       }
-      if (!isAiAssistantRequest2) {
+      const didSettle = finalizeRequestContext(ctx, { status: "success", reply });
+      if (didSettle && !isAiAssistantRequest2) {
         addLog(`
 ----- LLM \u56DE\u590D -----`);
         addLog(reply);
@@ -26003,41 +26288,20 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
         }
         addLog(`===== LLM \u8BF7\u6C42\u5B8C\u6210 =====`);
       }
-      taskQueue.completeTask(taskId, true);
-      llmTaskControllers.delete(taskId);
-      eventSource7.emit(responseEventName, { success: true, result: reply, id, testMode: false });
-      activeRequests.delete(requestKey);
-      releaseFabLoading();
       return;
     } catch (error) {
-      activeRequests.delete(requestKey);
-      if (error.name === "AbortError") {
-        const abortReason = controllerAbortReasons.get(controller);
-        if (abortReason === "timeout") {
-          if (taskId) {
-            taskQueue.completeTask(taskId, false);
-            llmTaskControllers.delete(taskId);
-          }
-          if (updateResultUI) {
-            updateResultUI(`${typeName}: \u8BF7\u6C42\u8D85\u65F6\uFF0C\u5DF2\u81EA\u52A8\u4E2D\u6B62\u540E\u53F0\u8BF7\u6C42\u3002`);
-          }
-          releaseFabLoading();
-          return;
-        }
-        if (taskId) {
-          taskQueue.updateStatus(taskId, TaskStatus.CANCELLED);
-          llmTaskControllers.delete(taskId);
-        }
-        releaseFabLoading();
-        eventSource7.emit(responseEventName, {
-          success: false,
-          result: null,
-          id,
-          error: { name: "AbortError", message: "Request aborted" }
-        });
+      if (activeRequests.get(requestKey) === ctx) {
+        activeRequests.delete(requestKey);
+      }
+      if (ctx.settled) {
         return;
       }
-      if (!isNonRetryableError(error) && shouldRetryError(error, attempt, maxRetries)) {
+      if (error?.name === "AbortError" || ctx.abortReason || signal.aborted || taskId && !taskQueue.isTaskInQueue(taskId)) {
+        const abortReason = ctx.abortReason || controllerAbortReasons.get(controller) || "cancelled";
+        abortRequestContext(ctx, abortReason);
+        return;
+      }
+      if (shouldRetryError(error, attempt, maxRetries, signal, ctx)) {
         lastError = error;
         attempt++;
         console.warn(`[LLM Retry] ${typeName} \u5931\u8D25: ${error.message}\uFF0C\u5C06\u5728 2 \u79D2\u540E\u91CD\u8BD5 (${attempt}/${maxRetries})`);
@@ -26048,23 +26312,18 @@ async function executeTypedLLMRequest(data, requestType, responseEventName, upda
       }
       console.error(`${typeName} Error:`, error);
       const errorMessage = attempt > 0 ? `\u8BF7\u6C42\u9519\u8BEF\uFF08\u5DF2\u91CD\u8BD5 ${attempt} \u6B21\uFF09: ${error.message}` : `\u8BF7\u6C42\u9519\u8BEF: ${error.message}`;
-      if (updateResultUI) {
-        updateResultUI(errorMessage);
+      const didSettle = finalizeRequestContext(ctx, { status: "error", errorMessage });
+      if (didSettle) {
+        if (safeUpdateResultUI) {
+          safeUpdateResultUI(errorMessage);
+        }
+        toastr.error(errorMessage);
       }
-      toastr.error(errorMessage);
-      if (taskId) {
-        taskQueue.completeTask(taskId, false);
-        llmTaskControllers.delete(taskId);
-      }
-      releaseFabLoading();
-      eventSource7.emit(responseEventName, { success: false, result: errorMessage, id });
       return;
     }
   }
-  if (taskId) {
-    taskQueue.completeTask(taskId, false);
-    llmTaskControllers.delete(taskId);
-    releaseFabLoading();
+  if (!ctx.settled) {
+    finalizeRequestContext(ctx, { status: "error", errorMessage: "\u8BF7\u6C42\u672A\u6B63\u5E38\u5B8C\u6210", emit: false });
   }
 }
 async function executeDefaultLLMRequest(data, profileData, updateResultUI = null, channel = "default") {
@@ -26084,39 +26343,52 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
   let taskId = null;
   let cachedSendImages = null;
   let cachedCleanedMessages = null;
+  const ctx = {
+    requestKey: null,
+    controller: null,
+    kind: "default",
+    channel,
+    id,
+    taskId: null,
+    responseEventName: eventNames.LLM_EXECUTE_RESPONSE,
+    typeName: "\u5916\u90E8\u8BF7\u6C42",
+    updateResultUI: null,
+    fabAcquired: false,
+    settled: false,
+    abortReason: null
+  };
+  const safeUpdateResultUI = typeof updateResultUI === "function" ? (text) => {
+    if (ctx.settled || ctx.abortReason) return;
+    updateResultUI(text);
+  } : null;
+  ctx.updateResultUI = safeUpdateResultUI;
   while (attempt <= maxRetries) {
-    if (attempt > 0 && taskId && !taskQueue.isTaskInQueue(taskId)) {
-      llmTaskControllers.delete(taskId);
-      releaseFabLoading();
-      eventSource7.emit(eventNames.LLM_EXECUTE_RESPONSE, {
-        success: false,
-        result: null,
-        id,
-        error: { name: "AbortError", message: "Request aborted" }
-      });
+    if (ctx.settled || ctx.abortReason || taskId && !taskQueue.isTaskInQueue(taskId)) {
+      abortRequestContext(ctx, ctx.abortReason || "cancelled");
       return;
     }
     const controller = new AbortController();
     const signal = controller.signal;
     const requestKey = generateRequestKey(`default_${channel}`);
-    activeRequests.set(requestKey, {
-      controller,
-      kind: "default",
-      channel,
-      id
-    });
+    ctx.controller = controller;
+    ctx.requestKey = requestKey;
+    activeRequests.set(requestKey, ctx);
     if (attempt === 0) {
       taskId = taskQueue.addTask({
         name: "LLM: \u5916\u90E8\u8BF7\u6C42",
         type: TaskType.LLM,
         prompt: id
       });
+      ctx.taskId = taskId;
       llmTaskControllers.set(taskId, controller);
+      llmTaskContexts.set(taskId, ctx);
       taskQueue.updateStatus(taskId, TaskStatus.RUNNING);
       acquireFabLoading();
+      ctx.fabAcquired = true;
     } else {
       if (taskId) {
         llmTaskControllers.set(taskId, controller);
+        llmTaskContexts.set(taskId, ctx);
       }
     }
     try {
@@ -26133,8 +26405,8 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
         if (!isAiAssistantRequest2) {
           addLog(`\u23F3 ${retryMsg}`);
         }
-        if (updateResultUI) {
-          updateResultUI(`${retryMsg}
+        if (safeUpdateResultUI) {
+          safeUpdateResultUI(`${retryMsg}
 \u6B63\u5728\u5904\u7406\u5916\u90E8\u8BF7\u6C42\uFF0C\u8BF7\u7A0D\u5019...`);
         }
         await sleepWithAbort(2e3, signal);
@@ -26157,7 +26429,7 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
           );
         } catch (_e) {
         }
-        const outboundMessages = send_images ? await processImagesInMessages(prompt2) : stripImagesFromMessages(prompt2);
+        const outboundMessages = send_images ? await processImagesInMessages(prompt2, signal, taskId) : stripImagesFromMessages(prompt2);
         throwIfAborted(signal, taskId);
         cleanedMessages = dropKnownEmptyMessages(outboundMessages);
         cleanedMessages = mergeAdjacentMessages(cleanedMessages);
@@ -26171,11 +26443,13 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
       const isFirstRoleInvalid = firstRole === "assistant" || firstRole === "tool" || firstRole === "function";
       if (!cleanedMessages || cleanedMessages.length === 0 || isFirstRoleInvalid) {
         const emptyErr = isFirstRoleInvalid ? `\u8D77\u59CB\u6D88\u606F\u9000\u5316\u4E3A\u975E\u6CD5\u7684 ${firstRole} \u89D2\u8272\uFF08\u524D\u7F6E\u8F93\u5165\u5DF2\u88AB\u5B89\u5168\u8FC7\u6EE4\uFF09\uFF0C\u5DF2\u963B\u6B62\u53D1\u9001\u975E\u6CD5\u8BF7\u6C42\u3002` : "\u5904\u7406\u540E\u6240\u6709\u6D88\u606F\u5747\u4E3A\u7A7A\uFF08\u4F8B\u5982\u7EAF\u56FE\u7247\u88AB\u8FC7\u6EE4\uFF09\uFF0C\u5DF2\u963B\u6B62\u53D1\u9001\u7A7A\u8BF7\u6C42\u3002";
-        toastr.warning(emptyErr);
-        if (updateResultUI) {
-          updateResultUI(emptyErr);
+        if (!ctx.settled && !ctx.abortReason) {
+          toastr.warning(emptyErr);
+          if (safeUpdateResultUI) {
+            safeUpdateResultUI(emptyErr);
+          }
         }
-        cleanupFailedRequest(requestKey, taskId, eventNames.LLM_EXECUTE_RESPONSE, id, emptyErr);
+        cleanupFailedRequest(requestKey, taskId, eventNames.LLM_EXECUTE_RESPONSE, id, emptyErr, { ctx });
         return { aborted: true, reason: emptyErr };
       }
       const isVertexChannel = profileData.channel_type === "vertex";
@@ -26183,15 +26457,15 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
       if (isVertexChannel) {
         if (!profileData.vertex_credentials || !profileData.vertex_credentials.client_email) {
           const errorMsg = "Vertex \u6E20\u9053\u672A\u914D\u7F6E\u6709\u6548\u7684 GCP Service Account JSON \u51ED\u636E\u3002";
-          toastr.error(errorMsg);
-          cleanupFailedRequest(requestKey, taskId, eventNames.LLM_EXECUTE_RESPONSE, id, errorMsg);
+          if (!ctx.settled && !ctx.abortReason) toastr.error(errorMsg);
+          cleanupFailedRequest(requestKey, taskId, eventNames.LLM_EXECUTE_RESPONSE, id, errorMsg, { ctx });
           return;
         }
       } else {
         if (!api_url || !api_key || !model) {
           const errorMsg = "API URL, API Key, \u6216 Model \u672A\u914D\u7F6E\u3002";
-          toastr.error(errorMsg);
-          cleanupFailedRequest(requestKey, taskId, eventNames.LLM_EXECUTE_RESPONSE, id, errorMsg);
+          if (!ctx.settled && !ctx.abortReason) toastr.error(errorMsg);
+          cleanupFailedRequest(requestKey, taskId, eventNames.LLM_EXECUTE_RESPONSE, id, errorMsg, { ctx });
           return;
         }
       }
@@ -26260,26 +26534,31 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
           requestBody.custom_include_body = proxyIncludeBody;
         }
       }
-      if (updateResultUI && attempt === 0) {
+      if (safeUpdateResultUI && attempt === 0) {
         console.log('[DEBUG-SVC] \u2709 \u8C03\u7528 updateResultUI("\u6B63\u5728\u5904\u7406\u5916\u90E8\u8BF7\u6C42\uFF0C\u8BF7\u7A0D\u5019...")');
-        updateResultUI(`\u6B63\u5728\u5904\u7406\u5916\u90E8\u8BF7\u6C42${isToolCallEnabled ? " [Tool Call \u6A21\u5F0F]" : ""}\uFF0C\u8BF7\u7A0D\u5019...`);
+        safeUpdateResultUI(`\u6B63\u5728\u5904\u7406\u5916\u90E8\u8BF7\u6C42${isToolCallEnabled ? " [Tool Call \u6A21\u5F0F]" : ""}\uFF0C\u8BF7\u7A0D\u5019...`);
         console.log("[DEBUG-SVC]   updateResultUI \u7B2C1\u6B21\u8C03\u7528\u5B8C\u6210");
       }
       console.log("[DEBUG-SVC] \u{1F310} \u53D1\u8D77 fetch \u8BF7\u6C42...");
       console.log("[DEBUG-SVC]   requestUrl:", requestUrl);
       console.log("[DEBUG-SVC]   bypass_proxy:", bypass_proxy);
+      throwIfAborted(signal, taskId);
       const response = await fetch(requestUrl, {
         method: "POST",
         headers: requestHeaders,
         body: JSON.stringify(requestBody),
         signal
       });
+      throwIfAborted(signal, taskId);
       console.log("[DEBUG-SVC] \u2705 fetch \u54CD\u5E94\u5DF2\u6536\u5230, status:", response.status, response.statusText);
       if (!response.ok) {
         let errorBodyText = "";
         try {
-          errorBodyText = await response.text();
-        } catch (_readErr) {
+          errorBodyText = await readResponseTextWithAbort(response, signal, taskId);
+        } catch (readErr) {
+          if (readErr?.name === "AbortError" || signal.aborted) {
+            throw readErr;
+          }
         }
         const formattedError = extractApiErrorMessage(response, errorBodyText);
         throw new Error(formattedError);
@@ -26293,10 +26572,14 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
           isToolCallEnabled,
           syntheticToolName,
           toolFields,
-          updateResultUI
+          updateResultUI: safeUpdateResultUI,
+          signal,
+          taskId,
+          idleTimeoutMs: STREAM_IDLE_TIMEOUT_MS
         });
       } else {
-        const rawResponseData = await parseJsonResponseSafely(response);
+        const rawResponseData = await parseJsonResponseSafely(response, signal, taskId);
+        throwIfAborted(signal, taskId);
         if (hasApiErrorPayload(rawResponseData)) {
           const formattedError = extractApiErrorMessage(response, rawResponseData);
           throw new Error(formattedError);
@@ -26316,27 +26599,35 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
       console.log("[DEBUG-SVC] \u{1F4DD} reply \u957F\u5EA6:", reply.length, ", \u524D50\u5B57\u7B26:", reply.substring(0, 50));
       throwIfAborted(signal, taskId);
       if (isEmptyResponse(reply)) {
-        if (attempt < maxRetries) {
+        if (attempt < maxRetries && !ctx.settled && !ctx.abortReason && !signal.aborted && (!taskId || taskQueue.isTaskInQueue(taskId))) {
           console.warn("[DEBUG-SVC] \u26A0 reply \u4E3A\u7A7A\uFF0C\u5C06\u91CD\u8BD5");
           lastError = new Error("\u672A\u6536\u5230\u6709\u6548\u56DE\u590D");
-          activeRequests.delete(requestKey);
+          if (activeRequests.get(requestKey) === ctx) {
+            activeRequests.delete(requestKey);
+          }
           attempt++;
           continue;
+        } else if (ctx.settled || ctx.abortReason || signal.aborted || taskId && !taskQueue.isTaskInQueue(taskId)) {
+          abortRequestContext(ctx, ctx.abortReason || "cancelled");
+          return;
         } else {
           console.warn("[DEBUG-SVC] \u26A0 reply \u4E3A\u7A7A\uFF08\u5DF2\u8FBE\u6700\u5927\u91CD\u8BD5\u6B21\u6570\uFF09");
           toastr.warning(`LLM \u8BF7\u6C42\u8FD4\u56DE\u4E3A\u7A7A\uFF08\u5DF2\u91CD\u8BD5 ${maxRetries} \u6B21\uFF09\uFF0C\u53EF\u80FD\u662F\u8BF7\u6C42\u88AB\u622A\u65AD\u3001max_tokens \u8BBE\u7F6E\u8FC7\u5C0F\u3001\u6216 API \u8FDE\u63A5\u95EE\u9898\u3002`);
         }
       }
       if (!isStreamMode) {
-        if (updateResultUI) {
+        if (safeUpdateResultUI) {
           console.log("[DEBUG-SVC] \u2709 \u8C03\u7528 updateResultUI(reply)\uFF0Creply\u957F\u5EA6:", reply.length);
-          updateResultUI(reply);
+          safeUpdateResultUI(reply);
           console.log("[DEBUG-SVC]   updateResultUI \u7B2C2\u6B21\u8C03\u7528\u5B8C\u6210\uFF08\u5B9E\u9645\u56DE\u590D\uFF09");
         } else {
           console.warn("[DEBUG-SVC] \u26A0 updateResultUI \u4E3A null\uFF0C\u65E0\u6CD5\u66F4\u65B0\u5B9E\u9645\u56DE\u590D\u5230 UI");
         }
       }
-      if (!isAiAssistantRequest2) {
+      throwIfAborted(signal, taskId);
+      console.log("[DEBUG-SVC] \u{1F4E4} \u5373\u5C06 emit LLM_EXECUTE_RESPONSE, success: true, reply\u957F\u5EA6:", reply.length);
+      const didSettle = finalizeRequestContext(ctx, { status: "success", reply });
+      if (didSettle && !isAiAssistantRequest2) {
         addLog(`
 ----- LLM \u56DE\u590D -----`);
         addLog(reply);
@@ -26345,45 +26636,22 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
         }
         addLog(`===== LLM \u8BF7\u6C42\u5B8C\u6210 =====`);
       }
-      taskQueue.completeTask(taskId, true);
-      llmTaskControllers.delete(taskId);
-      console.log("[DEBUG-SVC] \u{1F4E4} \u5373\u5C06 emit LLM_EXECUTE_RESPONSE, success: true, reply\u957F\u5EA6:", reply.length);
-      eventSource7.emit(eventNames.LLM_EXECUTE_RESPONSE, { success: true, result: reply, id });
       console.log("[DEBUG-SVC] \u25C0 executeDefaultLLMRequest() \u6B63\u5E38\u5B8C\u6210");
-      activeRequests.delete(requestKey);
-      releaseFabLoading();
       return;
     } catch (error) {
-      activeRequests.delete(requestKey);
-      if (error.name === "AbortError") {
-        const abortReason = controllerAbortReasons.get(controller);
-        if (abortReason === "timeout") {
-          console.log("LLM execute request aborted due to timeout.");
-          if (taskId) {
-            taskQueue.completeTask(taskId, false);
-            llmTaskControllers.delete(taskId);
-          }
-          if (updateResultUI) {
-            updateResultUI("\u5916\u90E8\u8BF7\u6C42\u8D85\u65F6\uFF0C\u5DF2\u81EA\u52A8\u4E2D\u6B62\u540E\u53F0\u8BF7\u6C42\u3002");
-          }
-          releaseFabLoading();
-          return;
-        }
-        console.log("LLM execute request aborted.");
-        if (taskId) {
-          taskQueue.updateStatus(taskId, TaskStatus.CANCELLED);
-          llmTaskControllers.delete(taskId);
-        }
-        releaseFabLoading();
-        eventSource7.emit(eventNames.LLM_EXECUTE_RESPONSE, {
-          success: false,
-          result: null,
-          id,
-          error: { name: "AbortError", message: "Request aborted" }
-        });
+      if (activeRequests.get(requestKey) === ctx) {
+        activeRequests.delete(requestKey);
+      }
+      if (ctx.settled) {
         return;
       }
-      if (!isNonRetryableError(error) && shouldRetryError(error, attempt, maxRetries)) {
+      if (error?.name === "AbortError" || ctx.abortReason || signal.aborted || taskId && !taskQueue.isTaskInQueue(taskId)) {
+        const abortReason = ctx.abortReason || controllerAbortReasons.get(controller) || "cancelled";
+        console.log(`LLM execute request aborted (reason: ${abortReason}).`);
+        abortRequestContext(ctx, abortReason);
+        return;
+      }
+      if (shouldRetryError(error, attempt, maxRetries, signal, ctx)) {
         lastError = error;
         attempt++;
         console.warn(`[LLM Retry] \u5916\u90E8\u8BF7\u6C42\u5931\u8D25: ${error.message}\uFF0C\u5C06\u5728 2 \u79D2\u540E\u91CD\u8BD5 (${attempt}/${maxRetries})`);
@@ -26394,23 +26662,18 @@ async function executeDefaultLLMRequest(data, profileData, updateResultUI = null
       }
       console.error("LLM Execute Error:", error);
       const errorMessage = attempt > 0 ? `\u8BF7\u6C42\u9519\u8BEF\uFF08\u5DF2\u91CD\u8BD5 ${attempt} \u6B21\uFF09: ${error.message}` : `\u8BF7\u6C42\u9519\u8BEF: ${error.message}`;
-      if (updateResultUI) {
-        updateResultUI(errorMessage);
+      const didSettle = finalizeRequestContext(ctx, { status: "error", errorMessage });
+      if (didSettle) {
+        if (safeUpdateResultUI) {
+          safeUpdateResultUI(errorMessage);
+        }
+        toastr.error(errorMessage);
       }
-      toastr.error(errorMessage);
-      if (taskId) {
-        taskQueue.completeTask(taskId, false);
-        llmTaskControllers.delete(taskId);
-      }
-      releaseFabLoading();
-      eventSource7.emit(eventNames.LLM_EXECUTE_RESPONSE, { success: false, result: errorMessage, id });
       return;
     }
   }
-  if (taskId) {
-    taskQueue.completeTask(taskId, false);
-    llmTaskControllers.delete(taskId);
-    releaseFabLoading();
+  if (!ctx.settled) {
+    finalizeRequestContext(ctx, { status: "error", errorMessage: "\u8BF7\u6C42\u672A\u6B63\u5E38\u5B8C\u6210", emit: false });
   }
 }
 function createGetPromptHandler(requestType, responseEventName) {
@@ -26429,7 +26692,7 @@ function createExecuteHandler(requestType, responseEventName, getUpdateResultUI 
     await executeTypedLLMRequest(data, requestType, responseEventName, updateResultUI);
   };
 }
-var activeRequests, llmTaskControllers, controllerAbortReasons, fabLoadingRefCount, _reqSeq, REQUEST_TYPE_NAMES, AI_REPLACEMENT_REQUEST_TYPES;
+var activeRequests, llmTaskControllers, llmTaskContexts, controllerAbortReasons, fabLoadingRefCount, _reqSeq, STREAM_IDLE_TIMEOUT_MS, REQUEST_TYPE_NAMES, AI_REPLACEMENT_REQUEST_TYPES;
 var init_llmService = __esm({
   "utils/settings/llmService.js"() {
     init_config();
@@ -26444,43 +26707,69 @@ var init_llmService = __esm({
     init_vertexService();
     activeRequests = /* @__PURE__ */ new Map();
     llmTaskControllers = /* @__PURE__ */ new Map();
+    llmTaskContexts = /* @__PURE__ */ new Map();
     controllerAbortReasons = /* @__PURE__ */ new WeakMap();
     fabLoadingRefCount = 0;
     _reqSeq = 0;
     eventSource7.on("st_chatu8_cancel_llm_task", ({ taskId } = {}) => {
       if (taskId) {
+        const ctx = llmTaskContexts.get(taskId);
         const controller = llmTaskControllers.get(taskId);
-        if (controller) {
+        let cancelled = false;
+        if (ctx) {
+          cancelled = abortRequestContext(ctx, "cancelled");
+        } else if (controller) {
           controllerAbortReasons.set(controller, "cancelled");
-          controller.abort();
+          if (!controller.signal.aborted) {
+            try {
+              controller.abort();
+            } catch (_e) {
+            }
+          }
           llmTaskControllers.delete(taskId);
-          console.log(`[LLM] \u4EFB\u52A1\u5DF2\u53D6\u6D88: ${taskId}`);
+          cancelled = true;
+        }
+        const extraTargets = collectMatchingContexts((entry) => entry.taskId === taskId);
+        for (const entry of extraTargets) {
+          if (abortRequestContext(entry, "cancelled")) {
+            cancelled = true;
+          }
+        }
+        if (cancelled) {
+          console.log(`[LLM] \u4EFB\u52A1\u5DF2\u53D6\u6D88\u5E76\u7ACB\u5373\u7ED3\u7B97: ${taskId}`);
         }
         return;
       }
+      const targets = collectMatchingContexts(() => true);
       let cancelledCount = 0;
-      for (const [, controller] of llmTaskControllers) {
-        controllerAbortReasons.set(controller, "cancelled");
-        controller.abort();
-        cancelledCount++;
-      }
-      llmTaskControllers.clear();
-      for (const [, entry] of activeRequests) {
-        if (entry?.controller) {
-          controllerAbortReasons.set(entry.controller, "cancelled");
-          entry.controller.abort();
+      for (const entry of targets) {
+        if (abortRequestContext(entry, "cancelled")) {
           cancelledCount++;
         }
       }
+      for (const [, controller] of llmTaskControllers) {
+        controllerAbortReasons.set(controller, "cancelled");
+        if (!controller.signal.aborted) {
+          try {
+            controller.abort();
+          } catch (_e) {
+          }
+        }
+        cancelledCount++;
+      }
+      llmTaskControllers.clear();
+      llmTaskContexts.clear();
       activeRequests.clear();
+      fabLoadingRefCount = 0;
       if (cancelledCount > 0) {
-        console.log(`[LLM] \u5DF2\u5168\u91CF\u53D6\u6D88\u6240\u6709\u6D3B\u52A8 LLM \u8BF7\u6C42 (${cancelledCount} \u9879)`);
+        console.log(`[LLM] \u5DF2\u5168\u91CF\u53D6\u6D88\u5E76\u7ED3\u7B97\u6240\u6709\u6D3B\u52A8 LLM \u8BF7\u6C42 (${cancelledCount} \u9879)`);
       }
     });
     eventSource7.on("st_chatu8_cancel_llm_request_by_id", ({ id, reason = "timeout" } = {}) => {
       if (!id) return;
       abortLLMRequestById(id, reason);
     });
+    STREAM_IDLE_TIMEOUT_MS = 18e4;
     REQUEST_TYPE_NAMES = {
       "image_gen": "\u6B63\u6587\u56FE\u7247\u751F\u6210",
       "char_design": "\u89D2\u8272/\u670D\u88C5\u8BBE\u8BA1",
@@ -42397,42 +42686,73 @@ function LLM_VIDEO_ASSET_GEN_GET_PROMPT() {
     }, 1e4);
   });
 }
-function LLM_EXECUTE(prompt2, { timeoutMs = 6e5 } = {}) {
+function createLLMAbortError(message = "Request aborted") {
+  const err = new Error(message);
+  err.name = "AbortError";
+  return err;
+}
+function LLM_EXECUTE(prompt2, { timeoutMs = 6e5, signal = null } = {}) {
   return new Promise((resolve, reject) => {
+    if (signal?.aborted) {
+      reject(createLLMAbortError());
+      return;
+    }
     const executeRequestId = generateRequestId7();
     console.log(`\u58F0\u4E34\u5176\u5883\uFF1A\u8BF7\u6C42\u6267\u884C LLM (ID: ${executeRequestId})`);
     let timeoutTimer = null;
+    let settled = false;
+    const onExternalAbort = () => {
+      if (settled) return;
+      settled = true;
+      eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "cancelled" });
+      cleanup();
+      reject(createLLMAbortError());
+    };
     const cleanup = () => {
       eventSource19.removeListener(eventNames.LLM_EXECUTE_RESPONSE, executeResponseHandler);
-      if (timeoutTimer) clearTimeout(timeoutTimer);
+      if (timeoutTimer) {
+        clearTimeout(timeoutTimer);
+        timeoutTimer = null;
+      }
+      if (signal) {
+        signal.removeEventListener("abort", onExternalAbort);
+      }
     };
     const executeResponseHandler = (executeData) => {
-      if (executeData.id !== executeRequestId) return;
+      if (executeData.id !== executeRequestId || settled) return;
+      settled = true;
       cleanup();
       console.log(`\u58F0\u4E34\u5176\u5883\uFF1A\u5DF2\u6536\u5230 LLM \u6267\u884C\u7ED3\u679C (ID: ${executeRequestId}):`, executeData);
       if (executeData.success) {
         resolve(executeData.result);
       } else {
         if (executeData.error && executeData.error.name === "AbortError") {
-          const err = new Error(executeData.error.message);
-          err.name = "AbortError";
-          reject(err);
+          reject(createLLMAbortError(executeData.error.message));
         } else {
           reject(new Error(executeData.result));
         }
       }
     };
     eventSource19.on(eventNames.LLM_EXECUTE_RESPONSE, executeResponseHandler);
+    if (signal) {
+      signal.addEventListener("abort", onExternalAbort, { once: true });
+    }
     eventSource19.emit(eventNames.LLM_EXECUTE_REQUEST, { prompt: prompt2, id: executeRequestId });
     timeoutTimer = setTimeout(() => {
+      if (settled) return;
+      settled = true;
       eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "timeout" });
       cleanup();
       reject(new Error(`LLM \u6267\u884C\u8D85\u65F6\uFF08${timeoutMs}ms\uFF09`));
     }, timeoutMs);
   });
 }
-function LLM_IMAGE_GEN(prompt2, { timeoutMs = 6e5 } = {}) {
+function LLM_IMAGE_GEN(prompt2, { timeoutMs = 6e5, signal = null } = {}) {
   return new Promise((resolve, reject) => {
+    if (signal?.aborted) {
+      reject(createLLMAbortError());
+      return;
+    }
     const executeRequestId = generateRequestId7();
     const timer = debugTimer("llmRequest.LLM_IMAGE_GEN", "\u6B63\u6587\u56FE\u7247\u751F\u6210 LLM \u8BF7\u6C42");
     debugLog("llmRequest.LLM_IMAGE_GEN", "LLM\u8BF7\u6C42\u5F00\u59CB", {
@@ -42443,12 +42763,29 @@ function LLM_IMAGE_GEN(prompt2, { timeoutMs = 6e5 } = {}) {
     });
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42\u6B63\u6587\u56FE\u7247\u751F\u6210 LLM (ID: ${executeRequestId})`);
     let timeoutTimer = null;
+    let settled = false;
+    const onExternalAbort = () => {
+      if (settled) return;
+      settled = true;
+      eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "cancelled" });
+      cleanup();
+      debugBranch("LLM_IMAGE_GEN", "\u5916\u90E8\u53D6\u6D88", true);
+      timer.end("\u5DF2\u53D6\u6D88");
+      reject(createLLMAbortError());
+    };
     const cleanup = () => {
       eventSource19.removeListener(eventNames.LLM_IMAGE_GEN_RESPONSE, executeResponseHandler);
-      if (timeoutTimer) clearTimeout(timeoutTimer);
+      if (timeoutTimer) {
+        clearTimeout(timeoutTimer);
+        timeoutTimer = null;
+      }
+      if (signal) {
+        signal.removeEventListener("abort", onExternalAbort);
+      }
     };
     const executeResponseHandler = (executeData) => {
-      if (executeData.id !== executeRequestId) return;
+      if (executeData.id !== executeRequestId || settled) return;
+      settled = true;
       cleanup();
       debugLog("llmRequest.LLM_IMAGE_GEN", "LLM\u54CD\u5E94\u6536\u5230", {
         \u8BF7\u6C42ID: executeRequestId,
@@ -42476,20 +42813,23 @@ function LLM_IMAGE_GEN(prompt2, { timeoutMs = 6e5 } = {}) {
         timer.end("\u5931\u8D25");
         if (executeData.error && executeData.error.name === "AbortError") {
           debugBranch("LLM_IMAGE_GEN", "\u8BF7\u6C42\u88AB\u4E2D\u6B62", true);
-          const err = new Error(executeData.error.message);
-          err.name = "AbortError";
-          reject(err);
+          reject(createLLMAbortError(executeData.error.message));
         } else {
           reject(new Error(executeData.result));
         }
       }
     };
     eventSource19.on(eventNames.LLM_IMAGE_GEN_RESPONSE, executeResponseHandler);
+    if (signal) {
+      signal.addEventListener("abort", onExternalAbort, { once: true });
+    }
     eventSource19.emit(eventNames.LLM_IMAGE_GEN_REQUEST, { prompt: prompt2, id: executeRequestId });
     debugLog("llmRequest.LLM_IMAGE_GEN", "\u5DF2\u53D1\u9001\u8BF7\u6C42\u4E8B\u4EF6\uFF0C\u7B49\u5F85\u54CD\u5E94", {
       \u4E8B\u4EF6\u540D: eventNames.LLM_IMAGE_GEN_REQUEST
     });
     timeoutTimer = setTimeout(() => {
+      if (settled) return;
+      settled = true;
       eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "timeout" });
       cleanup();
       debugBranch("LLM_IMAGE_GEN", "\u8D85\u65F6", true);
@@ -42501,18 +42841,38 @@ function LLM_IMAGE_GEN(prompt2, { timeoutMs = 6e5 } = {}) {
     }, timeoutMs);
   });
 }
-function LLM_VISUAL_MAT_PREP(prompt2, { timeoutMs = 6e5 } = {}) {
+function LLM_VISUAL_MAT_PREP(prompt2, { timeoutMs = 6e5, signal = null } = {}) {
   return new Promise((resolve, reject) => {
+    if (signal?.aborted) {
+      reject(createLLMAbortError());
+      return;
+    }
     const executeRequestId = generateRequestId7();
     const timer = debugTimer("llmRequest.LLM_VISUAL_MAT_PREP", "\u89C6\u6750\u51C6\u5907 LLM \u8BF7\u6C42");
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42\u89C6\u6750\u51C6\u5907 LLM (ID: ${executeRequestId})`);
     let timeoutTimer = null;
+    let settled = false;
+    const onExternalAbort = () => {
+      if (settled) return;
+      settled = true;
+      eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "cancelled" });
+      cleanup();
+      timer.end("\u5DF2\u53D6\u6D88");
+      reject(createLLMAbortError());
+    };
     const cleanup = () => {
       eventSource19.removeListener(eventNames.LLM_VISUAL_MAT_PREP_RESPONSE, executeResponseHandler);
-      if (timeoutTimer) clearTimeout(timeoutTimer);
+      if (timeoutTimer) {
+        clearTimeout(timeoutTimer);
+        timeoutTimer = null;
+      }
+      if (signal) {
+        signal.removeEventListener("abort", onExternalAbort);
+      }
     };
     const executeResponseHandler = (executeData) => {
-      if (executeData.id !== executeRequestId) return;
+      if (executeData.id !== executeRequestId || settled) return;
+      settled = true;
       cleanup();
       console.log(`\u63D2\u56FE\u5427\uFF1A\u5DF2\u6536\u5230\u89C6\u6750\u51C6\u5907 LLM \u6267\u884C\u7ED3\u679C (ID: ${executeRequestId}):`, executeData);
       if (executeData.success) {
@@ -42526,17 +42886,20 @@ function LLM_VISUAL_MAT_PREP(prompt2, { timeoutMs = 6e5 } = {}) {
       } else {
         timer.end("\u5931\u8D25");
         if (executeData.error && executeData.error.name === "AbortError") {
-          const err = new Error(executeData.error.message);
-          err.name = "AbortError";
-          reject(err);
+          reject(createLLMAbortError(executeData.error.message));
         } else {
           reject(new Error(executeData.result));
         }
       }
     };
     eventSource19.on(eventNames.LLM_VISUAL_MAT_PREP_RESPONSE, executeResponseHandler);
+    if (signal) {
+      signal.addEventListener("abort", onExternalAbort, { once: true });
+    }
     eventSource19.emit(eventNames.LLM_VISUAL_MAT_PREP_REQUEST, { prompt: prompt2, id: executeRequestId });
     timeoutTimer = setTimeout(() => {
+      if (settled) return;
+      settled = true;
       eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "timeout" });
       cleanup();
       timer.end("\u8D85\u65F6");
@@ -42544,18 +42907,38 @@ function LLM_VISUAL_MAT_PREP(prompt2, { timeoutMs = 6e5 } = {}) {
     }, timeoutMs);
   });
 }
-function LLM_VIDEO_GEN(prompt2, { timeoutMs = 6e5 } = {}) {
+function LLM_VIDEO_GEN(prompt2, { timeoutMs = 6e5, signal = null } = {}) {
   return new Promise((resolve, reject) => {
+    if (signal?.aborted) {
+      reject(createLLMAbortError());
+      return;
+    }
     const executeRequestId = generateRequestId7();
     const timer = debugTimer("llmRequest.LLM_VIDEO_GEN", "\u56FE\u751F\u89C6\u9891 LLM \u8BF7\u6C42");
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42\u56FE\u751F\u89C6\u9891 LLM (ID: ${executeRequestId})`);
     let timeoutTimer = null;
+    let settled = false;
+    const onExternalAbort = () => {
+      if (settled) return;
+      settled = true;
+      eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "cancelled" });
+      cleanup();
+      timer.end("\u5DF2\u53D6\u6D88");
+      reject(createLLMAbortError());
+    };
     const cleanup = () => {
       eventSource19.removeListener(eventNames.LLM_VIDEO_GEN_RESPONSE, executeResponseHandler);
-      if (timeoutTimer) clearTimeout(timeoutTimer);
+      if (timeoutTimer) {
+        clearTimeout(timeoutTimer);
+        timeoutTimer = null;
+      }
+      if (signal) {
+        signal.removeEventListener("abort", onExternalAbort);
+      }
     };
     const executeResponseHandler = (executeData) => {
-      if (executeData.id !== executeRequestId) return;
+      if (executeData.id !== executeRequestId || settled) return;
+      settled = true;
       cleanup();
       console.log(`\u63D2\u56FE\u5427\uFF1A\u5DF2\u6536\u5230\u56FE\u751F\u89C6\u9891 LLM \u6267\u884C\u7ED3\u679C (ID: ${executeRequestId}):`, executeData);
       if (executeData.success) {
@@ -42569,17 +42952,20 @@ function LLM_VIDEO_GEN(prompt2, { timeoutMs = 6e5 } = {}) {
       } else {
         timer.end("\u5931\u8D25");
         if (executeData.error && executeData.error.name === "AbortError") {
-          const err = new Error(executeData.error.message);
-          err.name = "AbortError";
-          reject(err);
+          reject(createLLMAbortError(executeData.error.message));
         } else {
           reject(new Error(executeData.result));
         }
       }
     };
     eventSource19.on(eventNames.LLM_VIDEO_GEN_RESPONSE, executeResponseHandler);
+    if (signal) {
+      signal.addEventListener("abort", onExternalAbort, { once: true });
+    }
     eventSource19.emit(eventNames.LLM_VIDEO_GEN_REQUEST, { prompt: prompt2, id: executeRequestId });
     timeoutTimer = setTimeout(() => {
+      if (settled) return;
+      settled = true;
       eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "timeout" });
       cleanup();
       timer.end("\u8D85\u65F6");
@@ -42587,18 +42973,38 @@ function LLM_VIDEO_GEN(prompt2, { timeoutMs = 6e5 } = {}) {
     }, timeoutMs);
   });
 }
-function LLM_VIDEO_ASSET_GEN(prompt2, { timeoutMs = 6e5 } = {}) {
+function LLM_VIDEO_ASSET_GEN(prompt2, { timeoutMs = 6e5, signal = null } = {}) {
   return new Promise((resolve, reject) => {
+    if (signal?.aborted) {
+      reject(createLLMAbortError());
+      return;
+    }
     const executeRequestId = generateRequestId7();
     const timer = debugTimer("llmRequest.LLM_VIDEO_ASSET_GEN", "\u89C6\u9891\u8D44\u4EA7\u751F\u6210 LLM \u8BF7\u6C42");
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42\u89C6\u9891\u8D44\u4EA7\u751F\u6210 LLM (ID: ${executeRequestId})`);
     let timeoutTimer = null;
+    let settled = false;
+    const onExternalAbort = () => {
+      if (settled) return;
+      settled = true;
+      eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "cancelled" });
+      cleanup();
+      timer.end("\u5DF2\u53D6\u6D88");
+      reject(createLLMAbortError());
+    };
     const cleanup = () => {
       eventSource19.removeListener(eventNames.LLM_VIDEO_ASSET_GEN_RESPONSE, executeResponseHandler);
-      if (timeoutTimer) clearTimeout(timeoutTimer);
+      if (timeoutTimer) {
+        clearTimeout(timeoutTimer);
+        timeoutTimer = null;
+      }
+      if (signal) {
+        signal.removeEventListener("abort", onExternalAbort);
+      }
     };
     const executeResponseHandler = (executeData) => {
-      if (executeData.id !== executeRequestId) return;
+      if (executeData.id !== executeRequestId || settled) return;
+      settled = true;
       cleanup();
       console.log(`\u63D2\u56FE\u5427\uFF1A\u5DF2\u6536\u5230\u89C6\u9891\u8D44\u4EA7\u751F\u6210 LLM \u6267\u884C\u7ED3\u679C (ID: ${executeRequestId}):`, executeData);
       if (executeData.success) {
@@ -42612,17 +43018,20 @@ function LLM_VIDEO_ASSET_GEN(prompt2, { timeoutMs = 6e5 } = {}) {
       } else {
         timer.end("\u5931\u8D25");
         if (executeData.error && executeData.error.name === "AbortError") {
-          const err = new Error(executeData.error.message);
-          err.name = "AbortError";
-          reject(err);
+          reject(createLLMAbortError(executeData.error.message));
         } else {
           reject(new Error(executeData.result));
         }
       }
     };
     eventSource19.on(eventNames.LLM_VIDEO_ASSET_GEN_RESPONSE, executeResponseHandler);
+    if (signal) {
+      signal.addEventListener("abort", onExternalAbort, { once: true });
+    }
     eventSource19.emit(eventNames.LLM_VIDEO_ASSET_GEN_REQUEST, { prompt: prompt2, id: executeRequestId });
     timeoutTimer = setTimeout(() => {
+      if (settled) return;
+      settled = true;
       eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "timeout" });
       cleanup();
       timer.end("\u8D85\u65F6");
@@ -42630,17 +43039,36 @@ function LLM_VIDEO_ASSET_GEN(prompt2, { timeoutMs = 6e5 } = {}) {
     }, timeoutMs);
   });
 }
-function LLM_CHAR_DESIGN2(prompt2, { timeoutMs = 6e5 } = {}) {
+function LLM_CHAR_DESIGN2(prompt2, { timeoutMs = 6e5, signal = null } = {}) {
   return new Promise((resolve, reject) => {
+    if (signal?.aborted) {
+      reject(createLLMAbortError());
+      return;
+    }
     const executeRequestId = generateRequestId7();
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42\u89D2\u8272/\u670D\u88C5\u8BBE\u8BA1 LLM (ID: ${executeRequestId})`);
     let timeoutTimer = null;
+    let settled = false;
+    const onExternalAbort = () => {
+      if (settled) return;
+      settled = true;
+      eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "cancelled" });
+      cleanup();
+      reject(createLLMAbortError());
+    };
     const cleanup = () => {
       eventSource19.removeListener(eventNames.LLM_CHAR_DESIGN_RESPONSE, executeResponseHandler);
-      if (timeoutTimer) clearTimeout(timeoutTimer);
+      if (timeoutTimer) {
+        clearTimeout(timeoutTimer);
+        timeoutTimer = null;
+      }
+      if (signal) {
+        signal.removeEventListener("abort", onExternalAbort);
+      }
     };
     const executeResponseHandler = (executeData) => {
-      if (executeData.id !== executeRequestId) return;
+      if (executeData.id !== executeRequestId || settled) return;
+      settled = true;
       cleanup();
       console.log(`\u63D2\u56FE\u5427\uFF1A\u5DF2\u6536\u5230\u89D2\u8272/\u670D\u88C5\u8BBE\u8BA1 LLM \u6267\u884C\u7ED3\u679C (ID: ${executeRequestId}):`, executeData);
       if (executeData.success) {
@@ -42651,34 +43079,56 @@ function LLM_CHAR_DESIGN2(prompt2, { timeoutMs = 6e5 } = {}) {
         }
       } else {
         if (executeData.error && executeData.error.name === "AbortError") {
-          const err = new Error(executeData.error.message);
-          err.name = "AbortError";
-          reject(err);
+          reject(createLLMAbortError(executeData.error.message));
         } else {
           reject(new Error(executeData.result));
         }
       }
     };
     eventSource19.on(eventNames.LLM_CHAR_DESIGN_RESPONSE, executeResponseHandler);
+    if (signal) {
+      signal.addEventListener("abort", onExternalAbort, { once: true });
+    }
     eventSource19.emit(eventNames.LLM_CHAR_DESIGN_REQUEST, { prompt: prompt2, id: executeRequestId });
     timeoutTimer = setTimeout(() => {
+      if (settled) return;
+      settled = true;
       eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "timeout" });
       cleanup();
       reject(new Error(`\u89D2\u8272/\u670D\u88C5\u8BBE\u8BA1 LLM \u6267\u884C\u8D85\u65F6\uFF08${timeoutMs}ms\uFF09`));
     }, timeoutMs);
   });
 }
-function LLM_CHAR_DISPLAY2(prompt2, { timeoutMs = 6e5 } = {}) {
+function LLM_CHAR_DISPLAY2(prompt2, { timeoutMs = 6e5, signal = null } = {}) {
   return new Promise((resolve, reject) => {
+    if (signal?.aborted) {
+      reject(createLLMAbortError());
+      return;
+    }
     const executeRequestId = generateRequestId7();
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42\u89D2\u8272/\u670D\u88C5\u5C55\u793A LLM (ID: ${executeRequestId})`);
     let timeoutTimer = null;
+    let settled = false;
+    const onExternalAbort = () => {
+      if (settled) return;
+      settled = true;
+      eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "cancelled" });
+      cleanup();
+      reject(createLLMAbortError());
+    };
     const cleanup = () => {
       eventSource19.removeListener(eventNames.LLM_CHAR_DISPLAY_RESPONSE, executeResponseHandler);
-      if (timeoutTimer) clearTimeout(timeoutTimer);
+      if (timeoutTimer) {
+        clearTimeout(timeoutTimer);
+        timeoutTimer = null;
+      }
+      if (signal) {
+        signal.removeEventListener("abort", onExternalAbort);
+      }
     };
     const executeResponseHandler = (executeData) => {
-      if (executeData.id !== executeRequestId) return;
+      if (executeData.id !== executeRequestId || settled) return;
+      settled = true;
       cleanup();
       console.log(`\u63D2\u56FE\u5427\uFF1A\u5DF2\u6536\u5230\u89D2\u8272/\u670D\u88C5\u5C55\u793A LLM \u6267\u884C\u7ED3\u679C (ID: ${executeRequestId}):`, executeData);
       if (executeData.success) {
@@ -42689,34 +43139,56 @@ function LLM_CHAR_DISPLAY2(prompt2, { timeoutMs = 6e5 } = {}) {
         }
       } else {
         if (executeData.error && executeData.error.name === "AbortError") {
-          const err = new Error(executeData.error.message);
-          err.name = "AbortError";
-          reject(err);
+          reject(createLLMAbortError(executeData.error.message));
         } else {
           reject(new Error(executeData.result));
         }
       }
     };
     eventSource19.on(eventNames.LLM_CHAR_DISPLAY_RESPONSE, executeResponseHandler);
+    if (signal) {
+      signal.addEventListener("abort", onExternalAbort, { once: true });
+    }
     eventSource19.emit(eventNames.LLM_CHAR_DISPLAY_REQUEST, { prompt: prompt2, id: executeRequestId });
     timeoutTimer = setTimeout(() => {
+      if (settled) return;
+      settled = true;
       eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "timeout" });
       cleanup();
       reject(new Error(`\u89D2\u8272/\u670D\u88C5\u5C55\u793A LLM \u6267\u884C\u8D85\u65F6\uFF08${timeoutMs}ms\uFF09`));
     }, timeoutMs);
   });
 }
-function LLM_CHAR_MODIFY2(prompt2, { timeoutMs = 6e5 } = {}) {
+function LLM_CHAR_MODIFY2(prompt2, { timeoutMs = 6e5, signal = null } = {}) {
   return new Promise((resolve, reject) => {
+    if (signal?.aborted) {
+      reject(createLLMAbortError());
+      return;
+    }
     const executeRequestId = generateRequestId7();
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42\u89D2\u8272/\u670D\u88C5\u4FEE\u6539 LLM (ID: ${executeRequestId})`);
     let timeoutTimer = null;
+    let settled = false;
+    const onExternalAbort = () => {
+      if (settled) return;
+      settled = true;
+      eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "cancelled" });
+      cleanup();
+      reject(createLLMAbortError());
+    };
     const cleanup = () => {
       eventSource19.removeListener(eventNames.LLM_CHAR_MODIFY_RESPONSE, executeResponseHandler);
-      if (timeoutTimer) clearTimeout(timeoutTimer);
+      if (timeoutTimer) {
+        clearTimeout(timeoutTimer);
+        timeoutTimer = null;
+      }
+      if (signal) {
+        signal.removeEventListener("abort", onExternalAbort);
+      }
     };
     const executeResponseHandler = (executeData) => {
-      if (executeData.id !== executeRequestId) return;
+      if (executeData.id !== executeRequestId || settled) return;
+      settled = true;
       cleanup();
       console.log(`\u63D2\u56FE\u5427\uFF1A\u5DF2\u6536\u5230\u89D2\u8272/\u670D\u88C5\u4FEE\u6539 LLM \u6267\u884C\u7ED3\u679C (ID: ${executeRequestId}):`, executeData);
       if (executeData.success) {
@@ -42727,34 +43199,56 @@ function LLM_CHAR_MODIFY2(prompt2, { timeoutMs = 6e5 } = {}) {
         }
       } else {
         if (executeData.error && executeData.error.name === "AbortError") {
-          const err = new Error(executeData.error.message);
-          err.name = "AbortError";
-          reject(err);
+          reject(createLLMAbortError(executeData.error.message));
         } else {
           reject(new Error(executeData.result));
         }
       }
     };
     eventSource19.on(eventNames.LLM_CHAR_MODIFY_RESPONSE, executeResponseHandler);
+    if (signal) {
+      signal.addEventListener("abort", onExternalAbort, { once: true });
+    }
     eventSource19.emit(eventNames.LLM_CHAR_MODIFY_REQUEST, { prompt: prompt2, id: executeRequestId });
     timeoutTimer = setTimeout(() => {
+      if (settled) return;
+      settled = true;
       eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "timeout" });
       cleanup();
       reject(new Error(`\u89D2\u8272/\u670D\u88C5\u4FEE\u6539 LLM \u6267\u884C\u8D85\u65F6\uFF08${timeoutMs}ms\uFF09`));
     }, timeoutMs);
   });
 }
-function LLM_TAG_MODIFY(prompt2, { timeoutMs = 6e5 } = {}) {
+function LLM_TAG_MODIFY(prompt2, { timeoutMs = 6e5, signal = null } = {}) {
   return new Promise((resolve, reject) => {
+    if (signal?.aborted) {
+      reject(createLLMAbortError());
+      return;
+    }
     const executeRequestId = generateRequestId7();
     console.log(`\u63D2\u56FE\u5427\uFF1A\u8BF7\u6C42Tag\u4FEE\u6539 LLM (ID: ${executeRequestId})`);
     let timeoutTimer = null;
+    let settled = false;
+    const onExternalAbort = () => {
+      if (settled) return;
+      settled = true;
+      eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "cancelled" });
+      cleanup();
+      reject(createLLMAbortError());
+    };
     const cleanup = () => {
       eventSource19.removeListener(eventNames.LLM_TAG_MODIFY_RESPONSE, executeResponseHandler);
-      if (timeoutTimer) clearTimeout(timeoutTimer);
+      if (timeoutTimer) {
+        clearTimeout(timeoutTimer);
+        timeoutTimer = null;
+      }
+      if (signal) {
+        signal.removeEventListener("abort", onExternalAbort);
+      }
     };
     const executeResponseHandler = (executeData) => {
-      if (executeData.id !== executeRequestId) return;
+      if (executeData.id !== executeRequestId || settled) return;
+      settled = true;
       cleanup();
       console.log(`\u63D2\u56FE\u5427\uFF1A\u5DF2\u6536\u5230Tag\u4FEE\u6539 LLM \u6267\u884C\u7ED3\u679C (ID: ${executeRequestId}):`, executeData);
       if (executeData.success) {
@@ -42765,17 +43259,20 @@ function LLM_TAG_MODIFY(prompt2, { timeoutMs = 6e5 } = {}) {
         }
       } else {
         if (executeData.error && executeData.error.name === "AbortError") {
-          const err = new Error(executeData.error.message);
-          err.name = "AbortError";
-          reject(err);
+          reject(createLLMAbortError(executeData.error.message));
         } else {
           reject(new Error(executeData.result));
         }
       }
     };
     eventSource19.on(eventNames.LLM_TAG_MODIFY_RESPONSE, executeResponseHandler);
+    if (signal) {
+      signal.addEventListener("abort", onExternalAbort, { once: true });
+    }
     eventSource19.emit(eventNames.LLM_TAG_MODIFY_REQUEST, { prompt: prompt2, id: executeRequestId });
     timeoutTimer = setTimeout(() => {
+      if (settled) return;
+      settled = true;
       eventSource19.emit("st_chatu8_cancel_llm_request_by_id", { id: executeRequestId, reason: "timeout" });
       cleanup();
       reject(new Error(`Tag\u4FEE\u6539 LLM \u6267\u884C\u8D85\u65F6\uFF08${timeoutMs}ms\uFF09`));
@@ -44043,7 +44540,7 @@ async function processImageLikeRequest(el, gestureId, requestType, title, llmFun
   debugMilestone(requestType, "\u5F00\u59CB LLM \u8BF7\u6C42");
   debugLog(requestType, `\u53D1\u8D77 LLM ${title}\u8BF7\u6C42`, {
     \u6D88\u606F\u6570\u91CF: promt?.length || 0,
-    \u8D85\u65F6\u8BBE\u7F6E: "300000ms"
+    \u8D85\u65F6\u8BBE\u7F6E: "600000ms"
   });
   const maxRetries = extension_settings42[extensionName]?.llm_retry_count ?? 0;
   let attempt = 0;
@@ -107735,11 +108232,26 @@ ${imgName}` : `
     }
     return promptResult;
   }
+  let img2vidLlmAbortController = null;
+  let ref2vidLlmAbortController = null;
+  function createVideoTestAbortError() {
+    const err = new Error("Request aborted");
+    err.name = "AbortError";
+    return err;
+  }
   async function handleLlmImg2VidPromptGen() {
     const $btn = $("#runninghub_test_llm_img2vid_btn");
+    if (img2vidLlmAbortController) {
+      img2vidLlmAbortController.abort();
+      toastr.info("\u5DF2\u53D6\u6D88\u56FE\u751F\u89C6\u9891\u63D0\u793A\u8BCD\u751F\u6210");
+      return;
+    }
+    const controller = new AbortController();
+    img2vidLlmAbortController = controller;
     const origHtml = $btn.html();
+    const origTitle = $btn.attr("title") || "";
     const userDemand = (document.getElementById("runninghub_video_test_demand")?.value || settings3.runninghub_video_test_demand || "").trim();
-    $btn.prop("disabled", true).html('<i class="fa-solid fa-spinner fa-spin"></i> \u751F\u6210\u4E2D...');
+    $btn.prop("disabled", false).attr("data-generating", "true").attr("title", "\u70B9\u51FB\u53D6\u6D88\u5F53\u524D\u56FE\u751F\u89C6\u9891\u63D0\u793A\u8BCD\u751F\u6210").html('<i class="fa-solid fa-stop" style="color: #ef4444;"></i> \u53D6\u6D88\u751F\u6210');
     try {
       const img1Ctrl = document.getElementById("runninghub_img_ctrl_1")?.value || settings3.runninghub_img_ctrl_1 || "bypass";
       const isImg1Muted = img1Ctrl === "mute";
@@ -107752,6 +108264,7 @@ ${imgName}` : `
         );
         img1Desc = (document.getElementById("runninghub_img_desc_1")?.value || settings3.runninghub_img_desc_1 || "").trim();
         compressedImg1 = await compressImageSource(img1Source, 768, 0.8);
+        if (controller.signal.aborted) throw createVideoTestAbortError();
         if (!compressedImg1) {
           if (hasImg1) {
             toastr.warning("\u8B66\u544A\uFF1A\u56FE\u7247 1 \u8BFB\u53D6\u6216\u538B\u7F29\u5931\u8D25\uFF0C\u5C06\u4EC5\u4EE5\u6587\u5B57\u65B9\u5F0F\u8BF7\u6C42 LLM");
@@ -107779,6 +108292,7 @@ ${imgName}` : `
         commonCharacterListText: ""
       };
       const { messages: processedMessages } = await replaceAllPlaceholders(prompt2, contextData);
+      if (controller.signal.aborted) throw createVideoTestAbortError();
       prompt2 = processedMessages;
       const userMsgIdx = findUserDemandMessageIndex2(prompt2);
       if (userMsgIdx >= 0) {
@@ -107801,7 +108315,7 @@ ${imgName}` : `
         }
       }
       toastr.info("\u{1F3AC} \u6B63\u5728\u8BF7\u6C42 LLM \u751F\u6210\u56FE\u751F\u89C6\u9891\u63D0\u793A\u8BCD...");
-      const llmResponse = await LLM_VIDEO_GEN(prompt2, { timeoutMs: 6e5 });
+      const llmResponse = await LLM_VIDEO_GEN(prompt2, { timeoutMs: 6e5, signal: controller.signal });
       if (llmResponse.testMode) {
         toastr.info("LLM \u6D4B\u8BD5\u6A21\u5F0F\u54CD\u5E94\u6210\u529F");
         return;
@@ -107820,22 +108334,38 @@ ${imgName}` : `
       saveSettingsDebounced57();
       toastr.success("\u{1F3AC} \u56FE\u751F\u89C6\u9891\u63D0\u793A\u8BCD\u751F\u6210\u6210\u529F\u5E76\u5DF2\u586B\u5165\u6D4B\u8BD5\u6846\uFF01");
     } catch (err) {
+      if (err?.name === "AbortError" || controller.signal.aborted) {
+        console.log("[RunningHubVideoTest] \u56FE\u751F\u89C6\u9891\u63D0\u793A\u8BCD\u751F\u6210\u5DF2\u53D6\u6D88");
+        return;
+      }
       console.error("[RunningHubVideoTest] \u56FE\u751F\u89C6\u9891\u63D0\u793A\u8BCD\u751F\u6210\u5931\u8D25:", err);
       toastr.error("\u63D0\u793A\u8BCD\u751F\u6210\u5931\u8D25: " + (err.message || err));
     } finally {
-      $btn.prop("disabled", false).html(origHtml);
+      if (img2vidLlmAbortController === controller) {
+        img2vidLlmAbortController = null;
+        $btn.prop("disabled", false).removeAttr("data-generating").attr("title", origTitle).html(origHtml);
+      }
     }
   }
   async function handleLlmRef2VidPromptGen() {
     const $btn = $("#runninghub_test_llm_ref2vid_btn");
+    if (ref2vidLlmAbortController) {
+      ref2vidLlmAbortController.abort();
+      toastr.info("\u5DF2\u53D6\u6D88\u89C6\u6750\u51C6\u5907\u63D0\u793A\u8BCD\u751F\u6210");
+      return;
+    }
+    const controller = new AbortController();
+    ref2vidLlmAbortController = controller;
     const origHtml = $btn.html();
+    const origTitle = $btn.attr("title") || "";
     const userDemand = (document.getElementById("runninghub_video_test_demand")?.value || settings3.runninghub_video_test_demand || "").trim();
-    $btn.prop("disabled", true).html('<i class="fa-solid fa-spinner fa-spin"></i> \u751F\u6210\u4E2D...');
+    $btn.prop("disabled", false).attr("data-generating", "true").attr("title", "\u70B9\u51FB\u53D6\u6D88\u5F53\u524D\u89C6\u6750\u51C6\u5907\u63D0\u793A\u8BCD\u751F\u6210").html('<i class="fa-solid fa-stop" style="color: #ef4444;"></i> \u53D6\u6D88\u751F\u6210');
     try {
       const collectedImages = [];
       const textOnlyImageDescs = [];
       const failedImageIndices = [];
       for (let i = 1; i <= 9; i++) {
+        if (controller.signal.aborted) throw createVideoTestAbortError();
         const ctrlMode = document.getElementById(`runninghub_img_ctrl_${i}`)?.value || settings3[`runninghub_img_ctrl_${i}`] || "bypass";
         if (ctrlMode === "mute") {
           continue;
@@ -107846,6 +108376,7 @@ ${imgName}` : `
         );
         const desc = (document.getElementById(`runninghub_img_desc_${i}`)?.value || settings3[`runninghub_img_desc_${i}`] || "").trim();
         const compressed = await compressImageSource(imgSource, 512, 0.8);
+        if (controller.signal.aborted) throw createVideoTestAbortError();
         if (compressed) {
           collectedImages.push({
             base64: compressed,
@@ -107869,11 +108400,13 @@ ${imgName}` : `
       }
       const collectedAudios = [];
       for (let i = 1; i <= 3; i++) {
+        if (controller.signal.aborted) throw createVideoTestAbortError();
         const ctrlMode = document.getElementById(`runninghub_aud_ctrl_${i}`)?.value || settings3[`runninghub_aud_ctrl_${i}`] || "bypass";
         if (ctrlMode === "mute") {
           continue;
         }
         const audMeta = await getAudioMetadata(i);
+        if (controller.signal.aborted) throw createVideoTestAbortError();
         const desc = (document.getElementById(`runninghub_aud_desc_${i}`)?.value || settings3[`runninghub_aud_desc_${i}`] || "").trim();
         if (audMeta.hasAudio || desc) {
           collectedAudios.push({
@@ -107900,6 +108433,7 @@ ${imgName}` : `
         commonCharacterListText: ""
       };
       const { messages: processedMessages } = await replaceAllPlaceholders(prompt2, contextData);
+      if (controller.signal.aborted) throw createVideoTestAbortError();
       prompt2 = processedMessages;
       const userMsgIdx = findUserDemandMessageIndex2(prompt2);
       if (userMsgIdx >= 0) {
@@ -107944,7 +108478,7 @@ ${audioDescLines}
         }
       }
       toastr.info(`\u{1F3AC} \u6B63\u5728\u8BF7\u6C42 LLM (\u5DF2\u9644\u5E26 ${collectedImages.length} \u5F20\u56FE\u7247\u53CA ${collectedAudios.length} \u6761\u97F3\u9891\u53C2\u8003)...`);
-      const llmResponse = await LLM_VISUAL_MAT_PREP(prompt2, { timeoutMs: 6e5 });
+      const llmResponse = await LLM_VISUAL_MAT_PREP(prompt2, { timeoutMs: 6e5, signal: controller.signal });
       if (llmResponse.testMode) {
         toastr.info("LLM \u6D4B\u8BD5\u6A21\u5F0F\u54CD\u5E94\u6210\u529F");
         return;
@@ -107963,10 +108497,17 @@ ${audioDescLines}
       saveSettingsDebounced57();
       toastr.success("\u{1F3AC} \u89C6\u6750\u51C6\u5907\u63D0\u793A\u8BCD\u751F\u6210\u6210\u529F\u5E76\u5DF2\u586B\u5165\u6D4B\u8BD5\u6846\uFF01");
     } catch (err) {
+      if (err?.name === "AbortError" || controller.signal.aborted) {
+        console.log("[RunningHubVideoTest] \u53C2\u8003\u751F\u89C6\u9891\u63D0\u793A\u8BCD\u751F\u6210\u5DF2\u53D6\u6D88");
+        return;
+      }
       console.error("[RunningHubVideoTest] \u53C2\u8003\u751F\u89C6\u9891\u63D0\u793A\u8BCD\u751F\u6210\u5931\u8D25:", err);
       toastr.error("\u63D0\u793A\u8BCD\u751F\u6210\u5931\u8D25: " + (err.message || err));
     } finally {
-      $btn.prop("disabled", false).html(origHtml);
+      if (ref2vidLlmAbortController === controller) {
+        ref2vidLlmAbortController = null;
+        $btn.prop("disabled", false).removeAttr("data-generating").attr("title", origTitle).html(origHtml);
+      }
     }
   }
   $("#runninghub_test_llm_img2vid_btn").off("click.rh_llm_img2vid").on("click.rh_llm_img2vid", handleLlmImg2VidPromptGen);
@@ -109182,11 +109723,26 @@ ${imgName}` : `
     }
     return promptResult;
   }
+  let img2vidLlmAbortController = null;
+  let ref2vidLlmAbortController = null;
+  function createVideoTestAbortError() {
+    const err = new Error("Request aborted");
+    err.name = "AbortError";
+    return err;
+  }
   async function handleLlmImg2VidPromptGen() {
     const $btn = $("#comfyui_test_llm_img2vid_btn");
+    if (img2vidLlmAbortController) {
+      img2vidLlmAbortController.abort();
+      toastr.info("\u5DF2\u53D6\u6D88\u56FE\u751F\u89C6\u9891\u63D0\u793A\u8BCD\u751F\u6210");
+      return;
+    }
+    const controller = new AbortController();
+    img2vidLlmAbortController = controller;
     const origHtml = $btn.html();
+    const origTitle = $btn.attr("title") || "";
     const userDemand = (document.getElementById("comfyui_video_test_demand")?.value || settings3.comfyui_video_test_demand || "").trim();
-    $btn.prop("disabled", true).html('<i class="fa-solid fa-spinner fa-spin"></i> \u751F\u6210\u4E2D...');
+    $btn.prop("disabled", false).attr("data-generating", "true").attr("title", "\u70B9\u51FB\u53D6\u6D88\u5F53\u524D\u56FE\u751F\u89C6\u9891\u63D0\u793A\u8BCD\u751F\u6210").html('<i class="fa-solid fa-stop" style="color: #ef4444;"></i> \u53D6\u6D88\u751F\u6210');
     try {
       const img1Ctrl = document.getElementById("comfyui_img_ctrl_1")?.value || settings3.comfyui_img_ctrl_1 || "bypass";
       const isImg1Muted = img1Ctrl === "mute";
@@ -109199,6 +109755,7 @@ ${imgName}` : `
         );
         img1Desc = (document.getElementById("comfyui_img_desc_1")?.value || settings3.comfyui_img_desc_1 || "").trim();
         compressedImg1 = await compressImageSource(img1Source, 768, 0.8);
+        if (controller.signal.aborted) throw createVideoTestAbortError();
         if (!compressedImg1) {
           if (hasImg1) {
             toastr.warning("\u8B66\u544A\uFF1A\u56FE\u7247 1 \u8BFB\u53D6\u6216\u538B\u7F29\u5931\u8D25\uFF0C\u5C06\u4EC5\u4EE5\u6587\u5B57\u65B9\u5F0F\u8BF7\u6C42 LLM");
@@ -109226,6 +109783,7 @@ ${imgName}` : `
         commonCharacterListText: ""
       };
       const { messages: processedMessages } = await replaceAllPlaceholders(prompt2, contextData);
+      if (controller.signal.aborted) throw createVideoTestAbortError();
       prompt2 = processedMessages;
       const userMsgIdx = findUserDemandMessageIndex2(prompt2);
       if (userMsgIdx >= 0) {
@@ -109248,7 +109806,7 @@ ${imgName}` : `
         }
       }
       toastr.info("\u{1F3AC} \u6B63\u5728\u8BF7\u6C42 LLM \u751F\u6210\u56FE\u751F\u89C6\u9891\u63D0\u793A\u8BCD...");
-      const llmResponse = await LLM_VIDEO_GEN(prompt2, { timeoutMs: 6e5 });
+      const llmResponse = await LLM_VIDEO_GEN(prompt2, { timeoutMs: 6e5, signal: controller.signal });
       if (llmResponse.testMode) {
         toastr.info("LLM \u6D4B\u8BD5\u6A21\u5F0F\u54CD\u5E94\u6210\u529F");
         return;
@@ -109267,22 +109825,38 @@ ${imgName}` : `
       saveSettingsDebounced58();
       toastr.success("\u{1F3AC} \u56FE\u751F\u89C6\u9891\u63D0\u793A\u8BCD\u751F\u6210\u6210\u529F\u5E76\u5DF2\u586B\u5165\u6D4B\u8BD5\u6846\uFF01");
     } catch (err) {
+      if (err?.name === "AbortError" || controller.signal.aborted) {
+        console.log("[ComfyUIVideoTest] \u56FE\u751F\u89C6\u9891\u63D0\u793A\u8BCD\u751F\u6210\u5DF2\u53D6\u6D88");
+        return;
+      }
       console.error("[ComfyUIVideoTest] \u56FE\u751F\u89C6\u9891\u63D0\u793A\u8BCD\u751F\u6210\u5931\u8D25:", err);
       toastr.error("\u63D0\u793A\u8BCD\u751F\u6210\u5931\u8D25: " + (err.message || err));
     } finally {
-      $btn.prop("disabled", false).html(origHtml);
+      if (img2vidLlmAbortController === controller) {
+        img2vidLlmAbortController = null;
+        $btn.prop("disabled", false).removeAttr("data-generating").attr("title", origTitle).html(origHtml);
+      }
     }
   }
   async function handleLlmRef2VidPromptGen() {
     const $btn = $("#comfyui_test_llm_ref2vid_btn");
+    if (ref2vidLlmAbortController) {
+      ref2vidLlmAbortController.abort();
+      toastr.info("\u5DF2\u53D6\u6D88\u89C6\u6750\u51C6\u5907\u63D0\u793A\u8BCD\u751F\u6210");
+      return;
+    }
+    const controller = new AbortController();
+    ref2vidLlmAbortController = controller;
     const origHtml = $btn.html();
+    const origTitle = $btn.attr("title") || "";
     const userDemand = (document.getElementById("comfyui_video_test_demand")?.value || settings3.comfyui_video_test_demand || "").trim();
-    $btn.prop("disabled", true).html('<i class="fa-solid fa-spinner fa-spin"></i> \u751F\u6210\u4E2D...');
+    $btn.prop("disabled", false).attr("data-generating", "true").attr("title", "\u70B9\u51FB\u53D6\u6D88\u5F53\u524D\u89C6\u6750\u51C6\u5907\u63D0\u793A\u8BCD\u751F\u6210").html('<i class="fa-solid fa-stop" style="color: #ef4444;"></i> \u53D6\u6D88\u751F\u6210');
     try {
       const collectedImages = [];
       const textOnlyImageDescs = [];
       const failedImageIndices = [];
       for (let i = 1; i <= 9; i++) {
+        if (controller.signal.aborted) throw createVideoTestAbortError();
         const ctrlMode = document.getElementById(`comfyui_img_ctrl_${i}`)?.value || settings3[`comfyui_img_ctrl_${i}`] || "bypass";
         if (ctrlMode === "mute") {
           continue;
@@ -109293,6 +109867,7 @@ ${imgName}` : `
         );
         const desc = (document.getElementById(`comfyui_img_desc_${i}`)?.value || settings3[`comfyui_img_desc_${i}`] || "").trim();
         const compressed = await compressImageSource(imgSource, 512, 0.8);
+        if (controller.signal.aborted) throw createVideoTestAbortError();
         if (compressed) {
           collectedImages.push({
             base64: compressed,
@@ -109316,11 +109891,13 @@ ${imgName}` : `
       }
       const collectedAudios = [];
       for (let i = 1; i <= 3; i++) {
+        if (controller.signal.aborted) throw createVideoTestAbortError();
         const ctrlMode = document.getElementById(`comfyui_aud_ctrl_${i}`)?.value || settings3[`comfyui_aud_ctrl_${i}`] || "bypass";
         if (ctrlMode === "mute") {
           continue;
         }
         const audMeta = await getAudioMetadata(i);
+        if (controller.signal.aborted) throw createVideoTestAbortError();
         const desc = (document.getElementById(`comfyui_aud_desc_${i}`)?.value || settings3[`comfyui_aud_desc_${i}`] || "").trim();
         if (audMeta.hasAudio || desc) {
           collectedAudios.push({
@@ -109347,6 +109924,7 @@ ${imgName}` : `
         commonCharacterListText: ""
       };
       const { messages: processedMessages } = await replaceAllPlaceholders(prompt2, contextData);
+      if (controller.signal.aborted) throw createVideoTestAbortError();
       prompt2 = processedMessages;
       const userMsgIdx = findUserDemandMessageIndex2(prompt2);
       if (userMsgIdx >= 0) {
@@ -109391,7 +109969,7 @@ ${audioDescLines}
         }
       }
       toastr.info(`\u{1F3AC} \u6B63\u5728\u8BF7\u6C42 LLM (\u5DF2\u9644\u5E26 ${collectedImages.length} \u5F20\u56FE\u7247\u53CA ${collectedAudios.length} \u6761\u97F3\u9891\u53C2\u8003)...`);
-      const llmResponse = await LLM_VISUAL_MAT_PREP(prompt2, { timeoutMs: 6e5 });
+      const llmResponse = await LLM_VISUAL_MAT_PREP(prompt2, { timeoutMs: 6e5, signal: controller.signal });
       if (llmResponse.testMode) {
         toastr.info("LLM \u6D4B\u8BD5\u6A21\u5F0F\u54CD\u5E94\u6210\u529F");
         return;
@@ -109410,10 +109988,17 @@ ${audioDescLines}
       saveSettingsDebounced58();
       toastr.success("\u{1F3AC} \u89C6\u6750\u51C6\u5907\u63D0\u793A\u8BCD\u751F\u6210\u6210\u529F\u5E76\u5DF2\u586B\u5165\u6D4B\u8BD5\u6846\uFF01");
     } catch (err) {
+      if (err?.name === "AbortError" || controller.signal.aborted) {
+        console.log("[ComfyUIVideoTest] \u53C2\u8003\u751F\u89C6\u9891\u63D0\u793A\u8BCD\u751F\u6210\u5DF2\u53D6\u6D88");
+        return;
+      }
       console.error("[ComfyUIVideoTest] \u53C2\u8003\u751F\u89C6\u9891\u63D0\u793A\u8BCD\u751F\u6210\u5931\u8D25:", err);
       toastr.error("\u63D0\u793A\u8BCD\u751F\u6210\u5931\u8D25: " + (err.message || err));
     } finally {
-      $btn.prop("disabled", false).html(origHtml);
+      if (ref2vidLlmAbortController === controller) {
+        ref2vidLlmAbortController = null;
+        $btn.prop("disabled", false).removeAttr("data-generating").attr("title", origTitle).html(origHtml);
+      }
     }
   }
   $("#comfyui_test_llm_img2vid_btn").off("click.comfy_llm_img2vid").on("click.comfy_llm_img2vid", handleLlmImg2VidPromptGen);
@@ -114828,9 +115413,11 @@ function logElementDetails(prefix, element, label, extra) {
   console.groupEnd();
 }
 var clickPollingTimer = null;
+var isMonitorActive = false;
 var boundElements = /* @__PURE__ */ new WeakSet();
 var currentOverlay = null;
 var currentBubble = null;
+var currentEscHandler = null;
 function isMobile2() {
   const touchSupported = "ontouchstart" in window || navigator.maxTouchPoints > 0;
   const screenSmall = window.innerWidth < 768;
@@ -114867,26 +115454,36 @@ function getEventPoint2(e, doc = document) {
   return { x, y };
 }
 function closeActionBubble() {
-  if (currentOverlay) {
-    currentOverlay.classList.add("closing");
-    if (currentBubble) {
-      currentBubble.style.opacity = "0";
-      currentBubble.style.transform = "scale(0.85)";
+  const overlayToClose = currentOverlay;
+  const bubbleToClose = currentBubble;
+  const escHandlerToRemove = currentEscHandler;
+  currentOverlay = null;
+  currentBubble = null;
+  currentEscHandler = null;
+  if (escHandlerToRemove) {
+    document.removeEventListener("keydown", escHandlerToRemove);
+  }
+  if (overlayToClose) {
+    overlayToClose.classList.add("closing");
+    overlayToClose.style.pointerEvents = "none";
+    if (bubbleToClose) {
+      bubbleToClose.style.pointerEvents = "none";
+      bubbleToClose.style.opacity = "0";
+      bubbleToClose.style.transform = "scale(0.85)";
     }
     setTimeout(() => {
-      if (currentOverlay && currentOverlay.parentNode) {
-        currentOverlay.remove();
+      if (overlayToClose.parentNode) {
+        overlayToClose.remove();
       }
-      if (currentBubble && currentBubble.parentNode) {
-        currentBubble.remove();
+      if (bubbleToClose && bubbleToClose.parentNode) {
+        bubbleToClose.remove();
       }
-      currentOverlay = null;
-      currentBubble = null;
     }, 150);
   }
 }
 function showClickActionBubble(point, targetElement) {
   closeActionBubble();
+  let actionCommitted = false;
   const overlay2 = document.createElement("div");
   overlay2.className = "st-chatu8-click-trigger-overlay";
   currentOverlay = overlay2;
@@ -115050,6 +115647,17 @@ function showClickActionBubble(point, targetElement) {
       }
       button.innerHTML = `<i class="${btnInfo.icon}"></i><span>${btnInfo.text}</span>`;
       button.onclick = () => {
+        if (actionCommitted) {
+          return;
+        }
+        if (!btnInfo.keepOpen) {
+          actionCommitted = true;
+          overlay2.style.pointerEvents = "none";
+          bubble.style.pointerEvents = "none";
+          bubble.querySelectorAll(".st-chatu8-click-trigger-button").forEach((b) => {
+            b.disabled = true;
+          });
+        }
         if (btnInfo.text !== "\u4E0B\u4E00\u9875" && btnInfo.text !== "\u4E0A\u4E00\u9875") {
           console.group(`[\u70B9\u51FB\u89E6\u53D1] \u{1F3AF} \u7528\u6237\u9009\u62E9\u64CD\u4F5C: ${btnInfo.text}`);
           debugLog("ClickTrigger.buttonClick", `\u7528\u6237\u9009\u62E9\u64CD\u4F5C: ${btnInfo.text}`, {
@@ -115133,9 +115741,9 @@ function showClickActionBubble(point, targetElement) {
   const escHandler = (evt) => {
     if (evt.key === "Escape") {
       closeActionBubble();
-      document.removeEventListener("keydown", escHandler);
     }
   };
+  currentEscHandler = escHandler;
   document.addEventListener("keydown", escHandler);
 }
 function isExcludedTriggerElement(target) {
@@ -115251,6 +115859,7 @@ function bindClickTrigger(element, doc = document) {
     return targetEl || element;
   }
   element.addEventListener("dblclick", (e) => {
+    if (!isMonitorActive) return;
     if (isMobile2() || isIOS()) {
       console.log("[\u70B9\u51FB\u89E6\u53D1] \u79FB\u52A8\u7AEF\u5FFD\u7565 dblclick\uFF0C\u4F7F\u7528\u89E6\u6478\u4E09\u8FDE\u51FB");
       return;
@@ -115286,6 +115895,7 @@ function bindClickTrigger(element, doc = document) {
   const tapDistance = 30;
   const swipeThreshold = 15;
   element.addEventListener("touchstart", (e) => {
+    if (!isMonitorActive) return;
     if (e.touches.length === 1) {
       touchStartPoint = {
         x: e.touches[0].clientX,
@@ -115294,6 +115904,7 @@ function bindClickTrigger(element, doc = document) {
     }
   }, { capture: true, passive: true });
   element.addEventListener("touchend", (e) => {
+    if (!isMonitorActive) return;
     if (e.changedTouches.length !== 1) {
       return;
     }
@@ -115381,6 +115992,7 @@ function scanClickTriggerElements() {
 }
 function initClickTriggerMonitor() {
   console.log("[\u70B9\u51FB\u89E6\u53D1] ====== \u521D\u59CB\u5316\u70B9\u51FB\u89E6\u53D1\u76D1\u63A7 ======");
+  isMonitorActive = true;
   if (clickPollingTimer) {
     console.log("[\u70B9\u51FB\u89E6\u53D1] \u5DF2\u5728\u8FD0\u884C");
     return;
@@ -115401,11 +116013,11 @@ function initClickTriggerMonitor() {
 }
 function stopClickTriggerMonitor() {
   console.log("[\u70B9\u51FB\u89E6\u53D1] ====== \u505C\u6B62\u76D1\u63A7 ======");
+  isMonitorActive = false;
   if (clickPollingTimer) {
     clearInterval(clickPollingTimer);
     clickPollingTimer = null;
   }
-  boundElements = /* @__PURE__ */ new WeakSet();
   closeActionBubble();
   console.log("[\u70B9\u51FB\u89E6\u53D1] \u2713 \u5DF2\u505C\u6B62");
 }
