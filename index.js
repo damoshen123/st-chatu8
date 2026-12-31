@@ -3094,7 +3094,6 @@ var init_config = __esm({
       jiuguanchucun: "false",
       vibeJiuguanchucun: "true",
       convertToJpegStorage: "false",
-      jiuguanStorage: {},
       banana: {
         apiKey: "123456",
         apiUrl: "http://localhost:8008",
@@ -3410,20 +3409,27 @@ var init_steganography = __esm({
         this.MIME_TYPE = "data:image/png;base64,";
       }
       /**
+       * 编码为纯 Base64 字符串（不附带 data:image/png;base64, 前缀，避免大字符串二次拼接与切分拷贝）
+       * @param {Object} jsonData - 要编码的 JSON 数据
+       * @returns {Promise<string>} 纯 Base64 字符串
+       */
+      async encodeRawBase64(jsonData) {
+        try {
+          const jsonStr = JSON.stringify(jsonData);
+          return await this.stringToBase64Async(jsonStr);
+        } catch (error) {
+          console.error("[Stego] \u7F16\u7801\u5931\u8D25:", error);
+          throw error;
+        }
+      }
+      /**
        * 编码：将 JSON 数据编码为伪装的 PNG base64
        * @param {Object} jsonData - 要编码的 JSON 数据
        * @returns {Promise<string>} Base64 编码的"PNG"数据
        */
       async encode(jsonData) {
-        try {
-          const jsonStr = JSON.stringify(jsonData);
-          const base64Data = await this.stringToBase64Async(jsonStr);
-          const result = this.MIME_TYPE + base64Data;
-          return result;
-        } catch (error) {
-          console.error("[Stego] \u7F16\u7801\u5931\u8D25:", error);
-          throw error;
-        }
+        const base64Data = await this.encodeRawBase64(jsonData);
+        return this.MIME_TYPE + base64Data;
       }
       /**
        * 解码：从伪装的 PNG base64 中提取 JSON 数据
@@ -4071,7 +4077,7 @@ async function getMergedAndSortedImages(md5) {
     hasServer: false,
     hasDB: false
   };
-  const storage = extension_settings[extensionName].jiuguanStorage || {};
+  const storage = getJiuguanStorage();
   const serverEntry = storage[md5];
   let serverIndex = 0;
   if (serverEntry && Array.isArray(serverEntry.images) && serverEntry.images.length > 0) {
@@ -4124,11 +4130,10 @@ async function syncIndexToStorage(md5, globalIndex, sortedImages, skipStego = fa
   if (sortedImages.length === 0) correctedIndex = 0;
   else if (correctedIndex >= sortedImages.length) correctedIndex = sortedImages.length - 1;
   let jiuguanStorageModified = false;
-  const storage = extension_settings[extensionName].jiuguanStorage;
+  const storage = getJiuguanStorage();
   if (storage && storage[md5]) {
     if (storage[md5].index !== correctedIndex) {
       storage[md5].index = correctedIndex;
-      scheduleSettingsSave("index");
       jiuguanStorageModified = true;
     }
   }
@@ -4140,7 +4145,7 @@ async function syncIndexToStorage(md5, globalIndex, sortedImages, skipStego = fa
     }
   }
   if (jiuguanStorageModified && !skipStego) {
-    await updateStegoImage();
+    await updateStegoImage({ debounce: true });
   }
   return correctedIndex;
 }
@@ -4599,7 +4604,7 @@ async function performMigration() {
 async function getItemMeta(tag) {
   if (!tag) return { change: "", video: "", activeMode: "" };
   const md5 = CryptoJS.MD5(tag).toString();
-  const storage = extension_settings[extensionName].jiuguanStorage || {};
+  const storage = getJiuguanStorage();
   const serverEntry = storage[md5];
   const metadata = await getMetadata();
   const dbEntry = metadata[md5];
@@ -4631,7 +4636,7 @@ async function getItemImg(tag, index = null) {
     return [false, false, false, false, "", "", ""];
   }
   const md5 = cryptoLib.MD5(tag).toString();
-  const storage = extension_settings[extensionName].jiuguanStorage || {};
+  const storage = getJiuguanStorage();
   const serverEntry = storage[md5];
   const metadata = await getMetadata();
   const dbEntry = metadata[md5];
@@ -4675,13 +4680,39 @@ async function getItemImg(tag, index = null) {
   }
   return [false, false, false, false, "", "", ""];
 }
+function compactGenParamsForStorage(genParams) {
+  if (!genParams || typeof genParams !== "object") return null;
+  const omittedKeys = /* @__PURE__ */ new Set(["negativePrompt", "resolvedPrompt"]);
+  const compacted = {};
+  for (const [key, value] of Object.entries(genParams)) {
+    if (omittedKeys.has(key)) continue;
+    if (value === null || value === void 0 || value === false) continue;
+    if (typeof value === "string") {
+      const trimmed = value.trim();
+      if (!trimmed) continue;
+      compacted[key] = trimmed.length > 400 ? `${trimmed.slice(0, 400)}...` : trimmed;
+    } else if (typeof value === "number" || typeof value === "boolean") {
+      compacted[key] = value;
+    } else {
+      try {
+        const serialized = JSON.stringify(value);
+        if (serialized && serialized.length <= 400) {
+          compacted[key] = value;
+        }
+      } catch (_) {
+      }
+    }
+  }
+  return Object.keys(compacted).length > 0 ? compacted : null;
+}
 async function setItemImg(tag, imgBase64, options = { format: "png" }) {
   if (isTailEnabled() && options && options.__tailRun !== true) {
     const carry = { hasTail: false, imagePath: null };
     const frontPath = await setItemImg(tag, imgBase64, Object.assign({}, options, { __tailRun: true, __tailPhase: "front", __tailCarry: carry }));
     if (!carry.hasTail) return frontPath;
+    const tailImgPayload = options.isVideo ? imgBase64 : "";
     const jobId = tailEnqueue("setItemImg:tail", function(tailJob) {
-      return setItemImg(tag, imgBase64, Object.assign({}, options, {
+      return setItemImg(tag, tailImgPayload, Object.assign({}, options, {
         __tailRun: true,
         __tailPhase: "tail",
         __tailCarry: carry,
@@ -4695,6 +4726,7 @@ async function setItemImg(tag, imgBase64, options = { format: "png" }) {
     return frontPath;
   }
   const { change = "", video = "", activeMode = "", characterName = "chatu8", filename, format, isVideo = false, originalUrl = "", genParams = null } = options;
+  const storedGenParams = compactGenParamsForStorage(genParams);
   if (extension_settings[extensionName].jiuguanchucun === "true") {
     if (options.__tailPhase === "tail") {
       const tailCarry = options.__tailCarry || {};
@@ -4709,6 +4741,7 @@ async function setItemImg(tag, imgBase64, options = { format: "png" }) {
         } else {
           thumbnailBlob = await createThumbnailFromBuffer(base64ToArrayBuffer(tailCarry.base64Data));
         }
+        tailCarry.base64Data = null;
         const thumbnailBase64 = await blobToBase64(thumbnailBlob);
         const thumbnailData = thumbnailBase64.split(",")[1] || thumbnailBase64;
         const thumbnailUploadBody = {
@@ -4735,6 +4768,7 @@ async function setItemImg(tag, imgBase64, options = { format: "png" }) {
           console.error("Failed to upload thumbnail:", thumbnailResponse.statusText);
         }
       } catch (thumbnailError) {
+        tailCarry.base64Data = null;
         console.error("Failed to create or upload thumbnail:", thumbnailError);
       }
       await tailStep(options);
@@ -4742,14 +4776,11 @@ async function setItemImg(tag, imgBase64, options = { format: "png" }) {
         tailCarry.entry.thumbnail_path = thumbnailPath;
         tailCarry.entry.thumbnail_size = thumbnailSize;
       }
-      scheduleSettingsSave("index");
-      flushSettingsSave();
       await tailStep(options);
-      await new Promise((resolve) => setTimeout(resolve, 50));
       if (!window.imagesid) window.imagesid = {};
       window.imagesid[tailMd5] = tailCarry.newDate;
       try {
-        await updateStegoImage({ throwOnError: true });
+        await updateStegoImage({ debounce: true, throwOnError: true });
       } catch (stegoError) {
         const stegoMessage = stegoError?.message ? stegoError.message : String(stegoError);
         const wrapped = new Error("\u9690\u5199\u7D22\u5F15\u5199\u5165\u5931\u8D25\uFF08\u56FE\u7247\u4E0E\u7D22\u5F15\u672C\u8EAB\u5DF2\u4FDD\u5B58\uFF09: " + stegoMessage);
@@ -4840,10 +4871,7 @@ async function setItemImg(tag, imgBase64, options = { format: "png" }) {
           console.error("Failed to create or upload thumbnail:", thumbnailError);
         }
       }
-      if (!extension_settings[extensionName].jiuguanStorage) {
-        extension_settings[extensionName].jiuguanStorage = {};
-      }
-      const storage = extension_settings[extensionName].jiuguanStorage;
+      const storage = getJiuguanStorage();
       const newImageEntry = {
         uuid,
         path: imagePath,
@@ -4855,7 +4883,7 @@ async function setItemImg(tag, imgBase64, options = { format: "png" }) {
         originalUrl: originalUrl || "",
         size: base64ByteLength(base64Data),
         thumbnail_size: thumbnailSize,
-        ...genParams ? { genParams } : {}
+        ...storedGenParams ? { genParams: storedGenParams } : {}
       };
       const entry = storage[md5];
       if (entry) {
@@ -4888,7 +4916,6 @@ async function setItemImg(tag, imgBase64, options = { format: "png" }) {
           options.__tailCarry.uuid = uuid;
           options.__tailCarry.newDate = newDate;
           options.__tailCarry.base64Data = base64Data;
-          options.__tailCarry.storage = storage;
           options.__tailCarry.entry = newImageEntry;
         }
         return imagePath;
@@ -4899,12 +4926,10 @@ async function setItemImg(tag, imgBase64, options = { format: "png" }) {
         newIndex = merged.images.length > 0 ? merged.images.length - 1 : 0;
       }
       await syncIndexToStorage(md5, newIndex, merged.images, true);
-      scheduleSettingsSave("index");
-      await new Promise((resolve) => setTimeout(resolve, 50));
       if (!window.imagesid) window.imagesid = {};
       window.imagesid[md5] = newDate;
       await tailStep(options);
-      await updateStegoImage();
+      await updateStegoImage({ debounce: true });
       return imagePath;
     } catch (error) {
       console.error("Failed to upload image to server:", error);
@@ -4923,19 +4948,17 @@ async function setItemImg(tag, imgBase64, options = { format: "png" }) {
         } else {
           thumbnailBlob = await createThumbnailFromBuffer(base64ToArrayBuffer(tailCarry.base64Data));
         }
+        tailCarry.base64Data = null;
         const thumbnailBuffer = await thumbnailBlob.arrayBuffer();
         tailThumbnailSize = thumbnailBuffer.byteLength;
         await storeReadWrite({ id: tailCarry.thumbnailUUID, data: thumbnailBuffer });
       } catch (thumbnailError) {
+        tailCarry.base64Data = null;
         console.error("Failed to create or store thumbnail:", thumbnailError);
       }
       await tailStep(options);
       if (tailCarry.entry) tailCarry.entry.thumbnail_size = tailThumbnailSize;
       await setMetadata(tailCarry.metadata);
-      if (tailCarry.settingsTouched) {
-        scheduleSettingsSave("index");
-        flushSettingsSave();
-      }
       if (!window.imagesid) window.imagesid = {};
       window.imagesid[tailMd5] = tailCarry.newDate;
       return "indexeddb_saved";
@@ -4974,7 +4997,7 @@ async function setItemImg(tag, imgBase64, options = { format: "png" }) {
       originalUrl: originalUrl || "",
       size: imageBuffer.byteLength,
       thumbnail_size: thumbnailSize,
-      ...genParams ? { genParams } : {}
+      ...storedGenParams ? { genParams: storedGenParams } : {}
     };
     if (entry) {
       if (!entry.images) entry.images = [];
@@ -4999,7 +5022,7 @@ async function setItemImg(tag, imgBase64, options = { format: "png" }) {
       if (frontIndex === -1) {
         frontIndex = frontMerged.images.length > 0 ? frontMerged.images.length - 1 : 0;
       }
-      const frontSettingsTouched = !!(extension_settings[extensionName].jiuguanStorage && extension_settings[extensionName].jiuguanStorage[md5]);
+      const frontSettingsTouched = !!getJiuguanStorage()[md5];
       await syncIndexToStorage(md5, frontIndex, frontMerged.images);
       if (options.__tailCarry) {
         options.__tailCarry.hasTail = true;
@@ -5398,7 +5421,7 @@ async function generateMissingThumbnails() {
 }
 async function getItemBlob(tag, index = null) {
   const md5 = CryptoJS.MD5(tag).toString();
-  const storage = extension_settings[extensionName].jiuguanStorage || {};
+  const storage = getJiuguanStorage();
   const serverEntry = storage[md5];
   if (serverEntry && Array.isArray(serverEntry.images) && serverEntry.images.length > 0) {
     let finalIndex = index;
@@ -5446,13 +5469,9 @@ async function updateItemImgChange(tag, change) {
   if (!tag) return;
   const md5 = CryptoJS.MD5(tag).toString();
   let updated = false;
-  if (!extension_settings[extensionName].jiuguanStorage) {
-    extension_settings[extensionName].jiuguanStorage = {};
-  }
-  const storage = extension_settings[extensionName].jiuguanStorage;
+  const storage = getJiuguanStorage();
   if (storage[md5]) {
     storage[md5].change = change;
-    saveSettingsDebounced3();
     updated = true;
   } else {
     storage[md5] = {
@@ -5462,7 +5481,6 @@ async function updateItemImgChange(tag, change) {
       video: "",
       activeMode: "image"
     };
-    saveSettingsDebounced3();
     updated = true;
   }
   const metadata = await getMetadata();
@@ -5482,7 +5500,7 @@ async function updateItemImgChange(tag, change) {
     updated = true;
   }
   if (updated) {
-    await updateStegoImage();
+    await updateStegoImage({ debounce: true });
     console.log(`[DB] Successfully updated change for tag ${tag}`);
   } else {
     console.warn(`[DB] Could not find storage entry to update change for tag ${tag}`);
@@ -5491,23 +5509,19 @@ async function updateItemImgChange(tag, change) {
 async function updateItemImgVideo(tag, video) {
   const md5 = CryptoJS.MD5(tag).toString();
   let updated = false;
-  if (extension_settings[extensionName].jiuguanStorage) {
-    const storage = extension_settings[extensionName].jiuguanStorage;
-    if (storage[md5]) {
-      storage[md5].video = video;
-      saveSettingsDebounced3();
-      updated = true;
-    } else {
-      storage[md5] = {
-        images: [],
-        index: 0,
-        change: "",
-        video,
-        activeMode: "video"
-      };
-      saveSettingsDebounced3();
-      updated = true;
-    }
+  const storage = getJiuguanStorage();
+  if (storage[md5]) {
+    storage[md5].video = video;
+    updated = true;
+  } else {
+    storage[md5] = {
+      images: [],
+      index: 0,
+      change: "",
+      video,
+      activeMode: "video"
+    };
+    updated = true;
   }
   const metadata = await getMetadata();
   if (metadata[md5]) {
@@ -5526,7 +5540,7 @@ async function updateItemImgVideo(tag, video) {
     updated = true;
   }
   if (updated) {
-    await updateStegoImage();
+    await updateStegoImage({ debounce: true });
     console.log(`[DB] Successfully updated video for tag ${tag}`);
   } else {
     console.warn(`[DB] Could not find storage entry to update video for tag ${tag}`);
@@ -5535,13 +5549,10 @@ async function updateItemImgVideo(tag, video) {
 async function updateItemImgActiveMode(tag, activeMode) {
   const md5 = CryptoJS.MD5(tag).toString();
   let updated = false;
-  if (extension_settings[extensionName].jiuguanStorage) {
-    const storage = extension_settings[extensionName].jiuguanStorage;
-    if (storage[md5]) {
-      storage[md5].activeMode = activeMode;
-      saveSettingsDebounced3();
-      updated = true;
-    }
+  const storage = getJiuguanStorage();
+  if (storage[md5]) {
+    storage[md5].activeMode = activeMode;
+    updated = true;
   }
   const metadata = await getMetadata();
   if (metadata[md5]) {
@@ -5550,7 +5561,7 @@ async function updateItemImgActiveMode(tag, activeMode) {
     updated = true;
   }
   if (updated) {
-    await updateStegoImage();
+    await updateStegoImage({ debounce: true });
     console.log(`[DB] Successfully updated activeMode (${activeMode}) for tag ${tag}`);
   }
 }
@@ -5577,7 +5588,7 @@ async function deleteImage(tag, index) {
   const imageToDelete = merged.images[index];
   const source = imageToDelete.source;
   if (source === "server") {
-    const storage = extension_settings[extensionName].jiuguanStorage;
+    const storage = getJiuguanStorage();
     const serverEntry = storage?.[md5];
     if (serverEntry && Array.isArray(serverEntry.images)) {
       const serverIndex = serverEntry.images.findIndex((img) => img.uuid === imageToDelete.uuid);
@@ -5607,8 +5618,7 @@ async function deleteImage(tag, index) {
             serverEntry.index = serverEntry.images.length - 1;
           }
         }
-        saveSettingsDebounced3();
-        await updateStegoImage();
+        await updateStegoImage({ immediate: true });
       }
     }
   } else if (source === "db") {
@@ -5667,7 +5677,7 @@ async function getAllImages(md5ORtag) {
   if (md5ORtag.length !== 32) {
     md5 = CryptoJS.MD5(md5ORtag).toString();
   }
-  const storage = extension_settings[extensionName].jiuguanStorage || {};
+  const storage = getJiuguanStorage();
   const serverEntry = storage[md5] || storage[md5ORtag];
   if (serverEntry && Array.isArray(serverEntry.images)) {
     const serverImagePromises = serverEntry.images.map(async (imageEntry) => {
@@ -5710,7 +5720,7 @@ async function getAllImageBlobs(md5ORtag) {
   if (md5ORtag.length !== 32) {
     md5 = CryptoJS.MD5(md5ORtag).toString();
   }
-  const storage = extension_settings[extensionName].jiuguanStorage || {};
+  const storage = getJiuguanStorage();
   const serverEntry = storage[md5] || storage[md5ORtag];
   if (serverEntry && Array.isArray(serverEntry.images)) {
     const blobPromises = serverEntry.images.map(async (imageEntry) => {
@@ -5758,7 +5768,7 @@ async function getImageBlobByUUID(uuid) {
     const mimeType = detectMimeFromBuffer(imageData.data);
     return new Blob([imageData.data], { type: mimeType });
   }
-  const serverStorage = extension_settings[extensionName].jiuguanStorage || {};
+  const serverStorage = getJiuguanStorage();
   for (const md5 in serverStorage) {
     const entry = serverStorage[md5];
     if (entry && Array.isArray(entry.images)) {
@@ -5794,7 +5804,7 @@ async function getImageThumbnailBlobByUUID(thumbnail_uuid) {
 }
 async function getAllImageMetadata() {
   const mergedMetadata = {};
-  const serverStorage = extension_settings[extensionName].jiuguanStorage || {};
+  const serverStorage = getJiuguanStorage();
   for (const md5 in serverStorage) {
     const entry = serverStorage[md5];
     if (entry && entry.images) {
@@ -5978,7 +5988,7 @@ async function runSizeCalculation(options = {}) {
     }
   };
   const dbMetadata = await getMetadata();
-  const serverStorage = extension_settings[extensionName].jiuguanStorage || {};
+  const serverStorage = getJiuguanStorage();
   const knownDbIds = /* @__PURE__ */ new Set();
   const dbTargets = /* @__PURE__ */ new Map();
   for (const md5 in dbMetadata) {
@@ -6150,10 +6160,9 @@ async function runSizeCalculation(options = {}) {
   let serverDirty = false;
   const flushServerMetadata = async () => {
     if (!serverDirty) return;
-    saveSettingsDebounced3();
     serverDirty = false;
     try {
-      await updateStegoImage();
+      await updateStegoImage({ immediate: true });
     } catch (e) {
       report.errors.push(`\u66F4\u65B0\u9690\u5199\u56FE\u7247\u5931\u8D25: ${e.message}`);
     }
@@ -6197,7 +6206,6 @@ async function runSizeCalculation(options = {}) {
       }
     }
     if (serverDirty) {
-      saveSettingsDebounced3();
       serverDirty = false;
     }
   }
@@ -6208,9 +6216,8 @@ async function runSizeCalculation(options = {}) {
   emit("writeback", 0, 1, "\u6B63\u5728\u4FDD\u5B58\u7EDF\u8BA1\u7ED3\u679C...");
   tallyTotals();
   if (serverTargets.length > 0) {
-    saveSettingsDebounced3();
     try {
-      await updateStegoImage();
+      await updateStegoImage({ immediate: true });
     } catch (e) {
       report.errors.push(`\u66F4\u65B0\u9690\u5199\u56FE\u7247\u5931\u8D25: ${e.message}`);
     }
@@ -6222,7 +6229,7 @@ async function deleteMultipleImages(md5s) {
   if (!Array.isArray(md5s) || md5s.length === 0) {
     return;
   }
-  const storage = extension_settings[extensionName].jiuguanStorage;
+  const storage = getJiuguanStorage();
   if (storage) {
     const pathsToDelete = [];
     md5s.forEach((md5) => {
@@ -6256,8 +6263,7 @@ async function deleteMultipleImages(md5s) {
         console.error(`Failed to delete image from server: ${path}`, error);
       }
     }
-    saveSettingsDebounced3();
-    await updateStegoImage();
+    await updateStegoImage({ immediate: true });
   }
   const metadata = await getMetadata();
   const allUuidsToDelete = [];
@@ -6298,7 +6304,7 @@ async function deleteImagesByUuids(uuids) {
   if (!Array.isArray(uuids) || uuids.length === 0) {
     return;
   }
-  const storage = extension_settings[extensionName].jiuguanStorage;
+  const storage = getJiuguanStorage();
   if (storage) {
     const pathsToDelete = [];
     const uuidToMd5Map2 = /* @__PURE__ */ new Map();
@@ -6356,10 +6362,9 @@ async function deleteImagesByUuids(uuids) {
         console.error(`Failed to delete image from server: ${path}`, error);
       }
     }
-    saveSettingsDebounced3();
     if (pathsToDelete.length > 0) {
       try {
-        await updateStegoImage();
+        await updateStegoImage({ immediate: true });
       } catch (e) {
         console.error("[deleteImagesByUuids] updateStegoImage failed:", e);
       }
@@ -6798,7 +6803,7 @@ async function syncServerImagesWithStorage(folderName = "chatu8", onProgress = n
     }
     if (onProgress) onProgress(10, 100, "\u6B63\u5728\u6E05\u7406\u5217\u8868\u4E2D\u5DF2\u4E0D\u5B58\u5728\u4E8E\u670D\u52A1\u5668\u7684\u6761\u76EE...");
     const serverFileSet = new Set(serverImageNames);
-    const storage = extension_settings[extensionName].jiuguanStorage || {};
+    const storage = getJiuguanStorage();
     const metadata = await getMetadata();
     let totalStoragePaths = 0;
     for (const md5 in storage) {
@@ -6912,9 +6917,8 @@ async function syncServerImagesWithStorage(folderName = "chatu8", onProgress = n
       }
     }
     if (storageChanged) {
-      saveSettingsDebounced3();
       try {
-        await updateStegoImage();
+        await updateStegoImage({ immediate: true });
       } catch (e) {
         console.error("[Sync] updateStegoImage failed:", e);
       }
@@ -7006,61 +7010,134 @@ async function syncServerImagesWithStorage(folderName = "chatu8", onProgress = n
     return result;
   }
 }
+function getJiuguanStorage() {
+  if (!_jiuguanStorage || typeof _jiuguanStorage !== "object") {
+    _jiuguanStorage = {};
+  }
+  return _jiuguanStorage;
+}
+function setJiuguanStorage(data) {
+  _jiuguanStorage = data && typeof data === "object" ? data : {};
+  return _jiuguanStorage;
+}
+function bindStegoLifecycleFlush() {
+  if (_stegoLifecycleBound || typeof window === "undefined") return;
+  _stegoLifecycleBound = true;
+  const triggerFlush = () => {
+    if (_stegoDirty || _stegoSyncTimer !== null) {
+      flushStegoImage().catch(() => {
+      });
+    }
+  };
+  window.addEventListener("pagehide", triggerFlush, true);
+  window.addEventListener("beforeunload", triggerFlush);
+  if (typeof document !== "undefined") {
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "hidden") triggerFlush();
+    });
+  }
+}
 async function initJiuguanStorage() {
+  bindStegoLifecycleFlush();
+  const extSettings = extension_settings[extensionName];
+  const legacySettingsData = extSettings && extSettings.jiuguanStorage && typeof extSettings.jiuguanStorage === "object" ? extSettings.jiuguanStorage : null;
+  const legacyKeys = legacySettingsData ? Object.keys(legacySettingsData) : [];
   try {
     console.log("[Stego] \u5F00\u59CB\u521D\u59CB\u5316 jiuguanStorage...");
-    const imagePayload = await fetchStegoImage();
-    if (imagePayload) {
+    const fetchResult = await fetchStegoImage();
+    if (fetchResult.status === "ok" && fetchResult.payload) {
       console.log("[Stego] \u627E\u5230\u9690\u5199\u56FE\u7247\uFF0C\u5F00\u59CB\u89E3\u7801...");
       try {
-        const data = await decodeStegoPayload(imagePayload);
-        if (!extension_settings[extensionName].jiuguanStorage) {
-          extension_settings[extensionName].jiuguanStorage = {};
+        const data = await decodeStegoPayload(fetchResult.payload);
+        const merged = data && typeof data === "object" ? data : {};
+        let mergedFromLegacy = false;
+        if (legacyKeys.length > 0) {
+          for (const key of legacyKeys) {
+            if (!merged[key]) {
+              merged[key] = legacySettingsData[key];
+              mergedFromLegacy = true;
+            }
+          }
         }
-        extension_settings[extensionName].jiuguanStorage = data;
-        console.log("[Stego] \u4ECE\u9690\u5199\u56FE\u7247\u52A0\u8F7D\u6570\u636E\u6210\u529F\uFF0C\u5171", Object.keys(data).length, "\u4E2A\u6761\u76EE");
+        setJiuguanStorage(merged);
+        _jiuguanStorageReady = true;
+        console.log("[Stego] \u4ECE\u9690\u5199\u56FE\u7247\u52A0\u8F7D\u6570\u636E\u6210\u529F\uFF0C\u5171", Object.keys(merged).length, "\u4E2A\u6761\u76EE");
+        if (mergedFromLegacy) {
+          try {
+            await updateStegoImage({ immediate: true, throwOnError: true });
+          } catch (syncErr) {
+            console.error("[Stego] \u5408\u5E76\u65E7\u8BBE\u7F6E\u6570\u636E\u5230\u9690\u5199\u56FE\u7247\u5931\u8D25\uFF0C\u6682\u4FDD\u7559 settings \u4E2D\u7684\u65E7\u6570\u636E:", syncErr);
+            return;
+          }
+        }
+        if (extSettings && "jiuguanStorage" in extSettings) {
+          delete extSettings.jiuguanStorage;
+          if (legacyKeys.length > 0) {
+            console.log(`[Stego] \u5DF2\u5C06 ${legacyKeys.length} \u6761 jiuguanStorage \u8FC1\u79FB\u51FA settings.json\uFF0C\u89E6\u53D1\u914D\u7F6E\u7626\u8EAB\u4FDD\u5B58`);
+            scheduleSettingsSave("index");
+            flushSettingsSave({ force: true });
+          }
+        }
       } catch (decodeError) {
         console.warn("[Stego] \u9690\u5199\u56FE\u7247\u89E3\u7801\u5931\u8D25\uFF08\u53EF\u80FD\u662F\u65E7\u683C\u5F0F\u6216\u5DF2\u635F\u574F\uFF09\uFF0C\u5C06\u4F7F\u7528 extension_settings \u4E2D\u7684\u6570\u636E\u91CD\u5EFA:", decodeError.message);
-        if (!extension_settings[extensionName].jiuguanStorage) {
-          extension_settings[extensionName].jiuguanStorage = {};
-        }
-        const currentData = extension_settings[extensionName].jiuguanStorage;
-        if (currentData && Object.keys(currentData).length > 0) {
+        if (legacyKeys.length > 0) {
+          setJiuguanStorage(legacySettingsData);
+          _jiuguanStorageReady = true;
           console.log("[Stego] \u68C0\u6D4B\u5230\u73B0\u6709\u6570\u636E\uFF0C\u5C1D\u8BD5\u91CD\u5EFA\u9690\u5199\u56FE\u7247...");
           try {
-            await deleteStegoImage();
             await createStegoImage();
             console.log("[Stego] \u9690\u5199\u56FE\u7247\u91CD\u5EFA\u6210\u529F");
+            if (extSettings && "jiuguanStorage" in extSettings) {
+              delete extSettings.jiuguanStorage;
+              scheduleSettingsSave("index");
+              flushSettingsSave({ force: true });
+            }
           } catch (rebuildError) {
             console.error("[Stego] \u91CD\u5EFA\u9690\u5199\u56FE\u7247\u5931\u8D25:", rebuildError);
           }
         } else {
-          console.log("[Stego] \u65E0\u73B0\u6709\u6570\u636E\u53EF\u7528\u4E8E\u91CD\u5EFA");
-          try {
-            await deleteStegoImage();
-          } catch (delError) {
-            console.warn("[Stego] \u5220\u9664\u635F\u574F\u56FE\u7247\u5931\u8D25:", delError);
-          }
+          setJiuguanStorage({});
+          _jiuguanStorageReady = false;
+          console.warn("[Stego] \u65E0\u73B0\u6709\u6570\u636E\u53EF\u7528\u4E8E\u91CD\u5EFA\uFF0C\u6682\u4E0D\u8986\u76D6\u670D\u52A1\u5668\u7D22\u5F15\u6587\u4EF6");
         }
       }
-    } else {
+    } else if (fetchResult.status === "not_found") {
       console.log("[Stego] \u9690\u5199\u56FE\u7247\u4E0D\u5B58\u5728\uFF0C\u68C0\u67E5\u662F\u5426\u9700\u8981\u521B\u5EFA...");
-      if (!extension_settings[extensionName].jiuguanStorage) {
-        extension_settings[extensionName].jiuguanStorage = {};
-      }
-      const currentData = extension_settings[extensionName].jiuguanStorage;
-      if (currentData && Object.keys(currentData).length > 0) {
+      if (legacyKeys.length > 0) {
+        setJiuguanStorage(legacySettingsData);
+        _jiuguanStorageReady = true;
         console.log("[Stego] \u53D1\u73B0\u73B0\u6709\u6570\u636E\uFF0C\u521B\u5EFA\u9690\u5199\u56FE\u7247...");
         await createStegoImage();
+        if (extSettings && "jiuguanStorage" in extSettings) {
+          delete extSettings.jiuguanStorage;
+          scheduleSettingsSave("index");
+          flushSettingsSave({ force: true });
+        }
       } else {
+        setJiuguanStorage({});
+        _jiuguanStorageReady = true;
+        if (extSettings && "jiuguanStorage" in extSettings) {
+          delete extSettings.jiuguanStorage;
+        }
         console.log("[Stego] \u65E0\u9700\u521B\u5EFA\u9690\u5199\u56FE\u7247\uFF08\u6570\u636E\u4E3A\u7A7A\uFF09");
       }
+    } else {
+      console.error("[Stego] \u83B7\u53D6\u9690\u5199\u56FE\u7247\u5931\u8D25\uFF08\u975E 404\uFF09\uFF0C\u4E3A\u9632\u6B62\u8986\u76D6\u7D22\u5F15\uFF0C\u6682\u505C\u81EA\u52A8\u56DE\u5199");
+      if (legacyKeys.length > 0) {
+        setJiuguanStorage(legacySettingsData);
+      } else {
+        setJiuguanStorage({});
+      }
+      _jiuguanStorageReady = false;
     }
   } catch (error) {
     console.error("[Stego] \u521D\u59CB\u5316\u5931\u8D25:", error);
-    if (!extension_settings[extensionName].jiuguanStorage) {
-      extension_settings[extensionName].jiuguanStorage = {};
+    if (legacyKeys.length > 0) {
+      setJiuguanStorage(legacySettingsData);
+    } else {
+      setJiuguanStorage({});
     }
+    _jiuguanStorageReady = false;
     console.log("[Stego] \u4F7F\u7528\u73B0\u6709\u8BBE\u7F6E\u6570\u636E\u4F5C\u4E3A\u964D\u7EA7\u65B9\u6848");
   }
 }
@@ -7079,42 +7156,109 @@ async function fetchStegoImage() {
       headers: getRequestHeaders(window.token)
     });
     if (response.ok) {
-      return await response.text();
+      return { status: "ok", payload: await response.text() };
     }
-    return null;
+    if (response.status === 404) {
+      return { status: "not_found", payload: null };
+    }
+    return { status: "error", httpStatus: response.status, payload: null };
   } catch (error) {
     console.error("[Stego] \u83B7\u53D6\u56FE\u7247\u5931\u8D25:", error);
-    return null;
+    return { status: "error", error, payload: null };
   }
 }
 async function createStegoImage() {
   const stego = new ImageSteganography();
-  const currentData = extension_settings[extensionName].jiuguanStorage || {};
+  const currentData = getJiuguanStorage();
   try {
-    const imageBase64 = await stego.encode(currentData);
-    await uploadStegoImage(imageBase64);
+    const rawBase64 = await stego.encodeRawBase64(currentData);
+    await uploadStegoImage(rawBase64);
     console.log("[Stego] \u65B0\u9690\u5199\u56FE\u7247\u521B\u5EFA\u5E76\u4E0A\u4F20\u6210\u529F");
   } catch (error) {
     console.error("[Stego] \u521B\u5EFA\u9690\u5199\u56FE\u7247\u5931\u8D25:", error);
     throw error;
   }
 }
-async function updateStegoImage(options = {}) {
+async function _runStegoUploadOnce() {
+  if (!_jiuguanStorageReady) {
+    console.warn("[Stego] jiuguanStorage \u672A\u5B8C\u6210\u521D\u59CB\u5316\uFF0C\u8DF3\u8FC7\u672C\u6B21\u9690\u5199\u56FE\u7247\u8986\u76D6\u4EE5\u9632\u6B62\u6570\u636E\u4E22\u5931");
+    return;
+  }
   const stego = new ImageSteganography();
+  const currentData = getJiuguanStorage();
+  console.log("[Stego] \u51C6\u5907\u66F4\u65B0\u9690\u5199\u56FE\u7247\uFF0C\u6570\u636E\u6761\u76EE\u6570:", Object.keys(currentData).length);
+  const rawBase64 = await stego.encodeRawBase64(currentData);
+  await uploadStegoImage(rawBase64);
+  console.log("[Stego] \u9690\u5199\u56FE\u7247\u66F4\u65B0\u6210\u529F");
+}
+async function flushStegoImage(options = {}) {
+  if (_stegoSyncTimer !== null) {
+    clearTimeout(_stegoSyncTimer);
+    _stegoSyncTimer = null;
+  }
+  if (_stegoInFlight) {
+    _stegoDirty = true;
+    try {
+      await _stegoInFlight;
+    } catch (error) {
+      if (options?.throwOnError) throw error;
+    }
+    if (!_stegoDirty) return;
+  }
+  if (!_stegoDirty && !options?.force) return;
+  _stegoDirty = false;
+  const task = (async () => {
+    try {
+      await _runStegoUploadOnce();
+    } catch (error) {
+      _stegoDirty = true;
+      console.error("[Stego] \u66F4\u65B0\u9690\u5199\u56FE\u7247\u5931\u8D25:", error);
+      throw error;
+    }
+  })();
+  _stegoInFlight = task;
   try {
-    const currentData = extension_settings[extensionName].jiuguanStorage || {};
-    console.log("[Stego] \u51C6\u5907\u66F4\u65B0\u9690\u5199\u56FE\u7247\uFF0C\u6570\u636E\u6761\u76EE\u6570:", Object.keys(currentData).length);
-    const imageBase64 = await stego.encode(currentData);
-    await deleteStegoImage();
-    await uploadStegoImage(imageBase64);
-    console.log("[Stego] \u9690\u5199\u56FE\u7247\u66F4\u65B0\u6210\u529F");
+    await task;
   } catch (error) {
-    console.error("[Stego] \u66F4\u65B0\u9690\u5199\u56FE\u7247\u5931\u8D25:", error);
     if (options?.throwOnError) throw error;
+  } finally {
+    if (_stegoInFlight === task) {
+      _stegoInFlight = null;
+    }
+    if (_stegoDirty && _stegoSyncTimer === null) {
+      _stegoSyncTimer = setTimeout(() => {
+        _stegoSyncTimer = null;
+        flushStegoImage().catch(() => {
+        });
+      }, STEGO_SYNC_DEBOUNCE_MS);
+    }
   }
 }
+async function updateStegoImage(options = {}) {
+  bindStegoLifecycleFlush();
+  _stegoDirty = true;
+  const shouldImmediate = options?.immediate === true || options?.debounce === false;
+  if (shouldImmediate) {
+    return flushStegoImage({ throwOnError: !!options?.throwOnError, force: true });
+  }
+  const delayMs = typeof options?.delayMs === "number" && options.delayMs >= 0 ? options.delayMs : STEGO_SYNC_DEBOUNCE_MS;
+  if (_stegoSyncTimer !== null) {
+    clearTimeout(_stegoSyncTimer);
+  }
+  _stegoSyncTimer = setTimeout(() => {
+    _stegoSyncTimer = null;
+    flushStegoImage().catch(() => {
+    });
+  }, delayMs);
+}
 async function uploadStegoImage(imageBase64) {
-  const base64Data = imageBase64.split(",")[1] || imageBase64;
+  let base64Data = imageBase64;
+  if (typeof base64Data === "string" && base64Data.startsWith("data:")) {
+    const commaIdx = base64Data.indexOf(",");
+    if (commaIdx !== -1) {
+      base64Data = base64Data.substring(commaIdx + 1);
+    }
+  }
   const response = await fetch("/api/images/upload", {
     method: "POST",
     headers: getRequestHeaders(window.token),
@@ -7148,7 +7292,7 @@ async function deleteStegoImage() {
     console.warn("[Stego] \u5220\u9664\u65E7\u56FE\u7247\u5931\u8D25\uFF08\u53EF\u80FD\u4E0D\u5B58\u5728\uFF09:", error);
   }
 }
-var objectStoreName, metadataId, db, openDbPromise, oldDbName, dbName, dbVersion, migrationFlag, __chatu8T03Cache, __chatu8T03Pending, __chatu8T03Gen, __chatu8T03EnabledMemo, __chatu8T03TtlMemo, __chatu8T03Stats, sizeCalcTask, sizeCalcListeners, STEGO_FOLDER, STEGO_FILENAME, dbs;
+var objectStoreName, metadataId, db, openDbPromise, oldDbName, dbName, dbVersion, migrationFlag, __chatu8T03Cache, __chatu8T03Pending, __chatu8T03Gen, __chatu8T03EnabledMemo, __chatu8T03TtlMemo, __chatu8T03Stats, sizeCalcTask, sizeCalcListeners, STEGO_FOLDER, STEGO_FILENAME, STEGO_SYNC_DEBOUNCE_MS, _jiuguanStorage, _jiuguanStorageReady, _stegoSyncTimer, _stegoInFlight, _stegoDirty, _stegoLifecycleBound, dbs;
 var init_database = __esm({
   "utils/database.js"() {
     init_config();
@@ -7165,6 +7309,13 @@ var init_database = __esm({
     dbName = "chatu8_gallery";
     dbVersion = 6;
     migrationFlag = "chatu8_gallery_migration_v1_done";
+    _jiuguanStorage = {};
+    _jiuguanStorageReady = false;
+    _stegoSyncTimer = null;
+    _stegoInFlight = null;
+    _stegoDirty = false;
+    _stegoLifecycleBound = false;
+    STEGO_SYNC_DEBOUNCE_MS = 15e3;
     __chatu8T03Cache = null;
     __chatu8T03Pending = null;
     __chatu8T03Gen = 0;
@@ -7237,7 +7388,9 @@ var init_database = __esm({
       storeDelete,
       // 隐写术功能
       initJiuguanStorage,
+      getJiuguanStorage,
       updateStegoImage,
+      flushStegoImage,
       // Vocabulary functions
       installVocabulary,
       uninstallVocabulary,
@@ -8782,6 +8935,22 @@ async function removeExpiredLogSessions(indexData, previousSessions = null) {
   const existingIds = new Set((indexData?.sessions || []).map((session) => session.id));
   const candidateList = Array.isArray(previousSessions) ? previousSessions : _logState?.sessions || [];
   const staleIds = candidateList.map((item) => item?.id).filter((id) => id && !existingIds.has(id));
+  const cfgStorage = extension_settings3[extensionName]?.configImageStorage;
+  let prunedStaleRegistryKeys = 0;
+  if (cfgStorage && typeof cfgStorage === "object") {
+    const prefix = "log_session_data_";
+    for (const key of Object.keys(cfgStorage)) {
+      if (!key.startsWith(prefix)) continue;
+      const sid = key.slice(prefix.length);
+      if (sid && !existingIds.has(sid) && !staleIds.includes(sid)) {
+        delete cfgStorage[key];
+        prunedStaleRegistryKeys++;
+      }
+    }
+    if (prunedStaleRegistryKeys > 0) {
+      scheduleSettingsSave("index");
+    }
+  }
   if (staleIds.length === 0) return 0;
   _expiredLogCleanupRunning = true;
   let deletedCount = 0;
